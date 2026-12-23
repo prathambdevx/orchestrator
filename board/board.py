@@ -130,7 +130,7 @@ def collect():
         state = ""
         errors.append("state.md: not readable")
     part("questions", lambda: table(section(state, "Questions held for Pratham")), [])
-    part("drafts", lambda: {n: section(state, f"Draft {n}").strip() for n in ("1", "2")}, {})
+    part("drafts", lambda: {n: section(state, f"Draft {n}").strip() for n in re.findall(r"(?m)^### Draft (\d+)", state)}, {})
     part("decisions", lambda: table(section(state, "Decisions log")), [])
     part("activity", lambda: table(section(state, "Routing log"))[::-1], [])
     part("builds", lambda: json.loads(read("progress", "data.json"))["loops"], [])
