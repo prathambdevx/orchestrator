@@ -16,24 +16,25 @@ Last update: 24/12/2026, about 3:57 AM.
 
 "Yes in" = the session where he must give the yes. A relayed yes does not count.
 
-| # | Session | Question | Recommended | Yes in | Blocks |
-|---|---|---|---|---|---|
-| 1 | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |
-| 2 | Darzi | Merge and switch on the prod PR step for POS and bsc-platform once it passes its checks? | Yes; a person still merges each PR | Darzi | prod PRs, new PR template, the `#bsc-devs` post |
-| 3 | Darzi | Post the Juhu reply on IND-469323 as Darzi? | Yes; Darzi rechecked its facts on 24/12 | Darzi | the store has no answer |
-| 4 | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post |
-| 5 | Eshopbox | PO/STO on UAT: which warehouse for `fc_location` 1? (a) the PROD warehouse Eshop_XMUM2 / 3157, or (b) stay on the QA account (11470) and ask Eshopbox for a working QA location | (b): UAT must never create real consignments | Eshopbox | the UAT two-deliveries re-run and the date mapper fix |
-| 6 | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b); Eshopbox is making a read-only list to pick from | Eshopbox | the invite, read access to companyOS-base |
-| 7 | Eshopbox | Hemming→RTW for designs 9666 and 8243 (16 SKUs, 651 lines, some shipped, plus Shopify fields): run the guarded SQL on the prod DB from the Darzi server with the postgres write login? The Mac cannot reach the DB. | Yes, after JSON backups; he should see the statements first | Eshopbox | the conversion, the Shopify updates |
-| 8 | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes, after he reads it | Inventory | nothing |
-| 9 | Inventory | Send draft 2 (below) to Janak? | Yes, after he reads it | Inventory | the bulk update build |
-| 10 | Inventory | Prod vendor codes: 1,728 of 2,098 BESPOKE fabrics (10 vendors) hold a name and a code, so a report's bare code finds nothing. (a) clean up the prod rows, or (b) match one whole word of the stored code and refuse if more than one fabric matches | (b): no prod data change. 943 of 986 codes match one fabric; 43 codes match several (322 fabrics), so Darzi asks the person to pick. 1,008 name-only fabrics stay as today. | Inventory | prod go-live of the vendor stock flow |
-| 11 | Base | Next release, after one real run on the EC2 Linux test box (small cost)? #575 and #580 changed the sandbox and are proven only on a Mac. The release also makes every write available with a click for all clients, refunds and capture included, TWT too. | Yes to both; two such bugs passed on the Mac and failed on Linux | Base | the release |
-| 12 | Base | 11 worktrees. For the 10 `companyOS-base-wt-` ones (alerts-sim, bigcode, buildproof, setupstop, signed, statejudge, shortreply, noise, templates, devpost): commit loose files as work in progress, push the branches to GitHub as a backup, remove the folders? | Yes; keep `companyOS-admin-wt-ether` as it is | Base | disk only |
-| 13 | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |
-| 14 | Base | **First, urgent.** Mokobara backend (`posx-mokobara-backend`, prod branch, `06cdfb6`). A: the 4 `GET /datachannel/*` routes have no login, only a `from: datachannel` header (`src/api/middlewares.ts:754-770`); they return customer names, emails, phones and staff PIN fields. B: SQL injection in `src/modules/employee-performance/service.ts:195` and more, behind an admin login. Read in code by Base; not tested live, and a firewall in front was not checked. Who tells their developers? | Tell them about A the same morning: add a real key, change the staff PINs, check the access logs. B next, as high priority. | Base | nothing |
-| 15 | Base | Data sheets into a store channel are refused, because everyone there sees customer details. Allow after an approval click? | Yes, after a click | Base | nothing |
-| 16 | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing |
+| # | Short name | Session | Question | Recommended | Yes in | Blocks |
+|---|---|---|---|---|---|---|
+| 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |
+| 2 | Prod PR step, switch on | Darzi | Merge and switch on the prod PR step for POS and bsc-platform once it passes its checks? | Yes; a person still merges each PR | Darzi | prod PRs, new PR template, the `#bsc-devs` post |
+| 3 | Juhu reply on IND-469323 | Darzi | Post the Juhu reply on IND-469323 as Darzi? | Yes; Darzi rechecked its facts on 24/12 | Darzi | the store has no answer |
+| 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post |
+| 5 | UAT warehouse for PO/STO | Eshopbox | PO/STO on UAT: which warehouse for `fc_location` 1? (a) the PROD warehouse Eshop_XMUM2 / 3157, or (b) stay on the QA account (11470) and ask Eshopbox for a working QA location | (b): UAT must never create real consignments | Eshopbox | the UAT two-deliveries re-run and the date mapper fix |
+| 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b); Eshopbox is making a read-only list to pick from | Eshopbox | the invite, read access to companyOS-base |
+| 7 | Hemming to RTW on prod | Eshopbox | Hemming→RTW for designs 9666 and 8243 (16 SKUs, 651 lines, some shipped, plus Shopify fields): run the guarded SQL on the prod DB from the Darzi server with the postgres write login? The Mac cannot reach the DB. | Yes, after JSON backups; he should see the statements first | Eshopbox | the conversion, the Shopify updates |
+| 8 | Note to Janak | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes, after he reads it | Inventory | nothing |
+| 9 | Two questions to Janak | Inventory | Send draft 2 (below) to Janak? | Yes, after he reads it | Inventory | the bulk update build |
+| 10 | Vendor codes do not match | Inventory | Prod vendor codes: 1,728 of 2,098 BESPOKE fabrics (10 vendors) hold a name and a code, so a report's bare code finds nothing. (a) clean up the prod rows, or (b) match one whole word of the stored code and refuse if more than one fabric matches | (b): no prod data change. 943 of 986 codes match one fabric; 43 codes match several (322 fabrics), so Darzi asks the person to pick. 1,008 name-only fabrics stay as today. | Inventory | prod go-live of the vendor stock flow |
+| 11 | Base release and Linux test | Base | Next release, after one real run on the EC2 Linux test box (small cost)? #575 and #580 changed the sandbox and are proven only on a Mac. The release also makes every write available with a click for all clients, refunds and capture included, TWT too. | Yes to both; two such bugs passed on the Mac and failed on Linux | Base | the release |
+| 12 | Eleven old Base worktrees | Base | 11 worktrees. For the 10 `companyOS-base-wt-` ones (alerts-sim, bigcode, buildproof, setupstop, signed, statejudge, shortreply, noise, templates, devpost): commit loose files as work in progress, push the branches to GitHub as a backup, remove the folders? | Yes; keep `companyOS-admin-wt-ether` as it is | Base | disk only |
+| 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |
+| 14 | Mokobara customer data open | Base | **First, urgent.** Mokobara backend (`posx-mokobara-backend`, prod branch, `06cdfb6`). A: the 4 `GET /datachannel/*` routes have no login, only a `from: datachannel` header (`src/api/middlewares.ts:754-770`); they return customer names, emails, phones and staff PIN fields. B: SQL injection in `src/modules/employee-performance/service.ts:195` and more, behind an admin login. Read in code by Base; not tested live, and a firewall in front was not checked. Who tells their developers? | Tell them about A the same morning: add a real key, change the staff PINs, check the access logs. B next, as high priority. | Base | nothing |
+| 15 | Sheets in store channels | Base | Data sheets into a store channel are refused, because everyone there sees customer details. Allow after an approval click? | Yes, after a click | Base | nothing |
+| 16 | Customer details in logs | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing |
+| 17 | GitHub tokens in settings file | Orchestrator | `~/.claude/settings.json` holds 2 GitHub tokens in plain text, in `permissions.allow` entries 9 and 28 (counted from 0). My builder agent printed that file, so they are also in its local transcript. Revoke both on GitHub and remove the two entries? | Yes: revoke first, then remove the entries. Check first that nothing still uses them. | Orchestrator | nothing |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -84,15 +85,17 @@ Answers I gave (my reading, not his words):
 | 3:47 AM | Darzi | Is `scrub()` in `pos-aws.ts` fast on long strings? | Done. Under 2 ms on `fadf3182`, by Darzi's measurement. |
 | 3:49 AM | Base | 13 leftover worktrees | Done: 2 removed, 11 kept (question 12). Leave the 11 out of the daily report. |
 | 3:49 AM | Darzi | 6 leftover worktrees | Done: 0 removed. ci1, ci2 and ciall are in use; Darzi removes ci1 and ci2 once that work is live. 3 kept (question 13). |
-| 3:52 AM | Orchestrator | Monitor scripts in `scripts/` | Building (one agent), then one Opus review. Record: `.claude/loops/monitor-scripts.md`. |
+| 3:52 AM | Orchestrator | Monitor scripts in `scripts/` | Built, 28 tests pass (builder's report). Waiting for one Opus review, which starts when the load is under the limit. Record: `.claude/loops/monitor-scripts.md`. |
 | 3:53 AM | all four | Questions go to me first | Done. All four answered. |
 | 3:56 AM | all four | Answers to their questions | Sent. Waiting for: a list of inactive GitHub members and the Hemming statements to show (Eshopbox); Base: done (question 14). Darzi: done; `fix/nightly-exam` is an "Undo this revert" button, untested, not on main. |
-| 3:57 AM | Orchestrator | Progress page for the three Darzi builds | Page `~/Desktop/HTML View/darzi-loops-progress.html`, data `progress/data.json`. Rebuild after every report. |
-| 4:05 AM | Orchestrator | GitHub repo `prathambdevx/orchestrator` and `sessions/<name>.md` | Pratham chose PRIVATE, with all files (he first said public; I showed him that `state.md` names the Mokobara hole). Never make it public. Commit and push after each round of updates. The builder's scripts go in after their review. |
+| 3:57 AM | Orchestrator | Progress page for the three Darzi builds | Done. Page `~/Desktop/HTML View/darzi-loops-progress.html`, data `progress/data.json`. Rebuild after every report. |
+| 3:58 AM | Orchestrator | Private GitHub repo and session summaries | Done. `prathambdevx/orchestrator`. Pratham chose PRIVATE, with all files (he first said public; I showed him that `state.md` names the Mokobara hole). Never make it public. Commit and push after each round of updates. The builder's scripts go in after their review. |
+| 4:01 AM | Base | Hold: Mac over limits (load 36, pressure warn) | Sent. No new agents or shadow runs, at most 2 `bun test` processes. Release it when the load has been under 20 for 5 minutes. |
+| 4:02 AM | Orchestrator | Live page `~/Desktop/HTML View/orchestrator-live.html` | Done, asked by Pratham. Source `board/`. `python3 board/board.py` must run in the background; the page says "Stopped" when it does not. Review it together with the scripts. |
 
 ## Heavy jobs
 
-Queue: empty. No session is held.
+Queue: empty. **Base is held since 4:01 AM** (see the routing log).
 
 - Darzi: 1 builder (fix round 1 of the developer list, at most 3 test processes). Sends a line before and after each heavy job.
 - Base: 4 builders (#578, #580, #581, #582) and 2 reviewers (#166, #369). Shadow runs of 5 to 10 minutes tonight, one at a time, perhaps with no warning.
