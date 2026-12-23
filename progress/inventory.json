@@ -1,7 +1,7 @@
 {
   "title": "Eshopbox Inventory loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:57 AM IST",
+  "updated": "24/12/2026, 4:59 AM IST",
   "release": "Vendor stock flow: on UAT only, not on prod",
   "stages": [
     "Plan",
@@ -16,9 +16,9 @@
       "name": "Vendor code matching",
       "branch": "vaf-word-match",
       "level": "",
-      "active": true,
+      "active": false,
       "stage": "Sign-off",
-      "stageNote": "Signed off and on staging (PR #610); the UAT test is next. Not on prod",
+      "stageNote": "Tested on UAT; prod waits for Pratham (question 25)",
       "issues": [
         {
           "n": 1,
