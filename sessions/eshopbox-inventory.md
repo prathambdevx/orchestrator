@@ -2,7 +2,7 @@
 
 Updated 24/12/2026, about 4:00 AM IST, from the session's reports. Questions: see `state.md` by number.
 
-- **Current work:** vendor code matching, option (b): one builder with `mvn test`, then one Opus review. The vendor stock flow is on UAT only.
+- **Current work:** UAT test of the vendor code matching (option b), which is signed off and on staging (PR #610). Not on prod.
 - **Last result:** read-only count of prod vendor codes: 943 of 986 codes match one fabric, 43 match several (322 fabrics), and 1,008 fabrics have a name only.
 - **Waits for Pratham:** nothing. Both messages to Janak are posted (24/12).
 - **Waits for others:** Janak's answers. They decide the bulk update and the "design to copy" column.

@@ -143,6 +143,7 @@ Answers I gave (my reading, not his words):
 | 4:51 AM | Darzi | Developer list | Done: live (`b32eb878`), read back: the 4 people are allowed, others refused. Not tested: a real button press by each person. |
 | 4:53 AM | Darzi | Prod PR step | Security review: one blocking finding (a late review fix can be left out while the thread says MERGE OK). Not live. Fix after the correctness review, then a re-check and a fresh sign-off. |
 | 4:58 AM | Base | Pick up more bugs after the present ones: verify first, then fix; close the issues whose fix is in main | Sent. Waiting for reports. |
+| Night, 24/12 | Inventory | Vendor codes, option (b) | On staging, as reported: signed off, 292 tests pass, product-module PR #610 merged to staging. Replay on prod data (read-only): 88 exact matches unchanged, 715 more codes find one fabric, 19 ask a person, 120 range ends refused. Waiting: UAT test. Prod needs Pratham's yes. |
 
 ## Heavy jobs
 

@@ -1,7 +1,7 @@
 {
   "title": "Eshopbox Inventory loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:45 AM IST",
+  "updated": "24/12/2026, 4:57 AM IST",
   "release": "Vendor stock flow: on UAT only, not on prod",
   "stages": [
     "Plan",
@@ -17,18 +17,21 @@
       "branch": "vaf-word-match",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Option (b), chosen by Pratham on 24/12: a builder runs, then one review",
+      "stage": "Sign-off",
+      "stageNote": "Signed off and on staging (PR #610); the UAT test is next. Not on prod",
       "issues": [
         {
           "n": 1,
           "t": "Match one whole word of the stored vendor code; a person picks when several match",
-          "s": "building",
+          "s": "signed",
           "url": "#V-plan"
         }
       ],
       "confidence": [],
-      "reviews": [],
+      "reviews": [
+        "Opus review: 2 harmful, fixed",
+        "Fresh sign-off: clean"
+      ],
       "plan": "/Users/prathambhatia/Desktop/Repos/bsc-enigma/.claude/loops/bespoke-inventory-automation/vaf-word-match.md"
     }
   ]
