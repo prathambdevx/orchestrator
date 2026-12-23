@@ -78,7 +78,7 @@ class Limits(Case):
     def test_reason_text_for_load_memory_and_slots(self):
         for kwargs, named in (({"load": 30}, "load is 30.0 (limit 20)"), ({"mem": 0}, "(minimum 2 GB)"), ({"jobs": 3}, "(limit 3)")):
             r = self.run_hook(**kwargs)
-            for part in (named, "Do other work first. If there is none, run `sleep 110` as its own foreground command, then try again.",
+            for part in (named, "Do other work first. If there is none, run `sleep 110` alone (in the background if a foreground sleep is refused), then try again.",
                          "After 5 blocks, stop and report the test as NOT run, with this reason. Do not work around this check."):
                 self.assertIn(part, r)
             self.assertNotIn(".off", r)

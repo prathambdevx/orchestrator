@@ -429,7 +429,7 @@ def main():
         if problem:
             limit, number, text = problem
             advice = ("Waiting will not help. Report it now: the disk needs a cleanup." if limit == "disk" else
-                      "Do other work first. If there is none, run `sleep 110` as its own foreground command, then try again. "
+                      "Do other work first. If there is none, run `sleep 110` alone (in the background if a foreground sleep is refused), then try again. "
                       "After 5 blocks, stop and report the test as NOT run, with this reason. Do not work around this check.")
             reason = f"mac-guard: not starting {kind} now, because {text}. {advice}"
             log_block(data.get("session_id"), limit, number)
