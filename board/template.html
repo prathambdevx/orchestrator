@@ -41,6 +41,7 @@
 .opt:hover{background:var(--surface2)}.opt i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--muted);margin-top:2px}.opt[aria-checked=true]{border-color:var(--accent)}.opt[aria-checked=true] i{border:5px solid var(--accent)}
 .opt span{flex:1;min-width:0}.opt em{flex:none;font-style:normal;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:1px 8px}
 .pics{display:flex;flex-wrap:wrap;gap:8px}.pics:not(:empty){margin-bottom:10px}.pic{position:relative;width:64px;height:64px;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface2);cursor:pointer}.pic img{width:100%;height:100%;object-fit:cover;display:block}.pic b{position:absolute;top:3px;right:3px;width:18px;height:18px;border-radius:50%;background:var(--text);color:var(--bg);font:500 12px/18px "DM Sans",system-ui;text-align:center}.reply.drop textarea{border-color:var(--accent)}
+.hls{margin:2px 0 14px}.hl{display:flex;align-items:center;gap:12px;width:100%;padding:8px 0;border:0;border-top:1px solid var(--border);background:none;font:inherit;font-size:13.5px;text-align:left;color:var(--accent);text-decoration:none;cursor:pointer}.hl span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hl:hover span{text-decoration:underline}.hl em{flex:none;font-style:normal;font-size:12.5px;color:var(--muted)}.hl.more{color:var(--muted)}
 .plink{display:flex;align-items:center;gap:10px;margin:12px 0 4px;padding:10px 14px;border:1px solid var(--border);border-radius:14px;color:var(--accent);text-decoration:none;font-size:13.5px;font-weight:500}.plink:hover{background:var(--surface2)}.plink svg{width:18px;height:18px}.plink span{flex:1}.plink em{font-style:normal}
 .reply{width:100%}.reply textarea{min-height:44px;max-height:160px;font-size:14px}.acts{display:flex;align-items:center;gap:10px;margin-top:10px}
 .panel .sbody>.lbl:first-child{margin-top:0}
@@ -89,7 +90,7 @@ const ICON = {
   hub: icon('<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.4L6.2 16.7M13 7.4l4.8 9.3"/>'),
   x: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
 };
-const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA" };
+const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA", "Enigma Migration": "EM" };
 const SESSION = { "Inventory": "Eshopbox Inventory" };
 const STAGE = { planning: ["Not started", ""], building: ["Building", "t"], built: ["Built", "t"], review: ["In review", "a"], fixing: ["Fixing review findings", "a"], signoff: ["Final sign-off", "t"], signed: ["Signed off", "g"], merged: ["Merged", "g"], invalid: ["Not valid", ""] };
 const typed = {}, sent = (q) => (D.answers || {})[q["Question"]];
@@ -179,6 +180,10 @@ function wires(team) {
 }
 
 const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>` : "";
+const reply = (id, hint, to) => `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="${esc(hint)}" placeholder="${esc(hint)}"></textarea><div class="acts"><span class="note">Goes to the ${esc(to)} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>`;
+const fileLink = (s, h) => `<a class="hl" href="file://${esc(encodeURI(h.path))}" title="${esc(h.path)}" data-file="${esc(h.path)}" data-session="${esc(s.name)}"><span>${esc(h.title)}</span><em>${ago(h.at)} ago</em></a>`;
+const more = new Set();
+const files = (s) => { const h = s.html || [], n = more.has(s.name) ? h.length : 3; return h.length ? `<p class="lbl">HTML pages</p><div class="hls">${h.slice(0, n).map((x) => fileLink(s, x)).join("")}${h.length > 3 ? `<button class="hl more" data-more="${esc(s.name)}">${h.length > n ? `Show ${h.length - n} more` : "Show fewer"}</button>` : ""}</div>` : ""; };
 function content(key) {
   const [k, id] = [key[0], key.slice(2)];
   if (k === "c") return cleanView();
@@ -188,10 +193,10 @@ function content(key) {
     const mine = D.questions.filter((q) => (SESSION[q["Session"]] || q["Session"]) === id);
     return { ic: "hub", t: s.name, sub: state(s)[0], body:
       (s.agents?.length ? `<p class="lbl">Agents active in the last 10 minutes</p>${s.agents.map((a) => `<div class="rw"><span class="lb on">${esc((a.type || "A").slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(a.name)}</div><div class="rs">${esc(a.type)}</div></div></div>`).join("")}` : "") +
-      (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") +
+      (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") + files(s) +
       s.summary.filter((x) => !/^Waits for Pratham/.test(x.k)).map((x) => field(esc(plain(x.k)), x.v)).join("") +
       (mine.length ? `<p class="lbl">Waits for you</p>${mine.map((q) => row("q:" + q["#"], q["#"], q["Short name"] || plain(q["Question"]).slice(0, 60), urgent(q) ? "Urgent" : "Open", urgent(q) ? "r" : "a")).join("")}` : "") +
-      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}` };
+      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}`, foot: s.live ? reply("s:" + s.name, "Message " + s.name, s.name) : "" };
   }
   if (k === "q") {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
@@ -199,7 +204,7 @@ function content(key) {
     return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
       field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
       (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
-      foot: `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="${choices(q).length ? "Or type your own answer" : "Type an answer"}"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>` };
+      foot: reply(id, choices(q).length ? "Or type your own answer" : "Type an answer", q["Yes in"]) };
   }
   if (k === "b") {
     const b = D.builds.find((x) => x.id === id); if (!b) return null;
@@ -232,7 +237,8 @@ async function addImages(files) {
 // Only one meaning for Enter: the green button always says what will be sent.
 function acts() {
   const box = $("acts"), say = $("say"); if (!box || !say) return;
-  const q = D.questions.find((x) => x["#"] === say.dataset.id); if (!q) return;
+  const direct = say.dataset.id.startsWith("s:"), q = direct ? {} : D.questions.find((x) => x["#"] === say.dataset.id); if (!q) return;
+  if (direct) { const n = pics().length, t = say.value.trim(); box.innerHTML = `<button class="btn pri" data-send ${n || t ? "" : "disabled"}>${n ? (t ? "Send message and image" : "Send image") : "Send message"} <kbd>Enter</kbd></button>`; return; }
   const n = pics().length, text = say.value.trim() || (n ? "image" : ""), list = choices(q), i = picked[q["#"]], o = list[i], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
   $("panel").querySelectorAll(".opt").forEach((b) => b.setAttribute("aria-checked", String(+b.dataset.pick === i)));
   const send = (label) => `<button class="btn pri" data-send>${label} <kbd>Enter</kbd></button>`;
@@ -241,12 +247,13 @@ function acts() {
     : `<button class="btn" data-say="No, do not do this.">No</button>${rec ? `<button class="btn pri" data-say="Yes, go ahead as recommended." data-yes="1">Yes, as recommended</button>` : ""}`;
 }
 function sendTyped() {
-  const id = $("say").dataset.id, q = D.questions.find((x) => x["#"] === id), o = q && choices(q)[picked[id]], text = $("say").value.trim();
+  const id = $("say").dataset.id; if (id.startsWith("s:")) return sendAnswer(id, $("say").value.trim(), false);
+  const q = D.questions.find((x) => x["#"] === id), o = q && choices(q)[picked[id]], text = $("say").value.trim();
   sendAnswer(id, o ? "I choose: " + o.text + (text ? "\n" + text : "") : text, false);
 }
 function panel(key, refresh) {
   const c = content(key); if (!c) return close();
-  const now = key[0] === "q" ? shown(key.slice(2)) : null;
+  const now = key[0] === "q" ? shown(key.slice(2)) : key[0] === "s" ? { id: key, to: key.slice(2) } : null;
   if (!refresh) holdUntil = Date.now() + 500;
   else if (asked && now && JSON.stringify(asked) !== JSON.stringify(now)) { typed[now.id] = ""; delete picked[now.id]; delete images[now.id]; holdUntil = Date.now() + 2000; toast("This question changed. Read it again before you answer."); }
   asked = now;
@@ -291,13 +298,18 @@ function toast(text) {
 let sending = false, asked = null, holdUntil = 0;
 // What he is looking at. An answer carries this copy, so the server can refuse when anything changed.
 const shown = (id) => { const q = D.questions.find((x) => x["#"] === id); if (!q) return null; const n = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1]; return { id, question: q["Question"], recommended: q["Recommended"], to: q["Yes in"], draft: (n && D.drafts[n]) || "", options: q["Options"] || "" }; };
+async function openFile(session, path) {
+  let ok = false, message = "The file could not be opened";
+  try { const r = await fetch("/open", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ session, path }) }); ok = r.ok; message = (await r.json()).message || message; } catch (e) {}
+  if (!ok) toast(message);
+}
 async function sendAnswer(id, text, yes) {
   if (!asked || asked.id !== id || sending || Date.now() < holdUntil) return;
   if (!text.trim() && !pics().length) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
   let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
   try {
-    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ ...asked, answer: text, yes: !!yes, images: pics().map((p) => p.url.split(",")[1]) }) });
+    const direct = id.startsWith("s:"), r = await fetch(direct ? "/message" : "/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ ...asked, [direct ? "text" : "answer"]: text, yes: !!yes, images: pics().map((p) => p.url.split(",")[1]) }) });
     ok = r.ok; message = (await r.json()).message || message;
   } catch (e) {}
   sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
@@ -307,9 +319,11 @@ async function sendAnswer(id, text, yes) {
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-clean],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
+  if (t.dataset.file) { e.preventDefault(); return openFile(t.dataset.session, t.dataset.file); }
+  if (t.dataset.more) { more.has(t.dataset.more) ? more.delete(t.dataset.more) : more.add(t.dataset.more); return panel(openKey, true); }
   if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if (t.dataset.unpic) { pics().splice(+t.dataset.unpic, 1); drawPics(); acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
 });
 document.addEventListener("keydown", (e) => {

@@ -2,7 +2,7 @@
 import base64, http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP)
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP, BOARD_MESSAGES=os.path.join(TMP, "messages.jsonl"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import board, send
 
@@ -98,6 +98,52 @@ class Board(unittest.TestCase):
         board.deliver = no
         self.assertEqual(self.ask(images=[ok])[0], 502)
         self.assertEqual(os.listdir(board.IMAGES), before)
+
+    def test_message_goes_to_the_named_session_only(self):
+        self.assertEqual(board.message({"to": "Darzi", "text": "!rm x"})[0], 200)
+        self.assertEqual(self.sent, [("/dev/ttys4", "My message, sent from the Orchestrator page:\n!rm x")])
+        self.assertEqual(board.message({"to": "Nobody", "text": "hi"})[0], 404)
+        self.assertEqual(board.message({"to": "Darzi", "text": "  "})[0], 400)
+        self.assertEqual(board.message({"to": "Base", "text": "hi"})[0], 409)
+        self.status = "waiting"
+        self.assertEqual(board.message({"to": "Darzi", "text": "hi"})[0], 409)
+        self.assertEqual(len(self.sent), 1)
+        self.assertEqual(board.answers(), {})
+
+    def test_html_files_come_from_what_claude_said_or_wrote(self):
+        p = board.pages
+        home, p.HOME = p.HOME, os.path.realpath(TMP)
+        docs = os.path.join(p.HOME, "HTML View")
+        os.makedirs(docs, exist_ok=True)
+        for n in ("a.html", "b.html", "c.html", "d.html"):
+            with open(os.path.join(docs, n), "w") as f:
+                f.write(f"<title>Page {n}</title>")
+        log = os.path.join(TMP, "t.jsonl")
+
+        def line(kind, *blocks, **k):
+            return json.dumps({"type": kind, "cwd": docs, "message": {"content": list(blocks)}, **k}) + "\n"
+        text = lambda t: {"type": "text", "text": t}
+        with open(log, "w") as f:
+            f.write(line("assistant", text(f"Open `{docs}/a.html` and gone.html")) + "broken .html\n" + line("user", text(f"`{docs}/d.html`"))
+                    + line("assistant", text(f"`{docs}/d.html`"), isSidechain=True)
+                    + line("assistant", {"type": "tool_use", "name": "Write", "input": {"file_path": docs + "/b.html"}}))
+        old, p.common.transcripts = p.common.transcripts, lambda sid: [log]
+        try:
+            self.assertEqual([h["title"] for h in p.latest("x")], ["Page b.html", "Page a.html"])
+            with open(log, "a") as f:
+                f.write(line("assistant", text("see c.html, and `/etc/passwd.html`")) + line("assistant", text("a.html"))[:-1])
+            self.assertEqual([h["title"] for h in p.latest("x")], ["Page c.html", "Page b.html", "Page a.html"])
+            self.assertEqual(p.resolve("HTML View/d.html", os.path.join(docs, "sub")), os.path.join(docs, "d.html"))
+            self.assertIsNone(p.resolve("d.html", TMP))
+            listed = p.latest("x")
+            shown, board.CACHE["json"] = [], json.dumps({"sessions": [{"name": "Darzi", "html": listed}]})
+            p.show = lambda path: shown.append(path) or True
+            self.assertEqual(board.open_page({"session": "Darzi", "path": listed[0]["path"]})[0], 200)
+            for bad in ({"session": "Darzi", "path": "/etc/passwd"}, {"session": "Base", "path": listed[0]["path"]}, {}):
+                self.assertEqual(board.open_page(bad)[0], 404)
+            self.assertEqual(shown, [listed[0]["path"]])
+        finally:
+            p.common.transcripts, p.HOME = old, home
 
     def test_failed_send_is_not_logged(self):
         def boom(*a):

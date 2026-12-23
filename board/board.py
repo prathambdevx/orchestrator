@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Orchestrator page at http://127.0.0.1:4340/. It reads every session, and types into one only when Pratham answers a question there.
+"""The Orchestrator page at http://127.0.0.1:4340/. It reads every session, and types into one only when Pratham answers a question or writes a message there.
 Its Clean up button runs his own mac-cleanup script."""
 import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, sys, threading, time, urllib.parse
 
@@ -8,6 +8,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "scripts"))
 import cleanup
 import common
+import pages
 import send
 from send import deliver
 
@@ -17,6 +18,7 @@ HOST = f"127.0.0.1:{PORT}"
 KEY_FILE = os.environ.get("BOARD_KEY") or os.path.join(HERE, ".key")
 LOG = os.path.expanduser(os.environ.get("BOARD_LOG") or os.path.join(HERE, "answers.jsonl"))
 LOCK = threading.Lock()
+MESSAGES = os.path.expanduser(os.environ.get("BOARD_MESSAGES") or os.path.join(HERE, "messages.jsonl"))
 IMAGES = os.environ.get("BOARD_IMAGES") or os.path.join(HERE, "images")
 
 
@@ -108,7 +110,8 @@ def sessions():
     for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
         d = live.get(s["sessionId"])
         row = {"name": s["name"], "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
-               "progress": "/progress/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else ""}
+               "progress": "/progress/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else "",
+               "html": pages.latest(s["sessionId"], {os.path.realpath(p) for p in map(progress, PAGES) if p})}
         if d:
             ids = common.tree(d["pid"], procs, kids)
             jobs = {}
@@ -230,16 +233,83 @@ def pictures(body):
     return out
 
 
-def keep(images, qid):
+def keep(images, tag):
     """Saves the images in a private folder and returns their paths."""
     os.makedirs(IMAGES, mode=0o700, exist_ok=True)
     paths = []
     for i, (raw, kind) in enumerate(images, 1):
-        p = os.path.join(IMAGES, f"q{int(qid)}-{time.strftime('%d%m-%H%M%S')}-{secrets.token_hex(3)}-{i}.{kind}")
+        p = os.path.join(IMAGES, f"{tag}-{time.strftime('%d%m-%H%M%S')}-{secrets.token_hex(3)}-{i}.{kind}")
         with os.fdopen(os.open(p, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "wb") as f:
             f.write(raw)
         paths.append(p)
     return paths
+
+
+def terminal(to):
+    """(terminal, None) of a live session that can take text now, or (None, why not)."""
+    procs = common.processes()
+    live, _, _ = common.live_sessions(procs)
+    mine = [x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)]
+    if to == "Orchestrator" and len(mine) > 1:
+        return None, "Two sessions run in the orchestrator folder. Close one first."
+    d = live.get(session_id(to)) if to != "Orchestrator" else (mine or [None])[0]
+    if not d:
+        return None, f"The {to} session is not running"
+    if d.get("status") not in ("busy", "idle", "shell"):
+        return None, f"The {to} session has a dialog open. Answer that first."
+    tty = send.tty_of(d["pid"])
+    if not tty:
+        return None, f"The {to} session is not in front in its terminal"
+    return tty, None
+
+
+def post(tty, to, lines, images, tag, log, entry):
+    """Types the lines into the terminal and logs them. Returns (code, message)."""
+    paths = keep(images, tag)
+    if paths:
+        lines.append("Images I attached, open each one with the Read tool:\n" + "\n".join(paths))
+        entry["images"] = paths
+    try:
+        deliver(tty, "\n".join(lines))
+    except send.NotSent as e:
+        for p in paths:
+            os.remove(p)
+        return 502, f"Not sent. {e}"
+    except send.MaybeSent:
+        return 502, f"It may have been sent. Look at the {to} terminal before you try again."
+    try:
+        with open(log, "a", encoding="utf-8") as f:
+            f.write(json.dumps(entry) + "\n")
+    except OSError:
+        return 200, f"Sent to {to}, but the log could not be written"
+    return 200, f"Sent to {to}"
+
+
+def message(body):
+    """A free message from a session's drawer. The first line keeps a leading / or ! from acting as a command."""
+    to = str(body.get("to") or "")
+    if to != "Orchestrator" and not session_id(to):
+        return 404, "Unknown session"
+    said = send.clean(str(body.get("text") or ""))[:4000]
+    try:
+        images = pictures(body)
+    except ValueError as e:
+        return 400, str(e)
+    if not said and not images:
+        return 400, "Type a message first"
+    tty, problem = terminal(to)
+    if problem:
+        return 409, problem
+    return post(tty, to, ["My message, sent from the Orchestrator page:", said or "See the attached image."], images, "msg", MESSAGES,
+                {"at": time.time(), "to": to, "text": said})
+
+
+def open_page(body):
+    """Opens one of the HTML files listed for that session, and nothing else."""
+    s = next((s for s in json.loads(CACHE["json"]).get("sessions", []) if s["name"] == body.get("session")), None)
+    if not s or body.get("path") not in [h["path"] for h in s["html"]]:
+        return 404, "That file is not in the list any more"
+    return (200, "Opened in Chrome") if pages.show(body["path"]) else (500, "Chrome did not open the file")
 
 
 def answer(body):
@@ -263,19 +333,9 @@ def answer(body):
     if n and not draft:
         return 409, f"Draft {n} is missing. Ask the Orchestrator."
     to = q["Yes in"]
-    procs = common.processes()
-    live, _, _ = common.live_sessions(procs)
-    mine = [x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)]
-    if to == "Orchestrator" and len(mine) > 1:
-        return 409, "Two sessions run in the orchestrator folder. Close one first."
-    d = live.get(session_id(to)) if to != "Orchestrator" else (mine or [None])[0]
-    if not d:
-        return 409, f"The {to} session is not running"
-    if d.get("status") not in ("busy", "idle", "shell"):
-        return 409, f"The {to} session has a dialog open. Answer that first."
-    tty = send.tty_of(d["pid"])
-    if not tty:
-        return 409, f"The {to} session is not in front in its terminal"
+    tty, problem = terminal(to)
+    if problem:
+        return 409, problem
     lines = [f"My answer to question {q['#']}, sent from the Orchestrator page on {common.ist(time.time())}.", "Question: " + q["Question"]]
     if body.get("yes"):
         lines.append("Recommendation: " + q["Recommended"])
@@ -284,23 +344,7 @@ def answer(body):
     elif draft:
         lines.append("Draft text I was shown:\n" + draft)
     lines.append("My answer: " + said)
-    paths = keep(images, q["#"])
-    if paths:
-        lines.append("Images I attached, open each one with the Read tool:\n" + "\n".join(paths))
-    try:
-        deliver(tty, "\n".join(lines))
-    except send.NotSent as e:
-        for p in paths:
-            os.remove(p)
-        return 502, f"Not sent. {e}"
-    except send.MaybeSent:
-        return 502, f"It may have been sent. Look at the {to} terminal before you try again."
-    try:
-        with open(LOG, "a", encoding="utf-8") as f:
-            f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to, **({"images": paths} if paths else {})}) + "\n")
-    except OSError:
-        return 200, f"Sent to {to}, but the log could not be written"
-    return 200, f"Sent to {to}"
+    return post(tty, to, lines, images, "q" + str(int(q["#"])), LOG, {"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to})
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
@@ -336,26 +380,28 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin") != "http://" + HOST or not hmac.compare_digest(self.headers.get("X-Key") or "", KEY):
             return self.reply(403, json.dumps({"message": "Reload the page and try again"}))
-        if self.path not in ("/answer", "/clean"):
+        if self.path not in ("/answer", "/message", "/open", "/clean"):
             return self.reply(404, "{}")
         try:
             size = int(self.headers.get("Content-Length") or 0)
-            if size > (MAX_IMAGES * MAX_IMAGE * 4 // 3 + 60000 if self.path == "/answer" else 40000):
+            if size > (MAX_IMAGES * MAX_IMAGE * 4 // 3 + 60000 if self.path in ("/answer", "/message") else 40000):
                 self.close_connection = True
                 return self.reply(413, json.dumps({"message": "The answer or its images are too large"}))
             body = json.loads(self.rfile.read(size))
             if self.path == "/clean":
-                code, message = cleanup.start(body.get("dry") is not False)
+                code, text = cleanup.start(body.get("dry") is not False)
+            elif self.path == "/open":
+                code, text = open_page(body)
             else:
                 with LOCK:
-                    code, message = answer(body)
+                    code, text = (answer if self.path == "/answer" else message)(body)
                     try:
                         tick()
                     except Exception:
                         pass  # the answer is already decided; the next refresh repairs the page
         except Exception as e:
-            code, message = 500, f"Not sent ({type(e).__name__})"
-        self.reply(code, json.dumps({"message": message}))
+            code, text = 500, f"Not sent ({type(e).__name__})"
+        self.reply(code, json.dumps({"message": text}))
 
     def log_message(self, *a):
         pass

@@ -134,6 +134,10 @@ Answers I gave (my reading, not his words):
 | 4:42 AM | Darzi | Mustard shirt (IND-461323) | Done, as reported by Darzi: delivered by guarded SQL, 1 unit taken from bin 1922, no customer message queued. Shopify is not told that the item is fulfilled. Undo noted. |
 | 4:40 AM | Darzi | CMS access | Done: 51 store rows for Darzi's login (user 2978), which had none; no role or code change. Undo: delete those 51 rows. |
 | 4:46 AM | Orchestrator | Loop progress link in each session's drawer | Done. Rebuild `progress/data.json` (Darzi), `base.json` and `inventory.json` after every report. |
+| 4:50 AM | Enigma Migration | Added as the fifth session, at Pratham's request | Done: page, board view, scripts, summary; intro message sent. |
+| 4:50 AM | Orchestrator | HTML links and a message box in every drawer | Done. Messages are logged in `board/messages.jsonl`. |
+| 4:48 AM | Darzi | Prod PR step (`4c6c6276`) | In review: correctness and security. Full tests: 3898 pass, 27 fail, same as main or a known unstable test. |
+| 4:48 AM | Darzi | Developer list (`6a3c9340`) | Merged with main, 241 tests pass. The push waits a few minutes for Darzi's lesson. |
 
 ## Heavy jobs
 

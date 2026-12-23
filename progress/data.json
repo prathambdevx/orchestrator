@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:35 AM IST",
+  "updated": "24/12/2026, 4:50 AM IST",
   "release": "Not live. Pratham said yes to the developer list and the prod PR step (24/12)",
   "stages": [
     "Plan",
@@ -18,7 +18,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Signed off; the merge waits for the full test set",
+      "stageNote": "Signed off and ready; the push to main waits a few minutes",
       "issues": [
         {
           "n": 1,
@@ -39,14 +39,13 @@
       "branch": "feat/gh-prod-pr",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Builder is running the full test set",
+      "stage": "Review",
+      "stageNote": "Correctness review and security review are running",
       "issues": [
         {
           "n": 2,
           "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
-          "s": "building",
-          "note": "waits for loop A",
+          "s": "review",
           "url": "#B-plan"
         }
       ],

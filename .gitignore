@@ -6,3 +6,4 @@ board/answers.jsonl
 board/.key
 board/.cleanup.json*
 board/images/
+board/messages.jsonl
