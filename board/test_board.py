@@ -55,6 +55,8 @@ class Board(unittest.TestCase):
         self.assertEqual(self.ask(id="2", question="Send draft 1 (below)?", recommended="Yes", to="Inventory", draft=HELLO, yes=True)[0], 200)
         self.assertEqual(self.sent[0][0], "/dev/ttys5")
         self.assertIn("> hello there", self.sent[0][1])
+        self.ask(id="2", question="Send draft 1 (below)?", recommended="Yes", to="Inventory", draft=HELLO)
+        self.assertIn("Draft text I was shown:\n> hello there", self.sent[1][1])
 
     def test_changed_question_or_recommendation_is_refused(self):
         self.assertEqual(self.ask(question="Do something else?")[0], 409)

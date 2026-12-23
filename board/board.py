@@ -226,6 +226,8 @@ def answer(body):
         lines.append("Recommendation: " + q["Recommended"])
         if draft:
             lines.append("Exact text I approve:\n" + draft)
+    elif draft:
+        lines.append("Draft text I was shown:\n" + draft)
     lines.append("My answer: " + said)
     try:
         deliver(tty, "\n".join(lines))
