@@ -18,7 +18,6 @@ Last update: 24/12/2026, about 3:57 AM.
 
 | # | Short name | Session | Question | Recommended | Yes in | Blocks | Options |
 |---|---|---|---|---|---|---|---|
-| 1 | One developer list for all | Darzi | Switch on one list of four people: **Pratham, Kartik, Mridul and Jinang**? Each of the four can approve any ticket, POS tickets included, and start the PR flow on Enigma, POS and bsc-platform. That includes prod writes. It replaces the POS rule of 18/12, where every write waits for Jinang. You asked on 24/12 if you and Kartik can approve POS tickets too: yes, all four can, POS prod writes included (Darzi checked the code). POS approval posts still tag only Jinang, unless you ask for all four. | Yes, matches your words of 24/12. It goes live only after the last fix, a check and the sign-off. | Darzi | the list, the `#bsc-devs` post | *Yes, all four can approve everything, POS included // Yes, but POS prod writes still wait for Jinang // No, not now |
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 16 | Customer details in logs | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing | *Hide card numbers and phone numbers // Hide names and addresses too // Change nothing |
@@ -78,6 +77,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:25 AM | Note to Janak (question 8) | "I choose: Yes, send it as is" | His answer on the page, sent to Inventory |
 | 24/12, 4:25 AM | Eleven old Base worktrees (question 12) | "I choose: Push the 10 branches to GitHub as a backup, then remove the folders; keep the ether design" | His answer on the page, sent to Base |
 | 24/12, 4:25 AM | Sheets in store channels (question 15) | "I choose: Allow after an approval click" | His answer on the page, sent to Base |
+| 24/12, 4:26 AM | One developer list for all (question 1) | "I choose: Yes, all four can approve everything, POS included" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
