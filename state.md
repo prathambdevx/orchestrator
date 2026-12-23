@@ -19,7 +19,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | # | Short name | Session | Question | Recommended | Yes in | Blocks | Options |
 |---|---|---|---|---|---|---|---|
 | 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |  |
-| 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post | Yes, FOS means Found Out of Stock // No, I will type the right wording |
 | 5 | UAT warehouse for PO/STO, corrected | Eshopbox | Asked again, because the first version was wrong: it called Eshop_XMUM2 (3157) the PROD warehouse. It is also the receiving location on our QA account 11470, and a test consignment to it worked there on 21/12. The PO test failed because UAT `fc_location` 1 is `BSCESHOP 2`, which QA cannot receive on. Which one? | (a). It is a UAT database change, and the account stays QA, so no prod consignment is made. The PO test then runs again; the next expected error is the missing manufacturing and expiry dates. | Eshopbox | the UAT PO test | *(a) Set UAT `fc_location` 1 to Eshop_XMUM2 (3157), on the QA account // (b) Keep `BSCESHOP 2` and ask Eshopbox for another QA location |
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 8 | Note to Janak | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes: Janak must know that Darzi now ignores untagged reports, or the next report gets no answer | Inventory | nothing | *Yes, send it as is // Send it after my edit (type the change below) // Do not send it |
@@ -77,6 +76,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:19 AM | Mark two Juhu shirts delivered (question 18) | "Yes, go ahead as recommended." to: "Yes. It follows your new rule: a store's request to mark an item delivered is enough." | His answer on the page, sent to Darzi |
 | 24/12, 4:21 AM | New reply to Juhu (question 19) | "yes , and on behalf of mittal , tag darzi from my acc and approve that go ahead" | His answer on the page, sent to Darzi |
 | 24/12, 4:21 AM | Vendor codes do not match (question 10) | "I choose: (b) Match one whole word of the stored code; no prod data change" | His answer on the page, sent to Inventory |
+| 24/12, 4:22 AM | FOS wording in dev post (question 4) | "I choose: Yes, FOS means Found Out of Stock" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -117,6 +117,7 @@ Answers I gave (my reading, not his words):
 | 4:23 AM | Orchestrator | `mac-guard.py` installed for all sessions | Done after an Opus review ("safe to install"). Off switch: `touch ~/.claude/hooks/mac-guard.off`. |
 | 4:23 AM | Orchestrator | Disk cleanup, started by Pratham at 4:12 AM | Done: 4.8 GB freed, 17.6 GB free. |
 | 4:23 AM | Base | Linux test run | Approved; waits for Pratham's AWS login (`devx-consultancy-admin`) in his work Chrome. |
+| 4:22 AM | Inventory | Vendor codes, option (b) (question 10) | In progress: one builder with `mvn test` runs for about 30 to 60 min, then one Opus review. |
 
 ## Heavy jobs
 
