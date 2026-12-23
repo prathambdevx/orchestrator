@@ -20,6 +20,7 @@ Last update: 24/12/2026, about 3:57 AM.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
+| 22 | Juhu's mustard shirt, how to finish | Darzi | CMS refused to let Darzi mark the mustard shirt 40 (IND-461323) delivered: "You do not have access to this store". You approved the result, not a way around the refusal. The line is now `ORDERED`, and no stock was taken. How should it be finished? With SQL, these change on prod: line 1068034 (`ORDERED` to `DELIVERED`, sold off the rack true, `substatus_id` 12 to 23) and one timeline row. With SQL or the CMS update, Juhu's non-sellable bin 1922 goes from 1 to 0, and Shopify stock is synced. An undo is ready for the SQL way. | The CMS status update: procedure 39 names it for an `ORDERED` line. If CMS refuses again, Darzi stops and asks you. Darzi itself recommends SQL: the plan is ready, and SQL was the written way while the line was still `PENDING`. | Darzi | Juhu's mustard shirt | *Try the normal CMS status update, then take the 1 unit; stop if CMS refuses again // Darzi does it by SQL and takes the 1 unit // Juhu marks it from CMS (against your rule of 22/12) |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -124,7 +125,7 @@ Answers I gave (my reading, not his words):
 | 4:30 AM | Base | Mokobara issue and message to Rachit; 10 old folders; sheets after a click | Done: issue `devx-commerce/posx-mokobara-backend#721` (private repo), message in #mokobara-devs, 10 folders removed with branches on GitHub. Sheets after a click: built after #578 merges. |
 | 4:27 AM | Eshopbox | UAT warehouse, option (a), then test | Sent by Pratham from the page. Waiting for the test result. |
 | 4:28 AM | Inventory | Draft 1 to Janak | Sent by Pratham from the page. Waiting for the link. |
-| 4:31 AM | Darzi | Questions 19, 20, 21 | 21 done and read back. 20 sent to the brain, not accepted yet. Mustard shirt (IND-461323) NOT delivered: line moved to ORDERED, CMS refused the delivery (no access to this store), Darzi was told to finish by SQL. Waiting for the result. |
+| 4:31 AM | Darzi | Questions 19, 20, 21 | 21 done and read back. 20 sent to the brain, not accepted yet. Mustard shirt (IND-461323) NOT delivered: line moved to ORDERED, CMS refused the delivery (no access to this store), SQL has not run; the ticket is on hold since 4:31 AM. Waits for question 22. |
 | 4:31 AM | Darzi | Developer list and prod PR step | List: round 2 check ready, fresh sign-off running (`d9f8128b`). PR step: full tests running. |
 
 ## Heavy jobs
