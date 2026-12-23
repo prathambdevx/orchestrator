@@ -19,7 +19,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | # | Short name | Session | Question | Recommended | Yes in | Blocks |
 |---|---|---|---|---|---|---|
 | 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |
-| 3 | Juhu reply on IND-469323 | Darzi | Post draft 3 (below) as Darzi in the #technology-questions thread? It tags Juhu and Mittal. Juhu asked on 23/12 at 3:24 PM and 6:25 PM to mark two orders delivered, and nobody has answered. The text does not mention a third item, the black checked shirt 38 (pending, no stock). | Yes. It posts this text only; the order and stock changes need a separate yes. | Darzi | the store has no answer |
 | 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post |
 | 5 | UAT warehouse for PO/STO | Eshopbox | PO/STO on UAT: which warehouse for `fc_location` 1? (a) the PROD warehouse Eshop_XMUM2 / 3157, or (b) stay on the QA account (11470) and ask Eshopbox for a working QA location | (b): UAT must never create real consignments | Eshopbox | the UAT two-deliveries re-run and the date mapper fix |
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base |
@@ -47,12 +46,6 @@ Last update: 24/12/2026, about 3:57 AM.
 > 1. bulk update: which fields do you want to change in bulk on existing items? and is it on fabrics, on designs, or both?
 > 2. bulk create: do you ever need different design types in one excel (for example shirts and trousers), or is one design to copy per upload enough?
 
-### Draft 3, Darzi's reply to Juhu (NOT sent)
-
-> @BSC Juhu , Is the ecru seersucker shirt 40 from Kochi already with the customer, or did it only reach your store?
-> the parcel is addressed to your store.
-> @Mittal , Juhu wants the mustard corduroy shirt 40 marked delivered. it would take 1 unit from Juhu's non-sellable bin. ok to go ahead?
-
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -73,6 +66,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 3:52 AM | Questions | "any session should forward its questions to orchestrator always if orchestrator has doubts it asks me otherwise replies directly to that session because it would have more context of my decisions" | Checked |
 | 24/12, 3:14 to 3:16 AM | Writes in base | "by default all write apis have needsclick on , if any client wants to turn it off they can ... in fix mode, but in propose mode obviously they stay on". Deletes are in the catalogue too, with a click. Base also reports "no need to keep a never list" (24/12), in reply to a list that named TWT refunds. | First quote checked in the Base transcript; the second is Base's report |
 | 24/12, 4:09 AM | Prod PR step (question 2) | "Yes, go ahead as recommended.": merge and switch on the prod PR step for POS and bsc-platform once it passes its checks. | His click on the page; Darzi confirmed it arrived |
+| 24/12, 4:14 AM | Store asks to mark delivered (question 3) | "If they have asked us to mark as delivered we do so , from now on we do not ask stores this question update darzi's procedure wherever this is mentioned, if stores are saying to mark it as delivered we do not ask this ques, teach brain this and also show me new drafted reply before sending" | Typed on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -103,6 +97,8 @@ Answers I gave (my reading, not his words):
 | 4:08 AM | Orchestrator | Answer questions from the page | Done, first answer delivered to Darzi at 4:09 AM. Page: http://127.0.0.1:4340/ (`python3 board/board.py` in the background). His click or typed text goes into the session's own Ghostty terminal as his input. Log: `board/answers.jsonl`. After each answer, update the questions table. |
 | 4:11 AM | Darzi, Base | Holds ended (load 10) | Sent. Darzi sent the Juhu text (question 3). Waiting for its full test rerun. |
 | 4:11 AM | Orchestrator | Disk cleanup button | Done on the page; runs his `~/.local/bin/mac-cleanup`. Preview tested; a real clean is his click. |
+| 4:14 AM | Darzi | Juhu reply: new rule from Pratham (see the decisions log) | Sent by him from the page. Waiting for: a new draft to show him (nothing is posted before that), and the procedure and brain update. When the draft comes, add it as a new question with the exact text. |
+| 4:14 AM | Orchestrator | Reviews: page and monitor scripts; `mac-guard.py` | In progress, two Opus reviewers. |
 
 ## Heavy jobs
 
