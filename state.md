@@ -20,7 +20,6 @@ Last update: 24/12/2026, about 3:57 AM.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 22 | Juhu's mustard shirt, customer message | Darzi | Darzi is ready to mark the mustard shirt 40 (IND-461323) delivered with the normal CMS status update, and to take 1 unit from Juhu's non-sellable bin. This route also sends the customer the normal "delivered" message. It is night now, and it is not checked yet if the message goes out at once. When should Darzi do it? The SQL way sends no such message as far as I know (not checked), but it goes around the CMS refusal "You do not have access to this store". | In the morning: the customer gets no message at night, and Juhu already knows that nothing is needed from them. If CMS refuses again, Darzi stops and asks you. | Darzi | Juhu's mustard shirt | *CMS update after 10 AM today // CMS update now, the customer message is fine // By SQL now, on prod |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -81,6 +80,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:28 AM | Delivered with open alteration (question 20) | "Yes, go ahead as recommended." to: "Yes, stop asking" | His answer on the page, sent to Darzi |
 | 24/12, 4:33 AM | Mustard shirt, message to Juhu | "why this ask darzi to mark it as delviered and edit that message" | Said in the Orchestrator session, with a screenshot of the thread. My reading: Darzi marks it, not Juhu, and the message to Juhu is edited. SQL is not decided by these words. |
 | 24/12, 4:37 AM | Darzi's CMS access (question 22, first text) | "why did cms refuse , give Darzi whatever prmission it needs" | Typed on the page, sent to Darzi. My reading: store access for Darzi's own CMS login; not an admin role and not a change to the check in the code. |
+| 24/12, 4:39 AM | Juhu's mustard shirt, customer message (question 22) | "mark it as delivered without customer message" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
