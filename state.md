@@ -80,6 +80,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:28 AM | GitHub tokens in settings file (question 17) | "keep it as it is no need to chagne anything" | His answer on the page, sent to Orchestrator |
 | 24/12, 4:28 AM | Delivered with open alteration (question 20) | "Yes, go ahead as recommended." to: "Yes, stop asking" | His answer on the page, sent to Darzi |
 | 24/12, 4:33 AM | Mustard shirt, message to Juhu | "why this ask darzi to mark it as delviered and edit that message" | Said in the Orchestrator session, with a screenshot of the thread. My reading: Darzi marks it, not Juhu, and the message to Juhu is edited. SQL is not decided by these words. |
+| 24/12, 4:37 AM | Darzi's CMS access (question 22, first text) | "why did cms refuse , give Darzi whatever prmission it needs" | Typed on the page, sent to Darzi. My reading: store access for Darzi's own CMS login; not an admin role and not a change to the check in the code. |
 
 Answers I gave (my reading, not his words):
 
