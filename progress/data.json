@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:54 AM IST",
+  "updated": "24/12/2026, 4:57 AM IST",
   "release": "The developer list is live. The prod PR step is approved by Pratham and in review",
   "stages": [
     "Plan",
@@ -40,18 +40,18 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Security review: one blocking finding; the correctness review is running",
+      "stageNote": "Fixing the one blocking finding; then a re-check and a fresh sign-off",
       "issues": [
         {
           "n": 2,
           "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
-          "s": "review",
+          "s": "fixing",
           "url": "#B-plan"
         }
       ],
       "confidence": [],
       "reviews": [
-        "Security: 1 blocking finding"
+        "Correctness and security: the same 1 blocking finding"
       ],
       "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
     },
@@ -75,6 +75,25 @@
       "confidence": [],
       "reviews": [],
       "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-pr-proof-brief.md"
+    },
+    {
+      "id": "D",
+      "name": "No stock change after a refusal",
+      "branch": "fix/refused-item-stops-stock",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built; the merge waits for Pratham (question 24)",
+      "issues": [
+        {
+          "n": 4,
+          "t": "A refused status change must also skip the stock step",
+          "s": "building",
+          "url": "#"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ],
   "later": [],

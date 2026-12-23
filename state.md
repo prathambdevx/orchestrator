@@ -21,6 +21,7 @@ Last update: 24/12/2026, about 3:57 AM.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 23 | Who starts Enigma code fixes | Darzi | On Enigma, Darzi starts a code fix by itself when a ticket needs one, whoever wrote the ticket. It opens the PR and also merges it to staging. So your list of four does not decide who starts the Enigma flow. This is not new behaviour. Should Darzi ask first? | Ask first: it matches your rule that these four start the PR flow. It is one live setting (`codefix.autoBuild`), no code change. For the other side: it is slower, and on 19/12 you said the Enigma flow should stay as it is. | Darzi | nothing | *Yes, Darzi asks in #desk-devs, and one of the four says yes before it builds // No, keep Enigma as it is |
+| 24 | Fix: stock taken after a refusal | Darzi | Merge this fix to the live Darzi, once it is signed off? Today, when a status change is refused, Darzi could still take the stock for that item. In the server log since 10/10, a line was refused 6 times in 377 runs, and no stock was taken wrongly. A merge to main deploys to the live Darzi. The fix is being built; it stays unmerged until you answer. | Yes, after a clean Opus review and a fresh sign-off: rare, but it would make stock numbers wrong | Darzi | this fix only | *Yes, merge it after a clean sign-off // No, not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -144,6 +145,8 @@ Answers I gave (my reading, not his words):
 | 4:53 AM | Darzi | Prod PR step | Security review: one blocking finding (a late review fix can be left out while the thread says MERGE OK). Not live. Fix after the correctness review, then a re-check and a fresh sign-off. |
 | 4:58 AM | Base | Pick up more bugs after the present ones: verify first, then fix; close the issues whose fix is in main | Sent. Waiting for reports. |
 | Night, 24/12 | Inventory | Vendor codes, option (b) | On staging, as reported: signed off, 292 tests pass, product-module PR #610 merged to staging. Replay on prod data (read-only): 88 exact matches unchanged, 715 more codes find one fabric, 19 ask a person, 120 range ends refused. Waiting: UAT test. Prod needs Pratham's yes. |
+| 5:00 AM | Darzi | Prod PR step | Both reviews found the same one blocking fault; the builder is fixing it. Then a re-check, a fresh sign-off, the full tests, merge and switch-on (approved, question 2). |
+| 5:00 AM | Darzi | Stock-step fault (`fix/refused-item-stops-stock`) | Being built. The merge waits for question 24. I had told Darzi it may merge; that was wrong, and I took it back. |
 
 ## Heavy jobs
 
