@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orchestrator</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%229%22%20fill%3D%22%231f8a7d%22/%3E%3Cpath%20d%3D%22M16%2016L8%208M16%2016L24%208M16%2016L8%2024M16%2016L24%2024%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%225%22%20fill%3D%22%23fff%22/%3E%3Cg%20fill%3D%22%23fff%22%3E%3Ccircle%20cx%3D%228%22%20cy%3D%228%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%228%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2224%22%20r%3D%223%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%223%22/%3E%3C/g%3E%3C/svg%3E">
+<script>(function(){try{var d=new URLSearchParams(location.search).has("dark")||localStorage.getItem("theme")==="dark";document.documentElement.setAttribute("data-theme",d?"dark":"light")}catch(e){}})()</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap">
+<style>
+/*ETHER_CSS*/
+.page{max-width:1320px;margin:0 auto;display:flex;flex-direction:column;min-height:100vh}
+.page .top,.page main{padding-left:32px;padding-right:32px}
+.page main{overflow:visible}
+.ghead{display:flex;align-items:center;justify-content:space-between;margin:18px 0 4px}
+.logo svg{display:block;width:34px;height:34px}
+.working.bad i{background:var(--red)}
+.hub{position:relative;padding-bottom:20px}
+.hubtop{display:flex;justify-content:center}
+.node{display:flex;align-items:center;gap:14px;text-align:left;border:1px solid var(--border);background:var(--surface);border-radius:22px;padding:16px 20px;color:inherit;min-width:0;width:100%}
+.hubtop .node{width:auto;border-radius:99px;padding:12px 28px 12px 14px}
+.node:hover{border-color:var(--text2)}
+.wires{display:block;width:100%;height:76px}
+.wires path{fill:none;stroke:var(--border);stroke-width:1.5}
+.wires path.on{stroke:color-mix(in srgb,var(--accent) 45%,var(--border))}
+.wires circle{fill:var(--accent)}
+.nodes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.lb.on{background:var(--accent);border-color:var(--accent);color:#fff}
+[data-theme=dark] .lb.on{color:#06201c}
+.cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.side{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+#mac{margin-bottom:20px}
+.end{margin-left:auto}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;padding:10px 0 14px}
+.big{font-size:26px;letter-spacing:-.02em;line-height:1.35}
+.bar{height:8px;border-radius:99px;background:var(--surface2);overflow:hidden;margin:12px 0 8px}
+.bar i{display:block;height:100%;border-radius:99px;background:var(--green);transition:width .6s,background .3s}
+.bar.a i{background:var(--amber)}.bar.r i{background:var(--red)}
+.foot{display:flex;align-items:center;justify-content:space-between;min-height:32px}.path{min-width:0;overflow-wrap:anywhere;font-size:12.5px;padding:6px 0}.chg .ba{flex:none}.panel .bar{margin-top:0}
+.reply{width:100%}.reply textarea{min-height:44px;max-height:160px;font-size:14px}.acts{display:flex;align-items:center;gap:10px;margin-top:10px}
+.panel .sbody>.lbl:first-child{margin-top:0}
+button.rw:hover .rn{color:var(--accent)}
+.val{font-size:15px;color:var(--text2);white-space:nowrap}
+.panel .txt{font-size:14px;color:var(--text2);margin-bottom:10px;overflow-wrap:anywhere}
+.panel code{background:var(--code);border-radius:5px;padding:1px 4px;overflow-wrap:anywhere}
+.panel .rw{min-height:48px}
+.panel .rn,.panel .rs{white-space:normal}
+@media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}.nodes{grid-template-columns:minmax(0,1fr)}.wires{display:none}.hubtop{margin-bottom:12px}.working{display:inline-flex}.page .top,.page main{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top"><span class="logo" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="9" fill="#1f8a7d"/><path d="M16 16L8 8M16 16L24 8M16 16L8 24M16 16L24 24" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><circle cx="16" cy="16" r="5" fill="#fff"/><g fill="#fff"><circle cx="8" cy="8" r="3"/><circle cx="24" cy="8" r="3"/><circle cx="8" cy="24" r="3"/><circle cx="24" cy="24" r="3"/></g></svg></span><h1>Orchestrator</h1><span class="sp"></span>
+    <span class="working" id="live" role="status"><i></i><span>Loading</span></span>
+    <button class="themebtn" id="themeT" aria-label="Switch dark or light mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </header>
+  <main>
+    <section class="hub" aria-label="Sessions"><div class="hubtop" id="boss"></div><svg class="wires" id="wires" aria-hidden="true"></svg><div class="nodes" id="nodes"></div></section>
+    <section class="cc" id="mac"></section>
+    <div class="cols">
+      <section class="cc" id="questions"></section>
+      <div class="side"><section class="cc" id="builds"></section><section class="cc" id="activity"></section></div>
+    </div>
+  </main>
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="panel cc wide dense" id="panel" role="dialog" aria-modal="true" aria-labelledby="ptitle"></aside>
+<div class="toast" id="toast" role="status"><span></span></div>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const md = (s) => esc(s).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*([^*]+)\*\*/g, "<b>$1</b>");
+const plain = (s) => String(s ?? "").replace(/[`*]/g, "");
+const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const icon = (p) => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ICON = {
+  ask: icon('<path d="M9.5 9a2.6 2.6 0 1 1 3.7 2.4c-.8.4-1.2 1-1.2 1.9"/><path d="M12 17h.01"/><circle cx="12" cy="12" r="9"/>'),
+  mac: icon('<rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/>'),
+  build: icon('<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/>'),
+  log: icon('<path d="M4 6h16M4 12h16M4 18h10"/>'),
+  hub: icon('<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.4L6.2 16.7M13 7.4l4.8 9.3"/>'),
+  x: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
+};
+const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA" };
+const SESSION = { "Inventory": "Eshopbox Inventory" };
+const STAGE = { planning: ["Not started", ""], building: ["Building", "t"], built: ["Built", "t"], review: ["In review", "a"], fixing: ["Fixing review findings", "a"], signoff: ["Final sign-off", "t"], signed: ["Signed off", "g"], merged: ["Merged", "g"], invalid: ["Not valid", ""] };
+const typed = {}, sent = (q) => (D.answers || {})[q["Question"]];
+let D = null, filter = "All", openKey = null, lastFocus = null;
+
+const count = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
+const ago = (t) => { const s = Math.max(0, Date.now() / 1000 - t); return s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.round(s / 60)} min` : s < 86400 ? `${Math.round(s / 3600)} h` : `${Math.round(s / 86400)} d`; };
+const title = (q) => q["Short name"] || plain(q["Question"]).slice(0, 60);
+const group = (q) => sent(q) ? "Answered" : urgent(q) ? "Urgent" : /^nothing|^disk/i.test(q["Blocks"]) ? "Not blocking" : "Blocks work";
+const urgent = (q) => /urgent/i.test(q["Question"]) && !/not urgent/i.test(q["Question"]);
+function state(s) {
+  if (!s.live) return ["Not running", "r"];
+  if (s.agents.length) return [`Working · ${count(s.agents.length, "agent")}`, "t"];
+  return s.status === "busy" ? ["Working", "t"] : ["Idle", ""];
+}
+const card = (ic, title, sub, cnt, rows) => `<header class="chd"><span class="badge">${ICON[ic]}</span><div><h2 class="cct">${title}</h2><p class="ccs">${sub}</p></div>${cnt ? `<span class="cnt">${cnt}</span>` : ""}</header>${rows}`;
+const row = (key, lb, name, status, cls, right) => `<button class="rw" data-open="${esc(key)}"><span class="lb">${esc(lb)}</span><div class="rt"><div class="rn">${esc(name)}</div><div class="rs ${cls}">${esc(status)}</div></div><span class="age">${esc(right || "")}</span></button>`;
+
+// Only touches the page when the markup changed, so focus and scrolling stay put.
+const seen = {};
+function put(id, html) {
+  if (seen[id] === html) return;
+  const f = document.activeElement, key = f && f.closest && f.closest("#" + id) && (f.dataset.open || f.dataset.filter);
+  $(id).innerHTML = seen[id] = html;
+  if (key) [...$(id).querySelectorAll("[data-open],[data-filter]")].find((e) => (e.dataset.open || e.dataset.filter) === key)?.focus();
+}
+
+function draw() {
+  const boss = D.sessions.find((s) => s.name === "Orchestrator"), team = D.sessions.filter((s) => s !== boss);
+  const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
+  put("boss", node(boss || { name: "Orchestrator", live: false, agents: [] }, ICON.hub));
+  put("nodes", team.map((s) => node(s, SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase()))).join(""));
+  $("nodes").style.gridTemplateColumns = innerWidth > 1000 ? `repeat(${team.length || 1},minmax(0,1fr))` : "";
+  wires(team);
+
+  const who = ["All", ...new Set(D.questions.map((q) => q["Session"]))];
+  if (!who.includes(filter)) filter = "All";
+  const qs = D.questions.filter((q) => filter === "All" || q["Session"] === filter);
+  const groups = [["Urgent", "r"], ["Blocks work", "a"], ["Not blocking", ""], ["Answered", "g"]].map(([g, c]) => [g, c, qs.filter((q) => group(q) === g)]).filter((g) => g[2].length);
+  put("questions", card("ask", "Waiting for you", "Open one to answer it", `${D.questions.filter((q) => !sent(q)).length} open`,
+    `<div class="pills">${who.map((w) => `<button class="pill" data-filter="${esc(w)}" aria-pressed="${w === filter}">${esc(w)}</button>`).join("")}</div>` +
+    groups.map(([g, c, list]) => `<h3 class="ghead"><span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span><span class="age">${count(list.length, "question")}</span></h3><div class="rows">` +
+      list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`).join("")));
+
+  drawMac(D.mac, team);
+
+  put("builds", card("build", "Darzi builds", "Updated after each report", `${D.builds.filter((b) => b.issues.every((i) => /signed|merged/.test(i.s))).length} of ${D.builds.length} signed off`,
+    `<div class="rows">${D.builds.map((b) => { const [t, c] = STAGE[b.issues[0]?.s] || ["Unknown", ""]; return row("b:" + b.id, b.id, b.name, t, c, b.active ? "Running" : ""); }).join("")}</div>`));
+
+  put("activity", card("log", "Recent activity", "What I routed and got back", count(D.decisions.length, "decision"),
+    `<div class="rows">${D.activity.slice(0, 5).map((a, i) => { const done = /^done/i.test(a["Status"]); return row("a:" + (D.activity.length - i), done ? "✓" : "…", plain(a["Item"]), done ? "Done" : /^sent/i.test(a["Status"]) ? "Sent, waiting" : "In progress", done ? "g" : "t", Object.values(a)[0]); }).join("")}</div>
+     <footer class="ccf"><button class="btn sm" data-open="d:all">Your decisions</button><button class="btn sm ghost" data-open="l:all">All activity</button></footer>`));
+  if (openKey) panel(openKey, true);
+}
+
+// Colour rule: green = fine, amber = getting close, red = over the limit in CLAUDE.md (disk: under 10 GB free).
+const WORD = ["Fine", "Getting close", "Over the limit"], TONE = ["g", "a", "r"];
+const level = (bad, warn) => (bad ? 2 : warn ? 1 : 0);
+function drawMac(m, team) {
+  if (!m) return put("mac", card("mac", "Mac health", "The check failed", "Unknown", `<p class="rs r">No numbers right now. Do not read this as fine.</p>`));
+  const used = m.memTotal - m.mem, tiles = [
+    ["CPU load", m.load.toFixed(1), `of 20 allowed`, m.load / 20, level(m.load > 20, m.load > 14)],
+    ["Memory used", `${used.toFixed(1)} GB`, `of ${m.memTotal} GB · ${m.mem.toFixed(1)} free`, used / m.memTotal, level(m.mem < 2, m.mem < 3)],
+    ["Memory pressure", ["", "Normal", "Warning", "", "Critical"][m.level] || "Unknown", `${m.swap.toFixed(1)} GB in swap`, m.level >= 4 ? 1 : m.level > 1 ? .8 : .3, level(m.level > 1, false)],
+    ["Disk used", `${Math.round(m.diskTotal - m.disk)} GB`, `of ${m.diskTotal} GB · ${m.disk.toFixed(1)} free`, 1 - m.disk / m.diskTotal, level(m.disk < 10, m.disk < 25)],
+  ];
+  const worst = Math.max(...tiles.map((t) => t[4])), top = team.filter((s) => s.live).sort((a, b) => b.cpu / 100 + b.gb - a.cpu / 100 - a.gb)[0];
+  put("mac", `<header class="chd"><span class="badge">${ICON.mac}</span><div><h2 class="cct">Mac health</h2><p class="ccs">${["Everything is under control", "Close to a limit", "Over a limit now"][worst]}</p></div><span class="lp ${["green", "amber", "red"][worst]} end">${WORD[worst]}</span></header>
+    <div class="tiles">${tiles.map(([n, v, sub, f, l]) => `<div class="tile"><p class="rs">${n}</p><p class="big">${v}</p><p class="rs">${sub}</p><div class="bar ${TONE[l]}"><i style="width:${Math.round(Math.min(1, Math.max(.02, f)) * 100)}%"></i></div><div class="foot"><p class="rs ${TONE[l]}">${WORD[l]}</p>${n === "Disk used" ? `<button class="btn sm" data-open="c:disk">${C.running ? (C.dry ? "Checking…" : "Cleaning…") : "Clean up"}</button>` : ""}</div></div>`).join("")}</div>` +
+    (top ? `<footer class="ccf"><span>Heaviest session</span><button class="btn sm" data-open="s:${esc(top.name)}">${esc(top.name)} · ${top.cpu}% CPU · ${top.gb} GB</button></footer>` : ""));
+}
+
+function wires(team) {
+  const w = $("wires").clientWidth, n = team.length;
+  if (!w || !n) return;
+  const gap = 20, col = (w - gap * (n - 1)) / n;
+  put("wires", team.map((s, i) => {
+    const x = Math.round(col / 2 + i * (col + gap)), d = `M${Math.round(w / 2)} 0C${Math.round(w / 2)} 48 ${x} 28 ${x} 76`, on = s.live && (s.status === "busy" || s.agents.length);
+    const dots = on && !still ? [0, 1.2].map((b) => `<circle r="3.5"><animateMotion dur="2.4s" begin="-${b}s" repeatCount="indefinite" path="${d}"/></circle>`).join("") : "";
+    return `<path class="${on ? "on" : ""}" d="${d}"/>${dots}`;
+  }).join(""));
+}
+
+const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>` : "";
+function content(key) {
+  const [k, id] = [key[0], key.slice(2)];
+  if (k === "c") return cleanView();
+  if (k === "s") {
+    const s = D.sessions.find((x) => x.name === id); if (!s) return null;
+    const facts = s.live ? [["Address", s.address], ["Folder", s.cwd], ["CPU and memory", `${s.cpu}% · ${s.gb} GB`], ["Heavy jobs", s.jobs.join(", ") || "None"], ["Status changed", s.since ? ago(s.since) + " ago" : ""]] : [["Status", "Not running " + s.why]];
+    const mine = D.questions.filter((q) => (SESSION[q["Session"]] || q["Session"]) === id);
+    return { ic: "hub", t: s.name, sub: state(s)[0], body:
+      (s.agents?.length ? `<p class="lbl">Agents active in the last 10 minutes</p>${s.agents.map((a) => `<div class="rw"><span class="lb on">${esc((a.type || "A").slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(a.name)}</div><div class="rs">${esc(a.type)}</div></div></div>`).join("")}` : "") +
+      s.summary.map((x) => field(esc(x.k), x.v)).join("") +
+      (mine.length ? `<p class="lbl">Waits for you</p>${mine.map((q) => row("q:" + q["#"], q["#"], q["Short name"] || plain(q["Question"]).slice(0, 60), urgent(q) ? "Urgent" : "Open", urgent(q) ? "r" : "a")).join("")}` : "") +
+      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}` };
+  }
+  if (k === "q") {
+    const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
+    const dn = (q["Question"].match(/draft (\d)/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
+    return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
+      field("Question", q["Question"]) + field("I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
+      (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
+      foot: `<div class="reply"><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="Type an answer, press Enter to send"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message</span><button class="btn" data-say="No, do not do this.">No</button>${rec ? `<button class="btn pri" data-say="Yes, go ahead as recommended." data-yes="1">Yes, as recommended</button>` : ""}</div></div>` };
+  }
+  if (k === "b") {
+    const b = D.builds.find((x) => x.id === id); if (!b) return null;
+    return { ic: "build", t: b.name, sub: `${b.branch} · ${b.level}`, body: field("Now", b.stageNote) + b.issues.map((i) => field("Goal", i.t)).join("") + field("Reviews", b.reviews.join("; ") || "None yet") };
+  }
+  if (k === "a") { const a = D.activity[D.activity.length - id]; return a && { ic: "log", t: "Activity", sub: `${Object.values(a)[0]} · ${a["Session"]}`, body: field("Item", a["Item"]) + field("Status", a["Status"]) }; }
+  if (k === "d") return { ic: "log", t: "Your decisions", sub: "Your words, as I logged them", body: D.decisions.map((d) => field(`${esc(d["Topic"])} · ${esc(d["When"])}`, d["His words"])).join("") };
+  if (k === "l") return { ic: "log", t: "All activity", sub: "Newest first", body: D.activity.map((a) => field(`${esc(Object.values(a)[0])} · ${esc(a["Session"])}`, `**${plain(a["Item"])}**: ${a["Status"]}`)).join("") };
+}
+let drawn = "";
+function panel(key, refresh) {
+  const c = content(key); if (!c) return close();
+  const html = `<header class="chd"><span class="badge">${ICON[c.ic]}</span><div><h2 class="cct" id="ptitle">${esc(c.t)}</h2><p class="ccs">${esc(c.sub)}</p></div><button class="xbtn" data-close aria-label="Close">${ICON.x}</button></header><div class="sbody">${c.body}</div>${c.foot ? `<footer class="dfoot">${c.foot}</footer>` : ""}`;
+  if (!refresh && !openKey) lastFocus = document.activeElement?.dataset?.open || null;
+  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus(); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus(); } }
+  openKey = key; $("panel").classList.add("on"); $("scrim").classList.add("on");
+  if (!refresh) $("panel").querySelector(".xbtn").focus();
+}
+function close() {
+  openKey = null; $("panel").classList.remove("on"); $("scrim").classList.remove("on");
+  [...document.querySelectorAll("main [data-open]")].find((e) => e.dataset.open === lastFocus)?.focus();
+}
+let C = { running: false, started: 0 };
+async function pollClean() {
+  const was = C.running;
+  try { const r = await fetch("/clean"); if (r.ok) C = await r.json(); } catch (e) {}
+  if (D) { drawMac(D.mac, D.sessions.filter((s) => s.name !== "Orchestrator")); if (openKey === "c:disk") panel(openKey, true); }
+  if (was && !C.running) { toast(C.error || (C.dry ? `Preview done: at least ${C.gb.toFixed(1)} GB can go` : `Cleanup done: ${C.real.toFixed(1)} GB freed`)); load(); }
+  if (C.running) setTimeout(pollClean, 1000);
+}
+async function startClean(dry) {
+  let message = "Not started. The page cannot reach the Orchestrator.";
+  try { const r = await fetch("/clean", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ dry }) }); message = (await r.json()).message; } catch (e) {}
+  toast(message); pollClean();
+}
+function cleanView() {
+  const done = C.started && !C.running, verb = C.dry ? "can be freed" : "freed on the disk";
+  const steps = C.started ? `<div class="bar g"><i style="width:${done && !C.error ? 100 : Math.max(4, Math.round(C.step / C.steps.length * 100))}%"></i></div>
+    <p class="big">${(C.dry ? C.gb : C.real).toFixed(1)} GB</p><p class="rs">${verb}${C.running ? " so far" : ""}${C.copies ? ` · ${C.dry ? "plus " : "including "}${count(C.copies, "old Chrome cop").replace(/cops?$/, C.copies === 1 ? "copy" : "copies")}` : ""}</p>${C.copies && C.dry ? `<p class="rs">Their real size shows only after cleaning, because they share disk space.</p>` : ""}
+    ${C.error ? `<p class="rs r">${esc(C.error)}</p>` : ""}${C.warning ? `<p class="rs a">${esc(C.warning)}</p>` : ""}
+    <p class="lbl">Steps</p>${C.steps.map((s, i) => { const d = (done && !C.error) || i < C.step, now = C.running && i === C.step; return `<div class="chg"><span>${s}</span><span class="rs ba ${d ? "g" : now ? "t" : ""}">${d ? "Done" : now ? "Working…" : "Waiting"}</span></div>`; }).join("")}
+    ${C.items.length ? `<p class="lbl">Largest items</p>${C.items.map((i) => `<div class="chg"><span class="path">${esc(i.what)}</span><span class="ba">${i.gb.toFixed(2)} GB</span></div>`).join("")}` : ""}` :
+    `<p class="lbl">What it does</p><p class="txt">Runs your own <code>mac-cleanup</code> script. It deletes package and app caches, old temporary files, build output in unused projects, and <code>node_modules</code> in projects that nobody touched for 7 days.</p><p class="lbl">What it keeps</p><p class="txt">Your code, documents and open projects. Deleted packages download again at the next install.</p>`;
+  return { ic: "mac", t: "Disk cleanup", sub: C.running ? (C.dry ? "Preview running, nothing is deleted" : "Cleaning now") : done ? (C.dry ? "Preview finished, nothing was deleted" : "Finished") : `${D.mac ? D.mac.disk.toFixed(1) + " GB free now" : ""}`, body: steps,
+    foot: `<span class="note">${C.running ? "You can close this panel. It keeps running." : "Preview shows the list first and deletes nothing."}</span><button class="btn" data-clean="dry" ${C.running ? "disabled" : ""}>Preview</button><button class="btn pri" data-clean="go" ${C.running ? "disabled" : ""}>Clean now</button>` };
+}
+function toast(text) {
+  $("toast").firstElementChild.textContent = text; $("toast").classList.add("on");
+  clearTimeout(toast.t); toast.t = setTimeout(() => $("toast").classList.remove("on"), 5000);
+}
+let sending = false;
+async function sendAnswer(id, text, yes) {
+  const q = D.questions.find((x) => x["#"] === id);
+  if (!q || sending) return;
+  if (!text.trim()) return $("say").focus();
+  sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
+  let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
+  try {
+    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ id, answer: text, yes: !!yes, question: q["Question"], recommended: q["Recommended"] }) });
+    ok = r.ok; message = (await r.json()).message || message;
+  } catch (e) {}
+  sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
+  if (ok) { delete typed[id]; $("say").value = ""; }
+  toast(message); await load();
+  if (ok) close();
+}
+document.addEventListener("click", (e) => {
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-clean],[data-close]");
+  if (e.target === $("scrim")) return close();
+  if (!t || !D) return;
+  if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.say) sendAnswer($("say").dataset.id, $("say").value.trim() ? `${t.dataset.say} ${$("say").value}` : t.dataset.say, t.dataset.yes); else close();
+});
+document.addEventListener("keydown", (e) => {
+  if (!openKey) return;
+  if (e.target.id === "say" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); return sendAnswer(e.target.dataset.id, e.target.value); }
+  if (e.key === "Escape") return close();
+  if (e.key !== "Tab") return;
+  const f = [...$("panel").querySelectorAll("button,textarea")], a = document.activeElement, i = f.indexOf(a);
+  if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+});
+document.addEventListener("input", (e) => { if (e.target.id === "say") { typed[e.target.dataset.id] = e.target.value; e.target.style.height = "auto"; e.target.style.height = Math.min(160, e.target.scrollHeight + 2) + "px"; } });
+addEventListener("resize", () => D && draw());
+
+function pulse() {
+  const old = D ? Date.now() / 1000 - D.at : Infinity, bad = old > 45 || D.errors.length;
+  $("live").classList.toggle("bad", !!bad);
+  $("live").lastElementChild.textContent = !D ? "No data yet" : old > 45 ? `Stopped · last update ${ago(D.at)} ago` : D.errors.length ? `Part missing · ${D.errors[0]}` : `Live · updated ${ago(D.at)} ago`;
+}
+const fresh = (d) => { if (D && d.v !== D.v && !openKey && !Object.values(typed).some(Boolean)) return location.reload(); const first = !D; D = d; draw(); pulse(); if (first && location.hash.length > 1) panel(decodeURIComponent(location.hash.slice(1))); };
+async function load() { try { const r = await fetch("/live"); if (r.ok) fresh(await r.json()); } catch (e) { pulse(); } }
+load(); pollClean(); setInterval(load, 5000); setInterval(pulse, 1000);
+</script>
+<script>
+/*THEME_SOUND*/
+</script>
+</body>
+</html>

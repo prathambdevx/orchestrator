@@ -1,0 +1,282 @@
+#!/usr/bin/env python3
+"""The Orchestrator page at http://127.0.0.1:4340/. It reads every session, and types into one only when Pratham answers a question there.
+Its Clean up button runs his own mac-cleanup script."""
+import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, sys, threading, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.dirname(HERE)
+sys.path.insert(0, os.path.join(REPO, "scripts"))
+import cleanup
+import common
+import send
+from send import deliver
+
+ROOT = os.path.expanduser(os.environ.get("BOARD_ROOT") or REPO)
+PORT = int(os.environ.get("BOARD_PORT") or 4340)
+HOST = f"127.0.0.1:{PORT}"
+KEY_FILE = os.environ.get("BOARD_KEY") or os.path.join(HERE, ".key")
+LOG = os.path.expanduser(os.environ.get("BOARD_LOG") or os.path.join(HERE, "answers.jsonl"))
+LOCK = threading.Lock()
+
+
+def load_key():
+    """One key across restarts, so an open page keeps working."""
+    if not os.path.exists(KEY_FILE):
+        with open(os.open(KEY_FILE, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w") as f:
+            f.write(secrets.token_urlsafe(24))
+    with open(KEY_FILE) as f:
+        return f.read().strip()
+
+
+KEY = load_key()
+CACHE = {"json": "{}"}
+NAMES = {"Inventory": "Eshopbox Inventory"}
+ETHER = os.path.expanduser("~/.claude/skills/ether-design")
+EVERY = 10
+AGENT_WINDOW = 600
+_spec = importlib.util.spec_from_file_location("session_usage", os.path.join(REPO, "scripts", "session-usage.py"))
+usage = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(usage)
+
+
+def read(*parts):
+    with open(os.path.join(ROOT, *parts), encoding="utf-8") as f:
+        return f.read()
+
+
+def section(text, title):
+    m = re.search(rf"(?ms)^##+ {re.escape(title)}.*?\n(.*?)(?=^##+ |\Z)", text)
+    return m.group(1) if m else ""
+
+
+def table(text):
+    """Rows of the first markdown table as dicts keyed by header."""
+    rows = []
+    for line in text.splitlines():
+        if line.startswith("|"):
+            rows.append([c.strip().replace("\\|", "|") for c in re.split(r"(?<!\\)\|", line.strip()[1:-1])])
+        elif rows:
+            break
+    return [dict(zip(rows[0], r)) for r in rows[2:] if len(r) == len(rows[0])] if len(rows) > 2 else []
+
+
+def agents(sid):
+    out = []
+    for f in common.running_agents(sid, AGENT_WINDOW):
+        try:
+            with open(f[:-6] + ".meta.json") as fh:
+                d = json.load(fh)
+            out.append({"name": common.redact(d.get("description") or "Agent"), "type": d.get("agentType") or ""})
+        except (OSError, ValueError, AttributeError):
+            out.append({"name": "Agent", "type": ""})
+    return out
+
+
+def summary(name):
+    try:
+        text = read("sessions", name.lower().replace(" ", "-") + ".md")
+    except OSError:
+        return []
+    return [{"k": m.group(1), "v": m.group(2)} for m in re.finditer(r"(?m)^- \*\*(.+?):?\*\*:? *(.+)$", text)]
+
+
+def sessions():
+    procs = common.processes()
+    kids = common.children(procs)
+    live, dead, _ = common.live_sessions(procs)
+    me = next((d for d in live.values() if os.path.realpath(d.get("cwd") or "/") == os.path.realpath(REPO)), None)
+    out = []
+    for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
+        d = live.get(s["sessionId"])
+        row = {"name": s["name"], "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"])}
+        if d:
+            ids = common.tree(d["pid"], procs, kids)
+            jobs = {}
+            for i in ids:
+                j = usage.heavy_job(procs[i].cmd)
+                if j:
+                    jobs[j] = jobs.get(j, 0) + 1
+            row.update(address=d.get("name") or "", status=d.get("status") or "", since=(d.get("statusUpdatedAt") or 0) / 1000,
+                       cwd=os.path.basename(d.get("cwd") or ""), cpu=round(sum(procs[i].cpu for i in ids)),
+                       gb=round(sum(procs[i].rss for i in ids) / 1048576, 1), agents=agents(s["sessionId"]),
+                       jobs=[f"{k} × {n}" for k, n in jobs.items()])
+        out.append(row)
+    return out
+
+
+def mac():
+    load, mem, swap, level = common.read_machine()
+    disk = shutil.disk_usage("/System/Volumes/Data")
+    total = int(common.sh("sysctl", "-n", "hw.memsize")) / 2**30
+    return {"load": round(load, 1), "cores": os.cpu_count(), "mem": round(mem, 1), "memTotal": round(total), "swap": round(swap, 1),
+            "level": level, "disk": round(disk.free / 1e9, 1), "diskTotal": round(disk.total / 1e9)}
+
+
+def collect():
+    data, errors = {"at": time.time(), "v": os.path.getmtime(os.path.join(HERE, "template.html"))}, []
+
+    def part(key, fn, empty):
+        try:
+            data[key] = fn()
+        except Exception as e:
+            data[key] = empty
+            errors.append(f"{key}: {type(e).__name__}")
+
+    part("sessions", sessions, [])
+    part("mac", mac, None)
+    try:
+        state = read("state.md")
+    except OSError:
+        state = ""
+        errors.append("state.md: not readable")
+    part("questions", lambda: table(section(state, "Questions held for Pratham")), [])
+    part("drafts", lambda: {n: section(state, f"Draft {n}").strip() for n in ("1", "2")}, {})
+    part("decisions", lambda: table(section(state, "Decisions log")), [])
+    part("activity", lambda: table(section(state, "Routing log"))[::-1], [])
+    part("builds", lambda: json.loads(read("progress", "data.json"))["loops"], [])
+    if state and not data["questions"]:
+        errors.append("questions: table not found in state.md")
+    part("answers", answers, {})
+    data["errors"] = errors
+    return data
+
+
+def build_page():
+    def asset(*p, mode="r"):
+        with open(os.path.join(ETHER, *p), mode) as f:
+            return f.read()
+    sound = "data:audio/mpeg;base64," + base64.b64encode(asset("assets", "theme-toggle.mp3", mode="rb")).decode()
+    with open(os.path.join(HERE, "template.html"), encoding="utf-8") as f:
+        page = f.read()
+    page = page.replace("/*ETHER_CSS*/", asset("reference", "ether.css")).replace("__KEY__", KEY)
+    return page.replace("/*THEME_SOUND*/", asset("reference", "theme-sound.js").replace("assets/theme-toggle.mp3", sound))
+
+
+def answers():
+    """Last answer per question, from the log."""
+    out = {}
+    try:
+        with open(LOG, encoding="utf-8") as f:
+            for line in f:
+                try:
+                    a = json.loads(line)
+                    out[a["question"]] = {"at": a["at"], "answer": a["answer"], "to": a["to"]}
+                except (ValueError, KeyError):
+                    continue
+    except OSError:
+        pass
+    return out
+
+
+def session_id(name):
+    for s in common.config()["sessions"]:
+        if s["name"] == NAMES.get(name, name):
+            return s["sessionId"]
+    return None
+
+
+def answer(body):
+    """Checks the question is still the one he saw, then types his answer into the session that asked."""
+    said = send.clean(str(body.get("answer") or ""))[:4000]
+    if not said:
+        return 400, "Type an answer first"
+    state = read("state.md")
+    q = next((r for r in table(section(state, "Questions held for Pratham")) if r["#"] == str(body.get("id"))), None)
+    if not q or q["Question"] != body.get("question"):
+        return 409, "This question changed. Read it again, then answer."
+    if body.get("yes") and q["Recommended"] != body.get("recommended"):
+        return 409, "The recommendation changed. Read it again, then answer."
+    to = q["Yes in"]
+    procs = common.processes()
+    live, _, _ = common.live_sessions(procs)
+    d = live.get(session_id(to)) if to != "Orchestrator" else next(
+        (x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)), None)
+    if not d:
+        return 409, f"The {to} session is not running"
+    if d.get("status") not in ("busy", "idle", "shell"):
+        return 409, f"The {to} session has a dialog open. Answer that first."
+    tty = send.tty_of(d["pid"])
+    if not tty:
+        return 409, f"The {to} session has no terminal"
+    lines = [f"My answer to question {q['#']}, sent from the Orchestrator page on {common.ist(time.time())}.", "Question: " + q["Question"]]
+    if body.get("yes"):
+        lines.append("Recommendation: " + q["Recommended"])
+        m = re.search(r"draft (\d)", q["Question"], re.I)
+        if m:
+            lines.append("Exact text I approve:\n" + section(state, f"Draft {m.group(1)}").strip())
+    lines.append("My answer: " + said)
+    deliver(tty, "\n".join(lines))
+    os.makedirs(os.path.dirname(LOG), exist_ok=True)
+    with open(LOG, "a", encoding="utf-8") as f:
+        f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to}) + "\n")
+    return 200, f"Sent to {to}"
+
+
+class Handler(http.server.BaseHTTPRequestHandler):
+    def reply(self, code, text, kind="application/json"):
+        raw = text.encode()
+        self.send_response(code)
+        for k, v in (("Content-Type", kind + "; charset=utf-8"), ("Content-Length", str(len(raw))), ("Cache-Control", "no-store"),
+                     ("X-Frame-Options", "DENY"), ("Cross-Origin-Resource-Policy", "same-origin")):
+            self.send_header(k, v)
+        self.end_headers()
+        self.wfile.write(raw)
+
+    def host_ok(self):
+        return self.headers.get("Host") == HOST
+
+    def do_GET(self):
+        if not self.host_ok():
+            return self.reply(403, "{}")
+        path = self.path.split("?")[0]
+        if path == "/":
+            return self.reply(200, build_page(), "text/html")
+        if path == "/live":
+            return self.reply(200, CACHE["json"])
+        if path == "/clean":
+            return self.reply(200, json.dumps(cleanup.status()))
+        self.reply(404, "{}")
+
+    def do_POST(self):
+        if not self.host_ok() or self.headers.get("Origin") != "http://" + HOST or not hmac.compare_digest(self.headers.get("X-Key") or "", KEY):
+            return self.reply(403, json.dumps({"message": "Reload the page and try again"}))
+        if self.path not in ("/answer", "/clean"):
+            return self.reply(404, "{}")
+        try:
+            size = int(self.headers.get("Content-Length") or 0)
+            if size > 40000:
+                return self.reply(413, json.dumps({"message": "The answer is too long"}))
+            body = json.loads(self.rfile.read(size))
+            if self.path == "/clean":
+                code, message = cleanup.start(body.get("dry") is not False)
+            else:
+                with LOCK:
+                    code, message = answer(body)
+                    tick()
+        except Exception as e:
+            code, message = 500, f"Not sent: {e}"
+        self.reply(code, json.dumps({"message": message}))
+
+    def log_message(self, *a):
+        pass
+
+
+def tick():
+    CACHE["json"] = json.dumps(collect())
+
+
+def refresh():
+    while True:
+        time.sleep(EVERY)
+        try:
+            tick()
+        except Exception as e:
+            print(f"refresh failed: {type(e).__name__}", flush=True)
+
+
+if __name__ == "__main__":
+    tick()
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
+    threading.Thread(target=refresh, daemon=True).start()
+    print(f"http://{HOST}/", flush=True)
+    server.serve_forever()

@@ -1,7 +1,7 @@
 # Loop: Orchestrator monitor scripts (24/12/2026)
 
 ## Now
-Builder started 24/12, about 3:55 AM IST. Next: one Opus review.
+Builder done 24/12, about 4:01 AM IST. Next: one Opus review.
 
 ## Level
 L2: several new files in one folder. Read-only, no L3 area. This folder is not a git repo, so there is no worktree, base commit or commit step. Do not run `git init`.
@@ -50,7 +50,34 @@ Light, read-only checks in `scripts/`, as listed in `CLAUDE.md`, "Your scripts":
 | 22 | Path with spaces | works |
 
 ## Simulated e2e
-(builder fills in: fixture runs, one real run of each script, wall time and peak RSS of each)
+Builder run, 24/12, 3:55 to 4:01 AM IST.
+
+Fixtures: `python3 -B -m unittest discover -s scripts/tests`, 28 tests, all pass. Every matrix row (1 to 22) has a test; row 22 holds in all tests, because the temp folder name has spaces. There is no old code, so "fails without the rule" was shown by mutation: each of 20 rules was removed in a copy, and at least one test failed for each (pkill, stash, forced removal, builder push, prod write, yes gate, token, heredoc data, the 5 limits, 2 leftover filters, pid reuse, stall, high context, hook syntax, saved offset).
+
+One real run of each (`/usr/bin/time -l`):
+
+| Script | Wall | Peak RSS | Exit | Result |
+|---|---|---|---|---|
+| `mac-health.sh` | 0.16 s | 19 MB | 1 | load 21.7 over 20 |
+| `session-usage.py` | 0.15 s | 20 MB | 0 | 4 sessions live |
+| `guard.py --once` | 0.14 s | 19 MB | 1 | same load breach |
+| `leftovers.py` | 0.18 s | 20 MB | 1 | hung git fetches and old background shells |
+| `worktrees.sh` | 7.28 s | 38 MB | 0 | 29 worktrees left, 0 safe to remove |
+| `hooks-check.py` | 0.09 s | 20 MB | 1 | 15 hooks ok; 2 GitHub tokens in `settings.json` |
+| `loops-check.py` | 0.26 s | 28 MB | 0 | no stall |
+| `rules-check.py` (first run) | 5.13 s | 33 MB | 1 | 16 findings |
+| `rules-check.py` (second run) | 0.11 s | 22 MB | 0 | nothing new |
+
+False positives fixed after the real runs:
+- `leftovers.py` listed the shells that started each session, and the session manager server (`normalFolders` in `sessions.json`). It now prints one line per process tree.
+- `rules-check.py` flagged 2 test-sized JWTs. A JWT now needs a signature of 40+ characters.
+
+Limits of the checks:
+- The prod-write rule had no hit on real data, so it is not proven there. A "yes" is the parent session's last typed message.
+- The command reader does not see commands run by a script file, `ssh` or an alias.
+- A stall needs an agent that names the loop doc; otherwise only "STALL?" for the repo.
+- High context means 600k tokens (`MON_CONTEXT_LIMIT`). Any loop or handoff change in the session's repos counts as an update.
+- `mac-health.sh` reads pressure from `sysctl`, the same as `guard.py`, not from `memory_pressure`.
 
 ## Rounds
 

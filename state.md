@@ -19,12 +19,11 @@ Last update: 24/12/2026, about 3:57 AM.
 | # | Short name | Session | Question | Recommended | Yes in | Blocks |
 |---|---|---|---|---|---|---|
 | 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |
-| 2 | Prod PR step, switch on | Darzi | Merge and switch on the prod PR step for POS and bsc-platform once it passes its checks? | Yes; a person still merges each PR | Darzi | prod PRs, new PR template, the `#bsc-devs` post |
 | 3 | Juhu reply on IND-469323 | Darzi | Post the Juhu reply on IND-469323 as Darzi? | Yes; Darzi rechecked its facts on 24/12 | Darzi | the store has no answer |
 | 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post |
 | 5 | UAT warehouse for PO/STO | Eshopbox | PO/STO on UAT: which warehouse for `fc_location` 1? (a) the PROD warehouse Eshop_XMUM2 / 3157, or (b) stay on the QA account (11470) and ask Eshopbox for a working QA location | (b): UAT must never create real consignments | Eshopbox | the UAT two-deliveries re-run and the date mapper fix |
-| 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b); Eshopbox is making a read-only list to pick from | Eshopbox | the invite, read access to companyOS-base |
-| 7 | Hemming to RTW on prod | Eshopbox | Hemming→RTW for designs 9666 and 8243 (16 SKUs, 651 lines, some shipped, plus Shopify fields): run the guarded SQL on the prod DB from the Darzi server with the postgres write login? The Mac cannot reach the DB. | Yes, after JSON backups; he should see the statements first | Eshopbox | the conversion, the Shopify updates |
+| 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base |
+| 7 | Hemming to RTW on prod | Eshopbox | Hemming→RTW for designs 9666 and 8243 (16 SKUs, 652 order lines: 491 delivered, 85 shipped; 4 Eshopbox rules off; 2 Shopify products): run the guarded SQL on the prod DB from the Darzi server with the postgres write login? The Mac cannot reach the DB. | Yes. Read the one-page plan first: `~/Desktop/Repos/bsc-enigma/.claude/loops/hem2rtw-9666-8243/plan.md`. Backups, count checks and an exact undo are ready. | Eshopbox | the conversion, the Shopify updates |
 | 8 | Note to Janak | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes, after he reads it | Inventory | nothing |
 | 9 | Two questions to Janak | Inventory | Send draft 2 (below) to Janak? | Yes, after he reads it | Inventory | the bulk update build |
 | 10 | Vendor codes do not match | Inventory | Prod vendor codes: 1,728 of 2,098 BESPOKE fabrics (10 vendors) hold a name and a code, so a report's bare code finds nothing. (a) clean up the prod rows, or (b) match one whole word of the stored code and refuse if more than one fabric matches | (b): no prod data change. 943 of 986 codes match one fabric; 43 codes match several (322 fabrics), so Darzi asks the person to pick. 1,008 name-only fabrics stay as today. | Inventory | prod go-live of the vendor stock flow |
@@ -67,6 +66,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 19/12, 4:01 AM | PR flow does not build | "port the company base os code regarding PR flow, it never stops, and it doesnt try to build in PR". So the repo's CI decides. | From Darzi's brief `feat-gh-prod-pr-brief-v2.md`, not checked by me |
 | 24/12, 3:52 AM | Questions | "any session should forward its questions to orchestrator always if orchestrator has doubts it asks me otherwise replies directly to that session because it would have more context of my decisions" | Checked |
 | 24/12, 3:14 to 3:16 AM | Writes in base | "by default all write apis have needsclick on , if any client wants to turn it off they can ... in fix mode, but in propose mode obviously they stay on". Deletes are in the catalogue too, with a click. Base also reports "no need to keep a never list" (24/12), in reply to a list that named TWT refunds. | First quote checked in the Base transcript; the second is Base's report |
+| 24/12, 4:09 AM | Prod PR step (question 2) | "Yes, go ahead as recommended.": merge and switch on the prod PR step for POS and bsc-platform once it passes its checks. | His click on the page; Darzi confirmed it arrived |
 
 Answers I gave (my reading, not his words):
 
@@ -91,11 +91,16 @@ Answers I gave (my reading, not his words):
 | 3:57 AM | Orchestrator | Progress page for the three Darzi builds | Done. Page `~/Desktop/HTML View/darzi-loops-progress.html`, data `progress/data.json`. Rebuild after every report. |
 | 3:58 AM | Orchestrator | Private GitHub repo and session summaries | Done. `prathambdevx/orchestrator`. Pratham chose PRIVATE, with all files (he first said public; I showed him that `state.md` names the Mokobara hole). Never make it public. Commit and push after each round of updates. The builder's scripts go in after their review. |
 | 4:01 AM | Base | Hold: Mac over limits (load 36, pressure warn) | Sent. No new agents or shadow runs, at most 2 `bun test` processes. Release it when the load has been under 20 for 5 minutes. |
-| 4:02 AM | Orchestrator | Live page `~/Desktop/HTML View/orchestrator-live.html` | Done, asked by Pratham. Source `board/`. `python3 board/board.py` must run in the background; the page says "Stopped" when it does not. Review it together with the scripts. |
+| 4:02 AM | Orchestrator | Live page, now http://127.0.0.1:4340/ | Done, asked by Pratham. Source `board/`. `python3 board/board.py` must run in the background; the page says "Stopped" when it does not. Review it together with the scripts. |
+| 4:03 AM | Darzi | Hold: guard alert, load 41 for over 3 minutes | Sent. No new agents, at most 1 `bun test`; the developer list sign-off waits. Base confirmed its hold and was asked to put type checks and gates under the same lock (2 at once), then restart with at most 4 agents. |
+| 4:07 AM | Orchestrator | `mac-guard.py` hook | Pratham said yes ("if u think this would be use ful then yes"). Building. Record: `.claude/loops/mac-guard-hook.md`. Install it in `~/.claude/settings.json` only after the review. |
+| 4:08 AM | Orchestrator | Answer questions from the page | Done, first answer delivered to Darzi at 4:09 AM. Page: http://127.0.0.1:4340/ (`python3 board/board.py` in the background). His click or typed text goes into the session's own Ghostty terminal as his input. Log: `board/answers.jsonl`. After each answer, update the questions table. |
+| 4:11 AM | Darzi, Base | Holds ended (load 10) | Sent. Waiting for: Darzi's full test rerun and the Juhu reply text. |
+| 4:11 AM | Orchestrator | Disk cleanup button | Done on the page; runs his `~/.local/bin/mac-cleanup`. Preview tested; a real clean is his click. |
 
 ## Heavy jobs
 
-Queue: empty. **Base is held since 4:01 AM** (see the routing log).
+Queue: empty. No session is held. Both released at 4:11 AM: Darzi at most 3 agents and 2 tests, Base 4 agents (5 until #581's review ends) and 2 checks.
 
 - Darzi: 1 builder (fix round 1 of the developer list, at most 3 test processes). Sends a line before and after each heavy job.
 - Base: 4 builders (#578, #580, #581, #582) and 2 reviewers (#166, #369). Shadow runs of 5 to 10 minutes tonight, one at a time, perhaps with no warning.
