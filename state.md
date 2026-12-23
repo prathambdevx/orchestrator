@@ -124,6 +124,8 @@ Answers I gave (my reading, not his words):
 | 4:30 AM | Base | Mokobara issue and message to Rachit; 10 old folders; sheets after a click | Done: issue `devx-commerce/posx-mokobara-backend#721` (private repo), message in #mokobara-devs, 10 folders removed with branches on GitHub. Sheets after a click: built after #578 merges. |
 | 4:27 AM | Eshopbox | UAT warehouse, option (a), then test | Sent by Pratham from the page. Waiting for the test result. |
 | 4:28 AM | Inventory | Draft 1 to Janak | Sent by Pratham from the page. Waiting for the link. |
+| 4:31 AM | Darzi | Questions 19, 20, 21 | 21 done and read back. 20 sent to the brain, not accepted yet. Mustard shirt (IND-461323) NOT delivered: line moved to ORDERED, CMS refused the delivery (no access to this store), Darzi was told to finish by SQL. Waiting for the result. |
+| 4:31 AM | Darzi | Developer list and prod PR step | List: round 2 check ready, fresh sign-off running (`d9f8128b`). PR step: full tests running. |
 
 ## Heavy jobs
 

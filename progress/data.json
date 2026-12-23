@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:21 AM IST",
+  "updated": "24/12/2026, 4:31 AM IST",
   "release": "Not live: the developer list and the prod PR step wait for Pratham's yes in the Darzi session",
   "stages": [
     "Plan",
@@ -18,12 +18,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Fix round 2: one must-fix left, then a short check and the fresh sign-off",
+      "stageNote": "Round 2 check is ready; the fresh sign-off is running",
       "issues": [
         {
           "n": 1,
           "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
-          "s": "fixing",
+          "s": "signoff",
           "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
         }
       ],
@@ -37,14 +37,14 @@
       "name": "Prod PR step for POS and bsc-platform",
       "branch": "feat/gh-prod-pr",
       "level": "L3",
-      "active": false,
+      "active": true,
       "stage": "Build",
-      "stageNote": "Approved by Pratham (24/12, 4:09 AM); starts after round 2 of the developer list",
+      "stageNote": "Builder is running the full test set",
       "issues": [
         {
           "n": 2,
           "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
-          "s": "planning",
+          "s": "building",
           "note": "waits for loop A",
           "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
         }
