@@ -17,6 +17,7 @@ HOST = f"127.0.0.1:{PORT}"
 KEY_FILE = os.environ.get("BOARD_KEY") or os.path.join(HERE, ".key")
 LOG = os.path.expanduser(os.environ.get("BOARD_LOG") or os.path.join(HERE, "answers.jsonl"))
 LOCK = threading.Lock()
+IMAGES = os.environ.get("BOARD_IMAGES") or os.path.join(HERE, "images")
 
 
 def load_key():
@@ -193,9 +194,51 @@ def session_id(name):
     return None
 
 
+MAX_IMAGES, MAX_IMAGE = 4, 10_000_000
+KINDS = ((b"\x89PNG\r\n\x1a\n", "png"), (b"\xff\xd8\xff", "jpg"), (b"GIF8", "gif"))
+
+
+def pictures(body):
+    """[(bytes, extension)] of the attached images; the type comes from the bytes, never from the page."""
+    out = []
+    items = body.get("images") or []
+    if not isinstance(items, list) or len(items) > MAX_IMAGES:
+        raise ValueError(f"Attach at most {MAX_IMAGES} images")
+    for item in items:
+        try:
+            raw = base64.b64decode(item, validate=True)
+        except (TypeError, ValueError):
+            raise ValueError("An image could not be read")
+        kind = "webp" if raw[:4] == b"RIFF" and raw[8:12] == b"WEBP" else next((k for sig, k in KINDS if raw.startswith(sig)), None)
+        if not kind:
+            raise ValueError("Only PNG, JPG, GIF and WEBP images can be sent")
+        if len(raw) > MAX_IMAGE:
+            raise ValueError("An image is over 10 MB")
+        out.append((raw, kind))
+    return out
+
+
+def keep(images, qid):
+    """Saves the images in a private folder and returns their paths."""
+    os.makedirs(IMAGES, mode=0o700, exist_ok=True)
+    paths = []
+    for i, (raw, kind) in enumerate(images, 1):
+        p = os.path.join(IMAGES, f"q{int(qid)}-{time.strftime('%d%m-%H%M%S')}-{secrets.token_hex(3)}-{i}.{kind}")
+        with os.fdopen(os.open(p, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "wb") as f:
+            f.write(raw)
+        paths.append(p)
+    return paths
+
+
 def answer(body):
     """Checks the question is still the one he saw, then types his answer into the session that asked."""
     said = send.clean(str(body.get("answer") or ""))[:4000]
+    try:
+        images = pictures(body)
+    except ValueError as e:
+        return 400, str(e)
+    if not said and images:
+        said = "See the attached image."
     if not said:
         return 400, "Type an answer first"
     state = read("state.md")
@@ -229,15 +272,20 @@ def answer(body):
     elif draft:
         lines.append("Draft text I was shown:\n" + draft)
     lines.append("My answer: " + said)
+    paths = keep(images, q["#"])
+    if paths:
+        lines.append("Images I attached, open each one with the Read tool:\n" + "\n".join(paths))
     try:
         deliver(tty, "\n".join(lines))
     except send.NotSent as e:
+        for p in paths:
+            os.remove(p)
         return 502, f"Not sent. {e}"
     except send.MaybeSent:
         return 502, f"It may have been sent. Look at the {to} terminal before you try again."
     try:
         with open(LOG, "a", encoding="utf-8") as f:
-            f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to}) + "\n")
+            f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to, **({"images": paths} if paths else {})}) + "\n")
     except OSError:
         return 200, f"Sent to {to}, but the log could not be written"
     return 200, f"Sent to {to}"
@@ -275,8 +323,9 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self.reply(404, "{}")
         try:
             size = int(self.headers.get("Content-Length") or 0)
-            if size > 40000:
-                return self.reply(413, json.dumps({"message": "The answer is too long"}))
+            if size > (MAX_IMAGES * MAX_IMAGE * 4 // 3 + 60000 if self.path == "/answer" else 40000):
+                self.close_connection = True
+                return self.reply(413, json.dumps({"message": "The answer or its images are too large"}))
             body = json.loads(self.rfile.read(size))
             if self.path == "/clean":
                 code, message = cleanup.start(body.get("dry") is not False)

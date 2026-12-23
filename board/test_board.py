@@ -1,8 +1,8 @@
 """Run: python3 board/test_board.py. Uses a temp folder and a fake sender: nothing reaches a real session."""
-import http.client, json, os, sys, tempfile, threading, unittest
+import base64, http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"))
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import board, send
 
@@ -73,6 +73,31 @@ class Board(unittest.TestCase):
         board.common.live_sessions = lambda p: ({}, {}, [])
         self.assertEqual(self.ask()[0], 409)
         self.assertEqual(self.sent, [])
+
+    def test_image_is_saved_privately_and_its_path_is_sent(self):
+        png = b"\x89PNG\r\n\x1a\nxx"
+        self.assertEqual(self.ask(answer="", images=[base64.b64encode(png).decode()])[0], 200)
+        text = self.sent[0][1]
+        path = text.splitlines()[-1]
+        self.assertIn("My answer: See the attached image.", text)
+        self.assertTrue(path.startswith(board.IMAGES + os.sep) and path.endswith(".png"))
+        with open(path, "rb") as f:
+            self.assertEqual(f.read(), png)
+        self.assertEqual(os.stat(path).st_mode & 0o777, 0o600)
+
+    def test_bad_images_are_refused_and_unsent_ones_removed(self):
+        ok = base64.b64encode(b"\xff\xd8\xffx").decode()
+        for bad in (["not base64!"], [base64.b64encode(b"<svg onload=x>").decode()], [ok] * 5, "x", [None],
+                    [base64.b64encode(b"GIF8" + b"0" * board.MAX_IMAGE).decode()]):
+            self.assertEqual(self.ask(images=bad)[0], 400)
+        self.assertEqual(self.sent, [])
+        before = os.listdir(board.IMAGES) if os.path.isdir(board.IMAGES) else []
+
+        def no(*a):
+            raise send.NotSent("closed")
+        board.deliver = no
+        self.assertEqual(self.ask(images=[ok])[0], 502)
+        self.assertEqual(os.listdir(board.IMAGES), before)
 
     def test_failed_send_is_not_logged(self):
         def boom(*a):

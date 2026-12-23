@@ -40,6 +40,7 @@
 .opts{display:grid;gap:8px;margin:6px 0 14px}.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;font:inherit;font-size:13.5px;line-height:1.45;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 12px;cursor:pointer}
 .opt:hover{background:var(--surface2)}.opt i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--muted);margin-top:2px}.opt[aria-checked=true]{border-color:var(--accent)}.opt[aria-checked=true] i{border:5px solid var(--accent)}
 .opt span{flex:1;min-width:0}.opt em{flex:none;font-style:normal;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:1px 8px}
+.pics{display:flex;flex-wrap:wrap;gap:8px}.pics:not(:empty){margin-bottom:10px}.pic{position:relative;width:64px;height:64px;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface2);cursor:pointer}.pic img{width:100%;height:100%;object-fit:cover;display:block}.pic b{position:absolute;top:3px;right:3px;width:18px;height:18px;border-radius:50%;background:var(--text);color:var(--bg);font:500 12px/18px "DM Sans",system-ui;text-align:center}.reply.drop textarea{border-color:var(--accent)}
 .reply{width:100%}.reply textarea{min-height:44px;max-height:160px;font-size:14px}.acts{display:flex;align-items:center;gap:10px;margin-top:10px}
 .panel .sbody>.lbl:first-child{margin-top:0}
 button.rw:hover .rn{color:var(--accent)}
@@ -196,7 +197,7 @@ function content(key) {
     return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
       field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
       (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
-      foot: `<div class="reply"><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="${choices(q).length ? "Or type your own answer" : "Type an answer"}"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message</span><span id="acts" class="actb"></span></div></div>` };
+      foot: `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="${choices(q).length ? "Or type your own answer" : "Type an answer"}"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>` };
   }
   if (k === "b") {
     const b = D.builds.find((x) => x.id === id); if (!b) return null;
@@ -209,15 +210,31 @@ function content(key) {
 let drawn = "";
 // "Options" cell: choices split by " // ", a leading * marks the recommended one.
 const choices = (q) => (q["Options"] || "").split(" // ").map((s) => s.trim()).filter(Boolean).map((s) => ({ rec: s[0] === "*", text: s.replace(/^\*\s*/, "") }));
-const picked = {};
+const picked = {}, images = {};
+const pics = () => images[$("say")?.dataset.id] || [];
+function drawPics() {
+  if ($("pics")) $("pics").innerHTML = pics().map((p, i) => `<button class="pic" data-unpic="${i}" aria-label="Remove image ${i + 1}"><img src="${p.url}" alt=""><b>×</b></button>`).join("");
+}
+async function addImages(files) {
+  const id = $("say")?.dataset.id; if (!id || sending) return;
+  for (const f of files) {
+    if (!/^image\/(png|jpeg|gif|webp)$/.test(f.type)) { toast("Only PNG, JPG, GIF and WEBP images can be sent"); continue; }
+    if (f.size > 1e7) { toast("An image is over 10 MB"); continue; }
+    const url = await new Promise((done, bad) => { const r = new FileReader(); r.onload = () => done(r.result); r.onerror = bad; r.readAsDataURL(f); }).catch(() => null);
+    if (!url) { toast("An image could not be read"); continue; }
+    if ((images[id] = images[id] || []).length >= 4) { toast("Attach at most 4 images"); break; }
+    images[id].push({ url });
+  }
+  drawPics(); acts();
+}
 // Only one meaning for Enter: the green button always says what will be sent.
 function acts() {
   const box = $("acts"), say = $("say"); if (!box || !say) return;
   const q = D.questions.find((x) => x["#"] === say.dataset.id); if (!q) return;
-  const text = say.value.trim(), list = choices(q), i = picked[q["#"]], o = list[i], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
+  const n = pics().length, text = say.value.trim() || (n ? "image" : ""), list = choices(q), i = picked[q["#"]], o = list[i], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
   $("panel").querySelectorAll(".opt").forEach((b) => b.setAttribute("aria-checked", String(+b.dataset.pick === i)));
   const send = (label) => `<button class="btn pri" data-send>${label} <kbd>Enter</kbd></button>`;
-  box.innerHTML = o ? send(text ? "Send option and my message" : "Send this option") : text ? send("Send my message")
+  box.innerHTML = o ? send(text ? (n ? "Send option, message and image" : "Send option and my message") : "Send this option") : text ? send(n ? (say.value.trim() ? "Send message and image" : "Send image") : "Send my message")
     : list.length ? `<button class="btn pri" disabled>Pick an option or type</button>`
     : `<button class="btn" data-say="No, do not do this.">No</button>${rec ? `<button class="btn pri" data-say="Yes, go ahead as recommended." data-yes="1">Yes, as recommended</button>` : ""}`;
 }
@@ -229,11 +246,11 @@ function panel(key, refresh) {
   const c = content(key); if (!c) return close();
   const now = key[0] === "q" ? shown(key.slice(2)) : null;
   if (!refresh) holdUntil = Date.now() + 500;
-  else if (asked && now && JSON.stringify(asked) !== JSON.stringify(now)) { typed[now.id] = ""; delete picked[now.id]; holdUntil = Date.now() + 2000; toast("This question changed. Read it again before you answer."); }
+  else if (asked && now && JSON.stringify(asked) !== JSON.stringify(now)) { typed[now.id] = ""; delete picked[now.id]; delete images[now.id]; holdUntil = Date.now() + 2000; toast("This question changed. Read it again before you answer."); }
   asked = now;
   const html = `<header class="chd"><span class="badge">${ICON[c.ic]}</span><div><h2 class="cct" id="ptitle">${esc(c.t)}</h2><p class="ccs">${esc(c.sub)}</p></div><button class="xbtn" data-close aria-label="Close">${ICON.x}</button></header><div class="sbody">${c.body}</div>${c.foot ? `<footer class="dfoot">${c.foot}</footer>` : ""}`;
   if (!refresh && !openKey) lastFocus = document.activeElement?.dataset?.open || null;
-  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus({ preventScroll: true }); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus({ preventScroll: true }); } acts(); }
+  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus({ preventScroll: true }); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus({ preventScroll: true }); } drawPics(); acts(); }
   openKey = key; $("panel").classList.add("on"); $("scrim").classList.add("on");
   if (!refresh) $("panel").querySelector(".xbtn").focus({ preventScroll: true });
 }
@@ -274,33 +291,41 @@ let sending = false, asked = null, holdUntil = 0;
 const shown = (id) => { const q = D.questions.find((x) => x["#"] === id); if (!q) return null; const n = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1]; return { id, question: q["Question"], recommended: q["Recommended"], to: q["Yes in"], draft: (n && D.drafts[n]) || "", options: q["Options"] || "" }; };
 async function sendAnswer(id, text, yes) {
   if (!asked || asked.id !== id || sending || Date.now() < holdUntil) return;
-  if (!text.trim()) return $("say").focus({ preventScroll: true });
+  if (!text.trim() && !pics().length) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
   let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
   try {
-    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ ...asked, answer: text, yes: !!yes }) });
+    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ ...asked, answer: text, yes: !!yes, images: pics().map((p) => p.url.split(",")[1]) }) });
     ok = r.ok; message = (await r.json()).message || message;
   } catch (e) {}
   sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
-  if (ok) { delete typed[id]; delete picked[id]; $("say").value = ""; }
+  if (ok) { delete typed[id]; delete picked[id]; delete images[id]; $("say").value = ""; }
   const y = scrollY; toast(message); await load();
   if (ok) close();
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-clean],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-clean],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
-  if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
+  if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if (t.dataset.unpic) { pics().splice(+t.dataset.unpic, 1); drawPics(); acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
 });
 document.addEventListener("keydown", (e) => {
   if (!openKey) return;
   if (e.target.id === "say" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); return sendTyped(); }
+  if (e.target.htmlFor === "pick" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); return $("pick").click(); }
   if (e.key === "Escape") return close();
   if (e.key !== "Tab") return;
-  const f = [...$("panel").querySelectorAll("button,textarea")], a = document.activeElement, i = f.indexOf(a);
+  const f = [...$("panel").querySelectorAll("button,textarea,label[tabindex]")], a = document.activeElement, i = f.indexOf(a);
   if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus({ preventScroll: true }); }
 });
+document.addEventListener("paste", (e) => {
+  const files = [...(e.clipboardData?.files || [])]; if (!$("say") || !openKey || !files.length) return;
+  e.preventDefault(); addImages(files);
+});
+document.addEventListener("dragover", (e) => { const r = e.target.closest?.(".reply"); if (openKey) e.preventDefault(); document.querySelector(".reply")?.classList.toggle("drop", !!r); });
+document.addEventListener("drop", (e) => { if (!openKey) return; e.preventDefault(); document.querySelector(".reply")?.classList.remove("drop"); if ($("say") && e.target.closest(".panel")) addImages([...e.dataTransfer.files]); });
+document.addEventListener("change", (e) => { if (e.target.id === "pick") { addImages([...e.target.files]); e.target.value = ""; $("say").focus({ preventScroll: true }); } });
 document.addEventListener("input", (e) => { if (e.target.id === "say") { typed[e.target.dataset.id] = e.target.value; acts(); e.target.style.height = "auto"; e.target.style.height = Math.min(160, e.target.scrollHeight + 2) + "px"; } });
 addEventListener("resize", () => D && draw());
 
@@ -309,7 +334,7 @@ function pulse() {
   $("live").classList.toggle("bad", !!bad);
   $("live").lastElementChild.textContent = !D ? "No data yet" : old > 45 ? `Stopped · last update ${ago(D.at)} ago` : why.length ? `Part missing · ${why[0]}` : `Live · updated ${ago(D.at)} ago`;
 }
-const fresh = (d) => { if (D && d.v !== D.v && !openKey && !Object.values(typed).some(Boolean)) return location.reload(); const first = !D; D = d; draw(); pulse(); if (first && location.hash.length > 1) panel(decodeURIComponent(location.hash.slice(1))); };
+const fresh = (d) => { if (D && d.v !== D.v && !openKey && !Object.values(typed).some(Boolean) && !Object.values(images).some((x) => x.length)) return location.reload(); const first = !D; D = d; draw(); pulse(); if (first && location.hash.length > 1) panel(decodeURIComponent(location.hash.slice(1))); };
 async function load() { try { const r = await fetch("/live"); if (r.ok) fresh(await r.json()); } catch (e) { pulse(); } }
 load(); pollClean(); setInterval(load, 5000); setInterval(pulse, 1000);
 </script>
