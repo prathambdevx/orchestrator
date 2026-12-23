@@ -82,6 +82,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:33 AM | Mustard shirt, message to Juhu | "why this ask darzi to mark it as delviered and edit that message" | Said in the Orchestrator session, with a screenshot of the thread. My reading: Darzi marks it, not Juhu, and the message to Juhu is edited. SQL is not decided by these words. |
 | 24/12, 4:37 AM | Darzi's CMS access (question 22, first text) | "why did cms refuse , give Darzi whatever prmission it needs" | Typed on the page, sent to Darzi. My reading: store access for Darzi's own CMS login; not an admin role and not a change to the check in the code. |
 | 24/12, 4:39 AM | Juhu's mustard shirt, customer message (question 22) | "mark it as delivered without customer message" | His answer on the page, sent to Darzi |
+| 24/12, 4:58 AM | Night work, while Pratham sleeps | "ok so now im sleeping do not ask any session to stop , once base session is done fixing issues ask it to pickup more bugs but obiovusly first verify if that issue is still valid then fix it, and dont forget to close the bugs that merged in main" | From the page, to the Orchestrator. My reading: no holds from me tonight (the `mac-guard.py` hook still limits new heavy jobs); questions wait on the page; no release (his words of 4:20 AM stay in force). |
 
 Answers I gave (my reading, not his words):
 
@@ -141,6 +142,7 @@ Answers I gave (my reading, not his words):
 | 4:48 AM | Darzi | Developer list (`6a3c9340`) | Merged with main, 241 tests pass. The push waits a few minutes for Darzi's lesson. |
 | 4:51 AM | Darzi | Developer list | Done: live (`b32eb878`), read back: the 4 people are allowed, others refused. Not tested: a real button press by each person. |
 | 4:53 AM | Darzi | Prod PR step | Security review: one blocking finding (a late review fix can be left out while the thread says MERGE OK). Not live. Fix after the correctness review, then a re-check and a fresh sign-off. |
+| 4:58 AM | Base | Pick up more bugs after the present ones: verify first, then fix; close the issues whose fix is in main | Sent. Waiting for reports. |
 
 ## Heavy jobs
 
