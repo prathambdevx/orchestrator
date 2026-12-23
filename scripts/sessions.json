@@ -1,0 +1,10 @@
+{
+  "sessions": [
+    {"name": "Eshopbox", "sessionId": "7fd8c07a-b180-4cff-8269-23a8541545c5", "repos": ["bsc-enigma"], "worktreePrefixes": []},
+    {"name": "Eshopbox Inventory", "sessionId": "ddc41fd7-669b-48d1-911c-e1e3e6cb9d08", "repos": ["bsc-enigma"], "worktreePrefixes": []},
+    {"name": "Darzi", "sessionId": "8fc28f68-ff51-447f-b0f4-1a436870e318", "repos": ["bsc-enigma", "enigma-ticket-desk"], "worktreePrefixes": ["enigma-ticket-desk"]},
+    {"name": "Base", "sessionId": "a7ce2687-5302-4833-ae42-301583c6a69e", "repos": ["companyOS-base"], "worktreePrefixes": ["companyOS-"]}
+  ],
+  "normalCommands": ["mcp", "caffeinate", "sourcekit-lsp", "language-server", "languageserver"],
+  "normalFolders": ["claude-session-manager"]
+}

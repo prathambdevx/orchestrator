@@ -4,3 +4,4 @@ scripts/state/
 .DS_Store
 board/answers.jsonl
 board/.key
+board/.cleanup.json*

@@ -1,10 +1,10 @@
 # Eshopbox
 
-Updated 24/12/2026, about 4:00 AM IST, from the session's reports. Questions: see `state.md` by number.
+Updated 24/12/2026, 4:21 AM IST, from the session's reports. Questions: see `state.md` by number.
 
-- **Current work:** no running job reported. It prepares two things to show Pratham: a read-only list of inactive GitHub members, and the exact Hemming→RTW statements with backups and undo step.
-- **Last result:** stopped its stale `bun probe.ts` (24/12, about 3:48 AM); wrote `scripts/resolve-session.py`. FOS RCA reply sent to Mittal's thread (from the 4 AM snapshot).
-- **Waits for Pratham:** questions 6 (GitHub seat), 7 (Hemming→RTW, a prod write).
+- **Current work:** no running job reported. Later check: the CMS forms and website pages for the two converted designs.
+- **Last result:** Hemming to RTW for 9666 and 8243 done on prod (24/12, about 4:20 AM): 652 lines, 2 designs, 2 Shopify products. Undo files: `~/Desktop/Repos/bsc-enigma/.claude/loops/hem2rtw-9666-8243/`.
+- **Waits for Pratham:** questions 5 (UAT warehouse, corrected) and 6 (GitHub seat).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
 - **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`

@@ -1,0 +1,82 @@
+"""Read-only limit watch. Prints only on a breach lasting 3 checks, on recovery (5 checks), or on error."""
+import collections, os, sys, time
+import common
+
+
+def sessions(names):
+    procs = common.processes()
+    kids = common.children(procs)
+    live, _, _ = common.live_sessions(procs)
+    out = []
+    for sid, d in live.items():
+        ids = common.tree(d["pid"], procs, kids)
+        out.append((names.get(sid, d.get("name")), sum(procs[i].cpu for i in ids), sum(procs[i].rss for i in ids) / 1048576))
+    return out
+
+
+def check(swaps):
+    load, mem, swap, level = common.read_machine()
+    ss = sessions({s["sessionId"]: s["name"] for s in common.config()["sessions"]})
+    swaps.append(swap)
+    bad = {}
+    if load > 20:
+        bad["load"] = f"load {load:.1f} > 20"
+    if mem < 2:
+        bad["mem"] = f"free+inactive {mem:.1f} GB < 2"
+    if len(swaps) == 4 and swaps[-1] - swaps[0] > 0.5:
+        bad["swap"] = f"swap grew {swaps[-1] - swaps[0]:.1f} GB in 3 min"
+    if level > 1:
+        bad["pressure"] = "memory pressure " + ("critical" if level >= 4 else "warn")
+    for n, c, r in ss:
+        if r > 6:
+            bad["rss:" + str(n)] = f"{n} RSS {r:.1f} GB > 6"
+    top = ", ".join(f"{n} {c:.0f}% CPU {r:.1f} GB" for n, c, r in sorted(ss, key=lambda s: -s[1] - s[2] * 50)[:3])
+    return bad, f"load {load:.1f}, mem {mem:.1f} GB, swap {swap:.1f} GB | top: {top}"
+
+
+class Watch:
+    def __init__(self):
+        self.swaps, self.count, self.alerted = collections.deque(maxlen=4), collections.Counter(), set()
+        self.clean, self.errs = 0, 0
+
+    def step(self):
+        """One check; returns the line to print, or None."""
+        try:
+            bad, line = check(self.swaps)
+        except Exception as e:
+            self.errs += 1
+            return f"GUARD ERROR, limits not being checked: {e!r}" if self.errs % 30 == 3 else None
+        self.errs = 0
+        for k in list(self.count):
+            if k not in bad:
+                del self.count[k]
+        for k in bad:
+            self.count[k] += 1
+        out = []
+        # swap already spans 3 minutes, so it needs one check only
+        new = [k for k in bad if k not in self.alerted and (self.count[k] >= 4 or k == "swap")]
+        if new:
+            self.alerted.update(new)
+            out.append("OVER LIMIT 3 min: " + "; ".join(bad[k] for k in new) + " | " + line)
+        self.clean = 0 if bad else self.clean + 1
+        if self.alerted and self.clean >= 6:
+            out.append("RECOVERED 5 min: " + line)
+            self.alerted.clear()
+        return "\n".join(out) or None
+
+
+def once():
+    bad, line = check(collections.deque(maxlen=4))
+    print(("over now: " + "; ".join(bad.values()) if bad else "ok now") + " | " + line)
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    if "--once" in sys.argv:
+        common.run(once)
+    watch = Watch()
+    while True:
+        out = watch.step()
+        if out:
+            print(out, flush=True)
+        time.sleep(60)

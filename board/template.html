@@ -36,6 +36,10 @@
 .bar i{display:block;height:100%;border-radius:99px;background:var(--green);transition:width .6s,background .3s}
 .bar.a i{background:var(--amber)}.bar.r i{background:var(--red)}
 .foot{display:flex;align-items:center;justify-content:space-between;min-height:32px}.path{min-width:0;overflow-wrap:anywhere;font-size:12.5px;padding:6px 0}.chg .ba{flex:none}.panel .bar{margin-top:0}
+.actb{display:flex;gap:10px;margin-left:auto}.btn kbd{font:inherit;font-size:11.5px;opacity:.75;margin-left:6px}.btn:disabled{opacity:.5;cursor:default}
+.opts{display:grid;gap:8px;margin:6px 0 14px}.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;font:inherit;font-size:13.5px;line-height:1.45;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 12px;cursor:pointer}
+.opt:hover{background:var(--surface2)}.opt i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--muted);margin-top:2px}.opt[aria-checked=true]{border-color:var(--accent)}.opt[aria-checked=true] i{border:5px solid var(--accent)}
+.opt span{flex:1;min-width:0}.opt em{flex:none;font-style:normal;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:1px 8px}
 .reply{width:100%}.reply textarea{min-height:44px;max-height:160px;font-size:14px}.acts{display:flex;align-items:center;gap:10px;margin-top:10px}
 .panel .sbody>.lbl:first-child{margin-top:0}
 button.rw:hover .rn{color:var(--accent)}
@@ -108,10 +112,15 @@ function put(id, html) {
   if (seen[id] === html) return;
   const f = document.activeElement, key = f && f.closest && f.closest("#" + id) && (f.dataset.open || f.dataset.filter);
   $(id).innerHTML = seen[id] = html;
-  if (key) [...$(id).querySelectorAll("[data-open],[data-filter]")].find((e) => (e.dataset.open || e.dataset.filter) === key)?.focus();
+  if (key) [...$(id).querySelectorAll("[data-open],[data-filter]")].find((e) => (e.dataset.open || e.dataset.filter) === key)?.focus({ preventScroll: true });
 }
 
+function part(name, fn) {
+  try { fn(); } catch (e) { broken.push(name); console.error(name, e); }
+}
+let broken = [];
 function draw() {
+  broken = [];
   const boss = D.sessions.find((s) => s.name === "Orchestrator"), team = D.sessions.filter((s) => s !== boss);
   const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
   put("boss", node(boss || { name: "Orchestrator", live: false, agents: [] }, ICON.hub));
@@ -128,15 +137,15 @@ function draw() {
     groups.map(([g, c, list]) => `<h3 class="ghead"><span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span><span class="age">${count(list.length, "question")}</span></h3><div class="rows">` +
       list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`).join("")));
 
-  drawMac(D.mac, team);
+  part("Mac health", () => drawMac(D.mac, team));
 
-  put("builds", card("build", "Darzi builds", "Updated after each report", `${D.builds.filter((b) => b.issues.every((i) => /signed|merged/.test(i.s))).length} of ${D.builds.length} signed off`,
-    `<div class="rows">${D.builds.map((b) => { const [t, c] = STAGE[b.issues[0]?.s] || ["Unknown", ""]; return row("b:" + b.id, b.id, b.name, t, c, b.active ? "Running" : ""); }).join("")}</div>`));
+  part("builds", () => put("builds", card("build", "Darzi builds", "Updated after each report", `${D.builds.filter((b) => b.issues.every((i) => /signed|merged/.test(i.s))).length} of ${D.builds.length} signed off`,
+    `<div class="rows">${D.builds.map((b) => { const [t, c] = STAGE[b.issues[0]?.s] || ["Unknown", ""]; return row("b:" + b.id, b.id, b.name, t, c, b.active ? "Running" : ""); }).join("")}</div>`)));
 
-  put("activity", card("log", "Recent activity", "What I routed and got back", count(D.decisions.length, "decision"),
+  part("activity", () => put("activity", card("log", "Recent activity", "What I routed and got back", count(D.decisions.length, "decision"),
     `<div class="rows">${D.activity.slice(0, 5).map((a, i) => { const done = /^done/i.test(a["Status"]); return row("a:" + (D.activity.length - i), done ? "✓" : "…", plain(a["Item"]), done ? "Done" : /^sent/i.test(a["Status"]) ? "Sent, waiting" : "In progress", done ? "g" : "t", Object.values(a)[0]); }).join("")}</div>
-     <footer class="ccf"><button class="btn sm" data-open="d:all">Your decisions</button><button class="btn sm ghost" data-open="l:all">All activity</button></footer>`));
-  if (openKey) panel(openKey, true);
+     <footer class="ccf"><button class="btn sm" data-open="d:all">Your decisions</button><button class="btn sm ghost" data-open="l:all">All activity</button></footer>`)));
+  if (openKey) part("panel", () => panel(openKey, true));
 }
 
 // Colour rule: green = fine, amber = getting close, red = over the limit in CLAUDE.md (disk: under 10 GB free).
@@ -183,11 +192,11 @@ function content(key) {
   }
   if (k === "q") {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
-    const dn = (q["Question"].match(/draft (\d)/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
+    const dn = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
     return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
-      field("Question", q["Question"]) + field("I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
+      field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
       (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
-      foot: `<div class="reply"><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="Type an answer, press Enter to send"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message</span><button class="btn" data-say="No, do not do this.">No</button>${rec ? `<button class="btn pri" data-say="Yes, go ahead as recommended." data-yes="1">Yes, as recommended</button>` : ""}</div></div>` };
+      foot: `<div class="reply"><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="Your answer" placeholder="${choices(q).length ? "Or type your own answer" : "Type an answer"}"></textarea><div class="acts"><span class="note">Goes to the ${esc(q["Yes in"])} session as your own message</span><span id="acts" class="actb"></span></div></div>` };
   }
   if (k === "b") {
     const b = D.builds.find((x) => x.id === id); if (!b) return null;
@@ -198,24 +207,46 @@ function content(key) {
   if (k === "l") return { ic: "log", t: "All activity", sub: "Newest first", body: D.activity.map((a) => field(`${esc(Object.values(a)[0])} · ${esc(a["Session"])}`, `**${plain(a["Item"])}**: ${a["Status"]}`)).join("") };
 }
 let drawn = "";
+// "Options" cell: choices split by " // ", a leading * marks the recommended one.
+const choices = (q) => (q["Options"] || "").split(" // ").map((s) => s.trim()).filter(Boolean).map((s) => ({ rec: s[0] === "*", text: s.replace(/^\*\s*/, "") }));
+const picked = {};
+// Only one meaning for Enter: the green button always says what will be sent.
+function acts() {
+  const box = $("acts"), say = $("say"); if (!box || !say) return;
+  const q = D.questions.find((x) => x["#"] === say.dataset.id); if (!q) return;
+  const text = say.value.trim(), list = choices(q), i = picked[q["#"]], o = list[i], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
+  $("panel").querySelectorAll(".opt").forEach((b) => b.setAttribute("aria-checked", String(+b.dataset.pick === i)));
+  const send = (label) => `<button class="btn pri" data-send>${label} <kbd>Enter</kbd></button>`;
+  box.innerHTML = o ? send(text ? "Send option and my message" : "Send this option") : text ? send("Send my message")
+    : list.length ? `<button class="btn pri" disabled>Pick an option or type</button>`
+    : `<button class="btn" data-say="No, do not do this.">No</button>${rec ? `<button class="btn pri" data-say="Yes, go ahead as recommended." data-yes="1">Yes, as recommended</button>` : ""}`;
+}
+function sendTyped() {
+  const id = $("say").dataset.id, q = D.questions.find((x) => x["#"] === id), o = q && choices(q)[picked[id]], text = $("say").value.trim();
+  sendAnswer(id, o ? "I choose: " + o.text + (text ? "\n" + text : "") : text, false);
+}
 function panel(key, refresh) {
   const c = content(key); if (!c) return close();
+  const now = key[0] === "q" ? shown(key.slice(2)) : null;
+  if (!refresh) holdUntil = Date.now() + 500;
+  else if (asked && now && JSON.stringify(asked) !== JSON.stringify(now)) { typed[now.id] = ""; delete picked[now.id]; holdUntil = Date.now() + 2000; toast("This question changed. Read it again before you answer."); }
+  asked = now;
   const html = `<header class="chd"><span class="badge">${ICON[c.ic]}</span><div><h2 class="cct" id="ptitle">${esc(c.t)}</h2><p class="ccs">${esc(c.sub)}</p></div><button class="xbtn" data-close aria-label="Close">${ICON.x}</button></header><div class="sbody">${c.body}</div>${c.foot ? `<footer class="dfoot">${c.foot}</footer>` : ""}`;
   if (!refresh && !openKey) lastFocus = document.activeElement?.dataset?.open || null;
-  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus(); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus(); } }
+  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus({ preventScroll: true }); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus({ preventScroll: true }); } acts(); }
   openKey = key; $("panel").classList.add("on"); $("scrim").classList.add("on");
-  if (!refresh) $("panel").querySelector(".xbtn").focus();
+  if (!refresh) $("panel").querySelector(".xbtn").focus({ preventScroll: true });
 }
 function close() {
   openKey = null; $("panel").classList.remove("on"); $("scrim").classList.remove("on");
-  [...document.querySelectorAll("main [data-open]")].find((e) => e.dataset.open === lastFocus)?.focus();
+  [...document.querySelectorAll("main [data-open]")].find((e) => e.dataset.open === lastFocus)?.focus({ preventScroll: true });
 }
 let C = { running: false, started: 0 };
 async function pollClean() {
   const was = C.running;
   try { const r = await fetch("/clean"); if (r.ok) C = await r.json(); } catch (e) {}
   if (D) { drawMac(D.mac, D.sessions.filter((s) => s.name !== "Orchestrator")); if (openKey === "c:disk") panel(openKey, true); }
-  if (was && !C.running) { toast(C.error || (C.dry ? `Preview done: at least ${C.gb.toFixed(1)} GB can go` : `Cleanup done: ${C.real.toFixed(1)} GB freed`)); load(); }
+  if (was && !C.running && C.started) { toast(C.error || (C.dry ? `Preview done: at least ${C.gb.toFixed(1)} GB can go` : `Cleanup done: ${(C.real || 0).toFixed(1)} GB freed`)); load(); }
   if (C.running) setTimeout(pollClean, 1000);
 }
 async function startClean(dry) {
@@ -226,55 +257,57 @@ async function startClean(dry) {
 function cleanView() {
   const done = C.started && !C.running, verb = C.dry ? "can be freed" : "freed on the disk";
   const steps = C.started ? `<div class="bar g"><i style="width:${done && !C.error ? 100 : Math.max(4, Math.round(C.step / C.steps.length * 100))}%"></i></div>
-    <p class="big">${(C.dry ? C.gb : C.real).toFixed(1)} GB</p><p class="rs">${verb}${C.running ? " so far" : ""}${C.copies ? ` · ${C.dry ? "plus " : "including "}${count(C.copies, "old Chrome cop").replace(/cops?$/, C.copies === 1 ? "copy" : "copies")}` : ""}</p>${C.copies && C.dry ? `<p class="rs">Their real size shows only after cleaning, because they share disk space.</p>` : ""}
+    <p class="big">${((C.dry ? C.gb : C.real) || 0).toFixed(1)} GB</p><p class="rs">${verb}${C.running ? " so far" : ""}${C.copies ? ` · ${C.dry ? "plus " : "including "}${count(C.copies, "old Chrome cop").replace(/cops?$/, C.copies === 1 ? "copy" : "copies")}` : ""}</p>${C.copies && C.dry ? `<p class="rs">Their real size shows only after cleaning, because they share disk space.</p>` : ""}
     ${C.error ? `<p class="rs r">${esc(C.error)}</p>` : ""}${C.warning ? `<p class="rs a">${esc(C.warning)}</p>` : ""}
     <p class="lbl">Steps</p>${C.steps.map((s, i) => { const d = (done && !C.error) || i < C.step, now = C.running && i === C.step; return `<div class="chg"><span>${s}</span><span class="rs ba ${d ? "g" : now ? "t" : ""}">${d ? "Done" : now ? "Working…" : "Waiting"}</span></div>`; }).join("")}
     ${C.items.length ? `<p class="lbl">Largest items</p>${C.items.map((i) => `<div class="chg"><span class="path">${esc(i.what)}</span><span class="ba">${i.gb.toFixed(2)} GB</span></div>`).join("")}` : ""}` :
     `<p class="lbl">What it does</p><p class="txt">Runs your own <code>mac-cleanup</code> script. It deletes package and app caches, old temporary files, build output in unused projects, and <code>node_modules</code> in projects that nobody touched for 7 days.</p><p class="lbl">What it keeps</p><p class="txt">Your code, documents and open projects. Deleted packages download again at the next install.</p>`;
-  return { ic: "mac", t: "Disk cleanup", sub: C.running ? (C.dry ? "Preview running, nothing is deleted" : "Cleaning now") : done ? (C.dry ? "Preview finished, nothing was deleted" : "Finished") : `${D.mac ? D.mac.disk.toFixed(1) + " GB free now" : ""}`, body: steps,
+  return { ic: "mac", t: "Disk cleanup", sub: C.running ? (C.other ? "A cleanup started outside this page is running" : C.dry ? "Preview running, nothing is deleted" : "Cleaning now") : done ? (C.dry ? "Preview finished, nothing was deleted" : "Finished") : `${D.mac ? D.mac.disk.toFixed(1) + " GB free now" : ""}`, body: steps,
     foot: `<span class="note">${C.running ? "You can close this panel. It keeps running." : "Preview shows the list first and deletes nothing."}</span><button class="btn" data-clean="dry" ${C.running ? "disabled" : ""}>Preview</button><button class="btn pri" data-clean="go" ${C.running ? "disabled" : ""}>Clean now</button>` };
 }
 function toast(text) {
   $("toast").firstElementChild.textContent = text; $("toast").classList.add("on");
   clearTimeout(toast.t); toast.t = setTimeout(() => $("toast").classList.remove("on"), 5000);
 }
-let sending = false;
+let sending = false, asked = null, holdUntil = 0;
+// What he is looking at. An answer carries this copy, so the server can refuse when anything changed.
+const shown = (id) => { const q = D.questions.find((x) => x["#"] === id); if (!q) return null; const n = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1]; return { id, question: q["Question"], recommended: q["Recommended"], to: q["Yes in"], draft: (n && D.drafts[n]) || "", options: q["Options"] || "" }; };
 async function sendAnswer(id, text, yes) {
-  const q = D.questions.find((x) => x["#"] === id);
-  if (!q || sending) return;
-  if (!text.trim()) return $("say").focus();
+  if (!asked || asked.id !== id || sending || Date.now() < holdUntil) return;
+  if (!text.trim()) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
   let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
   try {
-    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ id, answer: text, yes: !!yes, question: q["Question"], recommended: q["Recommended"] }) });
+    const r = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ ...asked, answer: text, yes: !!yes }) });
     ok = r.ok; message = (await r.json()).message || message;
   } catch (e) {}
   sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
-  if (ok) { delete typed[id]; $("say").value = ""; }
-  toast(message); await load();
+  if (ok) { delete typed[id]; delete picked[id]; $("say").value = ""; }
+  const y = scrollY; toast(message); await load();
   if (ok) close();
+  scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-clean],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-clean],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
-  if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.say) sendAnswer($("say").dataset.id, $("say").value.trim() ? `${t.dataset.say} ${$("say").value}` : t.dataset.say, t.dataset.yes); else close();
+  if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
 });
 document.addEventListener("keydown", (e) => {
   if (!openKey) return;
-  if (e.target.id === "say" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); return sendAnswer(e.target.dataset.id, e.target.value); }
+  if (e.target.id === "say" && e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); return sendTyped(); }
   if (e.key === "Escape") return close();
   if (e.key !== "Tab") return;
   const f = [...$("panel").querySelectorAll("button,textarea")], a = document.activeElement, i = f.indexOf(a);
-  if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus(); }
+  if (e.shiftKey ? i <= 0 : i === f.length - 1) { e.preventDefault(); f[e.shiftKey ? f.length - 1 : 0].focus({ preventScroll: true }); }
 });
-document.addEventListener("input", (e) => { if (e.target.id === "say") { typed[e.target.dataset.id] = e.target.value; e.target.style.height = "auto"; e.target.style.height = Math.min(160, e.target.scrollHeight + 2) + "px"; } });
+document.addEventListener("input", (e) => { if (e.target.id === "say") { typed[e.target.dataset.id] = e.target.value; acts(); e.target.style.height = "auto"; e.target.style.height = Math.min(160, e.target.scrollHeight + 2) + "px"; } });
 addEventListener("resize", () => D && draw());
 
 function pulse() {
-  const old = D ? Date.now() / 1000 - D.at : Infinity, bad = old > 45 || D.errors.length;
+  const old = D ? Date.now() / 1000 - D.at : Infinity, why = D ? [...D.errors, ...broken.map((b) => b + " not shown")] : [], bad = old > 45 || why.length;
   $("live").classList.toggle("bad", !!bad);
-  $("live").lastElementChild.textContent = !D ? "No data yet" : old > 45 ? `Stopped · last update ${ago(D.at)} ago` : D.errors.length ? `Part missing · ${D.errors[0]}` : `Live · updated ${ago(D.at)} ago`;
+  $("live").lastElementChild.textContent = !D ? "No data yet" : old > 45 ? `Stopped · last update ${ago(D.at)} ago` : why.length ? `Part missing · ${why[0]}` : `Live · updated ${ago(D.at)} ago`;
 }
 const fresh = (d) => { if (D && d.v !== D.v && !openKey && !Object.values(typed).some(Boolean)) return location.reload(); const first = !D; D = d; draw(); pulse(); if (first && location.hash.length > 1) panel(decodeURIComponent(location.hash.slice(1))); };
 async function load() { try { const r = await fetch("/live"); if (r.ok) fresh(await r.json()); } catch (e) { pulse(); } }

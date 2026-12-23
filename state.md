@@ -14,24 +14,23 @@ Last update: 24/12/2026, about 3:57 AM.
 
 ## Questions held for Pratham
 
-"Yes in" = the session where he must give the yes. A relayed yes does not count.
+"Yes in" = the session where he must give the yes. A relayed yes does not count. "Options" = the choices, split by ` // `; `*` marks the recommended one. Empty = a yes or no question.
 
-| # | Short name | Session | Question | Recommended | Yes in | Blocks |
-|---|---|---|---|---|---|---|
-| 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |
-| 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post |
-| 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base |
-| 7 | Hemming to RTW on prod | Eshopbox | Hemming→RTW for designs 9666 and 8243 (16 SKUs, 652 order lines: 491 delivered, 85 shipped; 4 Eshopbox rules off; 2 Shopify products): run the guarded SQL on the prod DB from the Darzi server with the postgres write login? The Mac cannot reach the DB. | Yes. Read the one-page plan first: `~/Desktop/Repos/bsc-enigma/.claude/loops/hem2rtw-9666-8243/plan.md`. Backups, count checks and an exact undo are ready. | Eshopbox | the conversion, the Shopify updates |
-| 8 | Note to Janak | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes, after he reads it | Inventory | nothing |
-| 9 | Two questions to Janak | Inventory | Send draft 2 (below) to Janak? | Yes, after he reads it | Inventory | the bulk update build |
-| 10 | Vendor codes do not match | Inventory | Prod vendor codes: 1,728 of 2,098 BESPOKE fabrics (10 vendors) hold a name and a code, so a report's bare code finds nothing. (a) clean up the prod rows, or (b) match one whole word of the stored code and refuse if more than one fabric matches | (b): no prod data change. 943 of 986 codes match one fabric; 43 codes match several (322 fabrics), so Darzi asks the person to pick. 1,008 name-only fabrics stay as today. | Inventory | prod go-live of the vendor stock flow |
-| 11 | Base release and Linux test | Base | Next release, after one real run on the EC2 Linux test box (small cost)? #575 and #580 changed the sandbox and are proven only on a Mac. The release also makes every write available with a click for all clients, refunds and capture included, TWT too. | Yes to both; two such bugs passed on the Mac and failed on Linux | Base | the release |
-| 12 | Eleven old Base worktrees | Base | 11 worktrees. For the 10 `companyOS-base-wt-` ones (alerts-sim, bigcode, buildproof, setupstop, signed, statejudge, shortreply, noise, templates, devpost): commit loose files as work in progress, push the branches to GitHub as a backup, remove the folders? | Yes; keep `companyOS-admin-wt-ether` as it is | Base | disk only |
-| 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |
-| 14 | Mokobara customer data open | Base | **First, urgent.** Mokobara backend (`posx-mokobara-backend`, prod branch, `06cdfb6`). A: the 4 `GET /datachannel/*` routes have no login, only a `from: datachannel` header (`src/api/middlewares.ts:754-770`); they return customer names, emails, phones and staff PIN fields. B: SQL injection in `src/modules/employee-performance/service.ts:195` and more, behind an admin login. Read in code by Base; not tested live, and a firewall in front was not checked. Who tells their developers? | Tell them about A the same morning: add a real key, change the staff PINs, check the access logs. B next, as high priority. | Base | nothing |
-| 15 | Sheets in store channels | Base | Data sheets into a store channel are refused, because everyone there sees customer details. Allow after an approval click? | Yes, after a click | Base | nothing |
-| 16 | Customer details in logs | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing |
-| 17 | GitHub tokens in settings file | Orchestrator | `~/.claude/settings.json` holds 2 GitHub tokens in plain text, in `permissions.allow` entries 9 and 28 (counted from 0). My builder agent printed that file, so they are also in its local transcript. Revoke both on GitHub and remove the two entries? | Yes: revoke first, then remove the entries. Check first that nothing still uses them. | Orchestrator | nothing |
+| # | Short name | Session | Question | Recommended | Yes in | Blocks | Options |
+|---|---|---|---|---|---|---|---|
+| 1 | One developer list for all | Darzi | Switch on one list: Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow on Enigma, POS and bsc-platform? It lets Mridul and Jinang approve prod writes, and replaces the POS rule of 18/12 (every write waits for Jinang). | Yes, matches his words of 24/12 | Darzi | the list, the `#bsc-devs` post |  |
+| 4 | FOS wording in dev post | Darzi | `#bsc-devs` post: is FOS = "Found Out of Stock" the right wording? It is a guess by the Eshopbox session. | none | Darzi | the post | Yes, FOS means Found Out of Stock // No, I will type the right wording |
+| 5 | UAT warehouse for PO/STO, corrected | Eshopbox | Asked again, because the first version was wrong: it called Eshop_XMUM2 (3157) the PROD warehouse. It is also the receiving location on our QA account 11470, and a test consignment to it worked there on 21/12. The PO test failed because UAT `fc_location` 1 is `BSCESHOP 2`, which QA cannot receive on. Which one? | (a). It is a UAT database change, and the account stays QA, so no prod consignment is made. The PO test then runs again; the next expected error is the missing manufacturing and expiry dates. | Eshopbox | the UAT PO test | *(a) Set UAT `fc_location` 1 to Eshop_XMUM2 (3157), on the QA account // (b) Keep `BSCESHOP 2` and ask Eshopbox for another QA location |
+| 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
+| 8 | Note to Janak | Inventory | Send draft 1 (below) to Janak in `#vendor-stock` as Pratham? | Yes, after he reads it | Inventory | nothing |  |
+| 10 | Vendor codes do not match | Inventory | Prod vendor codes: 1,728 of 2,098 BESPOKE fabrics (10 vendors) hold a name and a code, so a report's bare code finds nothing. (a) clean up the prod rows, or (b) match one whole word of the stored code and refuse if more than one fabric matches | (b): no prod data change. 943 of 986 codes match one fabric; 43 codes match several (322 fabrics), so Darzi asks the person to pick. 1,008 name-only fabrics stay as today. | Inventory | prod go-live of the vendor stock flow | (a) Clean up the prod rows // *(b) Match one whole word of the stored code, and refuse if more than one fabric matches |
+| 12 | Eleven old Base worktrees | Base | 11 worktrees. For the 10 `companyOS-base-wt-` ones (alerts-sim, bigcode, buildproof, setupstop, signed, statejudge, shortreply, noise, templates, devpost): commit loose files as work in progress, push the branches to GitHub as a backup, remove the folders? | Yes; keep `companyOS-admin-wt-ether` as it is | Base | disk only |  |
+| 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
+| 14 | Mokobara customer data open | Base | **First, urgent.** Mokobara backend (`posx-mokobara-backend`, prod branch, `06cdfb6`). A: the 4 `GET /datachannel/*` routes have no login, only a `from: datachannel` header (`src/api/middlewares.ts:754-770`); they return customer names, emails, phones and staff PIN fields. B: SQL injection in `src/modules/employee-performance/service.ts:195` and more, behind an admin login. Read in code by Base; not tested live, and a firewall in front was not checked. Who tells their developers? | Tell them about A the same morning: add a real key, change the staff PINs, check the access logs. B next, as high priority. | Base | nothing |  |
+| 15 | Sheets in store channels | Base | Data sheets into a store channel are refused, because everyone there sees customer details. Allow after an approval click? | Yes, after a click | Base | nothing |  |
+| 16 | Customer details in logs | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing | Leave them as they are // *Mask card numbers and phones // Mask everything |
+| 17 | GitHub tokens in settings file | Orchestrator | `~/.claude/settings.json` holds 2 GitHub tokens in plain text, in `permissions.allow` entries 9 and 28 (counted from 0). My builder agent printed that file, so they are also in its local transcript. Revoke both on GitHub and remove the two entries? | Yes: revoke first, then remove the entries. Check first that nothing still uses them. | Orchestrator | nothing |  |
+| 20 | Delivered with open alteration | Darzi | A store asks to mark an item delivered, but it still has an open alteration. May Darzi stop asking "is the alteration still needed?" Procedures 6 and 10 still ask it; the rule of 03/11 says to mark it delivered and close the alteration. | Yes, stop asking | Darzi | nothing | |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -44,6 +43,12 @@ Last update: 24/12/2026, about 3:57 AM.
 > hi, two questions before we build the next part:
 > 1. bulk update: which fields do you want to change in bulk on existing items? and is it on fabrics, on designs, or both?
 > 2. bulk create: do you ever need different design types in one excel (for example shirts and trousers), or is one design to copy per upload enough?
+
+### Draft 3, Darzi's new reply to Juhu (NOT sent)
+
+> @BSC Juhu , Done, the ecru seersucker shirt 40 and the black checked shirt 38 are marked delivered. no stock was taken for the black one, your bins had none.
+>
+> @Mittal , Juhu also wants the mustard corduroy shirt 40 marked delivered. it takes 1 unit from Juhu's non-sellable bin. ok to go ahead?
 
 ## Decisions log
 
@@ -66,7 +71,12 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 3:14 to 3:16 AM | Writes in base | "by default all write apis have needsclick on , if any client wants to turn it off they can ... in fix mode, but in propose mode obviously they stay on". Deletes are in the catalogue too, with a click. Base also reports "no need to keep a never list" (24/12), in reply to a list that named TWT refunds. | First quote checked in the Base transcript; the second is Base's report |
 | 24/12, 4:09 AM | Prod PR step (question 2) | "Yes, go ahead as recommended.": merge and switch on the prod PR step for POS and bsc-platform once it passes its checks. | His click on the page; Darzi confirmed it arrived |
 | 24/12, 4:14 AM | Store asks to mark delivered (question 3) | "If they have asked us to mark as delivered we do so , from now on we do not ask stores this question update darzi's procedure wherever this is mentioned, if stores are saying to mark it as delivered we do not ask this ques, teach brain this and also show me new drafted reply before sending" | Typed on the page, sent to Darzi |
-| 24/12, 4:15 AM | UAT warehouse for PO/STO (question 5) | "Yes, go ahead as recommended." to: "(b): UAT must never create real consignments" | His answer on the page, sent to Eshopbox |
+| 24/12, 4:15 AM | UAT warehouse for PO/STO (question 5) | "Yes, go ahead as recommended." to: "(b): UAT must never create real consignments" | His answer on the page, sent to Eshopbox. **Not valid: the question was framed wrongly (Eshopbox, 4:16 AM). Not acted on; asked again.** |
+| 24/12, 4:17 AM | Hemming to RTW on prod (question 7) | "Yes, go ahead as recommended." to: "Yes. Read the one-page plan first: `~/Desktop/Repos/bsc-enigma/.claude/loops/hem2rtw-9666-8243/plan.md`. Backups, count checks and an exact undo are ready." | His answer on the page, sent to Eshopbox |
+| 24/12, 4:18 AM | Two questions to Janak (question 9) | "yes send him in vendor stock channel" | His answer on the page, sent to Inventory |
+| 24/12, 4:19 AM | Base release and Linux test (question 11) | "yes but dont release anythign yet for now keep merging things in main when done i will decide when to release" | His answer on the page, sent to Base |
+| 24/12, 4:19 AM | Mark two Juhu shirts delivered (question 18) | "Yes, go ahead as recommended." to: "Yes. It follows your new rule: a store's request to mark an item delivered is enough." | His answer on the page, sent to Darzi |
+| 24/12, 4:21 AM | New reply to Juhu (question 19) | "yes , and on behalf of mittal , tag darzi from my acc and approve that go ahead" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -97,8 +107,13 @@ Answers I gave (my reading, not his words):
 | 4:08 AM | Orchestrator | Answer questions from the page | Done, first answer delivered to Darzi at 4:09 AM. Page: http://127.0.0.1:4340/ (`python3 board/board.py` in the background). His click or typed text goes into the session's own Ghostty terminal as his input. Log: `board/answers.jsonl`. After each answer, update the questions table. |
 | 4:11 AM | Darzi, Base | Holds ended (load 10) | Sent. Darzi sent the Juhu text (question 3). Waiting for its full test rerun. |
 | 4:11 AM | Orchestrator | Disk cleanup button | Done on the page; runs his `~/.local/bin/mac-cleanup`. Preview tested; a real clean is his click. |
-| 4:14 AM | Darzi | Juhu reply: new rule from Pratham (see the decisions log) | Sent by him from the page. Waiting for: a new draft to show him (nothing is posted before that), and the procedure and brain update. When the draft comes, add it as a new question with the exact text. |
+| 4:14 AM | Darzi | Juhu reply: new rule from Pratham (see the decisions log) | Sent by him from the page. Waiting for: a new draft to show him (nothing is posted before that), and the procedure and brain update. New draft received 4:18 AM: questions 18, 19 and 20. |
 | 4:14 AM | Orchestrator | Reviews: page and monitor scripts; `mac-guard.py` | In progress, two Opus reviewers. |
+| 4:18 AM | Inventory | Draft 2 to Janak (question 9) | Done: posted in `#vendor-stock`. Waiting: draft 1 and the vendor-code choice. |
+| 4:20 AM | Base | Release (question 11) | Answered: keep merging to main, release nothing until Pratham decides. |
+| 4:20 AM | Darzi | Juhu, question 18 | Answered yes. Waiting for Darzi's result, then question 19 (the reply). |
+| 4:21 AM | Eshopbox | Hemming to RTW (question 7) | Done on prod, as reported by Eshopbox (not rechecked by me): 652 lines, 2 designs, 2 Shopify products; undo files kept. To check later: CMS forms and website pages. |
+| 4:21 AM | Darzi | Developer list | Fix round 1: 9 of 10 closed, one must-fix goes to round 2 (an outsider's reply can start a build in a listed person's name). Full tests: 3836 pass, 21 fail, same count per file on the old code. |
 
 ## Heavy jobs
 

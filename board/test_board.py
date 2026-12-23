@@ -2,9 +2,11 @@
 import http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"))
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import board, send
+
+HELLO = "> hello there"
 
 STATE = """## Questions held for Pratham
 
@@ -19,6 +21,8 @@ STATE = """## Questions held for Pratham
 
 ## Decisions log
 """
+
+TTY_OF = send.tty_of
 
 
 class Board(unittest.TestCase):
@@ -37,7 +41,7 @@ class Board(unittest.TestCase):
         board.collect = lambda: {}
 
     def ask(self, **k):
-        return board.answer({"id": "1", "question": "Do it?", "recommended": "Yes, do it", "answer": "yes", **k})
+        return board.answer({"id": "1", "question": "Do it?", "recommended": "Yes, do it", "to": "Darzi", "answer": "yes", **k})
 
     def test_yes_reaches_the_right_terminal_and_is_logged(self):
         self.assertEqual(self.ask(yes=True)[0], 200)
@@ -48,13 +52,16 @@ class Board(unittest.TestCase):
         self.assertEqual(board.answers()["Do it?"]["answer"], "yes")
 
     def test_yes_to_a_draft_carries_the_exact_text(self):
-        self.assertEqual(self.ask(id="2", question="Send draft 1 (below)?", recommended="Yes", yes=True)[0], 200)
+        self.assertEqual(self.ask(id="2", question="Send draft 1 (below)?", recommended="Yes", to="Inventory", draft=HELLO, yes=True)[0], 200)
         self.assertEqual(self.sent[0][0], "/dev/ttys5")
         self.assertIn("> hello there", self.sent[0][1])
 
     def test_changed_question_or_recommendation_is_refused(self):
         self.assertEqual(self.ask(question="Do something else?")[0], 409)
-        self.assertEqual(self.ask(recommended="No", yes=True)[0], 409)
+        self.assertEqual(self.ask(recommended="No")[0], 409)
+        self.assertEqual(self.ask(to="Base")[0], 409)
+        self.assertEqual(self.ask(options="(a) x")[0], 409)
+        self.assertEqual(self.ask(id="2", question="Send draft 1 (below)?", recommended="Yes", to="Inventory", draft="> old")[0], 409)
         self.assertEqual(self.sent, [])
 
     def test_open_dialog_empty_answer_and_stopped_session_are_refused(self):
@@ -73,6 +80,29 @@ class Board(unittest.TestCase):
             self.ask()
         self.assertEqual(board.answers(), {})
 
+    def test_send_that_may_have_landed_is_not_called_unsent(self):
+        def late(*a):
+            raise send.MaybeSent
+        board.deliver = late
+        self.assertIn("may have been sent", self.ask()[1])
+        self.assertEqual(board.answers(), {})
+
+    def test_broken_row_is_reported_and_draft_12_is_not_draft_1(self):
+        errors = []
+        board.questions(STATE.replace("Do it?", "Do a | b?"), errors)
+        self.assertEqual(len(errors), 1)
+        self.assertEqual(board.draft_of({"Question": "Send draft 12?"}, {"1": "x"}), ("12", ""))
+        self.assertEqual(board.drafts(STATE), {"1": HELLO})
+
+    def test_suspended_or_background_claude_has_no_terminal(self):
+        real, run = TTY_OF, send.subprocess.run
+        try:
+            for stat, want in (("S+", "/dev/ttys004"), ("T", None), ("S", None)):
+                send.subprocess.run = lambda *a, stat=stat, **k: type("R", (), {"stdout": f"ttys004 {stat}\n"})
+                self.assertEqual(real(1), want)
+        finally:
+            send.subprocess.run = run
+
     def test_control_characters_are_removed(self):
         self.assertEqual(send.clean("a\x1b[201~b\r\nc\x03"), "a [201~b\nc")
 
@@ -82,8 +112,9 @@ class Board(unittest.TestCase):
         with open(c.LOG, "w") as f:
             f.write("old: deleted 99.00 GB  /old\n")
         with open(c.SCRIPT, "w") as f:
-            f.write(f'echo "args:$*" >> "{c.LOG}"; [ "$1" = "--tmp" ] && exit 0; echo "x -- package caches" >> "{c.LOG}"\n'
-                    f'echo "x   [dry-run] 1.50 GB  /a  (npm)" >> "{c.LOG}"; echo "x   [dry-run] 1.47 GB  /X/code_sign_clone.a  (old Chrome clone)" >> "{c.LOG}"; echo "x -- repos under /d" >> "{c.LOG}"; sleep 0.5\n')
+            f.write(f'#!/bin/bash\necho "args:$*" >> "{c.LOG}"; [ "$1" = "--tmp" ] && exit 0; echo "x -- package caches" >> "{c.LOG}"\n'
+                    f'echo "x   [dry-run] 1.50 GB  /a  (npm)" >> "{c.LOG}"; echo "x   [dry-run] 1.47 GB  /X/code_sign_clone.a  (old Chrome clone)" >> "{c.LOG}"; echo "x -- repos under /d" >> "{c.LOG}"; sleep 0.5; [ -e "{TMP}/die" ] || echo "x === done: ok ===" >> "{c.LOG}"\n')
+        os.chmod(c.SCRIPT, 0o755)
         self.assertEqual(c.start(True)[0], 200)
         self.assertEqual(c.start(False)[0], 409)
         for _ in range(100):
@@ -93,15 +124,20 @@ class Board(unittest.TestCase):
             board.time.sleep(0.05)
         self.assertEqual((s["gb"], s["step"], s["error"], s["dry"]), (1.5, 6, "", True))
         self.assertEqual(s["copies"], 1)
+        open(os.path.join(TMP, "die"), "w").close()
+        self.assertEqual(c.start(True)[0], 200)
+        while c.status()["running"]:
+            board.time.sleep(0.05)
+        self.assertIn("stopped before the end", c.status()["error"])
         c.chromes = lambda: 2
         self.assertEqual(c.start(False)[0], 409)
         with open(c.LOG) as f:
-            self.assertEqual([l.strip() for l in f if l.startswith("args")], ["args:--tmp --dry-run", "args:--dry-run"])
+            self.assertEqual([l.strip() for l in f if l.startswith("args")], ["args:--tmp --dry-run", "args:--dry-run"] * 2)
 
     def test_http_needs_key_origin_and_host(self):
         srv = board.http.server.ThreadingHTTPServer(("127.0.0.1", 4399), board.Handler)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
-        body = json.dumps({"id": "1", "question": "Do it?", "answer": "ok"})
+        body = json.dumps({"id": "1", "question": "Do it?", "recommended": "Yes, do it", "to": "Darzi", "answer": "ok"})
         good = {"Origin": "http://127.0.0.1:4399", "X-Key": board.KEY}
 
         def call(method, path, headers):

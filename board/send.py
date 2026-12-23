@@ -1,6 +1,14 @@
 """Types one answer into the Ghostty terminal of a session, as if Pratham pasted it and pressed Enter."""
 import re, subprocess
 
+class NotSent(Exception):
+    """Nothing was typed."""
+
+
+class MaybeSent(Exception):
+    """Typing started, and the end is not known."""
+
+
 SCRIPT = """on run argv
   tell application "Ghostty"
     repeat with t in terminals
@@ -22,13 +30,17 @@ def clean(text):
 
 
 def tty_of(pid):
-    t = subprocess.run(["ps", "-o", "tty=", "-p", str(pid)], capture_output=True, text=True, timeout=5).stdout.strip()
-    return "/dev/" + t if re.fullmatch(r"ttys\d+", t) else None
+    """The terminal of a process that is in front there. A suspended Claude would leave a shell reading the text."""
+    p = subprocess.run(["ps", "-o", "tty=,stat=", "-p", str(pid)], capture_output=True, text=True, timeout=5).stdout.split()
+    return "/dev/" + p[0] if len(p) == 2 and re.fullmatch(r"ttys\d+", p[0]) and "+" in p[1] and "T" not in p[1] else None
 
 
 def deliver(tty, text):
-    r = subprocess.run(["osascript", "-e", SCRIPT, tty, clean(text)], capture_output=True, text=True, timeout=20)
+    try:
+        r = subprocess.run(["osascript", "-e", SCRIPT, tty, clean(text)], capture_output=True, text=True, timeout=20)
+    except subprocess.TimeoutExpired:
+        raise MaybeSent
     if r.returncode:
-        raise RuntimeError("Ghostty refused: " + r.stderr.strip()[:160])
+        raise MaybeSent
     if r.stdout.strip() != "sent":
-        raise RuntimeError("No Ghostty terminal found for that session")
+        raise NotSent("No Ghostty terminal found for that session")

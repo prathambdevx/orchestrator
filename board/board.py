@@ -60,6 +60,24 @@ def table(text):
     return [dict(zip(rows[0], r)) for r in rows[2:] if len(r) == len(rows[0])] if len(rows) > 2 else []
 
 
+def questions(state, errors):
+    text = section(state, "Questions held for Pratham")
+    rows, lines = table(text), len(re.findall(r"(?m)^\| *\d+ *\|", text))
+    if len(rows) != lines:
+        errors.append(f"{lines - len(rows)} question(s) cannot be read in state.md")
+    return rows
+
+
+def drafts(state):
+    return {m.group(1): m.group(2).strip() for m in re.finditer(r"(?ms)^### Draft (\d+)\b[^\n]*\n(.*?)(?=^##+ |\Z)", state)}
+
+
+def draft_of(q, all_drafts):
+    """(number, text) of the draft a question names; the text is empty when it is missing."""
+    m = re.search(r"\bdraft (\d+)\b", q["Question"], re.I)
+    return (m.group(1), all_drafts.get(m.group(1), "")) if m else (None, "")
+
+
 def agents(sid):
     out = []
     for f in common.running_agents(sid, AGENT_WINDOW):
@@ -129,8 +147,8 @@ def collect():
     except OSError:
         state = ""
         errors.append("state.md: not readable")
-    part("questions", lambda: table(section(state, "Questions held for Pratham")), [])
-    part("drafts", lambda: {n: section(state, f"Draft {n}").strip() for n in re.findall(r"(?m)^### Draft (\d+)", state)}, {})
+    part("questions", lambda: questions(state, errors), [])
+    part("drafts", lambda: drafts(state), {})
     part("decisions", lambda: table(section(state, "Decisions log")), [])
     part("activity", lambda: table(section(state, "Routing log"))[::-1], [])
     part("builds", lambda: json.loads(read("progress", "data.json"))["loops"], [])
@@ -184,31 +202,42 @@ def answer(body):
     q = next((r for r in table(section(state, "Questions held for Pratham")) if r["#"] == str(body.get("id"))), None)
     if not q or q["Question"] != body.get("question"):
         return 409, "This question changed. Read it again, then answer."
-    if body.get("yes") and q["Recommended"] != body.get("recommended"):
-        return 409, "The recommendation changed. Read it again, then answer."
+    n, draft = draft_of(q, drafts(state))
+    if q["Recommended"] != body.get("recommended") or q["Yes in"] != body.get("to") or draft != (body.get("draft") or "") or q.get("Options", "") != (body.get("options") or ""):
+        return 409, "This question changed. Read it again, then answer."
+    if n and not draft:
+        return 409, f"Draft {n} is missing. Ask the Orchestrator."
     to = q["Yes in"]
     procs = common.processes()
     live, _, _ = common.live_sessions(procs)
-    d = live.get(session_id(to)) if to != "Orchestrator" else next(
-        (x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)), None)
+    mine = [x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)]
+    if to == "Orchestrator" and len(mine) > 1:
+        return 409, "Two sessions run in the orchestrator folder. Close one first."
+    d = live.get(session_id(to)) if to != "Orchestrator" else (mine or [None])[0]
     if not d:
         return 409, f"The {to} session is not running"
     if d.get("status") not in ("busy", "idle", "shell"):
         return 409, f"The {to} session has a dialog open. Answer that first."
     tty = send.tty_of(d["pid"])
     if not tty:
-        return 409, f"The {to} session has no terminal"
+        return 409, f"The {to} session is not in front in its terminal"
     lines = [f"My answer to question {q['#']}, sent from the Orchestrator page on {common.ist(time.time())}.", "Question: " + q["Question"]]
     if body.get("yes"):
         lines.append("Recommendation: " + q["Recommended"])
-        m = re.search(r"draft (\d)", q["Question"], re.I)
-        if m:
-            lines.append("Exact text I approve:\n" + section(state, f"Draft {m.group(1)}").strip())
+        if draft:
+            lines.append("Exact text I approve:\n" + draft)
     lines.append("My answer: " + said)
-    deliver(tty, "\n".join(lines))
-    os.makedirs(os.path.dirname(LOG), exist_ok=True)
-    with open(LOG, "a", encoding="utf-8") as f:
-        f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to}) + "\n")
+    try:
+        deliver(tty, "\n".join(lines))
+    except send.NotSent as e:
+        return 502, f"Not sent. {e}"
+    except send.MaybeSent:
+        return 502, f"It may have been sent. Look at the {to} terminal before you try again."
+    try:
+        with open(LOG, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to}) + "\n")
+    except OSError:
+        return 200, f"Sent to {to}, but the log could not be written"
     return 200, f"Sent to {to}"
 
 
@@ -252,9 +281,12 @@ class Handler(http.server.BaseHTTPRequestHandler):
             else:
                 with LOCK:
                     code, message = answer(body)
-                    tick()
+                    try:
+                        tick()
+                    except Exception:
+                        pass  # the answer is already decided; the next refresh repairs the page
         except Exception as e:
-            code, message = 500, f"Not sent: {e}"
+            code, message = 500, f"Not sent ({type(e).__name__})"
         self.reply(code, json.dumps({"message": message}))
 
     def log_message(self, *a):
