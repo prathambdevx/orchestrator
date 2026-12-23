@@ -14,6 +14,6 @@ Updated 24/12/2026, about 4:00 AM IST, from the session's reports and GitHub iss
 | #369 | who-to-tag edits tell nobody | review | `companyOS-base-wt-369/.claude/loops/fix-369-380-score-and-people-list.md` |
 
 - **Last result:** found the open data routes in Mokobara's backend (question 14). #577 is merged (`ce149224e`), not released.
-- **Waits for Pratham:** questions 14 (urgent), 11 (release and Linux test box), 12, 15, 16.
+- **Waits for Pratham:** only his AWS login (`devx-consultancy-admin`) for the Linux test run. No release until he decides (24/12). Questions 11, 12, 14, 15 and 16 are answered.
 - **Loop docs:** paths above are under `~/Desktop/Repos/`; older ones are in `~/Desktop/Repos/companyOS-base/.claude/loops/`.
 - **Risk:** these six docs sit inside worktrees, so removing a worktree deletes its doc. Base must copy each one to the main checkout first.
