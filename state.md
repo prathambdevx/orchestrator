@@ -121,7 +121,7 @@ Answers I gave (my reading, not his words):
 | 4:22 AM | Inventory | Vendor codes, option (b) (question 10) | In progress: one builder with `mvn test` runs for about 30 to 60 min, then one Opus review. |
 | 4:22 AM | Darzi | Juhu, questions 18 and 19 | Done, as reported by Darzi: both shirts and the parcel are delivered and read back; the reply is posted; the approval for Mittal is posted from Pratham's account. Waiting: the mustard shirt (IND-461323). |
 | 4:20 AM | Darzi | Rule on "mark delivered" | Done: live in the brain, read back in procedures 6, 8, 10 and 39. |
-| 4:27 AM | Base | Mokobara issue and message to Rachit; 10 old folders; sheets after a click | Sent by Pratham from the page. Waiting for the links. |
+| 4:30 AM | Base | Mokobara issue and message to Rachit; 10 old folders; sheets after a click | Done: issue `devx-commerce/posx-mokobara-backend#721` (private repo), message in #mokobara-devs, 10 folders removed with branches on GitHub. Sheets after a click: built after #578 merges. |
 | 4:27 AM | Eshopbox | UAT warehouse, option (a), then test | Sent by Pratham from the page. Waiting for the test result. |
 | 4:28 AM | Inventory | Draft 1 to Janak | Sent by Pratham from the page. Waiting for the link. |
 
