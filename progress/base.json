@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:45 AM IST",
-  "release": "No release until Pratham decides (24/12). Stages are read from Base's loop docs",
+  "updated": "24/12/2026, 4:58 AM IST",
+  "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
     "Build",
@@ -17,13 +17,13 @@
       "branch": "fix/578-say-any-shared-channel",
       "level": "",
       "active": false,
-      "stage": "Review",
-      "stageNote": "Built; the review is next",
+      "stage": "Merged",
+      "stageNote": "On main (e768e7197), not released",
       "issues": [
         {
           "n": 578,
           "t": "The agent refuses to post in a channel it is in",
-          "s": "built"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -34,9 +34,9 @@
       "name": "A store's ok closes a ticket",
       "branch": "fix/581-answer-never-closes-unrun-plan",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Review",
-      "stageNote": "Review fixes are committed; the simulated run is not repeated yet",
+      "stageNote": "Last review round",
       "issues": [
         {
           "n": 581,
@@ -52,14 +52,14 @@
       "name": "Client catalogues stay current",
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Review",
-      "stageNote": "First slice built; checks by the lead are open",
+      "stageNote": "Part 1: code review, then security review",
       "issues": [
         {
           "n": 582,
           "t": "Client catalogues never stay up to date",
-          "s": "built"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -71,13 +71,13 @@
       "branch": "fix/166-keep-real-reads",
       "level": "",
       "active": false,
-      "stage": "Review",
-      "stageNote": "Review round 1 is fixed; the re-check is next",
+      "stage": "Merged",
+      "stageNote": "On main (6c0ba4a51), not released",
       "issues": [
         {
           "n": 166,
           "t": "The catalogue counts real reads as writes",
-          "s": "fixing"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -92,7 +92,7 @@
       "level": "",
       "active": false,
       "stage": "Merged",
-      "stageNote": "Issue closed on GitHub",
+      "stageNote": "On main (a7cfd87a2), not released",
       "issues": [
         {
           "n": 580,
@@ -110,11 +110,101 @@
       "level": "",
       "active": false,
       "stage": "Merged",
-      "stageNote": "Issues 369 and 380 closed on GitHub",
+      "stageNote": "On main (0c93f97d2), not released",
       "issues": [
         {
           "n": 369,
           "t": "A refused or failed who-to-tag change tells nobody",
+          "s": "merged"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "560",
+      "name": "Secret files in code-fix folders",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built",
+      "issues": [
+        {
+          "n": 560,
+          "t": "A committed secret file is readable by the fix run",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "574",
+      "name": "Team answers after a failed start",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built, together with #124",
+      "issues": [
+        {
+          "n": 574,
+          "t": "Team answers say a ticket started when the start failed",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "575",
+      "name": "Fix #575",
+      "branch": "",
+      "level": "",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (c0b8c827b), not released",
+      "issues": [
+        {
+          "n": 575,
+          "t": "Fix #575",
+          "s": "merged"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "576",
+      "name": "Fix #576",
+      "branch": "",
+      "level": "",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (720040019), not released",
+      "issues": [
+        {
+          "n": 576,
+          "t": "Fix #576",
+          "s": "merged"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "577",
+      "name": "Approve-only gates",
+      "branch": "",
+      "level": "",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (ce149224e), not released",
+      "issues": [
+        {
+          "n": 577,
+          "t": "Approve-only gates",
           "s": "merged"
         }
       ],

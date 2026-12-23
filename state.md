@@ -147,6 +147,7 @@ Answers I gave (my reading, not his words):
 | Night, 24/12 | Inventory | Vendor codes, option (b) | On staging, as reported: signed off, 292 tests pass, product-module PR #610 merged to staging. Replay on prod data (read-only): 88 exact matches unchanged, 715 more codes find one fabric, 19 ask a person, 120 range ends refused. Waiting: UAT test. Prod needs Pratham's yes. |
 | 5:00 AM | Darzi | Prod PR step | Both reviews found the same one blocking fault; the builder is fixing it. Then a re-check, a fresh sign-off, the full tests, merge and switch-on (approved, question 2). |
 | 5:00 AM | Darzi | Stock-step fault (`fix/refused-item-stops-stock`) | Being built. The merge waits for question 24. I had told Darzi it may merge; that was wrong, and I took it back. |
+| 5:01 AM | Base | Night work on bugs | Started. Closed and on main: 575, 576, 577, 369, 380, 580, 166, 578. Running: 581, 582, 560, 124 with 574. #551 and #552 are false alarms. A list comes every hour. |
 
 ## Heavy jobs
 
