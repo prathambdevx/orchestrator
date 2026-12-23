@@ -2,9 +2,9 @@
 
 Updated 24/12/2026, 4:21 AM IST, from the session's reports. Questions: see `state.md` by number.
 
-- **Current work:** three builds, none live.
-  1. One developer list: signed off, no blocking findings; the merge waits for the full test set.
-  2. Prod PR step for POS and bsc-platform: the builder runs the full test set.
+- **Current work:** three builds, the first one is live.
+  1. One developer list: live since 24/12, 4:51 AM IST (`b32eb878`).
+  2. Prod PR step for POS and bsc-platform: in review, one blocking security finding to fix.
   3. PR template from Base: not started, builds on build 2.
 - **Last result:** full tests on `79ea825f`: 3836 pass, 21 fail, same count per file on the old code. Pratham's rule on "mark delivered" is live in the brain.
 - **Waits for Pratham:** question 13, not urgent.

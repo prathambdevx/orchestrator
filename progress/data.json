@@ -1,8 +1,8 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:50 AM IST",
-  "release": "Not live. Pratham said yes to the developer list and the prod PR step (24/12)",
+  "updated": "24/12/2026, 4:54 AM IST",
+  "release": "The developer list is live. The prod PR step is approved by Pratham and in review",
   "stages": [
     "Plan",
     "Build",
@@ -16,14 +16,14 @@
       "name": "One developer list",
       "branch": "feat/one-developer-list",
       "level": "L3",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Signed off and ready; the push to main waits a few minutes",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Live since 24/12, 4:51 AM IST",
       "issues": [
         {
           "n": 1,
           "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
-          "s": "signed",
+          "s": "merged",
           "url": "#A-plan"
         }
       ],
@@ -40,7 +40,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Correctness review and security review are running",
+      "stageNote": "Security review: one blocking finding; the correctness review is running",
       "issues": [
         {
           "n": 2,
@@ -50,7 +50,9 @@
         }
       ],
       "confidence": [],
-      "reviews": [],
+      "reviews": [
+        "Security: 1 blocking finding"
+      ],
       "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
     },
     {

@@ -20,6 +20,7 @@ Last update: 24/12/2026, about 3:57 AM.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
+| 23 | Who starts Enigma code fixes | Darzi | On Enigma, Darzi starts a code fix by itself when a ticket needs one, whoever wrote the ticket. It opens the PR and also merges it to staging. So your list of four does not decide who starts the Enigma flow. This is not new behaviour. Should Darzi ask first? | Ask first: it matches your rule that these four start the PR flow. It is one live setting (`codefix.autoBuild`), no code change. For the other side: it is slower, and on 19/12 you said the Enigma flow should stay as it is. | Darzi | nothing | *Yes, Darzi asks in #desk-devs, and one of the four says yes before it builds // No, keep Enigma as it is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -138,6 +139,8 @@ Answers I gave (my reading, not his words):
 | 4:50 AM | Orchestrator | HTML links and a message box in every drawer | Done. Messages are logged in `board/messages.jsonl`. |
 | 4:48 AM | Darzi | Prod PR step (`4c6c6276`) | In review: correctness and security. Full tests: 3898 pass, 27 fail, same as main or a known unstable test. |
 | 4:48 AM | Darzi | Developer list (`6a3c9340`) | Merged with main, 241 tests pass. The push waits a few minutes for Darzi's lesson. |
+| 4:51 AM | Darzi | Developer list | Done: live (`b32eb878`), read back: the 4 people are allowed, others refused. Not tested: a real button press by each person. |
+| 4:53 AM | Darzi | Prod PR step | Security review: one blocking finding (a late review fix can be left out while the thread says MERGE OK). Not live. Fix after the correctness review, then a re-check and a fresh sign-off. |
 
 ## Heavy jobs
 

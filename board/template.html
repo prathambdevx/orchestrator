@@ -41,7 +41,7 @@
 .opt:hover{background:var(--surface2)}.opt i{flex:none;width:16px;height:16px;border-radius:50%;border:1.5px solid var(--muted);margin-top:2px}.opt[aria-checked=true]{border-color:var(--accent)}.opt[aria-checked=true] i{border:5px solid var(--accent)}
 .opt span{flex:1;min-width:0}.opt em{flex:none;font-style:normal;font-size:12px;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:1px 8px}
 .pics{display:flex;flex-wrap:wrap;gap:8px}.pics:not(:empty){margin-bottom:10px}.pic{position:relative;width:64px;height:64px;padding:0;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:var(--surface2);cursor:pointer}.pic img{width:100%;height:100%;object-fit:cover;display:block}.pic b{position:absolute;top:3px;right:3px;width:18px;height:18px;border-radius:50%;background:var(--text);color:var(--bg);font:500 12px/18px "DM Sans",system-ui;text-align:center}.reply.drop textarea{border-color:var(--accent)}
-.hls{margin:2px 0 14px}.hl{display:flex;align-items:center;gap:12px;width:100%;padding:8px 0;border:0;border-top:1px solid var(--border);background:none;font:inherit;font-size:13.5px;text-align:left;color:var(--accent);text-decoration:none;cursor:pointer}.hl span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hl:hover span{text-decoration:underline}.hl em{flex:none;font-style:normal;font-size:12.5px;color:var(--muted)}.hl.more{color:var(--muted)}
+.hls{margin:2px 0 14px}.hl{display:flex;align-items:center;gap:12px;width:100%;padding:8px 0;border:0;border-top:1px solid var(--border);background:none;font:inherit;font-size:13.5px;text-align:left;color:var(--accent);text-decoration:none;cursor:pointer}.hl span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hl:hover span{text-decoration:underline}.hl em{flex:none;font-style:normal;font-size:12.5px;color:var(--muted)}.hls .plink{width:100%;background:none;font:inherit;font-size:13.5px;font-weight:500;cursor:pointer;text-align:left}.hls .hl{padding:8px 14px}.hls .plink+.hl{border-top:0}
 .plink{display:flex;align-items:center;gap:10px;margin:12px 0 4px;padding:10px 14px;border:1px solid var(--border);border-radius:14px;color:var(--accent);text-decoration:none;font-size:13.5px;font-weight:500}.plink:hover{background:var(--surface2)}.plink svg{width:18px;height:18px}.plink span{flex:1}.plink em{font-style:normal}
 .reply{width:100%}.reply textarea{min-height:44px;max-height:160px;font-size:14px}.acts{display:flex;align-items:center;gap:10px;margin-top:10px}
 .panel .sbody>.lbl:first-child{margin-top:0}
@@ -183,7 +183,7 @@ const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>`
 const reply = (id, hint, to) => `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="${esc(hint)}" placeholder="${esc(hint)}"></textarea><div class="acts"><span class="note">Goes to the ${esc(to)} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>`;
 const fileLink = (s, h) => `<a class="hl" href="file://${esc(encodeURI(h.path))}" title="${esc(h.path)}" data-file="${esc(h.path)}" data-session="${esc(s.name)}"><span>${esc(h.title)}</span><em>${ago(h.at)} ago</em></a>`;
 const more = new Set();
-const files = (s) => { const h = s.html || [], n = more.has(s.name) ? h.length : 3; return h.length ? `<p class="lbl">HTML pages</p><div class="hls">${h.slice(0, n).map((x) => fileLink(s, x)).join("")}${h.length > 3 ? `<button class="hl more" data-more="${esc(s.name)}">${h.length > n ? `Show ${h.length - n} more` : "Show fewer"}</button>` : ""}</div>` : ""; };
+const files = (s) => { const h = s.html || [], on = more.has(s.name); return h.length ? `<div class="hls"><button class="plink" data-more="${esc(s.name)}" aria-expanded="${on}">${ICON.log}<span>HTML pages</span><em>${h.length} ${on ? "▴" : "▾"}</em></button>${on ? h.map((x) => fileLink(s, x)).join("") : ""}</div>` : ""; };
 function content(key) {
   const [k, id] = [key[0], key.slice(2)];
   if (k === "c") return cleanView();
@@ -264,6 +264,7 @@ function panel(key, refresh) {
   if (!refresh) $("panel").querySelector(".xbtn").focus({ preventScroll: true });
 }
 function close() {
+  more.clear();
   openKey = null; $("panel").classList.remove("on"); $("scrim").classList.remove("on");
   [...document.querySelectorAll("main [data-open]")].find((e) => e.dataset.open === lastFocus)?.focus({ preventScroll: true });
 }
@@ -323,7 +324,7 @@ document.addEventListener("click", (e) => {
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
   if (t.dataset.file) { e.preventDefault(); return openFile(t.dataset.session, t.dataset.file); }
-  if (t.dataset.more) { more.has(t.dataset.more) ? more.delete(t.dataset.more) : more.add(t.dataset.more); return panel(openKey, true); }
+  if (t.dataset.more) { more.has(t.dataset.more) ? more.delete(t.dataset.more) : more.add(t.dataset.more); panel(openKey, true); return document.querySelector("[data-more]")?.focus({ preventScroll: true }); }
   if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if (t.dataset.unpic) { pics().splice(+t.dataset.unpic, 1); drawPics(); acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
 });
 document.addEventListener("keydown", (e) => {
