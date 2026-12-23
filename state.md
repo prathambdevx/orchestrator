@@ -18,13 +18,13 @@ Last update: 24/12/2026, about 3:57 AM.
 
 | # | Short name | Session | Question | Recommended | Yes in | Blocks | Options |
 |---|---|---|---|---|---|---|---|
-| 1 | One developer list for all | Darzi | Switch on one list of four people: **Pratham, Kartik, Mridul and Jinang**? Each of the four can approve any ticket, POS tickets included, and start the PR flow on Enigma, POS and bsc-platform. That includes prod writes. It replaces the POS rule of 18/12, where every write waits for Jinang. You asked on 24/12 if you and Kartik can approve POS tickets too: yes, all four can. | Yes, matches your words of 24/12. It goes live only after the last fix, a check and the sign-off. | Darzi | the list, the `#bsc-devs` post | *Yes, all four can approve everything, POS included // Yes, but POS prod writes still wait for Jinang // No, not now |
+| 1 | One developer list for all | Darzi | Switch on one list of four people: **Pratham, Kartik, Mridul and Jinang**? Each of the four can approve any ticket, POS tickets included, and start the PR flow on Enigma, POS and bsc-platform. That includes prod writes. It replaces the POS rule of 18/12, where every write waits for Jinang. You asked on 24/12 if you and Kartik can approve POS tickets too: yes, all four can, POS prod writes included (Darzi checked the code). POS approval posts still tag only Jinang, unless you ask for all four. | Yes, matches your words of 24/12. It goes live only after the last fix, a check and the sign-off. | Darzi | the list, the `#bsc-devs` post | *Yes, all four can approve everything, POS included // Yes, but POS prod writes still wait for Jinang // No, not now |
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 15 | Sheets in store channels | Base | Data sheets into a store channel are refused, because everyone there sees customer details. Allow after an approval click? | Yes, after a click | Base | nothing | *Allow after an approval click // Keep refusing // Allow with no click |
 | 16 | Customer details in logs | Base | Customer details in client logs that the agent reads: leave, mask card numbers and phones, or mask everything? | Mask card numbers and phones | Base | nothing | *Hide card numbers and phone numbers // Hide names and addresses too // Change nothing |
 | 17 | GitHub tokens in settings file | Orchestrator | `~/.claude/settings.json` holds 2 GitHub tokens in plain text, in `permissions.allow` entries 9 and 28 (counted from 0). My builder agent printed that file, so they are also in its local transcript. Revoke both on GitHub and remove the two entries? | Yes: revoke first, then remove the entries. Check first that nothing still uses them. | Orchestrator | nothing |  |
 | 20 | Delivered with open alteration | Darzi | A store asks to mark an item delivered, but it still has an open alteration. May Darzi stop asking "is the alteration still needed?" Procedures 6 and 10 still ask it; the rule of 03/11 says to mark it delivered and close the alteration. | Yes, stop asking | Darzi | nothing | |
+| 21 | One field on Juhu's ecru shirt | Darzi | Set `is_shipment_pending` to true on line 1088237 (IND-469323)? It is a prod write. The normal procedure sets it, and a later refund uses it to choose the "already shipped" route. It was not in question 18, so Darzi did not set it. | Yes: a later refund then takes the right route | Darzi | nothing | *Yes, set it to true // No, leave it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -77,6 +77,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:24 AM | Mokobara customer data open (question 14) | "I choose: Base tells their developers now, with an issue in their repo that names the files tell this to rachit tag rachit in mokobara devs channel in pratham's voice, basically no greetings and just simple on point whatever is needed to tell" | His answer on the page, sent to Base |
 | 24/12, 4:25 AM | Note to Janak (question 8) | "I choose: Yes, send it as is" | His answer on the page, sent to Inventory |
 | 24/12, 4:25 AM | Eleven old Base worktrees (question 12) | "I choose: Push the 10 branches to GitHub as a backup, then remove the folders; keep the ether design" | His answer on the page, sent to Base |
+| 24/12, 4:25 AM | Sheets in store channels (question 15) | "I choose: Allow after an approval click" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -118,6 +119,11 @@ Answers I gave (my reading, not his words):
 | 4:23 AM | Orchestrator | Disk cleanup, started by Pratham at 4:12 AM | Done: 4.8 GB freed, 17.6 GB free. |
 | 4:23 AM | Base | Linux test run | Approved; waits for Pratham's AWS login (`devx-consultancy-admin`) in his work Chrome. |
 | 4:22 AM | Inventory | Vendor codes, option (b) (question 10) | In progress: one builder with `mvn test` runs for about 30 to 60 min, then one Opus review. |
+| 4:22 AM | Darzi | Juhu, questions 18 and 19 | Done, as reported by Darzi: both shirts and the parcel are delivered and read back; the reply is posted; the approval for Mittal is posted from Pratham's account. Waiting: the mustard shirt (IND-461323). |
+| 4:20 AM | Darzi | Rule on "mark delivered" | Done: live in the brain, read back in procedures 6, 8, 10 and 39. |
+| 4:27 AM | Base | Mokobara issue and message to Rachit; 10 old folders; sheets after a click | Sent by Pratham from the page. Waiting for the links. |
+| 4:27 AM | Eshopbox | UAT warehouse, option (a), then test | Sent by Pratham from the page. Waiting for the test result. |
+| 4:28 AM | Inventory | Draft 1 to Janak | Sent by Pratham from the page. Waiting for the link. |
 
 ## Heavy jobs
 
