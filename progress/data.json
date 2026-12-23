@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:31 AM IST",
+  "updated": "24/12/2026, 4:35 AM IST",
   "release": "Not live: the developer list and the prod PR step wait for Pratham's yes in the Darzi session",
   "stages": [
     "Plan",
@@ -18,12 +18,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Round 2 check is ready; the fresh sign-off is running",
+      "stageNote": "Signed off; the merge waits for the full test set",
       "issues": [
         {
           "n": 1,
           "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
-          "s": "signoff",
+          "s": "signed",
           "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
         }
       ],
