@@ -131,6 +131,9 @@ Answers I gave (my reading, not his words):
 | 4:31 AM | Darzi | Developer list and prod PR step | List: round 2 check ready, fresh sign-off running (`d9f8128b`). PR step: full tests running. |
 | 4:34 AM | Darzi | Mustard shirt | Message to Juhu edited and read back. Plan uses the CMS update; on hold for question 22 (customer message). Fault found: a refused status update could still take the stock; fix queued. |
 | 4:35 AM | Darzi | Developer list | Signed off, no blocking findings. Merge waits for the full test set. |
+| 4:42 AM | Darzi | Mustard shirt (IND-461323) | Done, as reported by Darzi: delivered by guarded SQL, 1 unit taken from bin 1922, no customer message queued. Shopify is not told that the item is fulfilled. Undo noted. |
+| 4:40 AM | Darzi | CMS access | Done: 51 store rows for Darzi's login (user 2978), which had none; no role or code change. Undo: delete those 51 rows. |
+| 4:46 AM | Orchestrator | Loop progress link in each session's drawer | Done. Rebuild `progress/data.json` (Darzi), `base.json` and `inventory.json` after every report. |
 
 ## Heavy jobs
 

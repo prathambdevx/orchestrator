@@ -1,0 +1,125 @@
+{
+  "title": "Base loops · progress",
+  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
+  "updated": "24/12/2026, 4:45 AM IST",
+  "release": "No release until Pratham decides (24/12). Stages are read from Base's loop docs",
+  "stages": [
+    "Plan",
+    "Build",
+    "Review",
+    "Sign-off",
+    "Merged"
+  ],
+  "loops": [
+    {
+      "id": "578",
+      "name": "Posting in a channel it is in",
+      "branch": "fix/578-say-any-shared-channel",
+      "level": "",
+      "active": false,
+      "stage": "Review",
+      "stageNote": "Built; the review is next",
+      "issues": [
+        {
+          "n": 578,
+          "t": "The agent refuses to post in a channel it is in",
+          "s": "built"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "581",
+      "name": "A store's ok closes a ticket",
+      "branch": "fix/581-answer-never-closes-unrun-plan",
+      "level": "",
+      "active": false,
+      "stage": "Review",
+      "stageNote": "Review fixes are committed; the simulated run is not repeated yet",
+      "issues": [
+        {
+          "n": 581,
+          "t": "A store's ok closes the ticket although the plan never ran",
+          "s": "fixing"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "582",
+      "name": "Client catalogues stay current",
+      "branch": "fix/582-catalogue-stays-current",
+      "level": "",
+      "active": false,
+      "stage": "Review",
+      "stageNote": "First slice built; checks by the lead are open",
+      "issues": [
+        {
+          "n": 582,
+          "t": "Client catalogues never stay up to date",
+          "s": "built"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "166",
+      "name": "Real reads counted as writes",
+      "branch": "fix/166-keep-real-reads",
+      "level": "",
+      "active": false,
+      "stage": "Review",
+      "stageNote": "Review round 1 is fixed; the re-check is next",
+      "issues": [
+        {
+          "n": 166,
+          "t": "The catalogue counts real reads as writes",
+          "s": "fixing"
+        }
+      ],
+      "confidence": [],
+      "reviews": [
+        "Round 1: 5 harmful, 4 minor, fixed"
+      ]
+    },
+    {
+      "id": "580",
+      "name": "Video frames in later runs",
+      "branch": "fix/580-video-frames-reopen",
+      "level": "",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Issue closed on GitHub",
+      "issues": [
+        {
+          "n": 580,
+          "t": "Video frames are unreadable to later runs",
+          "s": "merged"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "369",
+      "name": "Who-to-tag edits tell nobody",
+      "branch": "fix/369-380-score-and-people-list",
+      "level": "",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Issues 369 and 380 closed on GitHub",
+      "issues": [
+        {
+          "n": 369,
+          "t": "A refused or failed who-to-tag change tells nobody",
+          "s": "merged"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    }
+  ]
+}

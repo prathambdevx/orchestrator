@@ -2,7 +2,7 @@
   "title": "Darzi loops · progress",
   "issueUrl": "",
   "updated": "24/12/2026, 4:35 AM IST",
-  "release": "Not live: the developer list and the prod PR step wait for Pratham's yes in the Darzi session",
+  "release": "Not live. Pratham said yes to the developer list and the prod PR step (24/12)",
   "stages": [
     "Plan",
     "Build",
@@ -24,13 +24,14 @@
           "n": 1,
           "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
           "s": "signed",
-          "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
+          "url": "#A-plan"
         }
       ],
       "confidence": [],
       "reviews": [
         "Round 1 (review + security): 6 problems to fix"
-      ]
+      ],
+      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
     },
     {
       "id": "B",
@@ -46,11 +47,12 @@
           "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
           "s": "building",
           "note": "waits for loop A",
-          "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
+          "url": "#B-plan"
         }
       ],
       "confidence": [],
-      "reviews": []
+      "reviews": [],
+      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
     },
     {
       "id": "C",
@@ -66,11 +68,12 @@
           "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
           "s": "planning",
           "note": "not started",
-          "url": "file:///Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-pr-proof-brief.md"
+          "url": "#C-plan"
         }
       ],
       "confidence": [],
-      "reviews": []
+      "reviews": [],
+      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-pr-proof-brief.md"
     }
   ],
   "later": [],

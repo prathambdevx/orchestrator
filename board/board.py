@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The Orchestrator page at http://127.0.0.1:4340/. It reads every session, and types into one only when Pratham answers a question there.
 Its Clean up button runs his own mac-cleanup script."""
-import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, sys, threading, time
+import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, sys, threading, time, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -107,7 +107,8 @@ def sessions():
     out = []
     for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
         d = live.get(s["sessionId"])
-        row = {"name": s["name"], "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"])}
+        row = {"name": s["name"], "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
+               "progress": "/progress/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else ""}
         if d:
             ids = common.tree(d["pid"], procs, kids)
             jobs = {}
@@ -192,6 +193,17 @@ def session_id(name):
         if s["name"] == NAMES.get(name, name):
             return s["sessionId"]
     return None
+
+
+PAGES = {"Darzi": "darzi-loops-progress.html", "Base": "base-loops-progress.html", "Eshopbox Inventory": "inventory-loops-progress.html",
+         "Eshopbox": "enigma-loops-progress.html"}
+PAGES_DIR = os.path.expanduser(os.environ.get("BOARD_PAGES") or "~/Desktop/HTML View")
+
+
+def progress(name):
+    """Path of a session's loop progress page, or None."""
+    p = os.path.join(PAGES_DIR, PAGES[name]) if name in PAGES else ""
+    return p if p and os.path.isfile(p) else None
 
 
 MAX_IMAGES, MAX_IMAGE = 4, 10_000_000
@@ -292,11 +304,11 @@ def answer(body):
 
 
 class Handler(http.server.BaseHTTPRequestHandler):
-    def reply(self, code, text, kind="application/json"):
+    def reply(self, code, text, kind="application/json", extra=()):
         raw = text.encode()
         self.send_response(code)
         for k, v in (("Content-Type", kind + "; charset=utf-8"), ("Content-Length", str(len(raw))), ("Cache-Control", "no-store"),
-                     ("X-Frame-Options", "DENY"), ("Cross-Origin-Resource-Policy", "same-origin")):
+                     ("X-Frame-Options", "DENY"), ("Cross-Origin-Resource-Policy", "same-origin"), *extra):
             self.send_header(k, v)
         self.end_headers()
         self.wfile.write(raw)
@@ -314,6 +326,11 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self.reply(200, CACHE["json"])
         if path == "/clean":
             return self.reply(200, json.dumps(cleanup.status()))
+        page = progress(urllib.parse.unquote(path[10:])) if path.startswith("/progress/") else None
+        if page:
+            with open(page, encoding="utf-8") as f:
+                # Its own origin: a script in a progress page can never read the key or send an answer.
+                return self.reply(200, f.read(), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"),))
         self.reply(404, "{}")
 
     def do_POST(self):

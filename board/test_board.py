@@ -2,7 +2,7 @@
 import base64, http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"))
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import board, send
 
@@ -177,6 +177,15 @@ class Board(unittest.TestCase):
             self.assertEqual(call("POST", "/answer", {**good, "Origin": "https://evil.example"}), 403)
             self.assertEqual(call("GET", "/", {"Host": "evil.example"}), 403)
             self.assertEqual(self.sent, [])
+            with open(os.path.join(TMP, "darzi-loops-progress.html"), "w") as f:
+                f.write("<p>loops</p>")
+            c = http.client.HTTPConnection("127.0.0.1", 4399)
+            c.request("GET", "/progress/Darzi")
+            r = c.getresponse()
+            self.assertEqual((r.status, r.read()), (200, b"<p>loops</p>"))
+            self.assertNotIn("allow-same-origin", r.getheader("Content-Security-Policy"))
+            for other in ("/progress/Base", "/progress/..%2Fkey", "/progress/"):
+                self.assertEqual(call("GET", other, {}), 404)
             self.assertEqual(call("POST", "/answer", good), 200)
             self.assertEqual(len(self.sent), 1)
         finally:
