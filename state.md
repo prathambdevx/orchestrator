@@ -25,11 +25,10 @@ Last update: 24/12/2026, 2:44 PM IST.
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 58 | Fix a limit before Darzi stops | Darzi | Darzi is not slow: a simple command takes about 1.5 s. But it is close to a second fault that Base already fixed. Darzi passes its settings to each run in one piece, and Linux allows only so much: it is at 87% of the limit, and it grows each day. At 100% no run starts and Darzi answers nobody. May Darzi merge the fix from Base, after its tests, review and security review? | Yes: it is the same fix that Base made on 22/12, and a full stop would be silent until somebody asks Darzi | Darzi | the merge of this fix | *Yes, merge it after the tests and reviews // Show me the change first // No |
-| 60 | Correction to Mittal, FOS | Eshopbox | Send draft 25 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? It says the cause is our new POS, not Eshopbox. I changed one line to "most likely", because it is not proven that the two orders explain the exact one extra unit. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
 | 65 | Reply to Raj: customer id by email | Darzi | One click to send draft 30 to Raj in the DM. You told me to send it, and Darzi needs your yes in its own session. This click reaches Darzi directly. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
-| 66 | Reply to Jinang about the POS fix | Eshopbox | Post draft 31 as you in #bsc-retailos-internal, as a reply under your 2:12 PM message? It says the fix belongs in the new POS, and that you are building it now. | Yes | Eshopbox | Jinang's question | *Yes, post it // Change it first // No, do not post |
+| 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -608,6 +607,20 @@ Last update: 24/12/2026, 2:44 PM IST.
 > *Next*
 > • I am building this fix now, with tests, and will test it on UAT (POS order → store stock −1 → move to Eshopbox → Eshopbox stock −1) before raising the PR to uat.
 
+### Draft 32, Correction to Mittal, FOS (NOT sent)
+
+> Hi Mittal,
+>
+> One more update on BOM-LON-HE-1754-BLACK-M: the cause is on our side, not Eshopbox's.
+>
+> - Our new POS app creates Shopify orders without reserving stock.
+> - Two new POS orders (IND-473062 and IND-473873) took this size from Eshopbox, but Shopify did not reduce Eshopbox's stock for them.
+> - That is most likely why Shopify still showed stock at Eshopbox after Eshopbox had none, and the 8 website and app orders came back unfulfillable.
+> - Shivani from Eshopbox found the same on a call today.
+> - We are working on the fix on our side.
+>
+> Pratham
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -679,6 +692,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 1:06 PM | Send the mail to Amol, Mayur and Shivani (question 54) | "I choose: Yes, send it now" | His answer on the page, sent to Eshopbox |
 | 24/12, 2:20 PM | v0.3.42 roll-out | "i have rolled out to all clients" | He did the roll-out himself; Base only verifies. |
 | 24/12, 2:23 PM | Shivani mail | "shivani has already sent me a mail for this updated doc , send in that mail as reply" | Reply on Shivani's mail thread, not a new mail. |
+| 24/12, 2:44 PM | Where the Shopify stock fix goes | "when u fix make sure it only changes behaviour for eshopbox deduction" | Fix in Enigma for Eshopbox routing only; website, Shopify POS and BSC stock unchanged. |
 
 Answers I gave (my reading, not his words):
 
@@ -856,6 +870,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:40 PM | Eshopbox | Draft reply to Jinang | On the page. Eshopbox also builds the fix in the POS repo on his instruction there; no PR or merge without his yes. Not sent. |
 | 24/12, 2:42 PM | Base | Fix confirmed on the live TWT server | Base's report: first two commands on v0.3.42 took 0.6 s and 0.3 s (2:37 PM); the last ten on v0.3.41 took 88 to 184 s. All 5 secret-named files are on the block list (list read, no file opened). Small sample; only TWT measured. |
 | 24/12, 2:44 PM | Base | Live test in TWT's test channel | Pratham asked from the page: test v0.3.42 in TWT's test channel and note the timings. Passed to Base. |
+| 24/12, 2:44 PM | Eshopbox | Fix moves to Enigma (Eshopbox deduction only) | Eshopbox's report of his direction: the fix is in Enigma, only for Eshopbox-routed new POS items, behind a switch that is off in prod. The Jinang draft (66) is withdrawn; the Mittal mail gets a new last line. Nothing sent. (Withdrawn: question 66.) (Withdrawn: question 60.) |
 
 ## Heavy jobs
 
