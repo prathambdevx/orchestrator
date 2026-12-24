@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:08 AM IST.
+Last update: 25/12/2026, 1:10 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1172,6 +1172,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:07 AM | Base | Pulse: csm rule being built; mock-up updated | Four of the last points committed; csm list and 'fix this <link>' next. The Slack mock-up shows the create rule. |
 | 25/12, 1:07 AM | Base | No approval for CSMs and developers on Pulse | Pratham to Base with a screenshot of the Pulse approval table: no approval needed for any of it for CSMs and developers. That includes delete and cards that email the client. |
 | 25/12, 1:08 AM | Base | Base building the wider Pulse rule | Listed CSMs and developers do any Pulse action without approval, from any channel or DM; database or other-system changes still wait. Bot asks the same person once when a delete would also remove unnamed cards. Mock-up updated. |
+| 25/12, 1:10 AM | Base | Shopify token questions | Pratham asked Base: does base alone stop writes with the client's full-scope Shopify token; how would a client set up a read-only app; how would approved writes work later. Base answers; suggestion only. |
 
 ## Heavy jobs
 
