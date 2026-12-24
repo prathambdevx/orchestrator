@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:23 PM IST.
+Last update: 24/12/2026, 2:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -26,8 +26,8 @@ Last update: 24/12/2026, 2:23 PM IST.
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 58 | Fix a limit before Darzi stops | Darzi | Darzi is not slow: a simple command takes about 1.5 s. But it is close to a second fault that Base already fixed. Darzi passes its settings to each run in one piece, and Linux allows only so much: it is at 87% of the limit, and it grows each day. At 100% no run starts and Darzi answers nobody. May Darzi merge the fix from Base, after its tests, review and security review? | Yes: it is the same fix that Base made on 22/12, and a full stop would be silent until somebody asks Darzi | Darzi | the merge of this fix | *Yes, merge it after the tests and reviews // Show me the change first // No |
 | 60 | Correction to Mittal, FOS | Eshopbox | Send draft 25 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? It says the cause is our new POS, not Eshopbox. I changed one line to "most likely", because it is not proven that the two orders explain the exact one extra unit. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
-| 61 | Correction to Eshopbox, NAVY-40 | Eshopbox | Send draft 26 to Amol, Mayur and Shivani as a reply to all on your 1:06 PM mail ("Unfulfilled Orders")? It says to ignore point 3, because the cause is our new POS. I changed "We are fixing" to "We have asked for a fix", because nobody has confirmed a fix yet. | Yes | Eshopbox | Eshopbox may be looking for a fault that is ours | *Yes, send it // Change it first // No, do not send |
 | 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
+| 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -569,6 +569,11 @@ Last update: 24/12/2026, 2:23 PM IST.
 > Thanks,
 > Pratham
 
+### Draft 28, Short reply to Shivani's call summary (NOT sent)
+
+> Confirmed on our side: the new POS sends no inventory_behaviour, so Shopify uses bypass. We have asked for the fix on priority. We will move the -RM orders to CH10740.
+> Point 3 of my 1:06 PM mail is answered by this; point 4 (IND-474192) still stands.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -805,6 +810,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:20 PM | Base | v0.3.42 on all clients, done by Pratham | His answer to question 53: "i have rolled out to all clients". Base checks the version per client, a real command time on TWT and the secret-file block. |
 | 24/12, 2:23 PM | Eshopbox | Shivani mail approved, as a reply to their mail | His answer to question 62: "Yes, send it" and "shivani has already sent me a mail for this updated doc , send in that mail as reply". Passed to Eshopbox. |
 | 24/12, 2:23 PM | Darzi | Merge of the settings fix approved | His answer to question 58: "Yes, merge it after the tests and reviews". Passed to Darzi. |
+| 24/12, 2:24 PM | Eshopbox | Shivani mail sent; shorter reply to Shivani's call summary | Question 62 sent at 2:23 PM as a reply on Shivani's mail (Eshopbox's report). Shivani already summed up the call at 2:07 PM, with a written OK for -RM orders on the new channel ID, so the longer correction (61) is replaced by a short reply. (Withdrawn: question 61.) |
 
 ## Heavy jobs
 
