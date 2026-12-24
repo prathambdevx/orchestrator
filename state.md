@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:48 PM IST.
+Last update: 24/12/2026, 4:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -979,6 +979,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:47 PM | Darzi | Missing staff email looks temporary; 6 more orders | Darzi counted on prod: 0 of about 1,800 orders 17-22/12; 17 on 23/12; 3 on 24/12, none since 1:33 PM. Likely cause (not proven): Shopify POS stopped offering staff assignment. Question 88 replaced. (Withdrawn: question 88.) |
 | 24/12, 4:47 PM | Base | 'Checking now.' on main; long messages back to fixing | From Base: 35eead280 at 4:52 PM, not released. Review of the long-message change found 3 real faults. |
 | 24/12, 4:48 PM | Base | Time correction: 35eead280 at 4:47 PM | Base: the commit went to main at 4:47 PM, not 4:52 PM. |
+| 24/12, 4:50 PM | Darzi | His yes to ask about the 6 more orders | Question 90: "Yes, ask them". The page sends it to Darzi; not confirmed posted. |
 
 ## Heavy jobs
 
