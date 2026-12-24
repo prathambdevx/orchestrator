@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:13 PM IST.
+Last update: 24/12/2026, 6:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1016,6 +1016,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:12 PM | Base | Agent must never close a PR by itself | Pratham from the page: agent should never close a PR on its own. Passed to Base. posx-comet-backend #521 is CLOSED (6:10 PM, base uat, branch fix/td-dev-hp5ong94or-2). |
 | 24/12, 6:12 PM | Darzi | Question 93: ask the two stores first | His answer: ask Kemps Corner and Gurugram before moving the 6 items. The page sends it to Darzi. |
 | 24/12, 6:13 PM | Base | Never-close-a-PR in plan; long messages and #600 back to build | From Base, 6:22 PM: the 7-day close is in src/codefix/staging-watch.ts. Sign-off found one fault in long messages. #600 design changes: internal words never enter the store's session. |
+| 24/12, 6:14 PM | Base | #602: never close a PR, in build | From Base: issue #602. Base closes a staging PR itself in 3 cases (7 days unmerged, a later step fails, a retry). All three go; a person's Stop click may still close. Darzi has only case 2. |
 
 ## Heavy jobs
 
