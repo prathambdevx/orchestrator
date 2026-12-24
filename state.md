@@ -1071,6 +1071,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:59 PM | Base | Three PRs closed and reopened | Comet closed #522, admin #139 and store #308 at 7:55 PM; Base reopened all three by 7:58 PM. Checked on GitHub: all open. |
 | 24/12, 8:03 PM | Inventory | Draft to Janak: did you test it | Pratham from the page asked for a draft to Janak in #vendor-stock about testing fabric creation and vendor stock update with Darzi. Draft on the page, not sent. |
 | 24/12, 8:04 PM | Inventory | Question 100: send the Janak message, tagging Janak | His answer: "Yes, send it, tag him as well". The page sends it to Eshopbox Inventory. |
+| 24/12, 8:04 PM | Inventory | Janak message posted | Posted in #vendor-stock at 8:04 PM, Janak tagged: https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798122863030349 |
 
 ## Heavy jobs
 
