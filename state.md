@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 5:14 PM IST.
+Last update: 24/12/2026, 5:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -990,6 +990,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:57 PM | Eshopbox | He wants the stock fix live after UAT, then the HTML | From the page: make the change live so inventory stays in sync, UAT tests passed first, then show the HTML. Prod merge and switch need one clear yes after he sees the page. |
 | 24/12, 5:13 PM | Base | #600 in review; blocker signed off | From Base: #600 Opus review plus privacy review running; release blocker signed off, last checks then merge; long messages still fixing. |
 | 24/12, 5:14 PM | Base | Release blocker merged | From Base: main 812618a90 at 5:14 PM, not released. |
+| 24/12, 5:22 PM | Base | #600 back to fixing | From Base, 5:23 PM: two reviews found 8 blocking faults (internal names, links or words could reach a store; the check could replace a good reply or drop a tag). |
 
 ## Heavy jobs
 
