@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:06 AM IST.
+Last update: 25/12/2026, 1:07 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1168,6 +1168,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:01 AM | Base | #605 and #606 merged | Merged to main as fac863c6d at 1:00 AM, not released. Approved deletes: sign-off done, merging next. Pulse, #603, #604 fixing. |
 | 25/12, 1:05 AM | Base | Approved deletes merged | Merged to main at 1:05 AM, not released. Left before the full test run: #603, #604, Pulse. At the release, each live client database needs DELETE for the write login; needs his yes then. |
 | 25/12, 1:06 AM | Base | He agrees with the Pulse design | Pratham to Base from the page. |
+| 25/12, 1:07 AM | Base | Pulse: csm rule being built; mock-up updated | Four of the last points committed; csm list and 'fix this <link>' next. The Slack mock-up shows the create rule. |
 
 ## Heavy jobs
 
