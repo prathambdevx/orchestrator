@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:36 PM IST.
+Last update: 24/12/2026, 2:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -29,6 +29,7 @@ Last update: 24/12/2026, 2:36 PM IST.
 | 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
 | 65 | Reply to Raj: customer id by email | Darzi | One click to send draft 30 to Raj in the DM. You told me to send it, and Darzi needs your yes in its own session. This click reaches Darzi directly. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
+| 66 | Reply to Jinang about the POS fix | Eshopbox | Post draft 31 as you in #bsc-retailos-internal, as a reply under your 2:12 PM message? It says the fix belongs in the new POS, and that you are building it now. | Yes | Eshopbox | Jinang's question | *Yes, post it // Change it first // No, do not post |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -591,6 +592,22 @@ Last update: 24/12/2026, 2:36 PM IST.
 > take the one where email matches exactly, it's a search so it can return more than one. the same email can also have separate customers for India, US and UAE, check storeName for that
 > no match gives an empty customers list
 
+### Draft 31, Reply to Jinang about the POS fix (NOT sent)
+
+> @Jinang Checked: this fix is in the new POS, not in Enigma.
+>
+> *Who creates the order*
+> • IND-474192: Shopify shows the order was placed by the new POS app "Point of Sale" (app 429133463553) at 3:02:23 PM, with till code #ORD-740334.
+> • Enigma's app only moved the item to Eshopbox 8 seconds later.
+> • Enigma has no Shopify order-create call anywhere. It only imports the order and moves its fulfilment orders.
+>
+> *What to change (repo devx-commerce/BSC, same on prod and uat)*
+> • `apps/backend/src/jobs/push-pos-order-outbox.ts`: in the `client.createOrder({...})` call (about line 1230), add `inventory_behaviour: "decrement_ignoring_policy"`.
+> • `apps/backend/src/modules/shopify-sync/services/shopify-rest-client.ts`: add `inventory_behaviour` to the `ShopifyRestOrderInput` type (about line 488).
+>
+> *Next*
+> • I am building this fix now, with tests, and will test it on UAT (POS order → store stock −1 → move to Eshopbox → Eshopbox stock −1) before raising the PR to uat.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -836,6 +853,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:31 PM | Darzi | Customer-id reply sent to Raj | Darzi's report: sent once at 2:31 PM, read back, matches the draft. |
 | 24/12, 2:33 PM | Eshopbox | Jinang: the inventory_behaviour fix belongs in Enigma | Pratham asked from the page to check and confirm. Passed to Eshopbox, read-only. |
 | 24/12, 2:36 PM | Eshopbox | Confirmed: the new POS creates the Shopify order, not Enigma | Eshopbox's report: Shopify order events show the new POS app creating IND-474192 and IND-476075; Enigma only moves the fulfillment location seconds later. Fix in BSC POS jobs/push-pos-order-outbox.ts createOrder body. |
+| 24/12, 2:40 PM | Eshopbox | Draft reply to Jinang | On the page. Eshopbox also builds the fix in the POS repo on his instruction there; no PR or merge without his yes. Not sent. |
 
 ## Heavy jobs
 
