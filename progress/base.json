@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 8:39 PM IST",
+  "updated": "24/12/2026, 9:11 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -437,7 +437,7 @@
       "level": "",
       "active": true,
       "stage": "Review",
-      "stageNote": "Real model 12/12 true; 5 review faults being fixed, then sign-off",
+      "stageNote": "Fixing review findings",
       "issues": [
         {
           "n": 600,
@@ -545,12 +545,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Built; 1735 tests pass; review, then sign-off",
+      "stageNote": "Review corrections; tests running",
       "issues": [
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -563,12 +563,12 @@
       "level": "L3",
       "active": true,
       "stage": "Build",
-      "stageNote": "An update could delete rows without a click; now counts deleted rows and undoes if not approved",
+      "stageNote": "Last old-against-new comparison",
       "issues": [
         {
           "n": 0,
           "t": "An approved SQL delete is refused by the write login",
-          "s": "fixing"
+          "s": "building"
         }
       ],
       "confidence": [],
@@ -580,13 +580,13 @@
       "branch": "fix/no-repeat-question",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Issue #603; started",
+      "stage": "Review",
+      "stageNote": "Built; 23 new tests pass; also fixes the untagged answer",
       "issues": [
         {
           "n": 0,
           "t": "The same question is posted a second time",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],

@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:07 PM IST.
+Last update: 24/12/2026, 9:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1077,6 +1077,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 8:39 PM | Base | #602 in review | From Base: built, new tests fail 9 of 10 on old code and pass on new; 1735 code-fix tests pass; Opus review, then sign-off. |
 | 24/12, 8:53 PM | Base | fseventsd holds several GB | macOS file-events service (PID 324) holds 2.2 to 3.5 GB and limits how many tests can run. Only he can restart it (needs the Mac password). |
 | 24/12, 9:07 PM | Base | He restarted fseventsd; question 101 done | About 9:07 PM he ran it: 3.5 GB freed, 4.8 GB free. Base runs two tests again. (Withdrawn: question 101.) |
+| 24/12, 9:11 PM | Base | #603 in review; others fixing | From Base: #603 built (also fixes the untagged answer from the asked person); #602 and #600 fixing review findings; approved deletes last comparison. |
 
 ## Heavy jobs
 
