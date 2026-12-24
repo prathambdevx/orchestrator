@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:46 PM IST.
+Last update: 24/12/2026, 3:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -914,6 +914,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:45 PM | Darzi | He says: fix the generic first reply in Darzi and base | From the page: "and fix in both darzi and base". Taken as yes to the recommended wording. Passed to both. (Withdrawn: question 71.) |
 | 24/12, 3:46 PM | Eshopbox | 3 stuck items of the store thread | Eshopbox: stuck at PRE_CONFIRMED_PENDING since routing lacked a staff email on 23/12; Eshopbox packed them today 9:04 and 9:10 AM. Fix: status update to ORDERED for lines 1104251, 1104276, 1104277. Waits for Pratham's yes. |
 | 24/12, 3:46 PM | Base | Second tag: base works; not the same code as Darzi | Base: both messages are read before the answer (same on v0.3.42 and main; 69 tests pass; 4 real holds in TWT logs). Design is shared, commits differ. Darzi's later fix 61c7427b has 3 parts missing in base (read in code, not reproduced). Base changes its order line to 'Checking now.' (its test bans a promise). |
+| 24/12, 3:48 PM | Base | Base loop states at 3:48 PM | From Base, written to the progress page. |
 
 ## Heavy jobs
 
