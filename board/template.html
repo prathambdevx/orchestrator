@@ -53,6 +53,7 @@ button.rw:hover .rn{color:var(--accent)}
 .panel .rw{min-height:48px}
 .panel .rn,.panel .rs{white-space:normal}
 @media(max-width:1000px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}.nodes{grid-template-columns:minmax(0,1fr)}.wires{display:none}.hubtop{margin-bottom:12px}.working{display:inline-flex}.page .top,.page main{padding-left:16px;padding-right:16px}}
+.gtog{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}.gtog .age{margin-left:auto}.rows[hidden]{display:none}
 </style>
 </head>
 <body>
@@ -95,6 +96,7 @@ const ICON = {
 const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA", "Enigma Migration": "EM" };
 const SESSION = { "Inventory": "Eshopbox Inventory" };
 const STAGE = { planning: ["Not started", ""], building: ["Building", "t"], built: ["Built", "t"], review: ["In review", "a"], fixing: ["Fixing review findings", "a"], signoff: ["Final sign-off", "t"], signed: ["Signed off", "g"], merged: ["Merged", "g"], invalid: ["Not valid", ""] };
+let showDone = false; try { showDone = localStorage.getItem("showDone") === "1" } catch (e) {}
 const typed = {}, sent = (q) => (D.answers || {})[q["Question"]];
 let D = null, filter = "All", openKey = null, lastFocus = null;
 
@@ -140,8 +142,10 @@ function draw() {
   const groups = [["Urgent", "r"], ["Blocks work", "a"], ["Not blocking", ""], ["Answered", "g"]].map(([g, c]) => [g, c, qs.filter((q) => group(q) === g)]).filter((g) => g[2].length);
   put("questions", card("ask", "Waiting for you", "Open one to answer it", `${D.questions.filter((q) => !sent(q)).length} open`,
     `<div class="pills">${who.map((w) => `<button class="pill" data-filter="${esc(w)}" aria-pressed="${w === filter}">${esc(w)}</button>`).join("")}</div>` +
-    groups.map(([g, c, list]) => `<h3 class="ghead"><span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span><span class="age">${count(list.length, "question")}</span></h3><div class="rows">` +
-      list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`).join("")));
+    groups.map(([g, c, list]) => { const done = g === "Answered", pill = `<span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span>`, n = `<span class="age">${count(list.length, "question")}</span>`;
+      return (done ? `<h3 class="ghead"><button class="gtog" data-done aria-expanded="${showDone}"><span class="chev" aria-hidden="true">${showDone ? "▾" : "▸"}</span>${pill}${n}</button></h3>` : `<h3 class="ghead">${pill}${n}</h3>`) +
+      `<div class="rows"${done && !showDone ? " hidden" : ""}>` +
+      list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
 
   part("Mac health", () => drawMac(D.mac, team));
 
@@ -391,7 +395,7 @@ async function sendAnswer(id, text, yes) {
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-out],[data-in],[data-new],[data-join],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-out],[data-in],[data-new],[data-join],[data-done],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
   if (t.dataset.out) { if (sure === t.dataset.out) return changeTeam("remove", sure); sure = t.dataset.out; panel(openKey, true); return document.querySelector(`[data-out="${CSS.escape(sure)}"]`)?.focus({ preventScroll: true }); }
@@ -400,6 +404,7 @@ document.addEventListener("click", (e) => {
   if ("join" in t.dataset) return changeTeam("add", chosen);
   if (t.dataset.file) { e.preventDefault(); return openFile(t.dataset.session, t.dataset.file); }
   if (t.dataset.more) { more.has(t.dataset.more) ? more.delete(t.dataset.more) : more.add(t.dataset.more); panel(openKey, true); return document.querySelector("[data-more]")?.focus({ preventScroll: true }); }
+  if ("done" in t.dataset) { showDone = !showDone; try { localStorage.setItem("showDone", showDone ? "1" : "") } catch (e) {} draw(); return document.querySelector("[data-done]")?.focus(); }
   if (t.dataset.open) panel(t.dataset.open); else if (t.dataset.filter) { filter = t.dataset.filter; draw(); } else if (t.dataset.clean) startClean(t.dataset.clean === "dry"); else if (t.dataset.pick) { const id = $("say").dataset.id, i = +t.dataset.pick; if (picked[id] === i) delete picked[id]; else picked[id] = i; acts(); $("say").focus({ preventScroll: true }); } else if (t.dataset.unpic) { pics().splice(+t.dataset.unpic, 1); drawPics(); acts(); $("say").focus({ preventScroll: true }); } else if ("send" in t.dataset) sendTyped(); else if (t.dataset.say) sendAnswer($("say").dataset.id, t.dataset.say, t.dataset.yes); else close();
 });
 document.addEventListener("keydown", (e) => {
