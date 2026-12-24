@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 8:03 PM IST.
+Last update: 24/12/2026, 8:04 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -776,6 +776,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:35 PM | PRs Comet closes at 7:54 PM | "Yes, reopen all three" | Base reopens posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 right after Comet closes them. |
 | 24/12, 6:39 PM | SQL deletes | "what iwa nted is that even the delete calls should hve been sent to approval" | A delete goes to approval like other writes, and an approved delete must work. |
 | 24/12, 7:39 PM | Darzi's two reply faults | "Yes, fix both ask base as well if it hs this bug" | Darzi fixes both; Base checks and fixes the same if it has them. |
+| 24/12, 8:04 PM | Message to Janak about testing | "Yes, send it tag him as well" | Send the draft in #vendor-stock as Pratham, with an @Janak tag. |
 
 Answers I gave (my reading, not his words):
 
@@ -1069,6 +1070,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:50 PM | Base | #600: 5 faults from review | From Base: real model 12 of 12 true; reviews found 5 faults; fixing, then one fresh sign-off. |
 | 24/12, 7:59 PM | Base | Three PRs closed and reopened | Comet closed #522, admin #139 and store #308 at 7:55 PM; Base reopened all three by 7:58 PM. Checked on GitHub: all open. |
 | 24/12, 8:03 PM | Inventory | Draft to Janak: did you test it | Pratham from the page asked for a draft to Janak in #vendor-stock about testing fabric creation and vendor stock update with Darzi. Draft on the page, not sent. |
+| 24/12, 8:04 PM | Inventory | Question 100: send the Janak message, tagging Janak | His answer: "Yes, send it, tag him as well". The page sends it to Eshopbox Inventory. |
 
 ## Heavy jobs
 
