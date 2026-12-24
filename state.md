@@ -65,6 +65,7 @@ Last update: 25/12/2026, 1:10 AM IST.
 | 113 | Build #607 (UAT database per client) | Base | Build #607, a UAT database route for each client in a shared account? Eume and Comet share one UAT account, so the second bot cannot get its UAT database. Nothing leaks and prod is not affected. | Yes, right after the big release | Base | one of Eume or Comet has no UAT database | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 | 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
 | 115 | Sensory AWS login and password | Base | Log in to Sensory's AWS so it can be checked: run `aws login --profile sensory --region ap-south-1`, then use IAM user Pratham, the password in Kris's DM and your MFA code. That password was also printed in one local session log by mistake: change it after you log in and delete the DM message. | Log in, then change the password | Agents - Client | the Sensory server check | *I have logged in // It says access denied // Later |
+| 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1173,6 +1174,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:07 AM | Base | No approval for CSMs and developers on Pulse | Pratham to Base with a screenshot of the Pulse approval table: no approval needed for any of it for CSMs and developers. That includes delete and cards that email the client. |
 | 25/12, 1:08 AM | Base | Base building the wider Pulse rule | Listed CSMs and developers do any Pulse action without approval, from any channel or DM; database or other-system changes still wait. Bot asks the same person once when a delete would also remove unnamed cards. Mock-up updated. |
 | 25/12, 1:10 AM | Base | Shopify token questions | Pratham asked Base: does base alone stop writes with the client's full-scope Shopify token; how would a client set up a read-only app; how would approved writes work later. Base answers; suggestion only. |
+| 25/12, 1:10 AM | Base | Shopify tokens: Base's answers | Agent never gets the token; writes need a second secret (writeSecret) and an Approve. Suggestion: a read-only app at setup, a write app later. Gap: new Shopify apps (since 01/01/2026, per Base's reading of Shopify docs) give 24-hour tokens; base accepts only fixed tokens. |
 
 ## Heavy jobs
 
