@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 5:22 PM IST",
+  "updated": "24/12/2026, 5:37 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -455,7 +455,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Review found 3 faults: lost links and emoji, old words on a changed follow-up, an unproven 'exact words' relay",
+      "stageNote": "Works with the real model; 2 small faults left, then sign-off",
       "issues": [
         {
           "n": 0,

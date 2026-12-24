@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 5:22 PM IST.
+Last update: 24/12/2026, 5:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -991,6 +991,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:13 PM | Base | #600 in review; blocker signed off | From Base: #600 Opus review plus privacy review running; release blocker signed off, last checks then merge; long messages still fixing. |
 | 24/12, 5:14 PM | Base | Release blocker merged | From Base: main 812618a90 at 5:14 PM, not released. |
 | 24/12, 5:22 PM | Base | #600 back to fixing | From Base, 5:23 PM: two reviews found 8 blocking faults (internal names, links or words could reach a store; the check could replace a good reply or drop a tag). |
+| 24/12, 5:37 PM | Base | Long messages: 2 small faults left | From Base, 5:39 PM: works with the real model (27 runs correct, Slack simulated); 2 blocking faults left (a login inside a link; words changed without telling). |
 
 ## Heavy jobs
 
