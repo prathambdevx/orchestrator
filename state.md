@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:34 AM IST.
+Last update: 25/12/2026, 2:36 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -55,7 +55,6 @@ Last update: 25/12/2026, 2:34 AM IST.
 | 98 | Fix 2 faults in Darzi's code | Darzi | May Darzi fix two faults in its code? (1) It posted an old question again although its own plan said to post nothing. (2) It does not start when a store replies in a thread that began with Darzi's own post (Kemps Corner waited about 10 minutes). | Yes, both | Darzi | the same faults can happen again | *Yes, fix both // No |
 | 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
-| 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
 | 107 | Pulse token per project | Base | The Pulse token from Malay opens every DevX project. Before the Pulse plugin goes live on a client, should Malay make a one-project token? | Yes: a client server should not hold a token that opens every project | Base | Pulse going live on a client, not the build | *Yes, ask Malay for a one-project token // No, use the shared token; our code keeps the bot to its project |
 | 108 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same checks again. It needs your AWS login for each account. | Yes, both | Agents - Client | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
 | 109 | Slack webhook written in twt-infra | Base | twt-infra has a Slack webhook address written in plain text (alerts_lambda.tf line 42). Anyone with the repo can post to that Slack channel. Should Agents - Client make a new one, keep it in Secrets Manager and turn the old one off? Not tested whether the old one still works. | Yes | Agents - Client | nothing | *Yes, replace it // No, leave it |
@@ -66,6 +65,10 @@ Last update: 25/12/2026, 2:34 AM IST.
 | 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
 | 115 | Sensory AWS login and password | Base | Log in to Sensory's AWS so it can be checked: run `aws login --profile sensory --region ap-south-1`, then use IAM user Pratham, the password in Kris's DM and your MFA code. That password was also printed in one local session log by mistake: change it after you log in and delete the DM message. | Log in, then change the password | Agents - Client | the Sensory server check | *I have logged in // It says access denied // Later |
 | 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
+| 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
+| 118 | Darzi: plan completed without running | Darzi | A Darzi plan at Needs approval can end Completed without running, after a board question and an answer that changes nothing. Fix it? A yes covers the merge after tests and review. | Yes | Darzi | tickets can look done when nothing ran | *Yes, fix it // Not now |
+| 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
+| 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1199,6 +1202,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:30 AM | Base | Shopify later: 4:45 AM | Review: every ticket prompt would grow about 41,000 characters, and two setup texts still ask for a second key. Overall 8:30 unchanged. |
 | 25/12, 2:34 AM | Base | Skills check in fix review | The same reviewer checks the fixes. All times unchanged. |
 | 25/12, 2:34 AM | Base | Shopify later: 5:15 AM | Security review: a rare way to hide a change inside a read, and a case where a refund could be sent twice; both being closed. Overall 8:30 unchanged. |
+| 25/12, 2:36 AM | Darzi | Four Darzi builds wait for his yes | From Darzi: (1) hole in the Shopify read check (confirmed on a local copy, not tried on Shopify), (2) plan can end Completed without running, (3) video reading from Base, (4) keep a failed Enigma staging PR open. Question 102 replaced. (Withdrawn: question 102.) |
 
 ## Heavy jobs
 
