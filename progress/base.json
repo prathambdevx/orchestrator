@@ -581,7 +581,7 @@
       "level": "L3",
       "active": false,
       "stage": "Plan",
-      "stageNote": "Proven by running; starts when an agent is free",
+      "stageNote": "Issue #603; fix queued",
       "issues": [
         {
           "n": 0,

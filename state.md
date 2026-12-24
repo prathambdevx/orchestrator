@@ -1057,6 +1057,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:37 PM | Base | Base states at 7:38 PM | Approved deletes in review; #602 and #600 code finished, last tests. Base may run two tests again. |
 | 24/12, 7:39 PM | Darzi | Question 98: fix both faults, and check base | His answer: "Yes, fix both ask base as well if it hs this bug". The page sends it to Darzi; I asked Base to check both. |
 | 24/12, 7:40 PM | Base | Base has the repeat-question fault | Base: yes, proven by running (auto.ts recorded()/askDecision()), branch fix/no-repeat-question. The no-start fault is partly there (untagged reply starts nothing, no log), not run yet; waits for Darzi's exact case. |
+| 24/12, 7:40 PM | Base | #603 raised; no-start fault not in base | Base: issue #603 for the repeat question; the edited-tag case works in base (followTagEdit, tested). One related case added to #603. Darzi: fix started on fix/repeat-ask-and-edit-tag; #75 live since 7:37 PM. |
 
 ## Heavy jobs
 
