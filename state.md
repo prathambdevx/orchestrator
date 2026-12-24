@@ -295,6 +295,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Sent 12:09 PM to Mayur alone; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
 | 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37): list of new things | Inventory's list is ready. All Enigma parts are already on staging; only the Darzi word-match mark is not merged (its review runs). The list and the go question are on his page. Go-live doc update is running. No prod step. |
 | 24/12, 12:13 PM | Eshopbox | Team list: Enigma Migration removed | Removed on Pratham's word from the page; the session runs on and its place in the session manager is unchanged. This row is about the team, not about Eshopbox. |
+| 24/12, 12:13 PM | Inventory | Correction: a product-module merge to master deploys to prod by itself | Inventory corrected itself; question 37 told Pratham the opposite. Checked by the Orchestrator in bitbucket-pipelines.yml on origin/master. So every master merge there is a prod release and needs his yes first. The Darzi mark has a clean sign-off; its merge waits for question 41. Old deploy token should be rotated. |
 
 ## Heavy jobs
 
