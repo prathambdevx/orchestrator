@@ -762,6 +762,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:16 PM | Wrong email asks in store threads | "why did it ask again if its possible for us to move to ordered withotu staff email delete thst mag sand send correct msg for all threads" | Darzi deletes its email asks and posts the correct message in each thread. |
 | 24/12, 6:20 PM | New-POS stock switch | "Yes, turn it on" | eshopbox.newPosFcStock.enabled = true in prod; the second (Shopify cancel) switch stays off. |
 | 24/12, 6:23 PM | Eshopbox go-live permission | "you dont need my yes for anything just make things live in prod" | Eshopbox session: make its fixes live without asking again. It was said to Eshopbox only, not to other sessions. |
+| 24/12, 6:32 PM | Base copying 3 Darzi second-tag fixes | "After the big release" | Base ports them only after the big release. |
 
 Answers I gave (my reading, not his words):
 
@@ -1032,6 +1033,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:26 PM | Eshopbox | UAT location shift does not happen on prod | Eshopbox, read-only on 8 recent prod orders: the fulfilment order stays at 96163365027. The UAT shift comes from the QA Eshopbox account pointing at the old staging location. The switch stays on. |
 | 24/12, 6:27 PM | Base | Base loop states at 6:27 PM | Long messages in sign-off; #600 and #602 building; #601 waits; three done cards moved to Merged. |
 | 24/12, 6:32 PM | Base | Cleanup script now removes build JARs | Pratham from the page: add unneeded jar files to the cleanup. ~/.local/bin/mac-cleanup now deletes Maven jars over 20 MB in target/ folders, older than 2 hours and not open. Preview: 25 jars, 3.39 GB (5.14 GB in all). Nothing deleted yet. |
+| 24/12, 6:32 PM | Base | Question 73: copy Darzi's 3 fixes after the big release | His answer: "After the big release". The page sends it to Base. |
 
 ## Heavy jobs
 
