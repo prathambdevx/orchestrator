@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 4:23 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 4:26 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** builds the routing retry fix (#75, staging only); checks which reports read the staff email; the stores are asked who sold the 10 items.
+- **Current work:** checks that BSC and Eshopbox can move items on without the staff email, then designs it; builds the routing retry fix (#75).
 - **Last result:** 24/12, 4:13 PM: the item of IND-475907 is Ordered.
 - **Waits for Pratham:** whether Eshopbox items wait for the staff email, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).

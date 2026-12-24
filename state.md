@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:24 PM IST.
+Last update: 24/12/2026, 4:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 24/12/2026, 4:24 PM IST.
 | 81 | Teach Darzi: move items after a late staff email | Darzi | May Darzi learn this rule? After it saves a staff email on an Eshopbox item that is stuck at pre-confirmed pending, the same plan also moves the item to Ordered, and Darzi never says that it moves by itself. It stops the repeat today, before the Enigma code is fixed. The move still goes through approval. | Yes | Darzi | new cases stay stuck until someone moves them | *Yes, teach it // No, wait for the Enigma fix |
 | 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
-| 86 | Should Eshopbox items wait for the staff email? | Eshopbox | Should an Eshopbox item still wait for the seller's email before it moves to Ordered? Eshopbox ships it anyway. Proposal: move it without the email, and give a "seller missing" task where Darzi asks the store, so the seller is still filled in. Store items keep today's check. Not yet checked: which reports or incentives read this email. | Yes, design it, and show the report check first | Eshopbox | this will happen again | *Yes, design it // No, keep the block |
 | 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -740,6 +739,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:09 PM | Staging PRs for the new-POS stock fix | "Yes, after the sign-off is clean" | Raise and merge the staging PRs only after a clean sign-off; no prod step. |
 | 24/12, 4:14 PM | Darzi rule for late staff emails | "Yes teach it , but after code fix will it happen on its own" | Teach the rule now; he wants the code fix to make it automatic. |
 | 24/12, 4:15 PM | Routing retry fix (#75) | "Yes, build it" | Build it, staging only; prod needs a new yes. |
+| 24/12, 4:26 PM | Missing staff email on Eshopbox items | "if i nbsc and in eshopbox if its posible to move to ordered and ahead states without staff email then do so" | Do not block on the email where the systems allow it; Darzi asks the store and saves the email from the reply. |
 
 Answers I gave (my reading, not his words):
 
@@ -967,6 +967,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:23 PM | Eshopbox | Shopify order staff is the store's shared login | Darzi found it; some orders show another store's login. Questions 84 and 85 withdrawn. Ask-the-stores (83) goes on. IND-476070 can get stuck from about 2 AM, not 6 AM. New question: should Eshopbox items wait for the email at all. Unverified: which reports read staff_email. (Withdrawn: question 84.) (Withdrawn: question 85.) |
 | 24/12, 4:23 PM | Darzi | How to post the 4 store questions | DLF correction posted. The 4 questions are not posted: no thread exists and Darzi's board can only reply in a thread. |
 | 24/12, 4:24 PM | Base | Base loop states at 4:25 PM | From Base, written to the progress page. |
+| 24/12, 4:26 PM | Eshopbox | Move Eshopbox items without the staff email | Pratham from the page: if possible in BSC and in Eshopbox, move to Ordered and later states without the staff email; Darzi asks the stores in technology-questions and saves the email from their reply. The Eshopbox part stays here; the Darzi part is passed to Darzi. (Withdrawn: question 86.) |
 
 ## Heavy jobs
 
