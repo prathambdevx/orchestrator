@@ -186,6 +186,8 @@ Answers I gave (my reading, not his words):
 | 7:39 AM | Darzi | Night work | All built and signed off, as reported. Waits for Pratham: 23, 24, 27, 30 and 31. The Slack Approve fix (27) is not built yet. |
 | 8:29 AM | Base | Night work, fourth list | Closed and on main: #473, #586, #565, #422, #551, #552, #593, #587, #579. The batch broke a code rule test on main; repaired in 2006f0e9a (Base's report). Opened: #595. Running: 582 parts 2, 3 and 5; 541 second round. |
 | 9:40 AM | Base | Night work, fifth list | Closed and on main: #541. Opened: #596. Running: 582 parts 2, 3 and 5 (in review; part 3 merges next); batch 424/371/301/307. |
+| 10:37 AM | Base | Night work, sixth list | Closed and on main: #307, #301, #424, #371, #294 (checked on GitHub: 5, the report said 6). #582 parts 2 and 3 on main. Running: 582 parts 4 and 5; 596 with 585; 595 with 266. The full suite waits for Pratham's word. |
+| 10:37 AM | Base | To raise at the release | The database set-up file gives the write login no DELETE right, so on clients set up that way the database refuses an approved SQL delete (Base's report). |
 
 ## Heavy jobs
 
