@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:03 PM IST.
+Last update: 24/12/2026, 3:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -896,6 +896,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:59 PM | Darzi | All four approve any plan, also from the board | Pratham to Darzi from the page. Includes: post the board link and the bsc@devxlabs.ai login with its password in #desk-approvals, tagging Jinang. The password is not copied here. (Withdrawn: question 68.) |
 | 24/12, 2:59 PM | Base | Timing post approved | Question 69: "Yes, post it". Base posts it in #twt-bot-test; not confirmed yet. |
 | 24/12, 3:03 PM | Base | Timing post sent in #twt-bot-test | Base's report: posted by Truth Bot about 3:02 PM. The bot first refused: a post for a person may have at most 300 characters. On Pratham's word in Base it posted as the bot, and now fixes the limit for the big release. |
+| 24/12, 3:05 PM | Darzi | Board logins done; Slack approval of flagged plans in build | Darzi's report: board link and the view-only bsc@ login posted in #desk-approvals; all four can approve on the board; Mridul added to the channel; own logins made for Jinang and Mridul (passwords only in Pratham's Keychain). Slack approval of flagged plans (pop-up with flags) is in build. |
 
 ## Heavy jobs
 
