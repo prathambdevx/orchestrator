@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 4:40 AM IST",
+  "updated": "25/12/2026, 4:43 AM IST",
   "release": "Live: v0.3.42. Estimate (25/12): all merged by 7:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
@@ -718,17 +718,17 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "273 simulated conversations pass",
+      "stageNote": "3 small fixes after review",
       "issues": [
         {
           "n": 612,
           "t": "A reply on a UAT ticket is written but never sent",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:30:00+05:30"
+      "etaAt": "2026-12-25T05:50:00+05:30"
     },
     {
       "id": "607",
