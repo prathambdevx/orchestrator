@@ -61,7 +61,6 @@ Last update: 25/12/2026, 4:13 AM IST.
 | 110 | Tell Kaushal to hold the Comet access | Base | Comet's AWS account is shared with other clients, so full read access would show Comet's agent their infrastructure (base issue #606). Kaushal still has the open request. May Agents - Client post this in the comet-devs thread as you? draft 39 | Yes: do not turn it on until base can limit it | Agents - Client | Kaushal may turn it on | *Yes, send it // Change it first // No |
 | 111 | #606 in the next release | Base | Should the shared AWS account fix (#606) go in the next release? It is built in the same branch as #605, which you already put in this release. Eume and Comet can get AWS access only after it. It adds build and review time. | Yes | Base | release plan; Eume and Comet access | *Yes, in the next release // No, right after it |
 | 112 | Mokobara: load balancer and firewall names | Base | May Agents - Client ask Rachit to add the load balancer and firewall names to Mokobara's agent config? Without them it cannot check load balancer health or blocked IPs. | Yes | Agents - Client | two Mokobara checks | *Yes, ask Rachit // No |
-| 113 | Build #607 (UAT database per client) | Base | Build #607, a UAT database route for each client in a shared account? Eume and Comet share one UAT account, so the second bot cannot get its UAT database. Nothing leaks and prod is not affected. | Yes, right after the big release | Base | one of Eume or Comet has no UAT database | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 | 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
 | 115 | Sensory AWS login and password | Base | Log in to Sensory's AWS so it can be checked: run `aws login --profile sensory --region ap-south-1`, then use IAM user Pratham, the password in Kris's DM and your MFA code. That password was also printed in one local session log by mistake: change it after you log in and delete the DM message. | Log in, then change the password | Agents - Client | the Sensory server check | *I have logged in // It says access denied // Later |
 | 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
@@ -817,6 +816,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:10 AM | Ask Vinay for a Sensory admin invite (question 125) | "this is closed right" | His answer on the page, sent to Agents - Client |
 | 25/12, 4:10 AM | Darzi: read videos like Base (question 119) | "I choose: Yes" | His answer on the page, sent to Darzi |
 | 25/12, 4:11 AM | Darzi: plan completed without running (question 118) | "I choose: Yes, fix it if we already fixed in base port its code" | His answer on the page, sent to Darzi |
+| 25/12, 4:13 AM | Build #607 (UAT database per client) (question 113) | "I choose: Yes, in the big release (release gets later) but firt show what would changei n client repo for this what json would show show before vs after" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1239,6 +1239,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:11 AM | Darzi | Fix plan completed without running: yes | Pratham answered Q118: yes, fix it; if Base already fixed it, port the code. Covers merge after tests and review. |
 | 25/12, 4:13 AM | Base | Shopify signed off, merge 5:00 | Final sign-off yes (0 harmful); 5 small fixes then merge at 5:00. Skills waits for last merges, 6:40. Overall 9:00. |
 | 25/12, 4:13 AM | Darzi | Two Darzi builds started | Darzi: builders running for Q118 (plan closed without running) and Q119 (video reading), separate worktrees. Q117 and Q120 still wait for Pratham. |
+| 25/12, 4:13 AM | Base | #607 goes in the big release | Pratham answered Q113: yes, build it in this release (release gets later); first show what JSON changes in the client repo, before vs after. Waiting for Base's before/after and new time. |
 
 ## Heavy jobs
 
