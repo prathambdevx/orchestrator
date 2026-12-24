@@ -1,10 +1,10 @@
 # Eshopbox
 
-Updated 24/12/2026, 4:04 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 4:06 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** sets the 3 packed store items to Ordered (his yes on question 72), then drafts the store reply.
-- **Last result:** 24/12: the stock fix belongs in the new POS, not in Enigma.
-- **Waits for Pratham:** the correction to Mittal (question 67) and the short reply to Shivani (63).
+- **Current work:** fresh sign-off of the Eshopbox stock fix; watches that the 3 packed items move to shipped.
+- **Last result:** 24/12, 4:05 PM: the 3 packed store items are Ordered.
+- **Waits for Pratham:** the staging PRs, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
 - **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`

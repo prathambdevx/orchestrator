@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:04 PM IST.
+Last update: 24/12/2026, 4:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -34,6 +34,7 @@ Last update: 24/12/2026, 4:04 PM IST.
 | 72 | Prod: set 3 packed items to Ordered | Eshopbox | Set the 3 items of IND-475872 and IND-475878 to Ordered in prod Enigma (lines 1104251, 1104276, 1104277)? Eshopbox already packed them this morning, and Enigma ignored that because of the status. This is one status update per item. It is a prod write. | Yes: the items are packed, and Eshopbox's next event then moves them on | Eshopbox | 3 packed items of the store | *Yes, update the 3 items // No, do not change prod |
 | 73 | Three second-tag fixes from Darzi | Base | Should base copy 3 small fixes from Darzi before the next release? (1) With two team messages, base passes on only the latest. (2) Base can post an approval card while a newer message is waiting. (3) A message that was already read can hold a reply again. Base found these by reading the code; it has not reproduced them. | Copy them after the big release, so the release is not delayed | Base | nothing | *After the big release // Now, into this release // Do not copy them |
 | 74 | Merge the generic reply in Darzi | Darzi | Merge the reply change in Darzi? "Checking the order now, I'll come back here." becomes "Checking now, I'll come back here.", with a test. You asked for it already; this click reaches Darzi directly, and Darzi needs that before it changes what stores read. | Yes | Darzi | the merge | *Yes, merge it // No |
+| 75 | Staging PRs for the Eshopbox stock fix | Eshopbox | May Eshopbox raise and merge the staging pull requests of the new-POS stock fix, so it can be tested on UAT? The switches stay off in prod. The first review found no harmful fault and all tests pass. The second sign-off is still to come. | Yes, after the sign-off is clean | Eshopbox | the UAT test | *Yes, after the sign-off is clean // Show me the test page first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -919,6 +920,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:50 PM | Darzi | Generic reply ready in Darzi, needs his click to merge | Branch fix/generic-first-reply (a1a7bfb4), new test fails on the old text, passes on the new. Darzi needs Pratham's own yes. |
 | 24/12, 4:02 PM | Base | release-small in fixing; test hold for Darzi | Base holds new tests until 4:14 PM. Review found 2 real problems in its fix; fixes written, tests after the hold. 'Checking now.' not on main yet. |
 | 24/12, 4:04 PM | Eshopbox | His yes to set the 3 packed items to Ordered | Question 72: "Yes, update the 3 items". The page sends it to Eshopbox. Not confirmed done yet. |
+| 24/12, 4:06 PM | Eshopbox | 3 store items Ordered; staging PRs wait | Eshopbox: lines 1104251, 1104276, 1104277 are ORDERED at 4:05 PM (his yes); no BSC stock touched. New-POS stock fix: review clean, 3574 tests pass, fresh sign-off next. Staging PRs wait for his yes. |
 
 ## Heavy jobs
 
