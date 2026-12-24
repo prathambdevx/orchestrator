@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:54 PM IST.
+Last update: 24/12/2026, 12:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -22,6 +22,7 @@ Last update: 24/12/2026, 12:54 PM IST.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
 | 45 | Move late-item orders to the new channel id | Eshopbox | New fact: Amol from Eshopbox wrote that an order we create there ourselves should not be on the Shopify channel. Our late-item orders are (38 in the last 10 days). They are the orders with -RM in the number. May the Eshopbox session prepare the change to the new channel id now? It goes to prod only after Eshopbox confirms the id, and after a second yes from you. This replaces my earlier question about the channel id, where I said keep it as it is. | Yes, prepare it: it is one small setting in the code, and the mail to Amol asks for the confirmation | Eshopbox | the fix for late-item orders | *Yes, prepare it, but nothing to prod yet // Wait for the answer from Amol first // No, keep it as it is |
+| 46 | Timeline mail for Amol | Eshopbox | Send draft 13 to Amol, as a reply to all in the mail thread "Re: Unfulfilled Orders"? This is the case from your Fathom call: BOM-SHI-RE-6674-NAVY-40, where Shopify kept showing 3. It gives the exact day and time of each step in IST, answers the points from Amol, and asks five questions, also about the channel id. It has order numbers but no customer names. Mittal, Prince, Vaibhav, Parag, Nitin and Rahil from Eshopbox are in Cc, as on the mail from Amol. | Yes: their tech team needs these times to find the fault | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Send it, and add Mayur in Cc // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -166,6 +167,41 @@ Last update: 24/12/2026, 12:54 PM IST.
 > 1. Why did your Shopify location show 1 unit each time, when you could not ship it?
 > 2. Did each cancel make the same unit available again in Shopify? The timings fit this, but we cannot see your stock history.
 > 3. Is the 1 unit in inward the one that was counted?
+>
+> Thanks,
+> Pratham
+
+### Draft 13, Timeline mail for Amol (NOT sent)
+
+> Hi Amol,
+>
+> Here is the timeline for BOM-SHI-RE-6674-NAVY-40 from our side, for your tech team. All times are IST. "Our check" is the stock that our routing read from Shopify for your location "EShopbox Mumbai FC" (Shopify location 96163365027) at that moment.
+>
+> Friday 18/12
+> - 5:59:55 PM: our check read 3 available at your location. We moved the item of IND-473151 (order of 16/12) to your location (5:59:56 PM).
+>
+> Saturday 19/12
+> - 12:03:17 AM: our check read 3 available. We moved the item of IND-473205 (order of 16/12) to your location (12:03:18 AM).
+> - 12:03:36 AM: "Eshopbox Shipping" marked IND-473205 fulfilled in Shopify from your location (tracking SF4715103522ESX). You packed it at 11:55 AM and dispatched it on Sunday 20/12 at 6:31 PM.
+> - 12:05:24 AM: our system created IND-473151-RM1097744 directly in your order API, not through Shopify, because you had already taken IND-473151 on 16/12 without this item. You packed it at 12:23 PM and dispatched it at 6:43 PM. At 6:43:22 PM our app marked this item fulfilled in Shopify from your location (tracking GS1164588154).
+> - 3:02:31 PM: our check read 3 available. IND-474192 (placed 3:02:23 PM) was put at your location. You sent "fulfillable" at 3:02 PM, but it has not been packed since. Its Shopify fulfilment order is still open at your location.
+> - 7:04:45 PM: our check read 3 available. We moved the item of IND-474366 (POS order, KNK Chennai, placed 7:04:32 PM) to your location. At 7:05:02 PM "Eshopbox Shipping" marked it fulfilled in Shopify (tracking SF4747828375ESX). You packed it on 20/12 at 11:50 AM and dispatched it at 6:06 PM.
+> - 9:39:31 PM: IND-474477 (placed 9:39:23 PM) was put at your location by Shopify at checkout; our check read 2 available after it. You sent "unfulfillable" at 9:39:41 PM (event ESB-bfe0c30d0c7713faa394792e), and we cancelled it with you at 9:39:47 PM.
+>
+> Monday 21/12
+> - 7:18:18 PM: our check read 3 available. We moved IND-474477 to your location again (7:18:21 PM).
+> - 8:00:01 PM: IND-475296 (placed 7:59:54 PM) was put at your location; our check read 1 available after it. You sent "unfulfillable" at 9:32:19 PM (ESB-cf1b9c206181a2a41637e8f1), and we cancelled it at 9:32:23 PM.
+>
+> Tuesday 22/12
+> - 2:01:58 AM: our system created IND-474477-RM1100818 directly in your order API. You sent "unfulfillable" at 2:02:00 AM (ESB-d5e0f32a0c1954c4f18c7fd1).
+> - 8:06:27 PM: the stock at your location was last changed, to 0. On our call you said you ran a zero sync on 22/12 night.
+>
+> Your questions:
+> 1. IND-473151-RM1097744 is not in the adjustment history because we created it in your order API, not in Shopify. The Shopify item of that order was at your location from 18/12 5:59 PM, and it left your location in Shopify when we marked it fulfilled on 19/12 at 6:43 PM.
+> 2. "Bombay Shirt Company: BSC_Import_india_prod" is our app. In the Shopify order history of these orders it only moved items to your location (the times above) and marked IND-473151 fulfilled. Our own request logs for this item from 16/12 to 22/12 hold 22 stock updates, and none of them named your location.
+> 3. Why Shopify still showed 3: we cannot see this from our side. Our checks read 3 at 3:02 PM on 19/12, after the item of IND-473205 had left your location at 12:03 AM; 3 at 7:04 PM, after the item of IND-473151 had also left at 6:43 PM; and 3 again on 21/12 at 7:18 PM. Can your tech team check what set the quantity back to 3 each time? Your Shopify adjustment history for this item should show it.
+> 4. IND-474192 shows "fulfillable" since 19/12 3:02 PM but was never packed. Can you check it?
+> 5. Orders that we create directly in your API (the "-RM" ones) go on channel CH10399 today. Should we send them on CH10740 instead? And returns: we book them with no channel id. Should they carry a channel id, and which one?
 >
 > Thanks,
 > Pratham
@@ -358,6 +394,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:51 PM | Darzi | Stock warning in desk-ops live | Darzi's report: live since 12:48 PM, switch on since 12:49 PM (dbfbd078). No old event caused a post. Not proven until the first real case: that Slack tags the channel. |
 | 24/12, 12:54 PM | Eshopbox | Timeline for Amol (BOM-SHI-RE-6674-NAVY-40), and the channel id | Eshopbox found the case: call of 23/12, 11:30 AM, and Amol's mail. Draft for Amol sent back once: one line did not match its own times. Question 45 is replaced: Amol wrote that orders we create ourselves should not go on the Shopify channel, so the advice to keep it was wrong. |
 | 24/12, 12:54 PM | Inventory | Darzi mark for a one-word match live (question 41) | Inventory's report: live since 12:53 PM (e1f89408), 370 tests pass on the merged result. Works with UAT; nothing went to Enigma prod. |
+| 24/12, 12:55 PM | Eshopbox | Timeline mail for Amol | Corrected by Eshopbox; the draft is on Pratham's page. Not sent. |
 
 ## Heavy jobs
 
