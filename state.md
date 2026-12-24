@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:39 PM IST.
+Last update: 24/12/2026, 9:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1091,6 +1091,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:36 PM | Base | #604 added to the big release | From Base: #604 building. |
 | 24/12, 9:37 PM | Base | #600: 2 new faults from the fixes | From Base: privacy check clean; 2 faults brought in by the corrections; fixing. |
 | 24/12, 9:39 PM | Base | Approved deletes in security review | From Base: built (cfb2888b2), 74 new tests pass, 36 fail on old code; security review, then sign-off. |
+| 24/12, 9:43 PM | Base | Approved deletes: design holds, 1 fault | From Base: security review says every earlier way around approval is caught; 1 harmful fault (a mixed plan could overwrite a changed value) and 5 small ones. |
 
 ## Heavy jobs
 
