@@ -40,6 +40,15 @@
       "worktreePrefixes": [
         "companyOS-"
       ]
+    },
+    {
+      "name": "Agents - Client",
+      "sessionId": "3da5d528-18ea-41bc-b1c0-7821e9a68391",
+      "owns": "all live client agents: questions about them, their repos and brains, and testing them (not base code)",
+      "repos": [
+        "companyOS-notes"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
