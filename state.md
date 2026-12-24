@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:01 AM IST.
+Last update: 25/12/2026, 3:05 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1213,6 +1213,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:57 AM | Base | Remove duplicate Sensory Studio entry | Pratham from the page with a screenshot: delete the not-reporting duplicate 'sensory' row. Passed to Agents - Client, which first checks whether the new Sensory setup reports as 'sensory'. |
 | 25/12, 2:58 AM | Base | Sensory duplicate: safe to delete, needs his yes there | 'sensory' is unused (from a link nobody used); Rachit's bot reports as sensory-studio. No delete button: files edited on the companyOS-admin server, with backup. Sensory brain pushed, agent deployed (v0.3.41, propose); aws and log plugins not on. |
 | 25/12, 3:01 AM | Base | /update later: 5:15; skills 6:00 | /update review: 3 real problems, one serious (the fill step could drop a client's personal-data filter silently); nothing live. Pulse's security fixes in, reviews run. Overall 8:30 stays. |
+| 25/12, 3:05 AM | Base | Sensory: turn incidents on | Pratham from the page: check the Sensory brain repo; if incidents are off, turn them on and push. Passed to Agents - Client with version and server checks. |
 
 ## Heavy jobs
 
