@@ -930,6 +930,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:07 PM | Eshopbox | Store reply for the 3 items needs his yes | Eshopbox: he saw the text but did not approve it; Darzi told to hold it and report if already posted. |
 | 24/12, 4:08 PM | Darzi | His yes to merge the generic reply | Question 74: "Yes, merge it". The page sends it to Darzi; merge not confirmed yet. |
 | 24/12, 4:09 PM | Eshopbox | His yes for the staging PRs | Question 75: "Yes, after the sign-off is clean". The page sends it to Eshopbox. Prod switches stay off. |
+| 24/12, 4:09 PM | Eshopbox | His yes to post the store reply | Question 76: "Yes, post it". The page sends it to Darzi; not confirmed posted yet. |
 
 ## Heavy jobs
 
