@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:10 AM IST.
+Last update: 25/12/2026, 2:22 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1194,6 +1194,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:55 AM | Base | #604 later: 3:30 AM | Final review found the opposite fault (a ticket whose fix is not needed never closes); small fix back to main's behaviour. Overall 8:00 unchanged. |
 | 25/12, 2:05 AM | Base | Overall ETA now 8:30 AM | Skills check moved to 5:45: review found five ways a change could pass unnoticed; all five closed. Overall 8:30. |
 | 25/12, 2:10 AM | Base | #603 merged | Merged to main as a5b1b998c about 2:12 AM, ahead of time; not released; issue closed. |
+| 25/12, 2:22 AM | Base | Shopify and Pulse in review | Shopify one token: two reviews run. Pulse: joined with main; security review of the no-approval part. All times unchanged. |
 
 ## Heavy jobs
 
