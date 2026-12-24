@@ -1,9 +1,9 @@
 # Eshopbox
 
-Updated 24/12/2026, 7:01 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 7:40 PM IST, from the session's report. Questions: see `state.md` by number.
 
 - **Current work:** Order Issues page fixes; the retry fix replay on UAT.
-- **Last result:** Before 7:01 PM: a cancel made in Shopify now also puts the unit back (second switch on).
+- **Last result:** 7:37 PM: the retry fix for stuck Eshopbox items is live.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
