@@ -712,6 +712,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:20 PM | Darzi | Reply to Raj: his words from the page | 1:19 PM, to the Orchestrator: "yes approved send to both him in dm and in another channel he just tagged me in reply int hat thread". Darzi needs his yes in its own terminal (question 56). For the channel thread, Darzi first checks who can read it; the Orchestrator advises no key there. |
 | 24/12, 1:20 PM | Darzi | Reply to Raj: DM and thread in one question | Darzi found the thread: #bsc-retailos-internal, private, 31 members, nobody from outside. One question now covers both messages. Not sent. (Withdrawn: question 56.) |
 | 24/12, 1:21 PM | Darzi | Reply to Raj: yes to both messages | Pratham wrote to Darzi from the page at 1:21 PM: "yes send both" (DM with the real key, thread reply without it). Not confirmed as sent yet. (Withdrawn: question 57.) |
+| 24/12, 1:21 PM | Darzi | Reply to Raj sent | Darzi's report: DM and thread reply sent 1:21 PM; no key in the channel. The DM text is the one Pratham saw in Darzi's terminal, not compared with the page's draft. Open: Raj confirms the IPs, Pratham whitelists them in MSG91, then the DM with the key is deleted on his word. |
 
 ## Heavy jobs
 
