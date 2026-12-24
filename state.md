@@ -1198,6 +1198,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:29 AM | Base | Pulse later: 5:00 AM | Security review found three rare ways to trick the no-approval path; closing all. Real UAT test passed. Overall 8:30 unchanged. |
 | 25/12, 2:30 AM | Base | Shopify later: 4:45 AM | Review: every ticket prompt would grow about 41,000 characters, and two setup texts still ask for a second key. Overall 8:30 unchanged. |
 | 25/12, 2:34 AM | Base | Skills check in fix review | The same reviewer checks the fixes. All times unchanged. |
+| 25/12, 2:34 AM | Base | Shopify later: 5:15 AM | Security review: a rare way to hide a change inside a read, and a case where a refund could be sent twice; both being closed. Overall 8:30 unchanged. |
 
 ## Heavy jobs
 

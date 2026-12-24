@@ -661,7 +661,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Fixing a 41,000-character prompt growth and old setup text",
+      "stageNote": "Closing a hidden-write path and a possible double refund",
       "issues": [
         {
           "n": 0,
@@ -671,7 +671,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T04:45:00+05:30"
+      "etaAt": "2026-12-25T05:15:00+05:30"
     },
     {
       "id": "update-writes-shape",
