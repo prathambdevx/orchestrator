@@ -40,6 +40,7 @@ Last update: 24/12/2026, 4:13 PM IST.
 | 78 | Fix: routing never retries Eshopbox items | Eshopbox | Should Eshopbox build a fix for the cause? When routing fails and the 6 AM job moves an item to pre-confirmed pending, routing never tries it again, so packed items stay stuck. This is Enigma issue 75. The build goes to staging only. | Yes, build it | Eshopbox | this will happen again | *Yes, build it // Not now |
 | 79 | Mridul's board login | Darzi | How should Mridul get the own board login? It can approve plans with money and stock. In #desk-approvals the other people in the channel could also sign in as Mridul, and the approval would show Mridul's name. | Send it to Mridul by DM: only Mridul then has it | Darzi | Mridul cannot use the board | *Send it to Mridul by DM // Post it in #desk-approvals // Not now |
 | 80 | New password for the view-only login | Darzi | Replace the short password of the view-only board login with a long one? The board is open to the internet, so the short password can be guessed, and tickets can then be read. The login cannot approve anything. Jinang would need the new password. | Yes | Darzi | nothing | *Yes, replace it // Keep it |
+| 81 | Teach Darzi: move items after a late staff email | Darzi | May Darzi learn this rule? After it saves a staff email on an Eshopbox item that is stuck at pre-confirmed pending, the same plan also moves the item to Ordered, and Darzi never says that it moves by itself. It stops the repeat today, before the Enigma code is fixed. The move still goes through approval. | Yes | Darzi | new cases stay stuck until someone moves them | *Yes, teach it // No, wait for the Enigma fix |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -939,6 +940,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:12 PM | Base | Release blocker: program does not start on Linux | Base: a release-style build of main 4deba2654 made on the Mac fails on Linux (SyntaxError: 'le'). Live v0.3.42 not affected. Other Linux checks passed; a code-fix run can still create a .git folder through Python (the later check refuses the change). |
 | 24/12, 4:12 PM | Eshopbox | 11 more stuck Eshopbox items | Eshopbox (read-only): same cause as the 3 items; packed already. Lines 1104300-02, 1104226, 1104228, 1104347, 1104349-50, 1104356-58. Also: IND-476070 (2 lines) needs a staff email before 6 AM; Enigma bug #75 (no retry) needs his yes for a code fix. |
 | 24/12, 4:13 PM | Darzi | Both Darzi changes live; two login questions | Darzi: live since 4:11 PM (789c32f1); approver list checked on the server; pop-up not yet seen in real Slack. Open: Mridul's login, view-only password. |
+| 24/12, 4:13 PM | Darzi | Darzi rule for late staff emails | Darzi asks to teach a rule; needs his yes. |
 
 ## Heavy jobs
 
