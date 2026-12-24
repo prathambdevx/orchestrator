@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:00 PM IST.
+Last update: 24/12/2026, 12:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -20,7 +20,6 @@ Last update: 24/12/2026, 12:00 PM IST.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 36 | Where the stock warning goes | Eshopbox | When Eshopbox says twice in 7 days that it cannot ship the same size, and Shopify still shows stock there, who gets a warning, and where? Enigma sends nothing to Slack today. New: the Darzi bot posts one message in a Slack channel, for example: "Eshopbox said it cannot ship BOM-XXX-M twice in 7 days, but Shopify still shows 1 unit. New orders may fail again. Please check the count with Eshopbox." Eshopbox gets nothing automatically: we write a mail to Mayur, and you see it before it goes. | Darzi posts it in `#desk-devs`, because you and the other three approvers already work there. If the BSC ops team should act on it, type the name of their channel instead. | Eshopbox | the warning | *Darzi posts it in #desk-devs, and you show me the mail to Mayur first // No warning, only the mail to Mayur // Do nothing |
 | 37 | Vendor stock flow to prod | Inventory | You said yes to releasing the vendor code matching. Inventory now finds that it does nothing on prod alone: the parts below it (the fabric hold API, four more PRs) are only on staging, and Darzi's vendor stock flow talks only to UAT today. How do we go to prod? I was also wrong on one point: a merge does not deploy this module by itself, a person starts the release. | All parts together, with one go-live plan that you see first. The matching keeps working on UAT, where Janak tests. | Inventory | prod go-live of the vendor stock flow | *Release all parts together: show me the go-live plan first // Release the fabric hold parts now, and Darzi's switch to prod later |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -144,6 +143,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 11:55 AM | Vendor code matching to prod (question 25) | "I choose: Yes, after Darzi marks guessed matches" | His answer on the page, sent to Inventory |
 | 24/12, 11:58 AM | Mail to Mittal, one line changed (question 35) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 | 24/12, 11:59 AM | Wrong Done reply after a refusal (question 27) | "I choose: Yes, fix, review and merge" | His answer on the page, sent to Darzi |
+| 24/12, 12:01 PM | Where the stock warning goes (question 36) | "darzi should post in desk-ops, no need to mail mayur, darzi should post in desk ops and tag entire channel" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -241,6 +241,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:59 AM | Darzi | Does Base have the same bug? | His words to Darzi, from the page: "and also ask base session if it has the same bug". I read it as the wrong "Done" reply (question 27). Darzi asks Base. Waiting for the result. |
 | 24/12, 12:00 PM | Eshopbox | Mail to Mittal and the stock warning | Done: draft 6 sent at 11:58 AM IST, reply-all, read back, same text (Eshopbox's report). Question 34 is replaced: it now names the exact places for the warning. |
 | 24/12, 12:00 PM | Inventory | Vendor codes to prod: blocked | PR #610 cannot go to prod alone: the fabric hold API (#603, #604, #606, #609) is on staging only, and Darzi's vendor-stock setting points to UAT. A product-module merge does not release by itself (manual step), so question 25 was wrong on that. Question to Pratham again. The Darzi mark: built, 336 tests pass, Opus review runs. |
+| 24/12, 12:02 PM | Eshopbox | Stock warning (question 36) | He decided: Darzi posts in desk-ops and tags the whole channel; no mail to Mayur. Darzi builds it with the switch off, Eshopbox gives the queries. Open: who asks Eshopbox why its stock was wrong. |
 
 ## Heavy jobs
 
