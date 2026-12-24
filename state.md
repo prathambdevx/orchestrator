@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:45 PM IST.
+Last update: 24/12/2026, 12:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -23,6 +23,8 @@ Last update: 24/12/2026, 12:45 PM IST.
 | 41 | Go for the last vendor stock part | Inventory | You asked what is new before the deploy. New for the team: (1) a Bulk Create screen that makes many fabrics from one Excel; (2) fabric codes are cleaned up, and Darzi asks when a code can mean two fabrics; (3) vendor codes also match by one word; (4) hold and release of a fabric, with its history on the Edit Fabric page; (5) vendor metres are set as free stock, and reserved stock is not touched; (6) the approver's name is saved; (7) Darzi's flow in #vendor-stock, which works on UAT only. All of this is already on staging. Only one part is left: when Darzi matched a code by one word, it marks that line, so that a person checks it. May Darzi merge that mark when its review is clean? | Yes: it only adds a warning mark, and the flow stays on UAT | Inventory | the last part of the vendor stock flow | *Yes, merge it when the review is clean // Wait, I have a question first |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
 | 43 | Switch on the stock warning | Darzi | Merge the stock warning and switch it on? Darzi then posts draft 11 in #desk-ops and tags the whole channel (8 people) when Eshopbox could not ship the same size twice in 7 days and Shopify still shows stock. It would have posted at most 8 times in the last 60 days. It posts only from 10 AM to 8 PM, and for one size at most once in 7 days. One risk: if real new stock comes within 24 hours after a refusal, it tags everybody without need. Not tested: if Slack lets Darzi tag the channel; the first real post shows it. | Yes: this week it would have come after 2 of the 9 orders | Darzi | the stock warning | *Yes, merge and switch it on // Merge it, but leave the switch off // No, change something first |
+| 44 | Timeline mail for Mayur's tech team | Eshopbox | Send draft 12 to Mayur, as a reply in the same mail thread? It gives the exact day and time for each of the 9 orders, from the order to the cancel, and asks three questions. It has order numbers but no customer names. | Yes: their tech team asked for the times | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, do not send |
+| 45 | New channel id: also for returns and late items? | Eshopbox | Only exchanges use the new channel id (CH10740) today. Two other things that we send to Eshopbox ourselves do not use it. (1) Late items: when Eshopbox does not pick up a Shopify order in time, we create it there with the old id (38 in 10 days). (2) Returns: we book them with no channel id (80 in 10 days). The note from Mittal on 16/12 says that the new id is for exchanges only. Keep it like this? | Keep it: it follows the note from Mittal, and Eshopbox accepts these orders and returns today | Eshopbox | nothing | *Keep it as it is // Ask Eshopbox first which id they want for returns and late items // Use the new id for both |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -137,6 +139,39 @@ Last update: 24/12/2026, 12:45 PM IST.
 ### Draft 11, Switch on the stock warning (NOT sent)
 
 > @channel Eshopbox could not ship BOM-LON-HE-1754-BLACK-M for 2 orders in 7 days (IND-474877, IND-475167), but Shopify now shows 1 unit at the Eshopbox location. New orders for this size may fail again. Please check this size's count with Eshopbox.
+
+### Draft 12, Timeline mail for Mayur's tech team (NOT sent)
+
+> Hi Mayur,
+>
+> Here are the exact times for BOM-LON-HE-1754-BLACK-M (ESIN KM0EJ3IQPUM), for your tech team. All times are IST.
+>
+> Stock before:
+> - Wednesday 16/12/2026, 4:39 PM: we moved the last 11 units of this size to you (Eshop Transfer CON/26-27/201034).
+>
+> The 9 orders. Each one was placed at your location "EShopbox Mumbai FC" (Shopify location 96163365027) because that location showed 1 unit at that moment. For 8 orders Shopify placed it there at checkout; for IND-475201 our system moved it there after it saw 1 unit at your location. You then sent "unfulfillable", and we cancelled the order with you (your answer: SUCCESS).
+>
+> 1. IND-474877 (Shopify order 19116343230627). Sunday 20/12, placed 6:49:37 PM, at your location 6:49:45 PM, unfulfillable 6:49:58 PM (event ESB-f585ac427ab838b63a2177c2), cancelled 6:50:02 PM.
+> 2. IND-475167 (19119111143587). Monday 21/12, placed 3:46:07 PM, at your location 3:46:12 PM, unfulfillable 3:47:04 PM (ESB-2a8f7a1578d178ec6c624a21), cancelled 3:47:08 PM.
+> 3. IND-475201 (19119159771299, Shopify POS at our Kalaghoda store). Monday 21/12, placed 4:32:37 PM, at your location 4:32:47 PM, unfulfillable 4:33:15 PM (ESB-7ce07624203ce6e9bd23d43b), cancelled 4:33:19 PM.
+> 4. IND-475303 (19119452029091). Monday 21/12, placed 8:05:00 PM, at your location 8:05:05 PM, unfulfillable 9:32:19 PM (ESB-10c63f621f9b9b7ecf58fe95), cancelled 9:32:25 PM.
+> 5. IND-475369 (19121097670819). Tuesday 22/12, placed 10:23:29 AM, at your location 10:23:36 AM, unfulfillable 10:23:50 AM (ESB-4937369d77a4088de450079a), cancelled 10:23:54 AM.
+> 6. IND-475397 (19121251483811). Tuesday 22/12, placed 12:26:52 PM, at your location 12:26:58 PM, unfulfillable 12:27:04 PM (ESB-08588c447a0f3afcfd10a596), cancelled 12:27:08 PM.
+> 7. IND-475423 (19121332224163). Tuesday 22/12, placed 1:44:09 PM, at your location 1:44:16 PM, unfulfillable 1:44:31 PM (ESB-3e6193dddceb26b2c525d514), cancelled 1:44:35 PM.
+> 8. IND-475490 (19121485938851). Tuesday 22/12, placed 4:23:24 PM, at your location 4:23:31 PM, unfulfillable 4:23:45 PM (ESB-739b17969f8969e61bc5737b), cancelled 4:23:49 PM.
+> 9. IND-475528 (19121565925539). Tuesday 22/12, placed 5:31:22 PM, at your location 5:31:29 PM, unfulfillable 5:32:30 PM (ESB-328a556bcd435e5aca953354), cancelled 5:32:35 PM.
+>
+> After:
+> - Tuesday 22/12, 8:17:25 PM: the stock of this size at your Shopify location was last changed, to 0. No order went to you after that.
+> - Thursday 24/12, about 12:08 PM: your inventory API shows sellable 0 and inwardInProcess 1 for this ESIN at Eshopbox Mumbai FC (XMUM 2).
+>
+> Our questions:
+> 1. Why did your Shopify location show 1 unit each time, when you could not ship it?
+> 2. Did each cancel make the same unit available again in Shopify? The timings fit this, but we cannot see your stock history.
+> 3. Is the 1 unit in inward the one that was counted?
+>
+> Thanks,
+> Pratham
 
 ## Decisions log
 
@@ -316,6 +351,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:42 PM | Darzi | Stock warning in desk-ops: signed off | Darzi's report: signed off (dbfbd078), not merged, switch off. The switch-on question is on Pratham's page. |
 | 24/12, 12:44 PM | Eshopbox | Check: stock moves at the Eshopbox location, and the new channel id | Pratham asked Eshopbox directly from the page at 12:44 PM: does every order, exchange and return move stock in and out of the Eshopbox location in Shopify, and does everything that is not from Shopify use the new channel id? Waits for Eshopbox's answer. |
 | 24/12, 12:45 PM | Eshopbox | Detailed timeline (RCA) for Mayur's tech team | Pratham asked Eshopbox directly from the page at 12:45 PM: the wrong stock of BOM-LON-HE-1754-BLACK-M, with the exact date, day and time in IST. The Eshopbox tech team needs the times to find the fault on their side. |
+| 24/12, 12:47 PM | Eshopbox | Channel ids and the timeline for Mayur | Eshopbox answered both. Channels: mostly as Pratham thinks, two exceptions (late-item orders on the old channel, returns with no channel id). The timeline mail is a draft on his page; not sent. |
 
 ## Heavy jobs
 
