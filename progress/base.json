@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 3:01 AM IST",
+  "updated": "25/12/2026, 3:11 AM IST",
   "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:00 AM, ready for Pratham's word about 8:30 AM IST. Skills read next; full tests, Linux check and notes by 8:30. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
@@ -619,17 +619,17 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "3 security fixes in; being checked",
+      "stageNote": "4 cases where CSM or developer still waits",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:00:00+05:30"
+      "etaAt": "2026-12-25T05:20:00+05:30"
     },
     {
       "id": "605",
@@ -661,12 +661,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Closing a hidden-write path and a possible double refund",
+      "stageNote": "All fixes in; both reviewers check",
       "issues": [
         {
           "n": 0,
           "t": "One Shopify token; every write waits for approval",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],

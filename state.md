@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:09 AM IST.
+Last update: 25/12/2026, 3:11 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1217,6 +1217,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:05 AM | Base | Sensory: turn incidents on | Pratham from the page: check the Sensory brain repo; if incidents are off, turn them on and push. Passed to Agents - Client with version and server checks. |
 | 25/12, 3:07 AM | Base | Sensory duplicate deleted; incidents already on | He typed the yes in Agents - Client; 'sensory' and its link removed (backup on the panel server); sensory-studio reports, now v0.3.42. Incidents are on by default (checked on the repo with v0.3.42; server settings file not read). Posts go to #sensory-devs; log alerts off (no cloudwatch plugin). Nothing pushed. |
 | 25/12, 3:09 AM | Base | Ask Rachit to finish Sensory setup | Pratham to Agents - Client from the page: ask Rachit in sensory devs, tagging them, to complete the AWS setup and the rest. |
+| 25/12, 3:11 AM | Base | Pulse later: 5:20 AM | Security check clean; correctness review found four cases where a CSM or developer is still made to wait or gets no answer. Shopify in fix review. Overall 8:30 stays. |
 
 ## Heavy jobs
 
