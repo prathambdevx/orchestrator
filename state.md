@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:02 PM IST.
+Last update: 24/12/2026, 4:04 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -918,6 +918,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:48 PM | Base | Base loop states at 3:48 PM | From Base, written to the progress page. |
 | 24/12, 3:50 PM | Darzi | Generic reply ready in Darzi, needs his click to merge | Branch fix/generic-first-reply (a1a7bfb4), new test fails on the old text, passes on the new. Darzi needs Pratham's own yes. |
 | 24/12, 4:02 PM | Base | release-small in fixing; test hold for Darzi | Base holds new tests until 4:14 PM. Review found 2 real problems in its fix; fixes written, tests after the hold. 'Checking now.' not on main yet. |
+| 24/12, 4:04 PM | Eshopbox | His yes to set the 3 packed items to Ordered | Question 72: "Yes, update the 3 items". The page sends it to Eshopbox. Not confirmed done yet. |
 
 ## Heavy jobs
 
