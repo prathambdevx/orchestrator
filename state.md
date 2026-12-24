@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:36 AM IST.
+Last update: 25/12/2026, 2:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,7 @@ Last update: 25/12/2026, 2:36 AM IST.
 | 118 | Darzi: plan completed without running | Darzi | A Darzi plan at Needs approval can end Completed without running, after a board question and an answer that changes nothing. Fix it? A yes covers the merge after tests and review. | Yes | Darzi | tickets can look done when nothing ran | *Yes, fix it // Not now |
 | 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
+| 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1203,6 +1204,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:34 AM | Base | Skills check in fix review | The same reviewer checks the fixes. All times unchanged. |
 | 25/12, 2:34 AM | Base | Shopify later: 5:15 AM | Security review: a rare way to hide a change inside a read, and a case where a refund could be sent twice; both being closed. Overall 8:30 unchanged. |
 | 25/12, 2:36 AM | Darzi | Four Darzi builds wait for his yes | From Darzi: (1) hole in the Shopify read check (confirmed on a local copy, not tried on Shopify), (2) plan can end Completed without running, (3) video reading from Base, (4) keep a failed Enigma staging PR open. Question 102 replaced. (Withdrawn: question 102.) |
+| 25/12, 2:38 AM | Base | Shopify read hole is in live v0.3.42 | Base tested on released code only: the query shapes pass as a read. Harm needs a tricked run, a token with write scopes, and Shopify parsing it that way (last two unknown). Mokobara, Eume, Comet exposed; TWT has Shopify off. No sign of use; client logs not searched. Fix is in feat/shopify-one-token, ships with this release. |
 
 ## Heavy jobs
 
