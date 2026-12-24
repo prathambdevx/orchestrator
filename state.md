@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:14 PM IST.
+Last update: 24/12/2026, 4:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -727,6 +727,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 3:45 PM | First replies to stores | "and fix in both darzi and base" | No pre-written reply names an order; 'Checking now, I'll come back here.' |
 | 24/12, 4:09 PM | Staging PRs for the new-POS stock fix | "Yes, after the sign-off is clean" | Raise and merge the staging PRs only after a clean sign-off; no prod step. |
 | 24/12, 4:14 PM | Darzi rule for late staff emails | "Yes teach it , but after code fix will it happen on its own" | Teach the rule now; he wants the code fix to make it automatic. |
+| 24/12, 4:15 PM | Routing retry fix (#75) | "Yes, build it" | Build it, staging only; prod needs a new yes. |
 
 Answers I gave (my reading, not his words):
 
@@ -945,6 +946,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:13 PM | Eshopbox | His yes for the 11 stuck items | Question 77: "Yes, update the 11 items". The page sends it to Eshopbox. Not confirmed done yet. |
 | 24/12, 4:14 PM | Eshopbox | Only 1 of the 11 items moved | Eshopbox: 1104347 (IND-475907) ORDERED at 4:13 PM. 10 items have no staff email and were not changed; the earlier 'email saved' was wrong. Darzi asks the stores; then the 10 are moved under the same yes. |
 | 24/12, 4:14 PM | Darzi | His yes to teach the rule, and a question | Question 81: "Yes teach it , but after code fix will it happen on its own". Asked Eshopbox how the fix would behave. |
+| 24/12, 4:15 PM | Eshopbox | His yes for the routing retry fix | Question 78: "Yes, build it". Staging only. The page sends it to Eshopbox. |
 
 ## Heavy jobs
 
