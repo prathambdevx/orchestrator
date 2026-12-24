@@ -28,7 +28,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | 28 | Correct the FOS mail to Mittal | Eshopbox | The cause in the mail to Mittal (24/12, about 3:20 AM) is wrong for the 8 website and app orders. Send draft 4 as a reply-all on the same thread? It says that the website was not at fault, that Jinang's POS point stays, and that the repeated sale is the likely cause, not a proven one. It also says that we are asking Eshopbox for the reason, so your yes includes that question to them. | Yes, today: Mittal has a wrong cause now, and Mridul has a point that is not his | Eshopbox | the correction to Mittal | *Yes, send draft 4 as it is // I tell Mittal myself // No correction |
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
 | 30 | Hide phone numbers in PRs | Darzi | Merge the fix that hides phone numbers in Darzi's GitHub PRs? Today some phone number formats could get into a PR text. It is signed off, and Darzi reports a clean full test run. A merge deploys to the live Darzi. | Yes: it only hides more customer data | Darzi | nothing | *Yes, merge it // Not now |
-| 31 | New PR layout for POS and platform | Darzi | Merge the PR template and test proof from Base, for POS and bsc-platform? You asked for it, and it is signed off. The next Darzi PR then shows your layout, with proof from tests. One risk: code cannot detect a customer name in the PR text, so a person must read the first PRs for names. | Yes, merge and switch it on, after question 30, so that phone numbers are hidden from the first new PR | Darzi | the new PR layout | *Merge and switch it on // Merge it, but keep it switched off // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -113,6 +112,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:39 AM | Juhu's mustard shirt, customer message (question 22) | "mark it as delivered without customer message" | His answer on the page, sent to Darzi |
 | 24/12, 4:58 AM | Night work, while Pratham sleeps | "ok so now im sleeping do not ask any session to stop , once base session is done fixing issues ask it to pickup more bugs but obiovusly first verify if that issue is still valid then fix it, and dont forget to close the bugs that merged in main" | From the page, to the Orchestrator. My reading: no holds from me tonight (the `mac-guard.py` hook still limits new heavy jobs); questions wait on the page; no release (his words of 4:20 AM stay in force). |
 | 24/12, 11:51 AM | Stop adding bugs, prepare the release (question 32) | "I choose: Yes, stop new bugs and prepare the release" | His answer on the page, sent to Base |
+| 24/12, 11:51 AM | New PR layout for POS and platform (question 31) | "I choose: Merge and switch it on" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -196,6 +196,7 @@ Answers I gave (my reading, not his words):
 | 11:46 AM | Base | Decisions at the release | (a) May the agent's database login delete rows? (b) GIFs in PRs: Base recommends off until one test on a real UAT page. (c) TWT has 3 of its own routes switched off, one is a refund: a PR there makes them wait for a click. |
 | 11:51 AM | Base | Release preparation (question 32) | Yes from Pratham, sent from the page. Estimate: ready at 4 to 5 PM IST. |
 | 11:51 AM | Darzi | "can u ask darzi if everthing is done and why was not message postedin bsc devs as darzi bot" | Asked. Waiting for its answer. |
+| 11:51 AM | Darzi | New PR layout (question 31) | Yes from Pratham, sent from the page: merge and switch on. Waiting for Darzi's report. Question 30 (phone numbers) is still open. |
 
 ## Heavy jobs
 
