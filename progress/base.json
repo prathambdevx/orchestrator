@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 5:37 PM IST",
+  "updated": "24/12/2026, 6:09 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -436,13 +436,13 @@
       "branch": "fix/both-threads",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Reviews found 8 blocking faults (private words could reach a store); fixing, then re-check and sign-off",
+      "stage": "Review",
+      "stageNote": "8 faults fixed; both reviewers check the fixes",
       "issues": [
         {
           "n": 600,
           "t": "Agent knows the discussion in the store and developers' threads",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -454,13 +454,13 @@
       "branch": "fix/say-long-messages",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Works with the real model; 2 small faults left, then sign-off",
+      "stage": "Sign-off",
+      "stageNote": "Re-check clean; a new reviewer signs off now",
       "issues": [
         {
           "n": 0,
           "t": "Posts for a person are limited to 300 characters",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
