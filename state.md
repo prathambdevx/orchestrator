@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:49 PM IST.
+Last update: 24/12/2026, 12:51 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -355,6 +355,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:48 PM | Inventory | Darzi mark for a one-word match (question 41) | Yes from Pratham: merge it when the review is clean. Its sign-off had 0 harmful findings. Inventory merges it to Darzi main after telling Darzi. |
 | 24/12, 12:48 PM | Darzi | Stock warning in desk-ops (question 43) | Yes from Pratham: merge it and switch it on. Not confirmed as live yet. |
 | 24/12, 12:49 PM | Eshopbox | Timeline mail for Mayur (question 44): wrong case | Pratham said no: he means the other case, from his Fathom call with Amol Mittal, where Shopify had 3 units. Draft 12 is not sent. Eshopbox finds the call and the case, then writes a new timeline. |
+| 24/12, 12:51 PM | Darzi | Stock warning in desk-ops live | Darzi's report: live since 12:48 PM, switch on since 12:49 PM (dbfbd078). No old event caused a post. Not proven until the first real case: that Slack tags the channel. |
 
 ## Heavy jobs
 

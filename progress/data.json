@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 12:48 PM IST",
+  "updated": "24/12/2026, 12:51 PM IST",
   "release": "Live: the developer list, the prod PR step, and the PR layout with the phone mask",
   "stages": [
     "Plan",
@@ -138,14 +138,14 @@
       "name": "Stock warning in desk-ops",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "His yes to question 43; Darzi merges it and switches it on",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Live and switched on since 24/12, 12:49 PM IST (dbfbd078)",
       "issues": [
         {
           "n": 7,
           "t": "Warn when Eshopbox cannot ship the same size twice in 7 days",
-          "s": "signed",
+          "s": "merged",
           "url": "#"
         }
       ],
