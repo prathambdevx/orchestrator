@@ -804,6 +804,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:37 PM | While he rests (24/12, about 10:36 PM) | "try to not ask me any quesitons and make sure base keeps on doing its work and keeps the blocked answers for later" | Hold questions; work goes on; no release, post or access change without his word. |
 | 25/12, 12:58 AM | Who creates Pulse cards without approval | "csms ... should be allowed to create pulse cards without anyone's approval, developers hould be allowed too" | A per-client csm list plus developers create cards with no approval, from any channel. |
 | 25/12, 1:06 AM | Pulse csm design | "ok i agree with ur pulse design" | plugins.json pulse projectId plus csm list; create skips approval for developers and CSMs. |
+| 25/12, 1:07 AM | Pulse approvals (replaces create-only) | "approval is not needed for any of this, csm and developers should be allowed to ddo anything , no approval needed" | All Pulse actions by listed CSMs and developers run without approval; others still wait. Pulse only. |
 
 Answers I gave (my reading, not his words):
 
@@ -1169,6 +1170,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:05 AM | Base | Approved deletes merged | Merged to main at 1:05 AM, not released. Left before the full test run: #603, #604, Pulse. At the release, each live client database needs DELETE for the write login; needs his yes then. |
 | 25/12, 1:06 AM | Base | He agrees with the Pulse design | Pratham to Base from the page. |
 | 25/12, 1:07 AM | Base | Pulse: csm rule being built; mock-up updated | Four of the last points committed; csm list and 'fix this <link>' next. The Slack mock-up shows the create rule. |
+| 25/12, 1:07 AM | Base | No approval for CSMs and developers on Pulse | Pratham to Base with a screenshot of the Pulse approval table: no approval needed for any of it for CSMs and developers. That includes delete and cards that email the client. |
 
 ## Heavy jobs
 
