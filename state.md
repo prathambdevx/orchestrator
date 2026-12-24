@@ -1184,6 +1184,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:26 AM | Base | New loop: /update writes the new files | /update is not complete today: it leaves old writes lists and writesOff entries and does not fill the catalogue. Base builds it for this release. Rollout order: server first, then /update in each client repo. |
 | 25/12, 1:28 AM | Base | Base rule: setup and update skills never stale | Pratham to Base from the page: put it in companyOS CLAUDE.md or a hook, so it is never missed. |
 | 25/12, 1:29 AM | Base | New loop: client skills never go stale | A CLAUDE.md rule plus a check that stops a builder, a push to main and a release when a client-visible change has no skill update or written reason. Six builds running. |
+| 25/12, 1:29 AM | Base | All client skills, not only setup and update | Pratham to Base: every skill base provides to client repos must stay current. |
 
 ## Heavy jobs
 
