@@ -1,9 +1,9 @@
 # Eshopbox
 
-Updated 24/12/2026, 6:26 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 6:43 PM IST, from the session's report. Questions: see `state.md` by number.
 
 - **Current work:** tests or fixes the recorded and not-run UAT rows, and checks the UAT location-shift finding on prod.
-- **Last result:** 6:20 PM: the new-POS stock switch is on in prod.
+- **Last result:** 6:42 PM: the first real new-POS order took 1 off Eshopbox stock in prod.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)

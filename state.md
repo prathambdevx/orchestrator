@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:40 PM IST.
+Last update: 24/12/2026, 6:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1048,6 +1048,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:39 PM | Base | He wants approved deletes to work | Pratham to Base from the page: the database write login has no DELETE right, so an approved delete is refused; he wanted delete calls to be sent to approval too. The page sends it to Base. |
 | 24/12, 6:40 PM | Base | Long messages merged; approved deletes in build; question 49 closed | From Base, 6:42 PM: long messages on main (4c36d110b). New loop for approved SQL deletes. Draft 15 is no longer needed: at 12:33 PM the bot itself said no build started and the code already does what Prerna wants. |
 | 24/12, 6:40 PM | Base | Long messages shown as merged | Card corrected to Merged. |
+| 24/12, 6:43 PM | Eshopbox | Stock fix proven on prod | Eshopbox: IND-476244 routed to Eshopbox 6:41:55 PM, Enigma's -1 sent 6:42:02 (APPLIED), Shopify Eshopbox level changed 6:42:05 to 33. Darzi told. |
 
 ## Heavy jobs
 
