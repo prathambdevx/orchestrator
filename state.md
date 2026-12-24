@@ -288,6 +288,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:07 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Posted at 12:07 PM with the approved text (Inventory's report). Next: Janak sends the Excel. Building bulk update and the design type column waits for Pratham's go. |
 | 24/12, 12:08 PM | Darzi | Stock fix live; stock warning and wrong Done reply built | Darzi's report: stock fix 5fd399f5 live since 11:56 AM. Stock warning built, switch off, at most 8 posts in the last 60 days, review running. Wrong Done reply built, review and full tests running. Wait for Darzi's sign-off before the switch-on question. |
 | 24/12, 12:09 PM | Inventory | Vendor stock flow to prod (question 37) | Pratham chose: release all parts together, go-live plan first. Inventory writes the plan. No prod step before he has seen it and says yes. |
+| 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37), corrected | His full answer: deploy all the finished work to staging, update the go-live doc without showing it, and before the deploy tell him what is new. My first message to Inventory (plan page first) was wrong and is corrected. Read as staging only: prod needs his own yes. |
 
 ## Heavy jobs
 
