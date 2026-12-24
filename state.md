@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:05 PM IST.
+Last update: 24/12/2026, 12:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -22,6 +22,7 @@ Last update: 24/12/2026, 12:05 PM IST.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 37 | Vendor stock flow to prod | Inventory | You said yes to releasing the vendor code matching. Inventory now finds that it does nothing on prod alone: the parts below it (the fabric hold API, four more PRs) are only on staging, and Darzi's vendor stock flow talks only to UAT today. How do we go to prod? I was also wrong on one point: a merge does not deploy this module by itself, a person starts the release. | All parts together, with one go-live plan that you see first. The matching keeps working on UAT, where Janak tests. | Inventory | prod go-live of the vendor stock flow | *Release all parts together: show me the go-live plan first // Release the fabric hold parts now, and Darzi's switch to prod later |
 | 39 | Mail to Mayur, two facts corrected | Eshopbox | Send draft 8 to Mayur alone, as a new mail? It is the mail that you just approved, with two facts corrected, and it was held before it went out. It was 9 orders, not 8: the POS order from Kalaghoda went to Eshopbox too. And we know that Shopify showed 1 unit when each order came in, not for the whole time. | Yes | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, I will ask them myself |
+| 40 | Reply to Janak | Inventory | Post draft 9 as you, in the thread of Janak's 11:05 AM message in #vendor-stock? Janak wants bulk update on both fabric and design level, and a design type for each row in the bulk create Excel. Point 2 of the reply promises that design type column. Building either part still waits for your separate go. | Yes: it promises only what Janak asked for, and asks for the inputs we need | Inventory | the reply to Janak | *Yes, send it as it is // Send it, but in point 2 say only: noted, we will confirm // Do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -118,6 +119,12 @@ Last update: 24/12/2026, 12:05 PM IST.
 >
 > Thanks,
 > Pratham
+
+### Draft 9, Reply to Janak (NOT sent)
+
+> thanks janak, clear.
+> 1. bulk update: ok, both fabric and design level. please share the excel when it is ready, with the field names (the new metafields too), which level each field is on (fabric or design), the allowed values, and 2-3 sample rows. we will build the bulk update upload on that format, same style as bulk create.
+> 2. bulk create: ok, we will add a design type column to the excel, so one upload can have different design types (for example shirts and trousers). each row then copies the design of its own type.
 
 ## Decisions log
 
@@ -276,6 +283,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:03 PM | Eshopbox | Who asks Eshopbox why its stock was wrong | Nobody yet: no one from Eshopbox is on the mail to Mittal (Eshopbox's check). Asked Pratham, with a short mail to Mayur as a draft. Darzi has the replay data for the stock warning. |
 | 24/12, 12:05 PM | Eshopbox | Mail to Mayur (question 38) | Yes from Pratham to draft 7, sent from the page. Eshopbox checks the facts, then sends it. |
 | 24/12, 12:05 PM | Eshopbox | Mail to Mayur | Draft 7 was not sent: Eshopbox found two wrong facts (it was 9 orders, and we know the 1 unit only at the time of each order). Draft 8 waits for Pratham. |
+| 24/12, 12:06 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Pratham asked for the reply from the page at 12:05 PM. Inventory wrote a draft; it waits for his yes in that session. |
 
 ## Heavy jobs
 
