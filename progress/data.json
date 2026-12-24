@@ -1,8 +1,8 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 7:39 AM IST",
-  "release": "The developer list and the prod PR step are live",
+  "updated": "24/12/2026, 11:55 AM IST",
+  "release": "Live: the developer list, the prod PR step, and the PR layout with the phone mask",
   "stages": [
     "Plan",
     "Build",
@@ -61,13 +61,13 @@
       "branch": "feat/gh-pr-proof",
       "level": "L3",
       "active": false,
-      "stage": "Sign-off",
-      "stageNote": "Signed off; the merge waits for Pratham (question 31)",
+      "stage": "Merged",
+      "stageNote": "Live since 24/12, 11:54 AM IST (859bc911)",
       "issues": [
         {
           "n": 3,
           "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
-          "s": "signed",
+          "s": "merged",
           "note": "not started",
           "url": "#C-plan"
         }
@@ -81,9 +81,9 @@
       "name": "No stock change after a refusal",
       "branch": "fix/refused-item-stops-stock",
       "level": "L3",
-      "active": false,
+      "active": true,
       "stage": "Sign-off",
-      "stageNote": "Ready; only the merge is left, it waits for Pratham (question 24)",
+      "stageNote": "Approved by Pratham; a last test with the new main, then the merge",
       "issues": [
         {
           "n": 4,
@@ -101,13 +101,13 @@
       "branch": "",
       "level": "",
       "active": false,
-      "stage": "Sign-off",
-      "stageNote": "Signed off; the merge waits for Pratham (question 30)",
+      "stage": "Merged",
+      "stageNote": "Live since 24/12, 11:54 AM IST, together with the PR layout",
       "issues": [
         {
           "n": 5,
           "t": "Hide every phone number format in a PR text",
-          "s": "signed",
+          "s": "merged",
           "url": "#"
         }
       ],

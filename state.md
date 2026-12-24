@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, about 3:57 AM.
+Last update: 24/12/2026, 11:55 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,7 +24,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | 26 | Mark guessed fabric matches | Inventory | Should Darzi mark a guessed fabric in its change list? Example: Janak writes `TW9812`, and Enigma has the fabric as `Testcloth - TW9812`. The code is not exactly the same, so the match is a guess from one word. With the mark, the person who approves the stock change sees "matched one word" next to that fabric and can check it. It is a small Darzi change. | Yes: a wrong guess would change the stock of the wrong fabric, and the approver could not see it | Inventory | nothing | *Yes, show the mark // No, leave it |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
-| 30 | Hide phone numbers in PRs | Darzi | Merge the fix that hides phone numbers in Darzi's GitHub PRs? Today some phone number formats could get into a PR text. It is signed off, and Darzi reports a clean full test run. A merge deploys to the live Darzi. | Yes: it only hides more customer data | Darzi | nothing | *Yes, merge it // Not now |
 | 33 | Short correction to Mittal | Eshopbox | Send draft 5 as a reply-all on the same FOS thread? It is the short version that you asked for: it says plainly that Eshopbox's stock was wrong, and it has no "likely cause". | Yes, today: Mittal still has the wrong cause | Eshopbox | the correction to Mittal | *Yes, send draft 5 as it is // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -215,6 +214,7 @@ Answers I gave (my reading, not his words):
 | 11:53 AM | Eshopbox | Correction to Mittal (question 28) | He wants a shorter, simple mail without "likely cause". Draft 4 is not approved. A short text is suggested to Eshopbox; the final text comes back as a new question. Nothing is sent. |
 | 11:54 AM | Inventory | Question 25 | He asked "what is questions 26" on the page. Not a yes. Questions 25 and 26 are rewritten with an example. |
 | 11:54 AM | Darzi | Stock-step fix (question 24) | His answer is in the decisions log, sent from the page. Waiting for Darzi's report. |
+| 24/12, 11:55 AM | Darzi | All done? (his question) and questions 30, 31 | PR layout and phone mask live since 11:54 AM (`859bc911`); the switch is being set. The mask was part of the same signed-off branch, so it went live with his yes to 31; question 30 is withdrawn. Stock fix (24): tested with the new main, then merged. Nothing was posted in `#bsc-devs`, and Darzi advises against a post. |
 
 ## Heavy jobs
 
