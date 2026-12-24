@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:40 PM IST.
+Last update: 24/12/2026, 2:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -854,6 +854,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:33 PM | Eshopbox | Jinang: the inventory_behaviour fix belongs in Enigma | Pratham asked from the page to check and confirm. Passed to Eshopbox, read-only. |
 | 24/12, 2:36 PM | Eshopbox | Confirmed: the new POS creates the Shopify order, not Enigma | Eshopbox's report: Shopify order events show the new POS app creating IND-474192 and IND-476075; Enigma only moves the fulfillment location seconds later. Fix in BSC POS jobs/push-pos-order-outbox.ts createOrder body. |
 | 24/12, 2:40 PM | Eshopbox | Draft reply to Jinang | On the page. Eshopbox also builds the fix in the POS repo on his instruction there; no PR or merge without his yes. Not sent. |
+| 24/12, 2:42 PM | Base | Fix confirmed on the live TWT server | Base's report: first two commands on v0.3.42 took 0.6 s and 0.3 s (2:37 PM); the last ten on v0.3.41 took 88 to 184 s. All 5 secret-named files are on the block list (list read, no file opened). Small sample; only TWT measured. |
 
 ## Heavy jobs
 
