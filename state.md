@@ -66,7 +66,6 @@ Last update: 25/12/2026, 4:14 AM IST.
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
-| 126 | OK to start #607 | Base | #607 changes only names in the client repo's plugins.db.stagingRoute, written by /setup: document 'companyos-staging-db' becomes 'companyos-staging-db-comet' (or -eume), and the role 'companyos-staging-route' becomes 'companyos-staging-route-comet'. No client repo has this route today. Release moves from about 9:00 to 10:00 AM. Start the build? | Yes | Base | #607 build | *OK, start // Do not start |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -818,6 +817,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:11 AM | Darzi: plan completed without running (question 118) | "I choose: Yes, fix it if we already fixed in base port its code" | His answer on the page, sent to Darzi |
 | 25/12, 4:13 AM | Build #607 (UAT database per client) (question 113) | "I choose: Yes, in the big release (release gets later) but firt show what would changei n client repo for this what json would show show before vs after" | His answer on the page, sent to Base |
 | 25/12, 4:14 AM | Mokobara: load balancer and firewall names (question 112) | "I choose: Yes, ask Rachit tell this to rachit in mokobara devs to add whatever is required, and also inform him that after our next release these are the things he can add in mokobara aws to give it access to all this. things , write in short concise simple enlgish" | His answer on the page, sent to Agents - Client |
+| 25/12, 4:14 AM | OK to start #607 (question 126) | "I choose: OK, start" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1243,6 +1243,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:13 AM | Base | #607 goes in the big release | Pratham answered Q113: yes, build it in this release (release gets later); first show what JSON changes in the client repo, before vs after. Waiting for Base's before/after and new time. |
 | 25/12, 4:14 AM | Base | #607 before/after ready | JSON keys unchanged, written by /setup; names get the client suffix. No client repo has this route today. Base starts on his OK; release about 10:00 then. Page stays 9:00 until he answers. |
 | 25/12, 4:14 AM | Base | Ask Rachit for Mokobara names: yes | Pratham answered Q112: yes; tell Rachit in Mokobara devs to add what is required, and what he can add in Mokobara AWS after the next release; short simple English. Delivered to Agents - Client from the page. |
+| 25/12, 4:14 AM | Base | #607 build started | Pratham: OK, start (Q126). In this release; all ready about 10:00 AM. |
 
 ## Heavy jobs
 

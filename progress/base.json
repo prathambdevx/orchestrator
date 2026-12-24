@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 4:13 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:40 AM, ready for Pratham's word about 9:00 AM IST. Skills read next; full tests, Linux check and notes by 9:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 4:14 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -729,8 +729,26 @@
       "confidence": [],
       "reviews": [],
       "etaAt": "2026-12-25T05:30:00+05:30"
+    },
+    {
+      "id": "607",
+      "name": "A UAT database route per client in a shared account",
+      "branch": "",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "In this release",
+      "issues": [
+        {
+          "n": 607,
+          "t": "UAT database route for each client in a shared account",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ],
-  "eta": "All ready for your word about 9:00 AM IST (estimate)",
-  "etaAt": "2026-12-25T09:00:00+05:30"
+  "eta": "All ready for your word about 10:00 AM IST (estimate)",
+  "etaAt": "2026-12-25T10:00:00+05:30"
 }
