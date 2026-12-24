@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:43 PM IST.
+Last update: 24/12/2026, 9:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -781,6 +781,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 8:15 PM | Restock rule for Eshopbox refunds | "so nothing to change right" | Nothing changes: no prod refund restocks to the Eshopbox location. |
 | 24/12, 9:16 PM | Sensory brain repo | "make a github repo for sensory brain repo follow our naming convention and give me link and make rachit shah owner of that repo" | Private repo in devx-commerce; Rachit gets admin. |
 | 24/12, 9:36 PM | companyOS-base #604 | "yes 604 should be fixed" | Base fixes #604. |
+| 24/12, 9:57 PM | Testing an agent's AWS access | "whenever i say test if agent as all aws access u should test everything our base expects for client repos to give agent acdess to" | Test every capability base expects, read-only, in the client's test channel. |
 
 Answers I gave (my reading, not his words):
 
@@ -1092,6 +1093,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:37 PM | Base | #600: 2 new faults from the fixes | From Base: privacy check clean; 2 faults brought in by the corrections; fixing. |
 | 24/12, 9:39 PM | Base | Approved deletes in security review | From Base: built (cfb2888b2), 74 new tests pass, 36 fail on old code; security review, then sign-off. |
 | 24/12, 9:43 PM | Base | Approved deletes: design holds, 1 fault | From Base: security review says every earlier way around approval is caught; 1 harmful fault (a mixed plan could overwrite a changed value) and 5 small ones. |
+| 24/12, 9:57 PM | Base | Test Eume agent's AWS access, all of it | Pratham from the page: message the Eume test channel; test every AWS capability base expects (RDS, server health, not only CloudWatch). Passed to Base. |
 
 ## Heavy jobs
 
