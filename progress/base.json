@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:48 PM IST",
+  "updated": "24/12/2026, 4:56 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, 1 blocker being fixed, then it waits for Pratham's word",
   "stages": [
     "Plan",
@@ -526,13 +526,13 @@
       "branch": "fix/release-program-starts",
       "level": "",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Fix proved on Mac and Linux; review, then sign-off",
+      "stage": "Sign-off",
+      "stageNote": "Review fixes done; 274 folder names, 0 broken (old code 2 of 14); fresh sign-off running",
       "issues": [
         {
           "n": 0,
           "t": "Program built on the Mac fails on Linux",
-          "s": "review"
+          "s": "signoff"
         }
       ],
       "confidence": [],
