@@ -2,7 +2,7 @@
 
 Updated 24/12/2026, 4:15 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** builds the routing retry fix (#75, staging only); waits for staff emails for 10 items.
+- **Current work:** finds the correct staff email for the 10 items; builds the routing retry fix (#75, staging only).
 - **Last result:** 24/12, 4:13 PM: the item of IND-475907 is Ordered.
 - **Waits for Pratham:** a staff email for IND-476070 before 6 AM, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).

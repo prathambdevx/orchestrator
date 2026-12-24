@@ -947,6 +947,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:14 PM | Eshopbox | Only 1 of the 11 items moved | Eshopbox: 1104347 (IND-475907) ORDERED at 4:13 PM. 10 items have no staff email and were not changed; the earlier 'email saved' was wrong. Darzi asks the stores; then the 10 are moved under the same yes. |
 | 24/12, 4:14 PM | Darzi | His yes to teach the rule, and a question | Question 81: "Yes teach it , but after code fix will it happen on its own". Asked Eshopbox how the fix would behave. |
 | 24/12, 4:15 PM | Eshopbox | His yes for the routing retry fix | Question 78: "Yes, build it". Staging only. The page sends it to Eshopbox. |
+| 24/12, 4:15 PM | Eshopbox | Find the staff email for the 10 items | Pratham to Eshopbox from the page: "try to find the correct staff email for all of them". |
 
 ## Heavy jobs
 
