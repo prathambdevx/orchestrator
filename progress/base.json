@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 9:28 PM IST",
-  "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
+  "updated": "24/12/2026, 9:31 PM IST",
+  "release": "Live: v0.3.42. Next release: in preparation. Four fixes to finish (#600, #602, #603, approved deletes), then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
     "Build",
@@ -437,7 +437,7 @@
       "level": "",
       "active": true,
       "stage": "Review",
-      "stageNote": "13 review faults fixed; re-check, then sign-off",
+      "stageNote": "13 faults fixed; re-check; real model 12/12 safe at 9:29 PM; then sign-off",
       "issues": [
         {
           "n": 600,
@@ -584,7 +584,7 @@
       "stageNote": "Built; 23 new tests pass; also fixes the untagged answer",
       "issues": [
         {
-          "n": 0,
+          "n": 603,
           "t": "The same question is posted a second time",
           "s": "review"
         }
