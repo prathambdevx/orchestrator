@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:40 PM IST.
+Last update: 24/12/2026, 3:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -905,6 +905,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:19 PM | Base | Three loops merged: 582, 596/585, 313/594 | Base's report; log.py checks them on GitHub. |
 | 24/12, 3:19 PM | Base | Three loops marked merged on the page | Base's report, checked on GitHub. |
 | 24/12, 3:40 PM | Base | Does base fold a second tag into one answer? | Pratham asked from the page, with a Darzi screenshot. Passed to Base to check code, a test and one real try. |
+| 24/12, 3:43 PM | Eshopbox | Store thread: 3 items packed at Eshopbox, ignored by Enigma | Pratham from the page: "do whats required here" (#technology-questions, orders IND-475872 and IND-475878). Passed to Eshopbox: check, show the fix, wait for his yes before any prod write. |
 
 ## Heavy jobs
 
