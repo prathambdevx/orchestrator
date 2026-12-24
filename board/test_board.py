@@ -266,6 +266,20 @@ class Board(unittest.TestCase):
         with open(c.LOG) as f:
             self.assertEqual([l.strip() for l in f if l.startswith("args")], ["args:--tmp --dry-run", "args:--dry-run"] * 2)
 
+    def test_refresh_button_sends_only_the_fixed_request(self):
+        with open(os.path.join(TMP, board.PAGES["Darzi"]), "w") as f:
+            f.write("<p>loop</p>")
+        board.ASKED.clear()
+        self.assertEqual(board.refresh_page({"session": "Darzi", "text": "rm -rf", "ask": "x"})[0], 200)
+        tty, text = self.sent[0]
+        self.assertEqual(tty, "/dev/ttys4")
+        self.assertIn("Update your loop progress page now", text)
+        self.assertNotIn("rm -rf", text)
+        self.assertEqual(board.refresh_page({"session": "Darzi"})[0], 429)
+        self.assertEqual(board.refresh_page({"session": "../x"})[0], 404)
+        self.assertEqual(len(self.sent), 1)
+        self.assertIn('sandbox="allow-scripts', board.loop_page("Darzi"))
+
     def test_http_needs_key_origin_and_host(self):
         srv = board.http.server.ThreadingHTTPServer(("127.0.0.1", 4399), board.Handler)
         threading.Thread(target=srv.serve_forever, daemon=True).start()

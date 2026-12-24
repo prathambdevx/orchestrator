@@ -112,7 +112,7 @@ def sessions():
     for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
         d = live.get(s["sessionId"])
         row = {"name": s["name"], "owns": s.get("owns", ""), "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
-               "progress": "/progress/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else "",
+               "progress": "/loop/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else "",
                "html": pages.latest(s["sessionId"], {os.path.realpath(p) for p in map(progress, PAGES) if p})}
         if d:
             ids = common.tree(d["pid"], procs, kids)
@@ -373,12 +373,45 @@ def answer(body):
     return post(tty, to, lines, images, "q" + str(int(q["#"])), LOG, {"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to})
 
 
+ASKED, ASK_EVERY = {}, 120
+FRAME = {"X-Frame-Options": "SAMEORIGIN"}
+
+
+def refresh_page(body):
+    """The Refresh button of a loop page: types one fixed request into that session, never any text from the page."""
+    name = str(body.get("session") or "")
+    page = progress(name)
+    if not page:
+        return 404, "That loop page does not exist"
+    if time.time() - ASKED.get(name, 0) < ASK_EVERY:
+        return 429, "Already asked. Wait two minutes."
+    tty, problem = terminal(name)
+    if problem:
+        return 409, problem
+    ask = (f"Update your loop progress page now, so it is not stale: {page}. Use skill loops-progress. "
+           "If the Orchestrator builds that page, send the Orchestrator the current stage and finish time of each item.")
+    code, text = post(tty, name, ["My message, sent from the Refresh button of the loop page:", ask], [], "msg", MESSAGES,
+                      {"at": time.time(), "to": name, "text": "Refresh button: update the loop page"})
+    if code == 200 or "may have been sent" in text:
+        ASKED[name] = time.time()
+    return code, text
+
+
+def loop_page(name):
+    """A bar with the Refresh button around the sealed loop page."""
+    with open(os.path.join(HERE, "loop.html"), encoding="utf-8") as f:
+        page = f.read()
+    return (page.replace("__KEY__", KEY).replace("__NAME_JSON__", json.dumps(name)).replace("__NAME__", name)
+            .replace("__PATH__", urllib.parse.quote(name)))
+
+
 class Handler(http.server.BaseHTTPRequestHandler):
     def reply(self, code, text, kind="application/json", extra=()):
         raw = text.encode()
         self.send_response(code)
-        for k, v in (("Content-Type", kind + "; charset=utf-8"), ("Content-Length", str(len(raw))), ("Cache-Control", "no-store"),
-                     ("X-Frame-Options", "DENY"), ("Cross-Origin-Resource-Policy", "same-origin"), *extra):
+        heads = {"Content-Type": kind + "; charset=utf-8", "Content-Length": str(len(raw)), "Cache-Control": "no-store",
+                 "X-Frame-Options": "DENY", "Cross-Origin-Resource-Policy": "same-origin", **dict(extra)}
+        for k, v in heads.items():
             self.send_header(k, v)
         self.end_headers()
         self.wfile.write(raw)
@@ -396,17 +429,21 @@ class Handler(http.server.BaseHTTPRequestHandler):
             return self.reply(200, CACHE["json"])
         if path == "/clean":
             return self.reply(200, json.dumps(cleanup.status()))
+        if path.startswith("/loop/") and progress(urllib.parse.unquote(path[6:])):
+            return self.reply(200, loop_page(urllib.parse.unquote(path[6:])), "text/html")
+        if path.startswith("/age/") and progress(urllib.parse.unquote(path[5:])):
+            return self.reply(200, json.dumps({"at": os.path.getmtime(progress(urllib.parse.unquote(path[5:])))}))
         page = progress(urllib.parse.unquote(path[10:])) if path.startswith("/progress/") else None
         if page:
             with open(page, encoding="utf-8") as f:
                 # Its own origin: a script in a progress page can never read the key or send an answer.
-                return self.reply(200, f.read(), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"),))
+                return self.reply(200, f.read(), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"), *FRAME.items()))
         self.reply(404, "{}")
 
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin") != "http://" + HOST or not hmac.compare_digest(self.headers.get("X-Key") or "", KEY):
             return self.reply(403, json.dumps({"message": "Reload the page and try again"}))
-        if self.path not in ("/answer", "/message", "/open", "/clean", "/team"):
+        if self.path not in ("/answer", "/message", "/open", "/clean", "/team", "/refresh"):
             return self.reply(404, "{}")
         try:
             size = int(self.headers.get("Content-Length") or 0)
@@ -420,7 +457,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 code, text = open_page(body)
             else:
                 with LOCK:
-                    code, text = {"/answer": answer, "/message": message, "/team": team}[self.path](body)
+                    code, text = {"/answer": answer, "/message": message, "/team": team, "/refresh": refresh_page}[self.path](body)
                     try:
                         tick()
                     except Exception:

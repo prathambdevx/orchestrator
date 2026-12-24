@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__NAME__ loops</title>
+<style>
+html,body{margin:0;height:100%;display:flex;flex-direction:column;font:14px/1.4 -apple-system,"DM Sans",sans-serif;background:#f7f7f5;color:#1c1c1a}
+header{display:flex;gap:12px;align-items:center;padding:8px 16px;border-bottom:1px solid #e5e4df;background:#fff}
+header b{font-weight:500}#note{color:#7a7a74;flex:1}
+button{border:0;border-radius:999px;background:#1f8a7d;color:#fff;font:inherit;padding:6px 16px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+iframe{border:0;flex:1;width:100%}
+@media (prefers-color-scheme:dark){html,body{background:#0e0f10;color:#ececea}header{background:#151718;border-color:#272b2d}#note{color:#8b9092}}
+</style></head><body>
+<header><b>__NAME__</b><span id="note"></span><button class="go" type="button" tabindex="-1">Refresh</button></header>
+<iframe id="page" src="/progress/__PATH__" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe>
+<script>
+const NAME = __NAME_JSON__, note = document.getElementById("note"), go = document.querySelector(".go"), page = document.getElementById("page");
+let seen = 0, asked = false;
+async function age() {
+  try {
+    const at = (await (await fetch("/age/" + encodeURIComponent(NAME))).json()).at;
+    if (seen && at !== seen) { page.src = page.getAttribute("src"); asked = false; go.disabled = false; }
+    seen = at;
+    if (!asked) note.textContent = "Page built " + new Date(at * 1000).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit" });
+  } catch (e) { note.textContent = "The page server is not reachable"; }
+}
+go.onclick = async () => {
+  go.disabled = true; asked = true; note.textContent = "Asking...";
+  let ok = false, message = "Not sent";
+  try {
+    const r = await fetch("/refresh", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ session: NAME }) });
+    ok = r.ok; message = (await r.json()).message || message;
+  } catch (e) {}
+  note.textContent = ok ? message + ". The page reloads when it changes." : message;
+  if (!ok) go.disabled = false;
+};
+age(); setInterval(age, 5000);
+</script></body></html>
