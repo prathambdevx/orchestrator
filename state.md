@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:59 PM IST.
+Last update: 24/12/2026, 1:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,7 +24,6 @@ Last update: 24/12/2026, 12:59 PM IST.
 | 47 | Hotfix: all clients or TWT first? | Base | The slow bot is a fault in our base since 22/12, so every Linux client on v0.3.39 or later should have it. When the full test passes, shall Base put the fix (v0.3.42) on all clients, or on TWT first? You already said to release it as soon as the test passes; this is only about where. | All clients: they should all have the same slowness, and secret files stay blocked in the test | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
-| 50 | Mail to Amol and Mayur, point 5 as a list | Eshopbox | Send draft 16 to Amol and Mayur, as a reply to all in the mail thread "Re: Unfulfilled Orders"? Only point 5 changed: it is now a short list and three separate questions, as you asked. | Yes | Eshopbox | the channel id change, and the answer on the wrong stock | *Yes, send it as it is // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -355,6 +354,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 12:49 PM | Timeline mail for Mayur's tech team (question 44) | "no actaully not his i was talking about other report for which amol mittal and i iscussed on fathom call, that shopify had 3 units it didnt had that issue" | His answer on the page, sent to Eshopbox |
 | 24/12, 12:57 PM | Move late-item orders to the new channel id (question 45) | "so are you saying that the late orders will use the same channel id as  exchange , i rmember using new channel id for exchange confirm which channle id taht is, and this was the only gap that needs to be closed for which we were not using their new channel id because of which invenotry mismtach was there, but in this case the product is moved to their location id in shopify right sowe need to confirm with mayur right taht for this case when there is another parcel in the same order which eshopbox hasnt imported in this case should it sue new chanel id beacsue. we create new order in eshopbxo using RM rpefix" | His answer on the page, sent to Eshopbox |
 | 24/12, 12:59 PM | Timeline mail for Amol and Mayur (question 46) | "for the 5th point , do proper formatting dont write one big para and show me draft msg" | His answer on the page, sent to Eshopbox |
+| 24/12, 1:01 PM | Mail to Amol and Mayur, point 5 as a list (question 50) | "in 5th point clearly mntion that there are two cases: 1st case is where we already asked them if we move any item to your location u should import it , 2nd case is that if they dont and if shipment has happened we do this RM thing so mention both cases" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -487,6 +487,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:58 PM | Base | Urgent hotfix v0.3.42: slow bot on Linux clients | Pratham told Base directly: "if that test is passseed then we have to release this asap". Six commands took 178.7 s before and 2.0 s after (Base's test on Linux). Full test run alone on the Mac 12:54 to about 1:50 PM; no other heavy job until then. The big release moves past 5 PM and still needs his separate word. |
 | 24/12, 12:59 PM | Eshopbox | Mail to Amol and Mayur (question 46) | Not approved yet: Pratham wants point 5 in short separate points, not one long paragraph, and wants to see the draft again. Eshopbox rewrites it. |
 | 24/12, 12:59 PM | Eshopbox | Mail to Amol and Mayur, point 5 as a list | Eshopbox split point 5 into short points and showed the draft in its terminal. The full text is on Pratham's page. Not sent. |
+| 24/12, 1:01 PM | Eshopbox | Mail to Amol and Mayur (question 50) | Not approved yet: Pratham wants point 5 to name two cases. Case 1: we move an item to their location and they should import it (already asked). Case 2: they do not import it and the shipment has happened, so we create the -RM order. Eshopbox rewrites it. |
 
 ## Heavy jobs
 
