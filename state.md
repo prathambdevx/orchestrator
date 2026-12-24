@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:15 AM IST.
+Last update: 25/12/2026, 12:20 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1151,6 +1151,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:13 AM | Base | He asked for the loop page | Pratham from the page to Base: update loop html. Rebuilt at this time; #600 removed from the release list as merged. |
 | 25/12, 12:13 AM | Base | Loop page: Base's corrections | Release line and stage notes set as Base gave them. |
 | 25/12, 12:15 AM | Base | #604: three smaller faults | The 7 points are fixed; 3 smaller faults in the new parts being fixed, then fresh sign-off and merge. |
+| 25/12, 12:20 AM | Base | AWS work in sign-off; TWT database storage low | #605/#606: 15 of 15 answers true on TWT, sign-off running. Base found TWT's prod database free-storage alarm on since 03/08: 18.7 of 100 GB free (19%), auto-grows to 1,000 GB; not urgent, nobody told. Noted to Agents - Client. |
 
 ## Heavy jobs
 
