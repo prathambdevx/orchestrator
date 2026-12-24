@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:27 PM IST.
+Last update: 24/12/2026, 6:32 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1031,6 +1031,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:26 PM | Eshopbox | He asks about S9 (recorded) and S-E2 (not run) | From the page with a screenshot; sent to Eshopbox. I also asked it to check UAT finding 2 on prod (a re-route or Reallocate failed after a location shift; prod unverified) now that the switch is on. |
 | 24/12, 6:26 PM | Eshopbox | UAT location shift does not happen on prod | Eshopbox, read-only on 8 recent prod orders: the fulfilment order stays at 96163365027. The UAT shift comes from the QA Eshopbox account pointing at the old staging location. The switch stays on. |
 | 24/12, 6:27 PM | Base | Base loop states at 6:27 PM | Long messages in sign-off; #600 and #602 building; #601 waits; three done cards moved to Merged. |
+| 24/12, 6:32 PM | Base | Cleanup script now removes build JARs | Pratham from the page: add unneeded jar files to the cleanup. ~/.local/bin/mac-cleanup now deletes Maven jars over 20 MB in target/ folders, older than 2 hours and not open. Preview: 25 jars, 3.39 GB (5.14 GB in all). Nothing deleted yet. |
 
 ## Heavy jobs
 
