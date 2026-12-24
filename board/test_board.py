@@ -151,6 +151,8 @@ class Board(unittest.TestCase):
             lines = got[0]["text"].split("\n")
             self.assertEqual((lines[0], lines[2]), ("a  b", "  - c"))
             self.assertNotIn("ghp_a", lines[1])
+            for l in ("> - MSG91_AUTH_KEY: `%s`", "- **auth key:** %s", "authkey=%s"):
+                self.assertNotIn("7890Gh", p.common.redact(l % "123456AbCdEf7890GhIjKlP1", 200))
         finally:
             p.common.transcripts = real
 
