@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:33 AM IST.
+Last update: 25/12/2026, 3:34 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1222,6 +1222,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:17 AM | Base | Overall ETA now 8:45 AM | Shopify to 5:40: old holes closed, new points (a harmless mistake would say the change may have been made; an unclear refund would read 'nothing ran'). Skills 6:15. Overall 8:45. |
 | 25/12, 3:18 AM | Base | Both Sensory fixes pushed | He typed the yes. 1c9f0ff removes 'IS'; eb7d3eb sends incidents to #sensory-incidents. Live restart not confirmed yet. Rachit turned the aws plugin on (b9d5bea); cloudwatch still off until the read test. (Withdrawn: question 123.) (Withdrawn: question 124.) |
 | 25/12, 3:33 AM | Base | Sensory screenshot test | Pratham to Agents - Client from the page: test whether the Sensory bot can send screenshots (Medusa or whatever is installed) in its test channel. |
+| 25/12, 3:34 AM | Base | Sensory screenshot failed: check its server | Pratham to Agents - Client from the page: why could it not send a screenshot; check its server; open the AWS login and Pratham will sign in. |
 
 ## Heavy jobs
 
