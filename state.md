@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:25 PM IST.
+Last update: 24/12/2026, 12:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -307,6 +307,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:13 PM | Inventory | Correction: a product-module merge to master deploys to prod by itself | Inventory corrected itself; question 37 told Pratham the opposite. Checked by the Orchestrator in bitbucket-pipelines.yml on origin/master. So every master merge there is a prod release and needs his yes first. The Darzi mark has a clean sign-off; its merge waits for question 41. Old deploy token should be rotated. |
 | 24/12, 12:14 PM | Inventory | Access token in product-module's release file | Inventory's report: an Atlassian API token in bitbucket-pipelines.yml line 97 on staging (commit fcde602a) and in the git history. Kartik took it out of master on 17/12 (302b5a3e). Owner account and rights are not known. Asked Pratham, with a message to Kartik as a draft. |
 | 24/12, 12:25 PM | Base | TWT bot's reply to Prerna in a Slack thread | Pratham asked Base directly from the page at 12:25 PM (with a screenshot): make sure that the TWT bot replies correctly. He does the AWS sign-in for TWT himself. |
+| 24/12, 12:27 PM | Darzi | Wrong Done reply (question 27) live; stock warning in fix check | Darzi's report: 27 live since 12:26 PM (6f80256a), signed off; not tested on a real refused plan. Stock warning (36): review found a false warning on a real restock, fixed; the reviewer checks the fixes, then a fresh sign-off. Do not ask Pratham before that. |
 
 ## Heavy jobs
 
