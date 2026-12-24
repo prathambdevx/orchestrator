@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:09 PM IST.
+Last update: 24/12/2026, 1:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -654,6 +654,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54) | Sent 1:06 PM in the thread "Re: Unfulfilled Orders"; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
 | 24/12, 1:09 PM | Eshopbox | Call with Shivani renamed | Now "Eshopbox Stock Sync", 1:15 to 1:45 PM, same link. Pratham's word from the page. |
 | 24/12, 1:09 PM | Eshopbox | Call with Shivani moved | "Eshopbox Stock Sync" is now 1:30 to 2:00 PM, same link. Pratham's word from the page. |
+| 24/12, 1:11 PM | Darzi | MSG91 details for Raj (Slack DM, devx workspace) | Asked by Pratham from the page at 1:10 PM. Darzi reads Raj's DM, finds the MSG91 secret in the bsc-platform AWS account, and writes a draft that also asks for the POS UAT and prod server IPs. No secret value in the draft or in any session. Nothing is sent before his yes. |
 
 ## Heavy jobs
 
