@@ -190,7 +190,7 @@ Answers I gave (my reading, not his words):
 | 10:37 AM | Base | To raise at the release | The database set-up file gives the write login no DELETE right, so on clients set up that way the database refuses an approved SQL delete (Base's report). |
 | 11:33 AM | Base | Free disk space fell from 19 to 11 GB since 5:12 AM | Done: Base removed 3.4 GB of its own finished scratch folders. |
 | 11:34 AM | Base | Seventh list | Closed and on main: #595, #266. #582 part 5 on main (deletes and customer-data writes wait for a click). Running: 582 parts 4 and 6; 596 with 585; 313 with 594. |
-| 11:34 AM | Darzi, Inventory | Tidy finished scratch folders | Done: Inventory freed 1.6 GB, Darzi 0.7 GB. The 2.3 GB folder `194996678970` is not Darzi's; Eshopbox is asked. |
+| 11:34 AM | Darzi, Inventory | Tidy finished scratch folders | Done: Inventory freed 1.6 GB, Darzi 0.7 GB. The 2.3 GB folder `194996678970` is Eshopbox's; it freed 0.8 GB and kept the rest. Its check script used 4.8 GB of memory for about a minute (11:40 AM); ended. |
 
 ## Heavy jobs
 
