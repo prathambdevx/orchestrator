@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:24 PM IST.
+Last update: 24/12/2026, 2:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -28,6 +28,7 @@ Last update: 24/12/2026, 2:24 PM IST.
 | 60 | Correction to Mittal, FOS | Eshopbox | Send draft 25 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? It says the cause is our new POS, not Eshopbox. I changed one line to "most likely", because it is not proven that the two orders explain the exact one extra unit. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
+| 64 | Reply to Raj: customer id by email | Darzi | Send draft 29 to Raj in the DM, as you? Raj did not ask about email OTP. Raj asked for an API that takes an email address and gives back the Enigma customer id. Darzi tested the call on prod, read-only: 17 of 17 emails matched. Not tested on UAT. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -574,6 +575,14 @@ Last update: 24/12/2026, 2:24 PM IST.
 > Confirmed on our side: the new POS sends no inventory_behaviour, so Shopify uses bypass. We have asked for the fix on priority. We will move the -RM orders to CH10740.
 > Point 3 of my 1:06 PM mail is answered by this; point 4 (IND-474192) still stands.
 
+### Draft 29, Reply to Raj: customer id by email (NOT sent)
+
+> yes, use this one: GET {BOMBAYSHIRTS_BASE_URL}/sizing/v4/customer?searchText=<email>
+> same bearer token as the other enigma calls you already make. url-encode the email
+> response: { "success": { "customers": [ { "customerId": "...", "email": "...", "firstName": "...", "phone": "...", "storeName": "..." } ] }, "error": null }
+> take the one where email matches exactly, it's a search so it can return more than one. the same email can also have separate customers for India, US and UAE, check storeName for that
+> no match gives an empty customers list
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -811,6 +820,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:23 PM | Eshopbox | Shivani mail approved, as a reply to their mail | His answer to question 62: "Yes, send it" and "shivani has already sent me a mail for this updated doc , send in that mail as reply". Passed to Eshopbox. |
 | 24/12, 2:23 PM | Darzi | Merge of the settings fix approved | His answer to question 58: "Yes, merge it after the tests and reviews". Passed to Darzi. |
 | 24/12, 2:24 PM | Eshopbox | Shivani mail sent; shorter reply to Shivani's call summary | Question 62 sent at 2:23 PM as a reply on Shivani's mail (Eshopbox's report). Shivani already summed up the call at 2:07 PM, with a written OK for -RM orders on the new channel ID, so the longer correction (61) is replaced by a short reply. (Withdrawn: question 61.) |
+| 24/12, 2:26 PM | Darzi | Raj's question is about a customer id API, not OTP email | Darzi read the DM (2:15 PM): Raj asks for an API that takes an email address and returns Enigma's customer id. Draft on the page. Not sent. |
 
 ## Heavy jobs
 
