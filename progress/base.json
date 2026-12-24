@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:24 PM IST",
+  "updated": "24/12/2026, 4:36 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, 1 blocker being fixed, then it waits for Pratham's word",
   "stages": [
     "Plan",
@@ -453,14 +453,14 @@
       "name": "Long messages (300 character limit)",
       "branch": "fix/say-long-messages",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Code done (3b38d3125); simulation running, then review",
+      "active": false,
+      "stage": "Review",
+      "stageNote": "Built (07dd0a8ee); waits for review",
       "issues": [
         {
           "n": 0,
           "t": "Posts for a person are limited to 300 characters",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -489,9 +489,9 @@
       "name": "Small release fixes and reply wording",
       "branch": "fix/release-small",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Review",
-      "stageNote": "2 findings fixed (1ab3e8bcd); reviewer checks them, then main",
+      "stageNote": "Last finding fixed (563a48000); merge checks running",
       "issues": [
         {
           "n": 0,
@@ -527,7 +527,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Cause found (code that waits at load time); fix and a start check being written; v0.3.42 not affected",
+      "stageNote": "Built (a0d458830); proof with the real program running",
       "issues": [
         {
           "n": 0,
