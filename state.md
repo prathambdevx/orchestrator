@@ -22,11 +22,12 @@ Last update: 24/12/2026, about 3:57 AM.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 23 | Who starts Enigma code fixes | Darzi | On Enigma, Darzi starts a code fix by itself when a ticket needs one, whoever wrote the ticket. It opens the PR and also merges it to staging. So your list of four does not decide who starts the Enigma flow. This is not new behaviour. Should Darzi ask first? | Ask first: it matches your rule that these four start the PR flow. It is one live setting (`codefix.autoBuild`), no code change. For the other side: it is slower, and on 19/12 you said the Enigma flow should stay as it is. | Darzi | nothing | *Yes, Darzi asks in #desk-devs, and one of the four says yes before it builds // No, keep Enigma as it is |
 | 24 | Fix: stock taken after a refusal | Darzi | Merge this fix to the live Darzi, once it is signed off? Today, when a status change is refused, Darzi could still take the stock for that item. In the server log since 10/10, a line was refused 6 times in 377 runs, and no stock was taken wrongly. A merge to main deploys to the live Darzi. The fix is signed off, on top of main (`0f520f1c`), and not merged. Darzi reports that the full test run shows no failure caused by it. It is live about 2 minutes after your yes. | Yes: rare, but it would make stock numbers wrong | Darzi | this fix only | *Yes, merge it now // No, not now |
-| 25 | Vendor code matching to prod | Inventory | Release the vendor code matching (product-module PR #610) to prod? It is signed off, 292 tests pass, and it works on UAT: `TW9812` finds the stored `Testcloth - TW9812`, exact codes work as before, and range ends are refused. On prod data (read-only check) 715 more codes find one fabric, 19 ask a person to pick, and 120 range ends are refused. A merge to master deploys to prod by itself. | Yes, after question 26, so that the approver sees the guessed matches from the first day | Inventory | prod go-live of the vendor stock flow | *Yes, after the note of question 26 is in // Yes, release now // No, not now |
-| 26 | Show guessed fabric matches | Inventory | When a code matched only one word of the stored code, should Darzi's change list say "matched one word" next to that fabric? It is a small Darzi change. | Yes: the approver sees which fabric was a guess before the stock changes | Inventory | nothing | *Yes, show the note // No, leave it |
+| 25 | Vendor code matching to prod | Inventory | Release the vendor code matching (product-module PR #610) to prod? It is signed off, 292 tests pass, and it works on UAT: `TW9812` finds the stored `Testcloth - TW9812`, and exact codes work as before. On prod data (read-only check) 715 more codes find one fabric, and 19 ask a person to pick. A merge to master deploys to prod by itself. | Yes, but first let Darzi mark such a guessed match in its change list (question 26), so that the approver sees it from the first day | Inventory | prod go-live of the vendor stock flow | *Yes, after Darzi marks guessed matches // Yes, release now // No, not now |
+| 26 | Mark guessed fabric matches | Inventory | Should Darzi mark a guessed fabric in its change list? Example: Janak writes `TW9812`, and Enigma has the fabric as `Testcloth - TW9812`. The code is not exactly the same, so the match is a guess from one word. With the mark, the person who approves the stock change sees "matched one word" next to that fabric and can check it. It is a small Darzi change. | Yes: a wrong guess would change the stock of the wrong fabric, and the approver could not see it | Inventory | nothing | *Yes, show the mark // No, leave it |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
 | 30 | Hide phone numbers in PRs | Darzi | Merge the fix that hides phone numbers in Darzi's GitHub PRs? Today some phone number formats could get into a PR text. It is signed off, and Darzi reports a clean full test run. A merge deploys to the live Darzi. | Yes: it only hides more customer data | Darzi | nothing | *Yes, merge it // Not now |
+| 33 | Short correction to Mittal | Eshopbox | Send draft 5 as a reply-all on the same FOS thread? It is the short version that you asked for: it says plainly that Eshopbox's stock was wrong, and it has no "likely cause". | Yes, today: Mittal still has the wrong cause | Eshopbox | the correction to Mittal | *Yes, send draft 5 as it is // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -64,6 +65,20 @@ Last update: 24/12/2026, about 3:57 AM.
 > - The asks for the 9 open orders (non-sellable bins, production) stay as they were.
 >
 > At about 6:15 AM today, no other size was in this loop.
+>
+> Pratham
+
+### Draft 5, short correction to Mittal, reply-all on the FOS thread, as Pratham (NOT sent)
+> Hi Mittal,
+>
+> A correction to my earlier mail on BOM-LON-HE-1754-BLACK-M.
+>
+> The website and app were not at fault for the 8 orders. Each time, Eshopbox's stock in Shopify showed 1 unit of this size, but Eshopbox could not ship it. That is why the orders were accepted and then moved to the factory. Eshopbox set this size to 0 on 22/12 at 8:17 PM.
+>
+> - Eshopbox: we are asking them why their stock was wrong.
+> - @Mridul Sehgal, nothing is needed from you on this. Please ignore that point in my earlier mail.
+> - @Jinang Vohera, the POS point for the Kalaghoda order (IND-475201) stays as it was.
+> - The asks for the 9 open orders stay as they were.
 >
 > Pratham
 
@@ -198,6 +213,7 @@ Answers I gave (my reading, not his words):
 | 11:51 AM | Darzi | "can u ask darzi if everthing is done and why was not message postedin bsc devs as darzi bot" | Asked. Waiting for its answer. |
 | 11:51 AM | Darzi | New PR layout (question 31) | Yes from Pratham, sent from the page: merge and switch on. Waiting for Darzi's report. Question 30 (phone numbers) is still open. |
 | 11:53 AM | Eshopbox | Correction to Mittal (question 28) | He wants a shorter, simple mail without "likely cause". Draft 4 is not approved. A short text is suggested to Eshopbox; the final text comes back as a new question. Nothing is sent. |
+| 11:54 AM | Inventory | Question 25 | He asked "what is questions 26" on the page. Not a yes. Questions 25 and 26 are rewritten with an example. |
 
 ## Heavy jobs
 
