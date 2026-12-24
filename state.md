@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:47 PM IST.
+Last update: 24/12/2026, 7:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1061,6 +1061,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:40 PM | Eshopbox | Retry fix #75 live | Darzi reports #75 (stuck Eshopbox items) live in prod since 7:37 PM; its rule is going into Darzi's playbook. |
 | 24/12, 7:42 PM | Base | Approved deletes back to fixing; #603 building | From Base: the review found 2 faults (an update could still delete rows without a click in 3 unusual ways). New design: the server counts deleted rows and undoes everything if nobody approved. |
 | 24/12, 7:47 PM | Base | #600 back in review | From Base: new design built on newest main; two reviewers plus a real-model test. |
+| 24/12, 7:50 PM | Base | #600: 5 faults from review | From Base: real model 12 of 12 true; reviews found 5 faults; fixing, then one fresh sign-off. |
 
 ## Heavy jobs
 
