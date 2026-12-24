@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:19 PM IST.
+Last update: 24/12/2026, 10:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -786,6 +786,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 9:36 PM | companyOS-base #604 | "yes 604 should be fixed" | Base fixes #604. |
 | 24/12, 9:57 PM | Testing an agent's AWS access | "whenever i say test if agent as all aws access u should test everything our base expects for client repos to give agent acdess to" | Test every capability base expects, read-only, in the client's test channel. |
 | 24/12, 10:15 PM | #605 and Pulse timing | "not after big release , this goes with next release itself, pulse also goes in next release" | Both go in the next release. |
+| 24/12, 10:20 PM | Pulse token for client servers | "No, use the shared token; our code keeps the bot to its project" | Client servers get the shared Pulse token; the plugin must enforce the project limit. |
 
 Answers I gave (my reading, not his words):
 
@@ -1108,6 +1109,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:15 PM | Base | #605 and Pulse in next release; new session Agents - Client | His words: base gaps for the AWS tests and Pulse go in the next release. New session 'Agents - Client' (companyos-notes-b3, folder companyOS-notes, opus) owns client agents, their repos, brains and testing. Question 106 answered by this. (Withdrawn: question 106.) |
 | 24/12, 10:17 PM | Base | #605 building; Pulse token question | From Base: #605 build started; #602 fixing 2 rare cases where a developer's commits could be lost. Correction: TWT's '0 unhealthy targets' was a real check; the false zero is only for clients with no load balancer configured. |
 | 24/12, 10:19 PM | Base | TWT side fixed; a secret in twt-infra | Agents - Client: TWT already had the read-only policy and 4 repos; added the firewall name to the aws plugin (companyOS-twt-brain 2210fd2, not yet live at 10:19 PM). twt-infra not added (repo rule). twt-infra alerts_lambda.tf:42 holds a Slack webhook URL in plain text. Question 104 moved to Agents - Client. (Withdrawn: question 104.) |
+| 24/12, 10:20 PM | Base | Question 107: shared Pulse token | His answer: use the shared token; the code keeps the bot to its project. The page sends it to Base. |
 
 ## Heavy jobs
 
