@@ -3,7 +3,7 @@
 Updated 24/12/2026, 7:01 PM IST, from the session's report. Questions: see `state.md` by number.
 
 - **Current work:** Order Issues page fixes; the retry fix replay on UAT.
-- **Last result:** 7:20 PM: a cancel made in Shopify now also puts the unit back (second switch on).
+- **Last result:** Before 7:01 PM: a cancel made in Shopify now also puts the unit back (second switch on).
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)

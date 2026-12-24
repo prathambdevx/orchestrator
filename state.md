@@ -1050,6 +1050,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:40 PM | Base | Long messages shown as merged | Card corrected to Merged. |
 | 24/12, 6:43 PM | Eshopbox | Stock fix proven on prod | Eshopbox: IND-476244 routed to Eshopbox 6:41:55 PM, Enigma's -1 sent 6:42:02 (APPLIED), Shopify Eshopbox level changed 6:42:05 to 33. Darzi told. |
 | 24/12, 7:01 PM | Eshopbox | Second stock switch ON; a UAT restock finding | Eshopbox: addBackShopifyCancel = true about 7:20 PM after UAT test 3 (11 orders, no double count). Open: on UAT a refund with restock to the Eshopbox location set its stock to 0, switch on or off (prod unverified). Suggested CS rule: restock elsewhere or not at all. Order Issues fixes and the #75 replay running. |
+| 24/12, 7:01 PM | Eshopbox | Correct the time of the second switch | Eshopbox wrote 7:20 PM, but the message arrived about 7:00 PM, so the switch went on before 7:01 PM. |
 
 ## Heavy jobs
 
