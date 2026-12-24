@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:06 PM IST.
+Last update: 24/12/2026, 4:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -35,6 +35,7 @@ Last update: 24/12/2026, 4:06 PM IST.
 | 73 | Three second-tag fixes from Darzi | Base | Should base copy 3 small fixes from Darzi before the next release? (1) With two team messages, base passes on only the latest. (2) Base can post an approval card while a newer message is waiting. (3) A message that was already read can hold a reply again. Base found these by reading the code; it has not reproduced them. | Copy them after the big release, so the release is not delayed | Base | nothing | *After the big release // Now, into this release // Do not copy them |
 | 74 | Merge the generic reply in Darzi | Darzi | Merge the reply change in Darzi? "Checking the order now, I'll come back here." becomes "Checking now, I'll come back here.", with a test. You asked for it already; this click reaches Darzi directly, and Darzi needs that before it changes what stores read. | Yes | Darzi | the merge | *Yes, merge it // No |
 | 75 | Staging PRs for the Eshopbox stock fix | Eshopbox | May Eshopbox raise and merge the staging pull requests of the new-POS stock fix, so it can be tested on UAT? The switches stay off in prod. The first review found no harmful fault and all tests pass. The second sign-off is still to come. | Yes, after the sign-off is clean | Eshopbox | the UAT test | *Yes, after the sign-off is clean // Show me the test page first // No |
+| 76 | Store reply: 3 items are Ordered | Eshopbox | Post draft 34 as Darzi in the store's thread? You saw this text in the Eshopbox session but did not approve it. Darzi was told to hold it. | Yes | Darzi | the store waits for an answer | *Yes, post it // Change it first // No, do not post |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -640,6 +641,10 @@ Last update: 24/12/2026, 4:06 PM IST.
 > 8. Magic orders on 22 Dec: 2 min 8 s before, 59 s now
 > 7 and 8 are the same questions we asked on 23 Dec, so those before times are measured. the others are estimates from how long each lookup took: about 90 s before, under 3 s now.
 
+### Draft 34, Store reply: 3 items are Ordered (NOT sent)
+
+> @kalaghodastore done, the 3 items in IND-475872 and IND-475878 are now at ordered. eshopbox has already packed them, so they will ship from there; nothing needed from your side.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -921,6 +926,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:02 PM | Base | release-small in fixing; test hold for Darzi | Base holds new tests until 4:14 PM. Review found 2 real problems in its fix; fixes written, tests after the hold. 'Checking now.' not on main yet. |
 | 24/12, 4:04 PM | Eshopbox | His yes to set the 3 packed items to Ordered | Question 72: "Yes, update the 3 items". The page sends it to Eshopbox. Not confirmed done yet. |
 | 24/12, 4:06 PM | Eshopbox | 3 store items Ordered; staging PRs wait | Eshopbox: lines 1104251, 1104276, 1104277 are ORDERED at 4:05 PM (his yes); no BSC stock touched. New-POS stock fix: review clean, 3574 tests pass, fresh sign-off next. Staging PRs wait for his yes. |
+| 24/12, 4:07 PM | Eshopbox | Store reply for the 3 items needs his yes | Eshopbox: he saw the text but did not approve it; Darzi told to hold it and report if already posted. |
 
 ## Heavy jobs
 
