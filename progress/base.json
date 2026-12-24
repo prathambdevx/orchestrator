@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 7:50 PM IST",
+  "updated": "24/12/2026, 8:39 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -544,13 +544,13 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Last test runs",
+      "stage": "Review",
+      "stageNote": "Built; 1735 tests pass; review, then sign-off",
       "issues": [
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],

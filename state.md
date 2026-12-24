@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 8:15 PM IST.
+Last update: 24/12/2026, 8:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1074,6 +1074,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 8:04 PM | Inventory | Question 100: send the Janak message, tagging Janak | His answer: "Yes, send it, tag him as well". The page sends it to Eshopbox Inventory. |
 | 24/12, 8:04 PM | Inventory | Janak message posted | Posted in #vendor-stock at 8:04 PM, Janak tagged: https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798122863030349 |
 | 24/12, 8:15 PM | Eshopbox | Question 99 closed: nothing to change | Eshopbox checked prod refunds 24/11-24/12: 0 of 1,562 units restocked to the Eshopbox location (1,541 not restocked, 21 at BSC stores). No CS rule, no question to Eshopbox. |
+| 24/12, 8:39 PM | Base | #602 in review | From Base: built, new tests fail 9 of 10 on old code and pass on new; 1735 code-fix tests pass; Opus review, then sign-off. |
 
 ## Heavy jobs
 
