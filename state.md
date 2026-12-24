@@ -1088,6 +1088,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:31 PM | Base | Loop page texts corrected | From Base at 9:30 PM. |
 | 24/12, 9:34 PM | Base | #603: 3 faults from review | From Base: main fault, a new question could be held back for ever; fixing. |
 | 24/12, 9:36 PM | Base | He says fix #604 | Pratham to Base from the page: "yes 604 should be fixed". The page sends it to Base. |
+| 24/12, 9:36 PM | Base | #604 added to the big release | From Base: #604 building. |
 
 ## Heavy jobs
 
