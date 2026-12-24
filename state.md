@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:07 PM IST.
+Last update: 24/12/2026, 12:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -286,6 +286,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:06 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Pratham asked for the reply from the page at 12:05 PM. Inventory wrote a draft; it waits for his yes in that session. |
 | 24/12, 12:07 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Yes from Pratham to draft 9, sent from the page to Inventory. Inventory posts it. Building either part waits for his separate go. |
 | 24/12, 12:07 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Posted at 12:07 PM with the approved text (Inventory's report). Next: Janak sends the Excel. Building bulk update and the design type column waits for Pratham's go. |
+| 24/12, 12:08 PM | Darzi | Stock fix live; stock warning and wrong Done reply built | Darzi's report: stock fix 5fd399f5 live since 11:56 AM. Stock warning built, switch off, at most 8 posts in the last 60 days, review running. Wrong Done reply built, review and full tests running. Wait for Darzi's sign-off before the switch-on question. |
 
 ## Heavy jobs
 

@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 12:02 PM IST",
+  "updated": "24/12/2026, 12:08 PM IST",
   "release": "Live: the developer list, the prod PR step, and the PR layout with the phone mask",
   "stages": [
     "Plan",
@@ -81,9 +81,9 @@
       "name": "No stock change after a refusal",
       "branch": "fix/refused-item-stops-stock",
       "level": "L3",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "Approved by Pratham; a last test with the new main, then the merge",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Live since 24/12, 11:56 AM IST (5fd399f5)",
       "issues": [
         {
           "n": 4,
@@ -120,13 +120,13 @@
       "branch": "",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Approved by Pratham (question 27); after the stock fix",
+      "stage": "Review",
+      "stageNote": "Built; review and full tests running",
       "issues": [
         {
           "n": 6,
           "t": "After a partly refused plan, Approve in Slack must not send the prepared Done reply",
-          "s": "planning",
+          "s": "review",
           "url": "#"
         }
       ],
@@ -138,14 +138,14 @@
       "name": "Stock warning in desk-ops",
       "branch": "",
       "level": "",
-      "active": false,
-      "stage": "Plan",
-      "stageNote": "Next, after the stock fix and the wrong Done reply. Built with the switch off",
+      "active": true,
+      "stage": "Review",
+      "stageNote": "Built with the switch off; at most 8 posts in the last 60 days; review running",
       "issues": [
         {
           "n": 7,
           "t": "Warn when Eshopbox cannot ship the same size twice in 7 days",
-          "s": "planning",
+          "s": "review",
           "url": "#"
         }
       ],
