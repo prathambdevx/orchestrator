@@ -23,6 +23,7 @@
 .wires path{fill:none;stroke:var(--border);stroke-width:1.5}
 .wires path.on{stroke:color-mix(in srgb,var(--accent) 45%,var(--border))}
 .wires circle{fill:var(--accent)}
+.wires.talk{height:84px}.wires marker path{fill:var(--border);stroke:none}.wires marker.on path{fill:var(--accent)}.wires.talk path.on{stroke:var(--accent)}
 .nodes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .lb.on{background:var(--accent);border-color:var(--accent);color:#fff}
 [data-theme=dark] .lb.on{color:#06201c}
@@ -64,7 +65,7 @@ button.rw:hover .rn{color:var(--accent)}
     </button>
   </header>
   <main>
-    <section class="hub" aria-label="Sessions"><div class="hubtop" id="boss"></div><svg class="wires" id="wires" aria-hidden="true"></svg><div class="nodes" id="nodes"></div></section>
+    <section class="hub" aria-label="Sessions"><div class="hubtop" id="boss"></div><svg class="wires" id="wires" aria-hidden="true"></svg><div class="nodes" id="nodes"></div><svg class="wires talk" id="talk" role="img" aria-label="Which sessions talk to each other"></svg></section>
     <section class="cc" id="mac"></section>
     <div class="cols">
       <section class="cc" id="questions"></section>
@@ -130,6 +131,7 @@ function draw() {
   put("nodes", team.map((s) => node(s, SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase()))).join(""));
   $("nodes").style.gridTemplateColumns = innerWidth > 1000 ? `repeat(${team.length || 1},minmax(0,1fr))` : "";
   wires(team);
+  talk(team);
 
   const who = ["All", ...new Set(D.questions.map((q) => q["Session"]))];
   if (!who.includes(filter)) filter = "All";
@@ -179,6 +181,26 @@ function wires(team) {
   }).join(""));
 }
 
+// The sessions it talked with in the last 24 hours, newest first.
+const talked = (s) => D.sessions.filter((o) => o !== s).map((o) => [Math.max(s.heard?.[o.name] || 0, o.heard?.[s.name] || 0), o.name]).filter(([t]) => t).sort((a, b) => b[0] - a[0]).map(([t, n]) => `${n} ${ago(t)}`).join(", ");
+// Two-way arrows between the sessions. Teal: they talked in the last 24 hours. Moving dots: in the last 10 minutes.
+function talk(team) {
+  const w = $("talk").clientWidth, n = team.length;
+  if (!w || n < 2) return;
+  const gap = 20, col = (w - gap * (n - 1)) / n, step = Math.min(18, col / (2 * n)), now = Date.now() / 1000;
+  const x = (i, j) => Math.round(col / 2 + i * (col + gap) + Math.sign(j - i) * (n - Math.abs(j - i) - .5) * step);
+  const head = (id, c) => `<marker id="${id}" class="${c}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z"/></marker>`;
+  const lines = [];
+  team.forEach((a, i) => team.forEach((b, j) => {
+    if (j <= i) return;
+    const ab = b.heard?.[a.name] || 0, ba = a.heard?.[b.name] || 0, on = Math.max(ab, ba) > 0, y = 22 + (j - i) * 20;
+    const p = (from, to) => `M${from} 6C${from} ${y} ${to} ${y} ${to} 6`, d = p(x(i, j), x(j, i)), m = on ? "tipon" : "tip";
+    const dots = still ? "" : [[ab, d], [ba, p(x(j, i), x(i, j))]].filter(([t]) => now - t < 600).map(([, q]) => `<circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="${q}"/></circle>`).join("");
+    lines.push([on, `<path class="${on ? "on" : ""}" d="${d}" marker-start="url(#${m})" marker-end="url(#${m})"><title>${esc(a.name)} and ${esc(b.name)}</title></path>${dots}`]);
+  }));
+  put("talk", `<defs>${head("tip", "")}${head("tipon", "on")}</defs>` + lines.sort((a, b) => a[0] - b[0]).map((l) => l[1]).join(""));
+}
+
 const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>` : "";
 const reply = (id, hint, to) => `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="${esc(hint)}" placeholder="${esc(hint)}"></textarea><div class="acts"><span class="note">Goes to the ${esc(to)} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>`;
 const fileLink = (s, h) => `<a class="hl" href="file://${esc(encodeURI(h.path))}" title="${esc(h.path)}" data-file="${esc(h.path)}" data-session="${esc(s.name)}"><span>${esc(h.title)}</span><em>${ago(h.at)} ago</em></a>`;
@@ -189,7 +211,7 @@ function content(key) {
   if (k === "c") return cleanView();
   if (k === "s") {
     const s = D.sessions.find((x) => x.name === id); if (!s) return null;
-    const facts = s.live ? [["Address", s.address], ["Folder", s.cwd], ["CPU and memory", `${s.cpu}% · ${s.gb} GB`], ["Heavy jobs", s.jobs.join(", ") || "None"], ["Status changed", s.since ? ago(s.since) + " ago" : ""]] : [["Status", "Not running " + s.why]];
+    const facts = s.live ? [["Address", s.address], ["Folder", s.cwd], ["CPU and memory", `${s.cpu}% · ${s.gb} GB`], ["Heavy jobs", s.jobs.join(", ") || "None"], ["Talked with", talked(s)], ["Status changed", s.since ? ago(s.since) + " ago" : ""]] : [["Status", "Not running " + s.why]];
     const mine = D.questions.filter((q) => (SESSION[q["Session"]] || q["Session"]) === id);
     return { ic: "hub", t: s.name, sub: state(s)[0], body:
       (s.agents?.length ? `<p class="lbl">Agents active in the last 10 minutes</p>${s.agents.map((a) => `<div class="rw"><span class="lb on">${esc((a.type || "A").slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(a.name)}</div><div class="rs">${esc(a.type)}</div></div></div>`).join("")}` : "") +

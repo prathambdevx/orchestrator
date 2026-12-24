@@ -40,6 +40,14 @@ Other sessions that you do **not** manage: "Passport" (`desktop-0a`). Don't rout
 - After you send, subscribe with `notify_when_idle: true`. Don't poll, and don't send "are you done?" messages.
 - When a session reports back, check the report against what Pratham asked, before you tell him it is done: the commits, deploy time, tests and the link. Say what is unverified.
 
+## Sessions talk to each other directly
+
+Pratham, 24/12: "can you make your session aware too so they can talk to each other as well wheneve required?". All five sessions got the list of who owns what, and these rules:
+- Direct messages are for facts, file paths, a shared bug and the order of merges. Each session looks up the live name with `scripts/resolve-session.py` first.
+- Questions for Pratham still come to you, and a relayed yes does not count.
+- A session that hands over work, or changes its plan after a talk, sends you one line.
+- A new session gets the same message. The page draws the talks of the last 24 hours as teal two-way arrows.
+
 ## Finding a session
 
 **Before every SendMessage, run** `python3 ~/Desktop/Repos/orchestrator/scripts/resolve-session.py "<manager name>"` and send to the name it prints:

@@ -110,6 +110,19 @@ class Board(unittest.TestCase):
         self.assertEqual(len(self.sent), 1)
         self.assertEqual(board.answers(), {})
 
+    def test_talks_between_sessions(self):
+        p, f = board.pages, os.path.join(TMP, "talk.jsonl")
+        def line(name, at, kind="queue-operation"):
+            return json.dumps({"type": kind, "timestamp": at, "content": f'<cross-session-message from="uds:/x.sock" hop-chain="1" from-name="{name}" from-mode="bypass">\nhi'}) + "\n"
+        with open(f, "w") as h:
+            h.write(line("base-1", "2026-12-24T06:00:00.000Z") + line("base-1", "2026-12-24T06:30:00.000Z") + line("other", "2026-12-24T06:00:00Z", "user")
+                    + json.dumps({"type": "queue-operation", "timestamp": "2026-12-24T07:00:00Z", "content": 'I quote <cross-session-message from="x" from-name="fake">'}) + "\n")
+        real, p.common.transcripts = p.common.transcripts, lambda sid: [f]
+        try:
+            self.assertEqual(p.heard("talk"), {"base-1": 1798093800.0})
+        finally:
+            p.common.transcripts = real
+
     def test_html_files_come_from_what_claude_said_or_wrote(self):
         p = board.pages
         home, p.HOME = p.HOME, os.path.realpath(TMP)

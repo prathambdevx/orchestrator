@@ -37,6 +37,7 @@ NAMES = {"Inventory": "Eshopbox Inventory"}
 ETHER = os.path.expanduser("~/.claude/skills/ether-design")
 EVERY = 10
 AGENT_WINDOW = 600
+TALK_WINDOW = 86400
 _spec = importlib.util.spec_from_file_location("session_usage", os.path.join(REPO, "scripts", "session-usage.py"))
 usage = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(usage)
@@ -123,7 +124,11 @@ def sessions():
                        cwd=os.path.basename(d.get("cwd") or ""), cpu=round(sum(procs[i].cpu for i in ids)),
                        gb=round(sum(procs[i].rss for i in ids) / 1048576, 1), agents=agents(s["sessionId"]),
                        jobs=[f"{k} × {n}" for k, n in jobs.items()])
+        row["heard"] = pages.heard(s["sessionId"])
         out.append(row)
+    who = {r["address"]: r["name"] for r in out if r.get("address")}
+    for r in out:
+        r["heard"] = {who[k]: at for k, at in r["heard"].items() if k in who and time.time() - at < TALK_WINDOW}
     return out
 
 

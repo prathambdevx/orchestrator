@@ -1,5 +1,5 @@
-"""Finds the HTML files a session named or wrote, newest first, from its transcript. Read-only."""
-import json, os, re, subprocess, time, urllib.parse
+"""Reads each transcript: the HTML files a session named or wrote, and the sessions that wrote to it. Read-only."""
+import datetime, json, os, re, subprocess, time, urllib.parse
 import common
 
 FIRST = 20_000_000  # a transcript can be over 1 GB, so the first scan reads only the end
@@ -9,6 +9,9 @@ HOME = os.path.realpath(os.path.expanduser("~"))
 TICKS = re.compile(r"`([^`\n]+?\.html)`")
 ABSOLUTE = re.compile(r"(?:file://)?((?:~|/Users|/private/tmp|/tmp)/[^\n`\"'<>|*]*?\.html)\b")
 RELATIVE = re.compile(r"(?<![\w/~.%-])((?:[\w.-]+/)*[\w.-]+\.html)\b")
+
+
+SENDER = re.compile(r'<cross-session-message [^>]*?from-name="([^"]+)"')
 
 
 def names(text):
@@ -48,6 +51,13 @@ def from_line(raw):
     return [p for p in (resolve(n, d.get("cwd")) for n in out if n.endswith(".html")) if p]
 
 
+def sender(raw):
+    """(live name, time) of the session that sent the message in this line, or None."""
+    d = json.loads(raw)
+    m = SENDER.match(str(d.get("content") or "")) if d.get("type") == "queue-operation" else None
+    return (m.group(1), datetime.datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp()) if m else None
+
+
 def scan(sid):
     """{path: order}, a higher order is newer. Reads only what was added since the last call."""
     files = [f for f in common.transcripts(sid) if os.path.isfile(f)]
@@ -57,7 +67,7 @@ def scan(sid):
     s = STATE.get(sid)
     size = os.path.getsize(path)
     if not s or s["file"] != path or size < s["at"]:
-        s = STATE[sid] = {"file": path, "at": max(0, size - FIRST), "found": {}, "n": 0, "skip": size > FIRST}
+        s = STATE[sid] = {"file": path, "at": max(0, size - FIRST), "found": {}, "heard": {}, "n": 0, "skip": size > FIRST}
     with open(path, "rb") as f:
         f.seek(s["at"])
         for raw in f:
@@ -66,6 +76,14 @@ def scan(sid):
             s["at"] += len(raw)
             if s["skip"]:
                 s["skip"] = False  # the first line after a jump is cut
+                continue
+            if b'"queue-operation"' in raw and b"<cross-session-message " in raw:
+                try:
+                    hit = sender(raw)
+                except (ValueError, AttributeError, TypeError, KeyError):
+                    hit = None
+                if hit:
+                    s["heard"][hit[0]] = hit[1]
                 continue
             if b".html" not in raw:
                 continue
@@ -77,6 +95,12 @@ def scan(sid):
                 s["n"] += 1
                 s["found"][p] = s["n"]
     return s["found"]
+
+
+def heard(sid):
+    """{live name of the sender: time of its last message}"""
+    scan(sid)
+    return dict(STATE[sid]["heard"]) if sid in STATE else {}
 
 
 def title(path):
