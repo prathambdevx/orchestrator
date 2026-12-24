@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:17 AM IST.
+Last update: 25/12/2026, 3:18 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -70,8 +70,6 @@ Last update: 25/12/2026, 3:17 AM IST.
 | 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
-| 123 | Send Sensory incidents to their channel | Base | Sensory's incidents are already on, but they post to #sensory-devs, not #sensory-incidents. Move them to #sensory-incidents, like TWT, Eume and Comet? The push goes live by itself within minutes. To agree, type in the Agents - Client session: 'yes, send sensory incidents to the incidents channel'. | Yes | Agents - Client | #sensory-incidents stays empty | *I typed it there // Leave them in devs |
-| 124 | Remove 'IS' from Sensory's list | Base | The Sensory agent writes every 'is' as 'IS' because its abbreviations list has 'IS' (a bill number prefix). Deleting that one line fixes it and loses nothing. The push goes live by itself. To agree, type in the Agents - Client session: 'yes, remove IS from sensory'. | Yes, together with question 123, so there is one restart | Agents - Client | replies keep writing IS | *I typed it there // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1222,6 +1220,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:14 AM | Base | Sensory writes IS in capitals | Pratham from the page: the Sensory agent always writes 'IS' in capitals in its test channel. Passed to Agents - Client to find the cause. |
 | 25/12, 3:14 AM | Base | Sensory 'IS' cause found | Sensory's abbreviations list has 'IS' (a bill number prefix), so base capitalises every 'is'. Delete one line (bundle/replies/abbreviations.json:17). Other four clients clean. Base told that setup can write an everyday word into this list. |
 | 25/12, 3:17 AM | Base | Overall ETA now 8:45 AM | Shopify to 5:40: old holes closed, new points (a harmless mistake would say the change may have been made; an unclear refund would read 'nothing ran'). Skills 6:15. Overall 8:45. |
+| 25/12, 3:18 AM | Base | Both Sensory fixes pushed | He typed the yes. 1c9f0ff removes 'IS'; eb7d3eb sends incidents to #sensory-incidents. Live restart not confirmed yet. Rachit turned the aws plugin on (b9d5bea); cloudwatch still off until the read test. (Withdrawn: question 123.) (Withdrawn: question 124.) |
 
 ## Heavy jobs
 
