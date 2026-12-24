@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:48 PM IST.
+Last update: 24/12/2026, 2:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -872,6 +872,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:44 PM | Base | Live test in TWT's test channel | Pratham asked from the page: test v0.3.42 in TWT's test channel and note the timings. Passed to Base. |
 | 24/12, 2:44 PM | Eshopbox | Fix moves to Enigma (Eshopbox deduction only) | Eshopbox's report of his direction: the fix is in Enigma, only for Eshopbox-routed new POS items, behind a switch that is off in prod. The Jinang draft (66) is withdrawn; the Mittal mail gets a new last line. Nothing sent. (Withdrawn: question 66.) (Withdrawn: question 60.) |
 | 24/12, 2:48 PM | Darzi | Settings fix merged, not yet live | Darzi's report: signed off and merged at 2:44 PM (9f215f33); the server updates when no ticket runs. Inventory is told not to push to Darzi main. |
+| 24/12, 2:49 PM | Base | Timing message for TWT's test channel | Pratham to Base from the page: after the tests, a message with before and after times for all tickets tested, tagging the whole channel, nothing about secrets; show the draft first. |
 
 ## Heavy jobs
 
