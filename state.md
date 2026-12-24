@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:06 PM IST.
+Last update: 24/12/2026, 6:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -752,6 +752,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:55 PM | Staff-email fix go-live | "Wait for the UAT check, then merge" | Merge production-module PR #2844 only after a passing UAT check. |
 | 24/12, 4:57 PM | New-POS Eshopbox stock fix go-live | "then make that change live so inventory stays in sync make sure uat tests are passed then show me html" | UAT first, then the page; prod merge and switch-on confirmed once with what exactly changes. |
 | 24/12, 5:40 PM | MSG91 IP whitelist | "add both the uat and prod servr ip to whitelist" | Add 13.206.157.22 (UAT) and 13.207.128.228 (prod); change nothing else. |
+| 24/12, 6:07 PM | Waiting items after the staff email change | "or you move it to oredered yourself if thats what stores wanted and then inform stores taht its done" | Darzi may move the items itself where the store wanted them moved, then tell the store it is done. |
 
 Answers I gave (my reading, not his words):
 
@@ -1004,6 +1005,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:01 PM | Eshopbox | Staff-email fix live on prod | Eshopbox: release finished 6:01 PM; IND-476070's 2 lines went ORDERED by routing at 5:59 PM with empty email. Stock fix #2845 merged, release running, inert until the switch. #2846 held. Darzi found a lost dispatch on IND-475912. |
 | 24/12, 6:06 PM | Darzi | Darzi taught; asks to tell 3 stores the email is not needed | Darzi: rule saved and live 6:05 PM (98380d6b); not yet seen on a new ticket. New question about 3 threads. |
 | 24/12, 6:06 PM | Eshopbox | Teach Darzi the new stock rules | Pratham to Eshopbox from the page: "teach darzi as well about our new rules for stock". The page sends it to Eshopbox. |
+| 24/12, 6:07 PM | Darzi | Question 92: yes, or Darzi moves the items itself and tells the stores | His answer: "Yes, post it or you move it to oredered yourself if thats what stores wanted and then inform stores taht its done". The page sends it to Darzi. |
 
 ## Heavy jobs
 
