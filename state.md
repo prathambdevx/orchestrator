@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:04 PM IST.
+Last update: 24/12/2026, 1:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,7 +24,6 @@ Last update: 24/12/2026, 1:04 PM IST.
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
-| 54 | Send the mail to Amol, Mayur and Shivani | Eshopbox | Send draft 19 now? To: Amol Shah, Mayur Karwa and Shivani Karwa (all Eshopbox). Cc: Mittal, Prince, Vaibhav, Parag, Nitin, and Mohd Rahil from Eshopbox, as on the mail from Amol. It goes as a reply in the thread "Re: Unfulfilled Orders". The text is the same as before; only the greeting now names Shivani too. | Yes | Eshopbox | the channel id change, and the answer on the wrong stock | *Yes, send it now // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -512,6 +511,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 1:03 PM | Mail to Amol and Mayur, with the two cases (question 51) | "in 2nd case clearly mention we create new order which goes as separate parcel" | His answer on the page, sent to Eshopbox |
 | 24/12, 1:03 PM | Hotfix: all clients or TWT first? (question 47) | "tell me the before after timings first" | His answer on the page, sent to Base |
 | 24/12, 1:04 PM | Mail to Amol and Mayur, separate parcel added (question 52) | "tag Mayur and Shivani Karwa as well" | His answer on the page, sent to Eshopbox |
+| 24/12, 1:06 PM | Send the mail to Amol, Mayur and Shivani (question 54) | "I choose: Yes, send it now" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -650,6 +650,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:03 PM | Base | Hotfix v0.3.42: where to put it (question 47) | Pratham wants the before and after times first. Asked again with Base's times in the question. |
 | 24/12, 1:04 PM | Eshopbox | Mail to Amol and Mayur (question 52) | Pratham adds a recipient: "tag Mayur and Shivani Karwa as well". The text is unchanged. Eshopbox looks up Shivani's address; then one last yes with the full list of recipients. |
 | 24/12, 1:04 PM | Eshopbox | Mail to Amol, Mayur and Shivani: last yes | Eshopbox found Shivani's address in a real mail. Recipients and full text are on Pratham's page. Not sent. |
+| 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54); call with Shivani | Yes from Pratham: send it now. Not confirmed as sent yet. The Orchestrator booked a call with Shivani on his word: 24/12, 1:15 to 1:45 PM, invite sent; Shivani has not accepted yet. |
 
 ## Heavy jobs
 
