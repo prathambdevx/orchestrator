@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:14 PM IST.
+Last update: 24/12/2026, 6:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -757,6 +757,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:07 PM | Waiting items after the staff email change | "or you move it to oredered yourself if thats what stores wanted and then inform stores taht its done" | Darzi may move the items itself where the store wanted them moved, then tell the store it is done. |
 | 24/12, 6:10 PM | Stores waiting for Ordered | "make sure all stores that wanted to move something to oredered that step darzi does for them and replies to them" | Darzi moves the items (after checking state per item) and replies in each thread. |
 | 24/12, 6:12 PM | Agent closing PRs | "agent should never close PR on its own even if no one merges it , its fine keep it open it doesnt matter" | The agent never closes a PR by itself; base gets fixed. |
+| 24/12, 6:16 PM | Wrong email asks in store threads | "why did it ask again if its possible for us to move to ordered withotu staff email delete thst mag sand send correct msg for all threads" | Darzi deletes its email asks and posts the correct message in each thread. |
 
 Answers I gave (my reading, not his words):
 
@@ -1017,6 +1018,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:12 PM | Darzi | Question 93: ask the two stores first | His answer: ask Kemps Corner and Gurugram before moving the 6 items. The page sends it to Darzi. |
 | 24/12, 6:13 PM | Base | Never-close-a-PR in plan; long messages and #600 back to build | From Base, 6:22 PM: the 7-day close is in src/codefix/staging-watch.ts. Sign-off found one fault in long messages. #600 design changes: internal words never enter the store's session. |
 | 24/12, 6:14 PM | Base | #602: never close a PR, in build | From Base: issue #602. Base closes a staging PR itself in 3 cases (7 days unmerged, a later step fails, a retry). All three go; a person's Stop click may still close. Darzi has only case 2. |
+| 24/12, 6:16 PM | Darzi | Darzi asked for the email again | Pratham from the page, with a screenshot: a second email ask was posted in Malad IND-476049 (about 6:12 PM). He wants it deleted and the correct message sent in all threads. Passed to Darzi; cause asked. |
 
 ## Heavy jobs
 

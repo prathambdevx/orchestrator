@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 24/12/2026, 6:12 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 6:16 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** moves the items the stores asked for to Ordered and replies in each thread.
+- **Current work:** deletes the email asks, sends the correct message in those threads, and finds why it asked again.
 - **Last result:** 6:05 PM: the staff email rule is saved and live (a blank email never blocks, never asked).
 - **Waits for Pratham:** Mridul's login, the view-only password, question 13, and the MSG91 mobile check.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
