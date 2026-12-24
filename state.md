@@ -763,6 +763,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:20 PM | New-POS stock switch | "Yes, turn it on" | eshopbox.newPosFcStock.enabled = true in prod; the second (Shopify cancel) switch stays off. |
 | 24/12, 6:23 PM | Eshopbox go-live permission | "you dont need my yes for anything just make things live in prod" | Eshopbox session: make its fixes live without asking again. It was said to Eshopbox only, not to other sessions. |
 | 24/12, 6:32 PM | Base copying 3 Darzi second-tag fixes | "After the big release" | Base ports them only after the big release. |
+| 24/12, 6:32 PM | Older email asks | "Yes, delete the 4" | Delete Malad and Andheri 4:51 PM, Kemps Corner 4:27 PM and 4:51 PM. |
 
 Answers I gave (my reading, not his words):
 
@@ -1034,6 +1035,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:27 PM | Base | Base loop states at 6:27 PM | Long messages in sign-off; #600 and #602 building; #601 waits; three done cards moved to Merged. |
 | 24/12, 6:32 PM | Base | Cleanup script now removes build JARs | Pratham from the page: add unneeded jar files to the cleanup. ~/.local/bin/mac-cleanup now deletes Maven jars over 20 MB in target/ folders, older than 2 hours and not open. Preview: 25 jars, 3.39 GB (5.14 GB in all). Nothing deleted yet. |
 | 24/12, 6:32 PM | Base | Question 73: copy Darzi's 3 fixes after the big release | His answer: "After the big release". The page sends it to Base. |
+| 24/12, 6:32 PM | Darzi | Question 95: delete the 4 older email asks | His answer: "Yes, delete the 4". The page sends it to Darzi. |
 
 ## Heavy jobs
 
