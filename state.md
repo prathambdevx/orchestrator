@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:34 PM IST.
+Last update: 24/12/2026, 10:35 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 24/12/2026, 10:34 PM IST.
 | 110 | Tell Kaushal to hold the Comet access | Base | Comet's AWS account is shared with other clients, so full read access would show Comet's agent their infrastructure (base issue #606). Kaushal still has the open request. May Agents - Client post this in the comet-devs thread as you? draft 39 | Yes: do not turn it on until base can limit it | Agents - Client | Kaushal may turn it on | *Yes, send it // Change it first // No |
 | 111 | #606 in the next release | Base | Should the shared AWS account fix (#606) go in the next release? It is built in the same branch as #605, which you already put in this release. Eume and Comet can get AWS access only after it. It adds build and review time. | Yes | Base | release plan; Eume and Comet access | *Yes, in the next release // No, right after it |
 | 112 | Mokobara: load balancer and firewall names | Base | May Agents - Client ask Rachit to add the load balancer and firewall names to Mokobara's agent config? Without them it cannot check load balancer health or blocked IPs. | Yes | Agents - Client | two Mokobara checks | *Yes, ask Rachit // No |
+| 113 | Build #607 (UAT database per client) | Base | Build #607, a UAT database route for each client in a shared account? Eume and Comet share one UAT account, so the second bot cannot get its UAT database. Nothing leaks and prod is not affected. | Yes, right after the big release | Base | one of Eume or Comet has no UAT database | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1130,6 +1131,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:32 PM | Base | He picks up #606; database question | Pratham from the page: tell Rachit he picks up #606 and start fixing; check whether shared accounts have a similar database problem, ask Rachit only if needed. Base builds, Agents - Client informs and checks. |
 | 24/12, 10:33 PM | Base | #606 in one branch with #605 | From Base: building #605 and #606 together, security review to follow. |
 | 24/12, 10:34 PM | Base | Database answer for shared accounts; Mokobara names | Agents - Client: Rachit told he takes #606 (10:34 PM). Database: Eume and Comet share a prod Postgres server with separate databases and logins (not checked live; asked Rachit). UAT: they share the UAT account and base allows one agent route per account (sent to Base). TWT firewall fix live 10:27 PM. |
+| 24/12, 10:35 PM | Base | #607: UAT database route per client in a shared account | From Base: Eume and Comet share one UAT account and base allows one private UAT database route per account, so the second bot gets no UAT database. No leak: setup refuses. Not built. Prod cross-database access still unchecked (asked Rachit). |
 
 ## Heavy jobs
 
