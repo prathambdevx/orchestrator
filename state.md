@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:19 PM IST.
+Last update: 24/12/2026, 11:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1137,6 +1137,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:48 PM | Base | Base works on while he rests | 10:49 PM: #600 both reviews found nothing blocking, one short fix list then sign-off. #602, #603, #604, approved deletes, #605 with #606, and Pulse are in progress. #606 is built with #605 until he answers question 111. |
 | 24/12, 11:17 PM | Base | Base stages at 11:15 PM | Same-question fix and #604 in review; #600, #602, approved deletes being fixed; #605 with #606 and Pulse being built. |
 | 24/12, 11:19 PM | Base | #600 in sign-off | 11:20 PM: last list fixed; fresh sign-off and a replay with the real model are running. |
+| 24/12, 11:24 PM | Base | #603 back to fixing; #600 replay 12 of 12 | 11:28 PM: the same-question check found a repeat in other words can still be posted, plus three rare points. #600 real-model replay gave 12 good of 12, one weak wording being fixed. |
 
 ## Heavy jobs
 
