@@ -22,7 +22,6 @@ Last update: 24/12/2026, 11:58 AM IST.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
 | 34 | When Eshopbox stock is wrong | Eshopbox | This week Shopify said that Eshopbox had 1 shirt, but Eshopbox could not ship it. 8 customers bought it. This can happen again when Eshopbox's stock is wrong. What should we do? | Get a warning, and ask Eshopbox why it happened. With the warning, a person can stop the sale after the 2nd order, not after the 8th. | Eshopbox | the fix | *Send us a warning when it happens, and ask Eshopbox why // Enigma stops selling the item by itself (risk: it can hide shirts that we really have) // Only ask Eshopbox why |
-| 35 | Mail to Mittal, one line changed | Eshopbox | Send draft 6 as a reply-all on the same FOS thread? It is the mail that you approved a few minutes ago, with one line changed. The Kalaghoda order was sold in Shopify's own POS app, not in Jinang's new POS, so Jinang has nothing to fix. The old line was wrong, and the mail was held before it went out. | Yes, today: Mittal still has the wrong cause | Eshopbox | the correction to Mittal | *Yes, send it as it is // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -143,6 +142,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 11:55 AM | Short correction to Mittal (question 33) | "I choose: Yes, send draft 5 as it is" | His answer on the page, sent to Eshopbox |
 | 24/12, 11:55 AM | Who fixes the repeated sale (question 29) | "i dont undestastand ur ques explain simply" | His answer on the page, sent to Eshopbox |
 | 24/12, 11:55 AM | Vendor code matching to prod (question 25) | "I choose: Yes, after Darzi marks guessed matches" | His answer on the page, sent to Inventory |
+| 24/12, 11:58 AM | Mail to Mittal, one line changed (question 35) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -235,6 +235,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:56 AM | Eshopbox | Mail to Mittal | Not sent. Confirmed by Eshopbox: the Kalaghoda order was sold in Shopify's own POS app. Draft 6 changes only the Jinang line; it waits for Pratham. |
 | 24/12, 11:56 AM | Inventory | Vendor codes to prod (question 25) | Yes from Pratham, after Darzi marks guessed matches. That also answers question 26, in my reading: build the mark. Order: the mark goes live in Darzi first, then PR #610 to prod. |
 | 24/12, 11:58 AM | Eshopbox | Question 34 (wrong Eshopbox stock) | He asked: "where will u send warninig to us and eshopbox where exactly?" Not a yes. Eshopbox checks the exact places; then the question comes back with them. |
+| 24/12, 11:58 AM | Eshopbox | Mail to Mittal (question 35) | Yes from Pratham to draft 6, sent from the page into the Eshopbox terminal. Waiting for the send time and the read-back. |
 
 ## Heavy jobs
 
