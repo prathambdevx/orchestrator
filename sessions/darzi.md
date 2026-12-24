@@ -2,7 +2,7 @@
 
 Updated 24/12/2026, 2:52 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** none running.
+- **Current work:** checks on the live server who can approve tickets in the desk approval channel.
 - **Last result:** 24/12, 2:51 PM: the settings fix is live and checked on the server.
 - **Waits for Pratham:** question 13 (three old branches, not urgent), and after Raj confirms the IPs: the whitelist in the MSG91 portal.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.

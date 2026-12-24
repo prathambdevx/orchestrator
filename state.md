@@ -874,6 +874,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:48 PM | Darzi | Settings fix merged, not yet live | Darzi's report: signed off and merged at 2:44 PM (9f215f33); the server updates when no ticket runs. Inventory is told not to push to Darzi main. |
 | 24/12, 2:49 PM | Base | Timing message for TWT's test channel | Pratham to Base from the page: after the tests, a message with before and after times for all tickets tested, tagging the whole channel, nothing about secrets; show the draft first. |
 | 24/12, 2:52 PM | Darzi | Settings fix live | Darzi's report: live since 2:51 PM (9f215f33); with 210 KB of settings a run started and finished, a blocked test file was refused, the settings folder was not visible to the run. Push hold lifted. |
+| 24/12, 2:52 PM | Darzi | Can Kartik, Jinang, Pratham approve any ticket? | Pratham asked from the page to confirm; he says it should be allowed. Passed to Darzi to check the live server. |
 
 ## Heavy jobs
 
