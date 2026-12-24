@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 5:17 AM IST",
+  "updated": "25/12/2026, 5:22 AM IST",
   "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:00 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
@@ -618,18 +618,18 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Word-based number check removed; testing",
+      "stage": "Sign-off",
+      "stageNote": "Final review; short replies to follow",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T06:20:00+05:30"
+      "etaAt": "2026-12-25T06:35:00+05:30"
     },
     {
       "id": "605",
