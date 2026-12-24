@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:21 PM IST.
+Last update: 24/12/2026, 10:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -788,6 +788,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:15 PM | #605 and Pulse timing | "not after big release , this goes with next release itself, pulse also goes in next release" | Both go in the next release. |
 | 24/12, 10:20 PM | Pulse token for client servers | "No, use the shared token; our code keeps the bot to its project" | Client servers get the shared Pulse token; the plugin must enforce the project limit. |
 | 24/12, 10:20 PM | Eume and Comet AWS access | "Rachit does it msg him in mokobara devs channel" | Agents - Client messages Rachit there, after checking the channel has only DevX people. |
+| 24/12, 10:23 PM | Who owns client AWS access | "rachit is repsonsible for momobara and eume" | Kaushal: Comet. Rachit: Mokobara and Eume. |
 
 Answers I gave (my reading, not his words):
 
@@ -1113,6 +1114,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:20 PM | Base | Question 107: shared Pulse token | His answer: use the shared token; the code keeps the bot to its project. The page sends it to Base. |
 | 24/12, 10:20 PM | Base | Question 108: Rachit does it | His answer: "Rachit does it, msg him in mokobara devs channel". The page sends it to Agents - Client. I asked it to check first that only DevX people are in that channel, since the message names two other clients. |
 | 24/12, 10:21 PM | Base | Rachit asked for Eume and Comet AWS access | Agents - Client posted in mokobara-devs at 10:21 PM (5 DevX members plus the bot, not shared outside): https://devxconsultancy.slack.com/archives/C0CNA06QWE4/p1798131070490849. The 14 checks run again when Rachit reports done. |
+| 24/12, 10:23 PM | Base | Comet goes to Kaushal; Rachit keeps Eume | Pratham from the page: send the same to Kaushal in comet devs for Comet only; edit Rachit's message to remove Comet (Rachit owns Mokobara and Eume). Sent to Agents - Client with a channel-member check. |
 
 ## Heavy jobs
 
