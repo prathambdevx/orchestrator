@@ -10,4 +10,4 @@ Updated 24/12/2026, 1:09 PM IST, from the session's report. Questions: see `stat
 - **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`
 - **Found, to follow up:** IND-474192: Eshopbox said fulfillable on 19/12 at 3:02 PM, but it was never packed.
 - **Waits for Eshopbox (3PL):** answers to the mail of 1:06 PM: what set the stock back to 3, IND-474192, the channel id for -RM orders and returns. No code change before their answer and a yes from Pratham.
-- **Call:** "Eshopbox Stock Sync": Pratham and Shivani (Eshopbox tech), 24/12, 1:15 to 1:45 PM IST.
+- **Call:** "Eshopbox Stock Sync": Pratham and Shivani (Eshopbox tech), 24/12, 1:30 to 2:00 PM IST.
