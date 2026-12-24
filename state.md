@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:11 PM IST.
+Last update: 24/12/2026, 6:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -48,6 +48,7 @@ Last update: 24/12/2026, 6:11 PM IST.
 | 91 | Prod: merge the staff-email fix | Eshopbox | Merge the staff-email fix to production-module master (PR #2844)? It goes live by itself on merge. After it, a missing seller email no longer stops a store order item (BSC or Eshopbox) from moving to Ordered. All other checks stay. Review and second check are clean. The UAT check is not done yet. | Wait for the UAT check: it is short, and the items stuck today need their emails either way | Eshopbox | go-live of the fix | *Wait for the UAT check, then merge // Yes, merge now // No |
 | 92 | Tell 3 stores the email is not needed | Darzi | May Darzi post this in the 3 open threads where it asked for an email: Kemps Corner (IND-476070, IND-475961), Andheri (IND-475915), Malad (IND-476049)? 10 reserved items there do not move by themselves. draft 37 | Yes: those items wait because of our question | Darzi | 10 reserved items | *Yes, post it // Change it first // No |
 | 93 | 6 items the stores did not ask to move | Darzi | Should Darzi also move 6 waiting items that the stores did not ask to move: Kemps Corner IND-476070 and IND-475961 (5 items) and Gurugram IND-475937 (1)? Ordered starts production. | Ask those two stores first, because Ordered starts production | Darzi | 6 items | *Ask the two stores first // Yes, move them now // Leave them |
+| 94 | Reopen posx-comet-backend #521 | Base | Should Base reopen posx-comet-backend #521, which Comet closed by itself today at 6:10 PM? | Yes: you want it kept open, and reopening changes no code | Base | nothing | *Yes, reopen it // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -755,6 +756,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 5:40 PM | MSG91 IP whitelist | "add both the uat and prod servr ip to whitelist" | Add 13.206.157.22 (UAT) and 13.207.128.228 (prod); change nothing else. |
 | 24/12, 6:07 PM | Waiting items after the staff email change | "or you move it to oredered yourself if thats what stores wanted and then inform stores taht its done" | Darzi may move the items itself where the store wanted them moved, then tell the store it is done. |
 | 24/12, 6:10 PM | Stores waiting for Ordered | "make sure all stores that wanted to move something to oredered that step darzi does for them and replies to them" | Darzi moves the items (after checking state per item) and replies in each thread. |
+| 24/12, 6:12 PM | Agent closing PRs | "agent should never close PR on its own even if no one merges it , its fine keep it open it doesnt matter" | The agent never closes a PR by itself; base gets fixed. |
 
 Answers I gave (my reading, not his words):
 
@@ -1011,6 +1013,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:09 PM | Base | Long messages in sign-off; #600 back in review; video tested with the model | From Base, 6:14 PM. |
 | 24/12, 6:10 PM | Darzi | Every store that wanted a move to Ordered: do it and reply | Pratham from the page, with a screenshot: make sure Darzi does the move for all those stores and replies. Passed to Darzi; table of order, store, result, reply expected. |
 | 24/12, 6:11 PM | Darzi | Store moves in progress; 6 items not asked for | Darzi: 75 threads checked, 27 about Ordered, 18 items not there. Moving Malad IND-476049, Gurugram IND-475909, Pali Hill IND-475861, Kalaghoda IND-476042. Blocked: no stock (IND-475305, one of IND-475861), not reserved (IND-475922), no size (IND-475915, one of IND-476042). |
+| 24/12, 6:12 PM | Base | Agent must never close a PR by itself | Pratham from the page: agent should never close a PR on its own. Passed to Base. posx-comet-backend #521 is CLOSED (6:10 PM, base uat, branch fix/td-dev-hp5ong94or-2). |
 
 ## Heavy jobs
 
