@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:58 PM IST.
+Last update: 24/12/2026, 10:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,6 +56,7 @@ Last update: 24/12/2026, 9:58 PM IST.
 | 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
 | 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
+| 103 | Give Eume full AWS read access | Base | Turn on full AWS read access for Eume? Only its logs work today (2 of 14 checks); database, servers, load balancers, alarms and firewall all fail. It means: turn on the aws plugin in Eume's repo, add base's read-only policy to its server role, and test again. It needs your AWS login for Eume's account. | Yes | Base | Eume's agent cannot check its database or servers | *Yes, turn it on (read-only) // Give it to Rachit, who set up Eume // Leave it at logs only |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1095,6 +1096,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:43 PM | Base | Approved deletes: design holds, 1 fault | From Base: security review says every earlier way around approval is caught; 1 harmful fault (a mixed plan could overwrite a changed value) and 5 small ones. |
 | 24/12, 9:57 PM | Base | Test Eume agent's AWS access, all of it | Pratham from the page: message the Eume test channel; test every AWS capability base expects (RDS, server health, not only CloudWatch). Passed to Base. |
 | 24/12, 9:58 PM | Base | Eume AWS test posted | 3 messages, 14 read-only checks in #eume-test at 9:57 PM as Pratham. From config: Eume has the cloudwatch plugin but no aws plugin (TWT has both), so RDS, servers, load balancers, metrics and alarms are expected to fail. Answers pending. |
+| 24/12, 10:01 PM | Base | Eume AWS test: 2 of 14 work | Logs search works; 12 checks fail with 'Unable to locate credentials'. Eume's bundle has no aws plugin (TWT has it). Server role policy not checked. |
 
 ## Heavy jobs
 
