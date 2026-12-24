@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:55 PM IST.
+Last update: 24/12/2026, 12:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,8 +21,6 @@ Last update: 24/12/2026, 12:55 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
-| 45 | Move late-item orders to the new channel id | Eshopbox | New fact: Amol from Eshopbox wrote that an order we create there ourselves should not be on the Shopify channel. Our late-item orders are (38 in the last 10 days). They are the orders with -RM in the number. May the Eshopbox session prepare the change to the new channel id now? It goes to prod only after Eshopbox confirms the id, and after a second yes from you. This replaces my earlier question about the channel id, where I said keep it as it is. | Yes, prepare it: it is one small setting in the code, and the mail to Amol asks for the confirmation | Eshopbox | the fix for late-item orders | *Yes, prepare it, but nothing to prod yet // Wait for the answer from Amol first // No, keep it as it is |
-| 46 | Timeline mail for Amol | Eshopbox | Send draft 13 to Amol, as a reply to all in the mail thread "Re: Unfulfilled Orders"? This is the case from your Fathom call: BOM-SHI-RE-6674-NAVY-40, where Shopify kept showing 3. It gives the exact day and time of each step in IST, answers the points from Amol, and asks five questions, also about the channel id. It has order numbers but no customer names. Mittal, Prince, Vaibhav, Parag, Nitin and Rahil from Eshopbox are in Cc, as on the mail from Amol. | Yes: their tech team needs these times to find the fault | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Send it, and add Mayur in Cc // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -268,6 +266,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 12:47 PM | Go for the last vendor stock part (question 41) | "I choose: Yes, merge it when the review is clean" | His answer on the page, sent to Inventory |
 | 24/12, 12:48 PM | Switch on the stock warning (question 43) | "I choose: Yes, merge and switch it on" | His answer on the page, sent to Darzi |
 | 24/12, 12:49 PM | Timeline mail for Mayur's tech team (question 44) | "no actaully not his i was talking about other report for which amol mittal and i iscussed on fathom call, that shopify had 3 units it didnt had that issue" | His answer on the page, sent to Eshopbox |
+| 24/12, 12:57 PM | Move late-item orders to the new channel id (question 45) | "so are you saying that the late orders will use the same channel id as  exchange , i rmember using new channel id for exchange confirm which channle id taht is, and this was the only gap that needs to be closed for which we were not using their new channel id because of which invenotry mismtach was there, but in this case the product is moved to their location id in shopify right sowe need to confirm with mayur right taht for this case when there is another parcel in the same order which eshopbox hasnt imported in this case should it sue new chanel id beacsue. we create new order in eshopbxo using RM rpefix" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -395,6 +394,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:54 PM | Eshopbox | Timeline for Amol (BOM-SHI-RE-6674-NAVY-40), and the channel id | Eshopbox found the case: call of 23/12, 11:30 AM, and Amol's mail. Draft for Amol sent back once: one line did not match its own times. Question 45 is replaced: Amol wrote that orders we create ourselves should not go on the Shopify channel, so the advice to keep it was wrong. |
 | 24/12, 12:54 PM | Inventory | Darzi mark for a one-word match live (question 41) | Inventory's report: live since 12:53 PM (e1f89408), 370 tests pass on the merged result. Works with UAT; nothing went to Enigma prod. |
 | 24/12, 12:55 PM | Eshopbox | Timeline mail for Amol | Corrected by Eshopbox; the draft is on Pratham's page. Not sent. |
+| 24/12, 12:57 PM | Eshopbox | Channel id for late-item orders (question 45) | No yes to build: Pratham asks which id exchanges use, and wants Mayur to confirm the case where one parcel of an order was not imported. Question 46 is off the page until point 5 of the mail describes this case and Mayur is in To. |
 
 ## Heavy jobs
 
