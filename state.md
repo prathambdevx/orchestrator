@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:42 AM IST.
+Last update: 25/12/2026, 2:44 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1206,6 +1206,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:36 AM | Darzi | Four Darzi builds wait for his yes | From Darzi: (1) hole in the Shopify read check (confirmed on a local copy, not tried on Shopify), (2) plan can end Completed without running, (3) video reading from Base, (4) keep a failed Enigma staging PR open. Question 102 replaced. (Withdrawn: question 102.) |
 | 25/12, 2:38 AM | Base | Shopify read hole is in live v0.3.42 | Base tested on released code only: the query shapes pass as a read. Harm needs a tricked run, a token with write scopes, and Shopify parsing it that way (last two unknown). Mokobara, Eume, Comet exposed; TWT has Shopify off. No sign of use; client logs not searched. Fix is in feat/shopify-one-token, ships with this release. |
 | 25/12, 2:42 AM | Base | #604 in last checks | All fixes in; merge before 3:30. Skills check: last round of fixes. Other times unchanged. |
+| 25/12, 2:44 AM | Base | #604 merged | Merged to main as 4f9ecbc78 at 2:43 AM, ahead of time; not released. Left: /update, Pulse, Shopify, skills check. |
 
 ## Heavy jobs
 
