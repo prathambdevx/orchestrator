@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:35 AM IST.
+Last update: 25/12/2026, 12:45 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1157,6 +1157,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:22 AM | Base | Sensory bot: AWS and brain repo progress | Pratham from the page: check Sensory's AWS (Kris sent details in a DM; he can do an SSO login) and the brain repo Rachit half set up. Passed to Agents - Client, read only. |
 | 25/12, 12:23 AM | Base | Sensory progress: about half | Channels, names, Slack app and Rachit's AWS access done; brain repo empty; Shopify key from Prachi not seen; bot does not answer yet. Server side needs his login: aws login --profile sensory --region ap-south-1 (IAM user in account 017164420252, not SSO). Kris's DM password was printed in Agents - Client's local transcript; not used or sent; advise changing it. |
 | 25/12, 12:35 AM | Base | #602 in sign-off; approved deletes one more fix | #602 all points fixed, last tests then merge. Approved deletes: sign-off found the last fix switched off another safety check; exact fix given. |
+| 25/12, 12:45 AM | Base | #602 merged; Pulse and #603 in sign-off | #602 merged as 4b697ae4f at 12:43 AM, not released. Pulse passed its review fixes and did create/move/comment/rename/delete on Base's own UAT test card. #603: 12 of 12 real-model runs right. |
 
 ## Heavy jobs
 

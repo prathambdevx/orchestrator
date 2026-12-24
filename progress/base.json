@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 12:35 AM IST",
-  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600. To finish: #602, #603, #604, approved deletes, AWS reads (#605, #606) and Pulse; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval.",
+  "updated": "25/12/2026, 12:45 AM IST",
+  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600, #602. To finish: #603, #604, approved deletes, AWS reads (#605, #606) and Pulse; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval.",
   "stages": [
     "Plan",
     "Build",
@@ -580,13 +580,13 @@
       "branch": "fix/no-repeat-question",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Fixing the last fault and joining with #600",
+      "stage": "Sign-off",
+      "stageNote": "12 of 12 real-model runs right",
       "issues": [
         {
           "n": 603,
           "t": "The same question is posted a second time",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
@@ -598,7 +598,7 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
+      "stage": "Sign-off",
       "stageNote": "3 smaller faults in the new parts; then sign-off",
       "issues": [
         {
@@ -616,13 +616,13 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Fixing 9 points of two reviews; the wall between projects held",
+      "stage": "Sign-off",
+      "stageNote": "All points fixed; UAT test card passed",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
@@ -635,17 +635,17 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "15 of 15 answers true on TWT; final check",
+      "stageNote": "Base checks the last fix, then merges",
       "issues": [
         {
           "n": 605,
           "t": "AWS reads that base lacks",
-          "s": "signoff"
+          "s": "fixing"
         },
         {
           "n": 606,
           "t": "Shared accounts show other clients' infra",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
