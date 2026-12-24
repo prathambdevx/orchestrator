@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 12:52 AM IST",
+  "updated": "25/12/2026, 12:55 AM IST",
   "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600, #602. To finish: #603, #604, approved deletes, AWS reads (#605, #606) and Pulse; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval.",
   "stages": [
     "Plan",
@@ -617,7 +617,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Project wall holds; one rare token leak to close",
+      "stageNote": "Also fixing: 'fix this <link>' is refused today",
       "issues": [
         {
           "n": 0,
