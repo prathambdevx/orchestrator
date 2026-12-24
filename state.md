@@ -24,6 +24,7 @@ Last update: 24/12/2026, 12:59 PM IST.
 | 47 | Hotfix: all clients or TWT first? | Base | The slow bot is a fault in our base since 22/12, so every Linux client on v0.3.39 or later should have it. When the full test passes, shall Base put the fix (v0.3.42) on all clients, or on TWT first? You already said to release it as soon as the test passes; this is only about where. | All clients: they should all have the same slowness, and secret files stay blocked in the test | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
+| 50 | Mail to Amol and Mayur, point 5 as a list | Eshopbox | Send draft 16 to Amol and Mayur, as a reply to all in the mail thread "Re: Unfulfilled Orders"? Only point 5 changed: it is now a short list and three separate questions, as you asked. | Yes | Eshopbox | the channel id change, and the answer on the wrong stock | *Yes, send it as it is // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -246,6 +247,50 @@ Last update: 24/12/2026, 12:59 PM IST.
 
 > Ignore this one. WhatsApp should stay on the profile number, so no change is needed.
 
+### Draft 16, Mail to Amol and Mayur, point 5 as a list (NOT sent)
+
+> Hi Amol, Mayur,
+>
+> Here is the timeline for BOM-SHI-RE-6674-NAVY-40 from our side, for your tech team. All times are IST. "Our check" is the stock that our routing read from Shopify for your location "EShopbox Mumbai FC" (Shopify location 96163365027) at that moment.
+>
+> Friday 18/12
+> - 5:59:55 PM: our check read 3 available at your location. We moved the item of IND-473151 (order of 16/12) to your location (5:59:56 PM).
+>
+> Saturday 19/12
+> - 12:03:17 AM: our check read 3 available. We moved the item of IND-473205 (order of 16/12) to your location (12:03:18 AM).
+> - 12:03:36 AM: "Eshopbox Shipping" marked IND-473205 fulfilled in Shopify from your location (tracking SF4715103522ESX). You packed it at 11:55 AM and dispatched it on Sunday 20/12 at 6:31 PM.
+> - 12:05:24 AM: our system created IND-473151-RM1097744 directly in your order API, not through Shopify, because you had already taken IND-473151 on 16/12 without this item. You packed it at 12:23 PM and dispatched it at 6:43 PM. At 6:43:22 PM our app marked this item fulfilled in Shopify from your location (tracking GS1164588154).
+> - 3:02:31 PM: our check read 3 available. IND-474192 (placed 3:02:23 PM) was put at your location. You sent "fulfillable" at 3:02 PM, but it has not been packed since. Its Shopify fulfilment order is still open at your location.
+> - 7:04:45 PM: our check read 3 available. We moved the item of IND-474366 (POS order, KNK Chennai, placed 7:04:32 PM) to your location. At 7:05:02 PM "Eshopbox Shipping" marked it fulfilled in Shopify (tracking SF4747828375ESX). You packed it on 20/12 at 11:50 AM and dispatched it at 6:06 PM.
+> - 9:39:31 PM: IND-474477 (placed 9:39:23 PM) was put at your location by Shopify at checkout; our check read 2 available after it. You sent "unfulfillable" at 9:39:41 PM (event ESB-bfe0c30d0c7713faa394792e), and we cancelled it with you at 9:39:47 PM.
+>
+> Monday 21/12
+> - 7:18:18 PM: our check read 3 available. We moved IND-474477 to your location again (7:18:21 PM).
+> - 8:00:01 PM: IND-475296 (placed 7:59:54 PM) was put at your location; our check read 1 available after it. You sent "unfulfillable" at 9:32:19 PM (ESB-cf1b9c206181a2a41637e8f1), and we cancelled it at 9:32:23 PM.
+>
+> Tuesday 22/12
+> - 2:01:58 AM: our system created IND-474477-RM1100818 directly in your order API. You sent "unfulfillable" at 2:02:00 AM (ESB-d5e0f32a0c1954c4f18c7fd1).
+> - 8:06:27 PM: the stock at your location was last changed, to 0. On our call you said you ran a zero sync on 22/12 night.
+>
+> Your questions:
+> 1. IND-473151-RM1097744 is not in the adjustment history because we created it in your order API, not in Shopify. The Shopify item of that order was at your location from 18/12 5:59 PM, and it left your location in Shopify when we marked it fulfilled on 19/12 at 6:43 PM.
+> 2. "Bombay Shirt Company: BSC_Import_india_prod" is our app. In the Shopify order history of these orders it only moved items to your location (the times above) and marked IND-473151 fulfilled. Our own request logs for this item from 16/12 to 22/12 hold 22 stock updates, and none of them named your location.
+> 3. Why Shopify still showed 3: we cannot see this from our side. Our checks read 3 at 3:02 PM on 19/12, after the item of IND-473205 had left your location at 12:03 AM; 3 at 7:04 PM, after the item of IND-473151 had also left at 6:43 PM; and 3 again on 21/12 at 7:18 PM. Can your tech team check what set the quantity back to 3 each time? Your Shopify adjustment history for this item should show it.
+> 4. IND-474192 shows "fulfillable" since 19/12 3:02 PM but was never packed. Can you check it?
+> 5. Orders we create in your API (the "-RM" orders):
+>    What happens today:
+>    - You have already imported a Shopify order without one of its items.
+>    - We move that item to your location in Shopify.
+>    - We also create a new order for it in your API, with -RM in the number (for example IND-473151-RM1097744), on channel CH10399.
+>    - When you dispatch it, we mark the Shopify item fulfilled from your location.
+>    Please confirm:
+>    a) Should these -RM orders go on CH10740, the channel we use for exchange orders?
+>    b) The item is also at your location in Shopify. How does your stock count it, so that one unit is not counted twice or not at all?
+>    c) Returns: we book them with no channel id. Should they carry one, and which one?
+>
+> Thanks,
+> Pratham
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -441,6 +486,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:57 PM | Eshopbox | Timeline mail for Amol and Mayur | New text is ready: point 5 describes the case where one parcel of an order was not imported; Mayur is in To. On Pratham's page, not sent. |
 | 24/12, 12:58 PM | Base | Urgent hotfix v0.3.42: slow bot on Linux clients | Pratham told Base directly: "if that test is passseed then we have to release this asap". Six commands took 178.7 s before and 2.0 s after (Base's test on Linux). Full test run alone on the Mac 12:54 to about 1:50 PM; no other heavy job until then. The big release moves past 5 PM and still needs his separate word. |
 | 24/12, 12:59 PM | Eshopbox | Mail to Amol and Mayur (question 46) | Not approved yet: Pratham wants point 5 in short separate points, not one long paragraph, and wants to see the draft again. Eshopbox rewrites it. |
+| 24/12, 12:59 PM | Eshopbox | Mail to Amol and Mayur, point 5 as a list | Eshopbox split point 5 into short points and showed the draft in its terminal. The full text is on Pratham's page. Not sent. |
 
 ## Heavy jobs
 
