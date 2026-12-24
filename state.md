@@ -242,6 +242,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:00 PM | Eshopbox | Mail to Mittal and the stock warning | Done: draft 6 sent at 11:58 AM IST, reply-all, read back, same text (Eshopbox's report). Question 34 is replaced: it now names the exact places for the warning. |
 | 24/12, 12:00 PM | Inventory | Vendor codes to prod: blocked | PR #610 cannot go to prod alone: the fabric hold API (#603, #604, #606, #609) is on staging only, and Darzi's vendor-stock setting points to UAT. A product-module merge does not release by itself (manual step), so question 25 was wrong on that. Question to Pratham again. The Darzi mark: built, 336 tests pass, Opus review runs. |
 | 24/12, 12:02 PM | Eshopbox | Stock warning (question 36) | He decided: Darzi posts in desk-ops and tags the whole channel; no mail to Mayur. Darzi builds it with the switch off, Eshopbox gives the queries. Open: who asks Eshopbox why its stock was wrong. |
+| 24/12, 12:02 PM | Darzi | Does Base have the same bug? And the stock warning | Base answered Darzi directly: no, Base does not have the wrong "Done" reply bug (checked on main 25eb69f9e). New work for Darzi: the stock warning in desk-ops, after questions 24 and 27. |
 
 ## Heavy jobs
 
