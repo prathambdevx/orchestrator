@@ -709,6 +709,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 2:23 PM | Shivani mail | "shivani has already sent me a mail for this updated doc , send in that mail as reply" | Reply on Shivani's mail thread, not a new mail. |
 | 24/12, 2:44 PM | Where the Shopify stock fix goes | "when u fix make sure it only changes behaviour for eshopbox deduction" | Fix in Enigma for Eshopbox routing only; website, Shopify POS and BSC stock unchanged. |
 | 24/12, 2:59 PM | Who approves plans | "yes all 4 of us should be allowed to approve any plan , from baord as well should be allowed to approve" | Pratham, Kartik, Jinang, Mridul: every plan including flagged ones, in Slack and on the board. |
+| 24/12, 3:17 PM | Base priority | "Your goal is to finish eveyrthing asap" | Finish the open work; this gives no yes for a release or a post. |
 
 Answers I gave (my reading, not his words):
 
@@ -899,6 +900,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:05 PM | Darzi | Board logins done; Slack approval of flagged plans in build | Darzi's report: board link and the view-only bsc@ login posted in #desk-approvals; all four can approve on the board; Mridul added to the channel; own logins made for Jinang and Mridul (passwords only in Pratham's Keychain). Slack approval of flagged plans (pop-up with flags) is in build. |
 | 24/12, 3:15 PM | Eshopbox | Two builders on the new-POS stock fix | Eshopbox's report: order proxy endpoint and production-module hook, behind switches that are off; architect review done. Nothing pushed. Opus review, sign-off, replay and staging test next. |
 | 24/12, 3:17 PM | Base | New issue: bot should know what is said in other channels about a ticket | Pratham to Base from the page, with a screenshot: when a store channel asks for status, the bot can say in plain words that devs are discussing it. Raise a GitHub issue, then fix. |
+| 24/12, 3:17 PM | Base | His goal for Base: finish everything | Pratham to Base from the page: "Your goal is to finish eveyrthing asap", and check the 3 loop cards that look stuck (582, 596/585, 313/594). Orchestrator asked Base for their state. |
 
 ## Heavy jobs
 
