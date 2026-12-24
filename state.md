@@ -25,7 +25,7 @@ Last update: 24/12/2026, about 3:57 AM.
 | 25 | Vendor code matching to prod | Inventory | Release the vendor code matching (product-module PR #610) to prod? It is signed off, 292 tests pass, and it works on UAT: `TW9812` finds the stored `Testcloth - TW9812`, exact codes work as before, and range ends are refused. On prod data (read-only check) 715 more codes find one fabric, 19 ask a person to pick, and 120 range ends are refused. A merge to master deploys to prod by itself. | Yes, after question 26, so that the approver sees the guessed matches from the first day | Inventory | prod go-live of the vendor stock flow | *Yes, after the note of question 26 is in // Yes, release now // No, not now |
 | 26 | Show guessed fabric matches | Inventory | When a code matched only one word of the stored code, should Darzi's change list say "matched one word" next to that fabric? It is a small Darzi change. | Yes: the approver sees which fabric was a guess before the stock changes | Inventory | nothing | *Yes, show the note // No, leave it |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
-| 28 | Correct the FOS mail to Mittal | Eshopbox | The cause in the mail to Mittal (24/12, about 3:20 AM) is wrong. Confirmed by Eshopbox, read-only: the 8 website and app orders were placed at the Eshopbox location, which showed 1 unit at each routing. Eshopbox said "unfulfillable" each time, and Enigma cancelled there and moved the order to the Factory. Likely, not proven: each cancel freed the same unit, so it sold again, until the stock went to 0 on 22/12 at 8:17 PM. Still open: if the POS order from Kalaghoda has the same cause. Send a correction on the same thread? The text is being corrected and comes here first. | Yes, today: Mittal has a wrong cause now | Eshopbox | the correction to Mittal | *Yes, show me the text first // I tell Mittal myself // No correction |
+| 28 | Correct the FOS mail to Mittal | Eshopbox | The cause in the mail to Mittal (24/12, about 3:20 AM) is wrong for the 8 website and app orders. Send draft 4 as a reply-all on the same thread? It says that the website was not at fault, that Jinang's POS point stays, and that the repeated sale is the likely cause, not a proven one. It also says that we are asking Eshopbox for the reason, so your yes includes that question to them. | Yes, today: Mittal has a wrong cause now, and Mridul has a point that is not his | Eshopbox | the correction to Mittal | *Yes, send draft 4 as it is // I tell Mittal myself // No correction |
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -45,6 +45,27 @@ Last update: 24/12/2026, about 3:57 AM.
 > @BSC Juhu , Done, the ecru seersucker shirt 40 and the black checked shirt 38 are marked delivered. no stock was taken for the black one, your bins had none.
 >
 > @Mittal , Juhu also wants the mustard corduroy shirt 40 marked delivered. it takes 1 unit from Juhu's non-sellable bin. ok to go ahead?
+
+### Draft 4, correction to Mittal, reply-all on the FOS thread, as Pratham (NOT sent)
+> Hi Mittal,
+>
+> A correction to my earlier mail on BOM-LON-HE-1754-BLACK-M.
+>
+> What was wrong: I wrote that this size showed 0 everywhere in Shopify from Sunday 20/12, and that the website and app took orders at 0 stock. That is not right for the website and app orders. Enigma's 0 updates go to every BSC location, but not to the Eshopbox location, which Eshopbox updates itself. When each of the 8 website and app orders was routed, the Eshopbox location showed 1 unit, so the website and app accepted them correctly.
+>
+> Likely cause: each order was placed at the Eshopbox location. Eshopbox said it could not fulfil it, so Enigma cancelled it at Eshopbox and moved it to the factory. This repeated from Sunday 20/12 6:49 PM to Tuesday 22/12 5:31 PM, and it stopped when Eshopbox set this size to 0 on 22/12 at 8:17 PM. The fact that each cancel freed the same unit for the next order fits the timing of every order; we are confirming it with Eshopbox. Eshopbox shows 1 unit of this size in inward today, which may be the unit it counted.
+>
+> POS (Kalaghoda, IND-475201): this point stays. Enigma set Kalaghoda to 0 for this size on 21/12 at 3:47 PM, and POS sold it at 4:32 PM. @Jinang Vohera, the POS fix from my earlier mail still applies.
+>
+> Next steps:
+> - Eshopbox: we are asking why their Shopify stock showed a unit they could not ship.
+> - Enigma: we are deciding on a safeguard so that this cannot repeat.
+> - @Mridul Sehgal, no website or app change is needed for this. Please ignore that point.
+> - The asks for the 9 open orders (non-sellable bins, production) stay as they were.
+>
+> At about 6:15 AM today, no other size was in this loop.
+>
+> Pratham
 
 ## Decisions log
 
@@ -157,7 +178,7 @@ Answers I gave (my reading, not his words):
 | 6:11 AM | Darzi | Prod PR step (question 2) | Done: signed off, merged (`ff0c1518`), live and switched on. A person merges every PR. Not proven on a real PR yet; POS #374 was opened before the switch, so its prod PR needs a press on the board after its merge. |
 | 6:11 AM | Darzi | `#bsc-devs` post that tags Mridul | On hold, also after 10 AM: its cause and fix look wrong (not proven). Shopify probably still showed stock until 8:17 PM on 22/12, after the last of the 8 orders. Eshopbox found the real cause: questions 28 and 29. The website was not at fault. |
 | 6:20 AM | Base | Night work, second list | On main: #581 (closed), #582 part 1 of 6. #510 closed by Pratham's rule. Running: 560, 124 with 574, 588, batch 422/473/586/565/551/552. Two shared tests were skipped in earlier merge checks because of an old path; run on main since, they pass (Base's report). |
-| 6:27 AM | Eshopbox | Correction to Mittal (questions 28, 29) | Draft received; sent back, because it stated two unproven points as facts and promised an Enigma change that Pratham has not chosen. Waiting: the new text and the Kalaghoda check. |
+| 6:27 AM | Eshopbox | Correction to Mittal (questions 28, 29) | Draft received; sent back, because it stated two unproven points as facts and promised an Enigma change that Pratham has not chosen. New text received (draft 4). Kalaghoda was set to 0 at 3:47 PM and sold at 4:32 PM on 21/12, so the POS point stays. Waits for Pratham. |
 
 ## Heavy jobs
 
