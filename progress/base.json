@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 2:54 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 5:45 AM, ready for Pratham's word about 8:30 AM IST. Skills read by 6:00; full tests, Linux check and notes by 8:30. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 3:01 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:00 AM, ready for Pratham's word about 8:30 AM IST. Skills read next; full tests, Linux check and notes by 8:30. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -619,12 +619,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Closing 3 rare tricks on the no-approval path",
+      "stageNote": "3 security fixes in; being checked",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -680,17 +680,17 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Built and joined with main",
+      "stageNote": "Fixing 3 problems; one could drop a personal-data filter",
       "issues": [
         {
           "n": 0,
           "t": "/update cleans old write settings in client repos",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T04:45:00+05:30"
+      "etaAt": "2026-12-25T05:15:00+05:30"
     },
     {
       "id": "skills-never-stale",
@@ -699,7 +699,7 @@
       "level": "L3",
       "active": false,
       "stage": "Sign-off",
-      "stageNote": "Done; waits to merge last. 18 older changes still need skill text",
+      "stageNote": "Ready; merges last, after /update",
       "issues": [
         {
           "n": 0,
@@ -709,7 +709,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:45:00+05:30"
+      "etaAt": "2026-12-25T06:00:00+05:30"
     }
   ],
   "eta": "All ready for your word about 8:30 AM IST (estimate)",
