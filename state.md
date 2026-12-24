@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:59 PM IST.
+Last update: 24/12/2026, 8:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -54,6 +54,7 @@ Last update: 24/12/2026, 7:59 PM IST.
 | 97 | Reopen 3 PRs after 7:54 PM | Base | At 7:54 PM IST today Comet (still on the old version) will close three of its own PRs: posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 (one change: a 20 second timeout). Base cannot stop it from outside. May Base reopen them right after? | Yes: nothing is lost, their exact commits are saved | Base | 3 PRs stay closed | *Yes, reopen all three // No, leave them closed |
 | 98 | Fix 2 faults in Darzi's code | Darzi | May Darzi fix two faults in its code? (1) It posted an old question again although its own plan said to post nothing. (2) It does not start when a store replies in a thread that began with Darzi's own post (Kemps Corner waited about 10 minutes). | Yes, both | Darzi | the same faults can happen again | *Yes, fix both // No |
 | 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
+| 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -675,6 +676,10 @@ Last update: 24/12/2026, 7:59 PM IST.
 
 > @<store> , The staff email isn't needed anymore. pls refresh CMS and move the items in <orders> to ordered.
 
+### Draft 38, Message to Janak about testing (NOT sent)
+
+> Hi Janak, did you get a chance to test the new fabric creation and the vendor stock update with Darzi? How did it go, and did anything not work?
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -1063,6 +1068,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:47 PM | Base | #600 back in review | From Base: new design built on newest main; two reviewers plus a real-model test. |
 | 24/12, 7:50 PM | Base | #600: 5 faults from review | From Base: real model 12 of 12 true; reviews found 5 faults; fixing, then one fresh sign-off. |
 | 24/12, 7:59 PM | Base | Three PRs closed and reopened | Comet closed #522, admin #139 and store #308 at 7:55 PM; Base reopened all three by 7:58 PM. Checked on GitHub: all open. |
+| 24/12, 8:03 PM | Inventory | Draft to Janak: did you test it | Pratham from the page asked for a draft to Janak in #vendor-stock about testing fabric creation and vendor stock update with Darzi. Draft on the page, not sent. |
 
 ## Heavy jobs
 
