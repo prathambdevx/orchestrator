@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:14 AM IST.
+Last update: 25/12/2026, 4:15 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1244,6 +1244,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:14 AM | Base | #607 before/after ready | JSON keys unchanged, written by /setup; names get the client suffix. No client repo has this route today. Base starts on his OK; release about 10:00 then. Page stays 9:00 until he answers. |
 | 25/12, 4:14 AM | Base | Ask Rachit for Mokobara names: yes | Pratham answered Q112: yes; tell Rachit in Mokobara devs to add what is required, and what he can add in Mokobara AWS after the next release; short simple English. Delivered to Agents - Client from the page. |
 | 25/12, 4:14 AM | Base | #607 build started | Pratham: OK, start (Q126). In this release; all ready about 10:00 AM. |
+| 25/12, 4:15 AM | Base | #607 finish 7:15, skills 7:40 | Shopify fixing 5:00, #612 5:30, Pulse 6:10, overall 10:00. |
 
 ## Heavy jobs
 
