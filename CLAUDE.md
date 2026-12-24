@@ -46,6 +46,8 @@ Pratham, 24/12: "can you make your session aware too so they can talk to each ot
 - Direct messages are for facts, file paths, a shared bug and the order of merges. Each session looks up the live name with `scripts/resolve-session.py` first.
 - Questions for Pratham still come to you, and a relayed yes does not count.
 - A session that hands over work, or changes its plan after a talk, sends you one line.
+- The one list is `scripts/sessions.json`. Every session reads it with `python3 ~/Desktop/Repos/orchestrator/scripts/team.py`. Pratham adds or removes a session with the page button "Add or remove sessions"; `team.py add` and `team.py remove` do the same.
+- When `board/messages.jsonl` gets an event `team add`, send the new session the "how we work" message and tell the others in one line. On `team remove`, tell the removed session and the others.
 - A new session gets the same message. The page draws the talks of the last 24 hours as teal two-way arrows.
 
 ## Finding a session

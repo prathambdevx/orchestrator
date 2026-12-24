@@ -18,6 +18,14 @@ Tests: `python3 -B -m unittest discover -s scripts/tests`. State is in `scripts/
 
 `resolve-session.py` (helper): maps a manager name or alias (or `--all`) to the live SendMessage name; exits 1 on NOT RUNNING or AMBIGUOUS. Run `python3 scripts/resolve-session.py --all`.
 
+## `team.py`: the one list of sessions
+
+`scripts/sessions.json` is the only list. The page, the guard, `resolve-session.py` and every session read it.
+
+- `python3 scripts/team.py`: who owns what, the live names and the talk rules. Any session may run it.
+- `team.py add "<manager name>" --owns "<what it owns>"` and `team.py remove "<manager name>"`: the page button "Add or remove sessions" does the same. They update `sessions.json`, the table in `CLAUDE.md`, the summary file and the session manager board, then commit and push.
+- A session with open questions cannot be removed. Its summary file stays after a removal.
+
 ## `log.py`: one status update for every file
 
 It updates `state.md`, `sessions/<name>.md` and `progress/<name>.json`, rebuilds the progress page, commits only those files and pushes. If one part is wrong, nothing is written (exit 2). Exit 1 means that the page, the commit or the push failed. `--dry-run` only checks, `--no-push` does not push.
