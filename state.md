@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:14 AM IST.
+Last update: 25/12/2026, 3:17 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1221,6 +1221,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:11 AM | Base | Pulse later: 5:20 AM | Security check clean; correctness review found four cases where a CSM or developer is still made to wait or gets no answer. Shopify in fix review. Overall 8:30 stays. |
 | 25/12, 3:14 AM | Base | Sensory writes IS in capitals | Pratham from the page: the Sensory agent always writes 'IS' in capitals in its test channel. Passed to Agents - Client to find the cause. |
 | 25/12, 3:14 AM | Base | Sensory 'IS' cause found | Sensory's abbreviations list has 'IS' (a bill number prefix), so base capitalises every 'is'. Delete one line (bundle/replies/abbreviations.json:17). Other four clients clean. Base told that setup can write an everyday word into this list. |
+| 25/12, 3:17 AM | Base | Overall ETA now 8:45 AM | Shopify to 5:40: old holes closed, new points (a harmless mistake would say the change may have been made; an unclear refund would read 'nothing ran'). Skills 6:15. Overall 8:45. |
 
 ## Heavy jobs
 
