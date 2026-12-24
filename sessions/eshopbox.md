@@ -2,9 +2,9 @@
 
 Updated 24/12/2026, 4:55 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** staging UAT check of the staff-email fix; the routing retry fix (#75).
+- **Current work:** runs the UAT check, then merges PR #2844 (his yes), checks one real line and tells Darzi.
 - **Last result:** 24/12, 4:13 PM: the item of IND-475907 is Ordered.
-- **Waits for Pratham:** the prod merge of the staff-email fix, the correction to Mittal (question 67) and the short reply to Shivani (63).
+- **Waits for Pratham:** the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
 - **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`

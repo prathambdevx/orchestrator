@@ -744,6 +744,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:26 PM | Missing staff email on Eshopbox items | "if i nbsc and in eshopbox if its posible to move to ordered and ahead states without staff email then do so" | Do not block on the email where the systems allow it; Darzi asks the store and saves the email from the reply. |
 | 24/12, 4:27 PM | Posting a Darzi message with no thread | "Yes, this once from Darzi's server" | One time only, for these 4 store questions; the rule otherwise stays. |
 | 24/12, 4:51 PM | Automatic staff email ask | "its ok it could be optional" | Not built. Once the Enigma change is live, Darzi does not ask for the email; teach Darzi then. |
+| 24/12, 4:55 PM | Staff-email fix go-live | "Wait for the UAT check, then merge" | Merge production-module PR #2844 only after a passing UAT check. |
 
 Answers I gave (my reading, not his words):
 
@@ -983,6 +984,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:50 PM | Darzi | His yes to ask about the 6 more orders | Question 90: "Yes, ask them". The page sends it to Darzi; not confirmed posted. |
 | 24/12, 4:51 PM | Darzi | No ask needed once the staff email fix is live | Pratham to Darzi from the page: teach Darzi when the change goes live; check status with Eshopbox and get it live; then Darzi need not ask stores, the email is optional. (Withdrawn: question 89.) |
 | 24/12, 4:55 PM | Eshopbox | Staff-email fix: prod PR ready | Sign-off clean. production-module PR #2844 open, not merged. Staging merged (#2841, #2843); UAT deploy and check not done. |
+| 24/12, 4:55 PM | Eshopbox | His yes: merge the staff-email fix after the UAT check | Question 91: "Wait for the UAT check, then merge". The page sends it to Eshopbox. |
 
 ## Heavy jobs
 
