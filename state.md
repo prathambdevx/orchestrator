@@ -44,6 +44,7 @@ Last update: 24/12/2026, 4:26 PM IST.
 | 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
 | 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
+| 88 | Darzi asks stores by itself | Darzi | Should Darzi ask the store by itself whenever an order has no staff email? Today it does not, and somebody has to notice. It needs a small code change in Darzi. | Yes | Darzi | nothing today | *Yes, build it // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -968,6 +969,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:23 PM | Darzi | How to post the 4 store questions | DLF correction posted. The 4 questions are not posted: no thread exists and Darzi's board can only reply in a thread. |
 | 24/12, 4:24 PM | Base | Base loop states at 4:25 PM | From Base, written to the progress page. |
 | 24/12, 4:26 PM | Eshopbox | Move Eshopbox items without the staff email | Pratham from the page: if possible in BSC and in Eshopbox, move to Ordered and later states without the staff email; Darzi asks the stores in technology-questions and saves the email from their reply. The Eshopbox part stays here; the Darzi part is passed to Darzi. (Withdrawn: question 86.) |
+| 24/12, 4:26 PM | Darzi | Darzi can save the store's answer; auto-ask needs code | Darzi: a store reply that tags Darzi saves the email under normal approval (existing playbook step); an untagged reply is ignored, so Darzi watches the 4 threads. Asking stores by itself needs a small code change. |
 
 ## Heavy jobs
 
