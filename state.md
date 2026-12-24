@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:33 AM IST.
+Last update: 25/12/2026, 1:46 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1187,6 +1187,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:29 AM | Base | All client skills, not only setup and update | Pratham to Base: every skill base provides to client repos must stay current. |
 | 25/12, 1:31 AM | Base | #603 in sign-off; skills loop gets the automatic /setup loop | #603 rebuilt as one small rule; final review and real-model replay running. Pratham added the automatic /setup loop to the skills build in Base's session. |
 | 25/12, 1:33 AM | Base | #604 in sign-off | Fixes done and joined with main; final review running. |
+| 25/12, 1:46 AM | Base | #603: one small fault from final review | Real-model replay passed (24 runs). A confirmation could be dropped on a waiting ticket; a few lines being fixed, then merge. |
 
 ## Heavy jobs
 

@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:33 AM IST",
+  "updated": "25/12/2026, 1:46 AM IST",
   "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse, Shopify one token, /update and the stale-skills check; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
@@ -581,12 +581,12 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "One small rule; final review and real-model replay",
+      "stageNote": "One small fault: a confirmation could be dropped",
       "issues": [
         {
           "n": 603,
           "t": "The same question is posted a second time",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
