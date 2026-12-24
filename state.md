@@ -28,6 +28,7 @@ Last update: 24/12/2026, 2:29 PM IST.
 | 60 | Correction to Mittal, FOS | Eshopbox | Send draft 25 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? It says the cause is our new POS, not Eshopbox. I changed one line to "most likely", because it is not proven that the two orders explain the exact one extra unit. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
+| 65 | Reply to Raj: customer id by email | Darzi | One click to send draft 30 to Raj in the DM. You told me to send it, and Darzi needs your yes in its own session. This click reaches Darzi directly. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -582,6 +583,14 @@ Last update: 24/12/2026, 2:29 PM IST.
 > take the one where email matches exactly, it's a search so it can return more than one. the same email can also have separate customers for India, US and UAE, check storeName for that
 > no match gives an empty customers list
 
+### Draft 30, Reply to Raj: customer id by email (NOT sent)
+
+> yes, use this one: GET {BOMBAYSHIRTS_BASE_URL}/sizing/v4/customer?searchText=<email>
+> same bearer token as the other enigma calls you already make. url-encode the email
+> response: { "success": { "customers": [ { "customerId": "...", "email": "...", "firstName": "...", "phone": "...", "storeName": "..." } ] }, "error": null }
+> take the one where email matches exactly, it's a search so it can return more than one. the same email can also have separate customers for India, US and UAE, check storeName for that
+> no match gives an empty customers list
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -822,6 +831,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:26 PM | Darzi | Raj's question is about a customer id API, not OTP email | Darzi read the DM (2:15 PM): Raj asks for an API that takes an email address and returns Enigma's customer id. Draft on the page. Not sent. |
 | 24/12, 2:28 PM | Base | All four clients on v0.3.42 | Base's report: TWT, Comet, Mokobara and Eume run v0.3.42 at 2:26 PM. Command time on TWT and the secret-file check wait for a ticket started after the update. Video test waits for the big release. Catalogue and approval card merges on main (4deba2654). |
 | 24/12, 2:29 PM | Darzi | He says send the Raj draft | From the page: "ok send that draft msg tto raj" (question 64's text). Passed to Darzi. (Withdrawn: question 64.) |
+| 24/12, 2:29 PM | Darzi | One click needed for the Raj reply | Darzi needs his yes in its terminal; the question is back on the page so his click goes there. |
 
 ## Heavy jobs
 
