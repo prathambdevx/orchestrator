@@ -44,6 +44,7 @@ Last update: 24/12/2026, 4:23 PM IST.
 | 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
 | 86 | Should Eshopbox items wait for the staff email? | Eshopbox | Should an Eshopbox item still wait for the seller's email before it moves to Ordered? Eshopbox ships it anyway. Proposal: move it without the email, and give a "seller missing" task where Darzi asks the store, so the seller is still filled in. Store items keep today's check. Not yet checked: which reports or incentives read this email. | Yes, design it, and show the report check first | Eshopbox | this will happen again | *Yes, design it // No, keep the block |
+| 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -964,6 +965,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:19 PM | Darzi | His yes to ask the 4 stores | Question 83: "Yes, ask the 4 stores". The page sends it to Darzi; not confirmed posted. |
 | 24/12, 4:23 PM | Eshopbox | Correct staff email is already in Shopify | Eshopbox (read-only): the order in Shopify has the staff member with email; no line has its own, and Enigma reads only the line level (shopify-order-proxy OrderServiceV2.getStaffEmail about line 1245). Darzi holds the store asks. Two new questions. |
 | 24/12, 4:23 PM | Eshopbox | Shopify order staff is the store's shared login | Darzi found it; some orders show another store's login. Questions 84 and 85 withdrawn. Ask-the-stores (83) goes on. IND-476070 can get stuck from about 2 AM, not 6 AM. New question: should Eshopbox items wait for the email at all. Unverified: which reports read staff_email. (Withdrawn: question 84.) (Withdrawn: question 85.) |
+| 24/12, 4:23 PM | Darzi | How to post the 4 store questions | DLF correction posted. The 4 questions are not posted: no thread exists and Darzi's board can only reply in a thread. |
 
 ## Heavy jobs
 
