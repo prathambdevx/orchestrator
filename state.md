@@ -71,6 +71,7 @@ Last update: 25/12/2026, 3:14 AM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 | 123 | Send Sensory incidents to their channel | Base | Sensory's incidents are already on, but they post to #sensory-devs, not #sensory-incidents. Move them to #sensory-incidents, like TWT, Eume and Comet? The push goes live by itself within minutes. To agree, type in the Agents - Client session: 'yes, send sensory incidents to the incidents channel'. | Yes | Agents - Client | #sensory-incidents stays empty | *I typed it there // Leave them in devs |
+| 124 | Remove 'IS' from Sensory's list | Base | The Sensory agent writes every 'is' as 'IS' because its abbreviations list has 'IS' (a bill number prefix). Deleting that one line fixes it and loses nothing. The push goes live by itself. To agree, type in the Agents - Client session: 'yes, remove IS from sensory'. | Yes, together with question 123, so there is one restart | Agents - Client | replies keep writing IS | *I typed it there // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1219,6 +1220,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:09 AM | Base | Ask Rachit to finish Sensory setup | Pratham to Agents - Client from the page: ask Rachit in sensory devs, tagging them, to complete the AWS setup and the rest. |
 | 25/12, 3:11 AM | Base | Pulse later: 5:20 AM | Security check clean; correctness review found four cases where a CSM or developer is still made to wait or gets no answer. Shopify in fix review. Overall 8:30 stays. |
 | 25/12, 3:14 AM | Base | Sensory writes IS in capitals | Pratham from the page: the Sensory agent always writes 'IS' in capitals in its test channel. Passed to Agents - Client to find the cause. |
+| 25/12, 3:14 AM | Base | Sensory 'IS' cause found | Sensory's abbreviations list has 'IS' (a bill number prefix), so base capitalises every 'is'. Delete one line (bundle/replies/abbreviations.json:17). Other four clients clean. Base told that setup can write an everyday word into this list. |
 
 ## Heavy jobs
 
