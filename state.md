@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:23 PM IST.
+Last update: 24/12/2026, 10:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1115,6 +1115,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:20 PM | Base | Question 108: Rachit does it | His answer: "Rachit does it, msg him in mokobara devs channel". The page sends it to Agents - Client. I asked it to check first that only DevX people are in that channel, since the message names two other clients. |
 | 24/12, 10:21 PM | Base | Rachit asked for Eume and Comet AWS access | Agents - Client posted in mokobara-devs at 10:21 PM (5 DevX members plus the bot, not shared outside): https://devxconsultancy.slack.com/archives/C0CNA06QWE4/p1798131070490849. The 14 checks run again when Rachit reports done. |
 | 24/12, 10:23 PM | Base | Comet goes to Kaushal; Rachit keeps Eume | Pratham from the page: send the same to Kaushal in comet devs for Comet only; edit Rachit's message to remove Comet (Rachit owns Mokobara and Eume). Sent to Agents - Client with a channel-member check. |
+| 24/12, 10:24 PM | Base | Kaushal asked for Comet; Rachit's message is Eume only | 10:23 PM in comet-devs (5 DevX members plus bot): https://devxconsultancy.slack.com/archives/C0CPXJHE6SE/p1798131229204729. Rachit's message now names only Eume. Mokobara already has the aws plugin. |
 
 ## Heavy jobs
 
