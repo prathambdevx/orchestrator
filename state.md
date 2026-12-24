@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:39 PM IST.
+Last update: 24/12/2026, 6:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1046,6 +1046,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:35 PM | Base | Question 97: reopen all three after 7:54 PM | His answer: "Yes, reopen all three". The page sends it to Base. |
 | 24/12, 6:36 PM | Darzi | Kemps Corner done; rules taught; 2 code faults to fix | Darzi: 5 Kemps Corner items Ordered about 6:31 PM. 3 of the 4 old asks deleted; Andheri's waits for a store reply (deleting it would delete the whole thread's question). Stock rules in the playbook as active. |
 | 24/12, 6:39 PM | Base | He wants approved deletes to work | Pratham to Base from the page: the database write login has no DELETE right, so an approved delete is refused; he wanted delete calls to be sent to approval too. The page sends it to Base. |
+| 24/12, 6:40 PM | Base | Long messages merged; approved deletes in build; question 49 closed | From Base, 6:42 PM: long messages on main (4c36d110b). New loop for approved SQL deletes. Draft 15 is no longer needed: at 12:33 PM the bot itself said no build started and the code already does what Prerna wants. |
 
 ## Heavy jobs
 

@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 6:27 PM IST",
+  "updated": "24/12/2026, 6:40 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -453,14 +453,14 @@
       "name": "Long messages (300 character limit)",
       "branch": "fix/say-long-messages",
       "level": "",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "Last fault fixed; final check with the real model, then merge",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (4c36d110b); not released",
       "issues": [
         {
           "n": 0,
           "t": "Posts for a person are limited to 300 characters",
-          "s": "signoff"
+          "s": "signed"
         }
       ],
       "confidence": [],
@@ -550,6 +550,24 @@
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "write-delete",
+      "name": "Approved deletes really run in the database",
+      "branch": "fix/write-login-delete",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "In the big release",
+      "issues": [
+        {
+          "n": 0,
+          "t": "An approved SQL delete is refused by the write login",
           "s": "building"
         }
       ],
