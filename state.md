@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:19 PM IST.
+Last update: 24/12/2026, 2:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -638,6 +638,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 1:03 PM | Hotfix: all clients or TWT first? (question 47) | "tell me the before after timings first" | His answer on the page, sent to Base |
 | 24/12, 1:04 PM | Mail to Amol and Mayur, separate parcel added (question 52) | "tag Mayur and Shivani Karwa as well" | His answer on the page, sent to Eshopbox |
 | 24/12, 1:06 PM | Send the mail to Amol, Mayur and Shivani (question 54) | "I choose: Yes, send it now" | His answer on the page, sent to Eshopbox |
+| 24/12, 2:20 PM | v0.3.42 roll-out | "i have rolled out to all clients" | He did the roll-out himself; Base only verifies. |
 
 Answers I gave (my reading, not his words):
 
@@ -800,6 +801,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:14 PM | Eshopbox | Stock-too-high cause is on our side; Shivani mail needs a newer document | Eshopbox's report: new POS orders never took stock off in Shopify (NAVY-40 proven; BLACK-M likely, exact count not proven). Call with Shivani at 1:38 PM: verbal OK for -RM orders on channel CH10740; Pratham said he sends a mail with the updated Word document. So the old draft with the 21/12 file is taken off the page. Correction drafts are in Eshopbox's terminal. Nothing sent. (Withdrawn: question 59.) |
 | 24/12, 2:15 PM | Eshopbox | Three drafts: Shivani mail, correction to Eshopbox, correction to Mittal | On Pratham's page. Nothing sent. The Orchestrator softened two lines: 'We are fixing' became 'We have asked for a fix'; 'That is why' became 'That is most likely why'. |
 | 24/12, 2:19 PM | Darzi | Raj asked a question in the DM | Pratham asked from the page: draft a reply and show him before sending. Passed to Darzi. |
+| 24/12, 2:20 PM | Base | v0.3.42 on all clients, done by Pratham | His answer to question 53: "i have rolled out to all clients". Base checks the version per client, a real command time on TWT and the secret-file block. |
 
 ## Heavy jobs
 
