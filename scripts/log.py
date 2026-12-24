@@ -66,7 +66,7 @@ def questions(state, u, session):
         need(board.draft_of(q, {})[0] == before, f"edit {n}: the first draft number in the question must stay the same")
         check_question(q)
         state = re.sub(rf"(?m)^\| {re.escape(str(n))} \| .*$", lambda m: line(q), state, count=1)
-    used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title)) + re.findall(r"\(question (\d+)\)", state)]
+    used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title)) + re.findall(r"(?i)\bquestion (\d+)\b", state) + (u.get("withdraw") or [])]
     added = []
     for a in u.get("ask") or []:
         a = dict(a)
@@ -231,6 +231,7 @@ def plan(session, u):
         need(not q or not any(a["id"] == str(n) and a["question"] == q["Question"] for a in close_question.answers()), f"withdraw: question {n} has an answer. Use answered")
         state, c = re.subn(rf"(?m)^\| {int(n)} \| .*\n", "", state, count=1)
         need(c == 1, f"withdraw: question {n} is not open")
+        u["status"] += f" (Withdrawn: question {int(n)}.)"  # keeps the number from being used again
     state, added = questions(state, u, short)
     if u.get("decision"):
         need(len(u["decision"]) == 3, "decision: give [topic, his exact words, how it is used]")

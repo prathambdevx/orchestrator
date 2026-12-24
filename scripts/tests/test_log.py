@@ -140,6 +140,13 @@ class Log(unittest.TestCase):
         self.refused("base", {"ask": [{"name": "N", "question": "Replace draft 1 with {draft}?", "recommended": "Yes", "draft": "new"}]}, "before any other draft number")
         self.refused("base", {"edit": {"6": {"question": "Send draft 1?"}}}, "must stay the same")
 
+    def test_a_withdrawn_number_is_not_used_again(self):
+        ask = {"ask": [{"name": "N", "question": "A?", "recommended": "Yes"}]}
+        self.assertIn("new question 10", self.log("base", ask).stdout)
+        self.assertIn("new question 11", self.log("base", {**ask, "item": "a", "status": "b", "withdraw": [10]}).stdout)
+        self.log("base", {"item": "a", "status": "b", "withdraw": [11]})
+        self.assertIn("new question 12", self.log("base", ask).stdout)
+
     def test_withdraw_refuses_an_answered_question(self):
         self.refused("base", {"item": "a", "status": "b", "withdraw": [7]}, "has an answer")
 
