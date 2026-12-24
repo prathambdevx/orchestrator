@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:11 PM IST.
+Last update: 24/12/2026, 4:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -932,6 +932,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:09 PM | Eshopbox | His yes for the staging PRs | Question 75: "Yes, after the sign-off is clean". The page sends it to Eshopbox. Prod switches stay off. |
 | 24/12, 4:09 PM | Eshopbox | His yes to post the store reply | Question 76: "Yes, post it". The page sends it to Darzi; not confirmed posted yet. |
 | 24/12, 4:11 PM | Darzi | Store reply posted; reply change and flagged approval merged | Darzi's report: reply posted 4:10 PM; 789c32f1 merged 4:11 PM, not live until the server is idle. Test slot free. Darzi's earlier message to the store of IND-475907 was wrong; a correction follows after the Eshopbox lines are moved. |
+| 24/12, 4:12 PM | Base | Release blocker: program does not start on Linux | Base: a release-style build of main 4deba2654 made on the Mac fails on Linux (SyntaxError: 'le'). Live v0.3.42 not affected. Other Linux checks passed; a code-fix run can still create a .git folder through Python (the later check refuses the change). |
 
 ## Heavy jobs
 
