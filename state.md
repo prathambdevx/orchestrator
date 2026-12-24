@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:23 PM IST.
+Last update: 24/12/2026, 6:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1028,6 +1028,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:20 PM | Eshopbox | Question 96: turn the stock switch on | His answer: "Yes, turn it on". The page sends it to Eshopbox; not confirmed done. |
 | 24/12, 6:21 PM | Eshopbox | Stock switch ON in prod | Eshopbox: on about 6:20 PM (row eshopbox.newPosFcStock.enabled = true); second switch off; watching the first real row. Sync message text ready, not sent. |
 | 24/12, 6:23 PM | Eshopbox | He says: make things live in prod without asking | Pratham to Eshopbox from the page: "you dont need my yes for anything just make things live in prod and also update me about that unproven things that were left for testing on staging". The page sends it to Eshopbox. |
+| 24/12, 6:26 PM | Eshopbox | He asks about S9 (recorded) and S-E2 (not run) | From the page with a screenshot; sent to Eshopbox. I also asked it to check UAT finding 2 on prod (a re-route or Reallocate failed after a location shift; prod unverified) now that the switch is on. |
 
 ## Heavy jobs
 

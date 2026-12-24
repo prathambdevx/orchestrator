@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 6:23 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 6:26 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** puts the remaining Eshopbox fixes live without waiting for a yes (his word), and reports on the items still untested on staging.
+- **Current work:** tests or fixes the recorded and not-run UAT rows, and checks the UAT location-shift finding on prod.
 - **Last result:** 6:20 PM: the new-POS stock switch is on in prod.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
