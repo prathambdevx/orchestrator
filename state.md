@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 5:37 PM IST.
+Last update: 24/12/2026, 5:38 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -992,6 +992,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:14 PM | Base | Release blocker merged | From Base: main 812618a90 at 5:14 PM, not released. |
 | 24/12, 5:22 PM | Base | #600 back to fixing | From Base, 5:23 PM: two reviews found 8 blocking faults (internal names, links or words could reach a store; the check could replace a good reply or drop a tag). |
 | 24/12, 5:37 PM | Base | Long messages: 2 small faults left | From Base, 5:39 PM: works with the real model (27 runs correct, Slack simulated); 2 blocking faults left (a login inside a link; words changed without telling). |
+| 24/12, 5:38 PM | Eshopbox | UAT passed; prod merges running | Eshopbox: stock fix and staff-email UAT passed; merging on his 'if the staging test has passed then merge to prod' (said to Eshopbox). Proxy #500 merged (23b975d, deploying); then #2844, then #2845. #75 (#2846) held: not tested on UAT. Switch stays off until a separate yes; second switch stays off (S9 failed to restock on a Shopify cancel). |
 
 ## Heavy jobs
 
