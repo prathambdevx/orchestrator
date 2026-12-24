@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 7:37 PM IST",
+  "updated": "24/12/2026, 7:40 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -569,6 +569,24 @@
           "n": 0,
           "t": "An approved SQL delete is refused by the write login",
           "s": "review"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "no-repeat",
+      "name": "The bot does not ask the same question twice",
+      "branch": "fix/no-repeat-question",
+      "level": "L3",
+      "active": false,
+      "stage": "Plan",
+      "stageNote": "Proven by running; starts when an agent is free",
+      "issues": [
+        {
+          "n": 0,
+          "t": "The same question is posted a second time",
+          "s": "planning"
         }
       ],
       "confidence": [],
