@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:29 AM IST.
+Last update: 25/12/2026, 1:31 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1185,6 +1185,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:28 AM | Base | Base rule: setup and update skills never stale | Pratham to Base from the page: put it in companyOS CLAUDE.md or a hook, so it is never missed. |
 | 25/12, 1:29 AM | Base | New loop: client skills never go stale | A CLAUDE.md rule plus a check that stops a builder, a push to main and a release when a client-visible change has no skill update or written reason. Six builds running. |
 | 25/12, 1:29 AM | Base | All client skills, not only setup and update | Pratham to Base: every skill base provides to client repos must stay current. |
+| 25/12, 1:31 AM | Base | #603 in sign-off; skills loop gets the automatic /setup loop | #603 rebuilt as one small rule; final review and real-model replay running. Pratham added the automatic /setup loop to the skills build in Base's session. |
 
 ## Heavy jobs
 
