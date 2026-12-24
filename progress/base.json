@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 11:30 PM IST",
+  "updated": "24/12/2026, 11:38 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation. To finish: #600, #602, #603, #604, approved deletes, the AWS reads (#605) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -616,13 +616,13 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "In the next release; needs a token decision before going live",
+      "stage": "Review",
+      "stageNote": "Built; 25 of 26 reads on UAT; reviews run",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -635,17 +635,17 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Built; correctness and security reviews run",
+      "stageNote": "6 harmful review points being fixed",
       "issues": [
         {
           "n": 605,
           "t": "AWS reads that base lacks",
-          "s": "review"
+          "s": "fixing"
         },
         {
           "n": 606,
           "t": "Shared accounts show other clients' infra",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
