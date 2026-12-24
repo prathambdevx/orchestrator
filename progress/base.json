@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 10:37 AM IST",
+  "updated": "24/12/2026, 11:34 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -53,8 +53,8 @@
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Parts 1, 2 and 3 of 6 are on main. Part 5: last fix. Part 4: being built",
+      "stage": "Build",
+      "stageNote": "Parts 1, 2, 3 and 5 of 6 are on main. Parts 4 and 6 are running",
       "issues": [
         {
           "n": 582,
@@ -389,23 +389,46 @@
       "name": "Code-fix follow-ups",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (25eb69f9e), not released",
       "issues": [
         {
           "n": 595,
           "t": "A follow-up fix on staging misses the production PR",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 266,
           "t": "Code fixes",
-          "s": "building"
+          "s": "merged"
         }
       ],
       "confidence": [],
       "reviews": []
+    },
+    {
+      "id": "313",
+      "name": "Issues 313 and 594",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built",
+      "confidence": [],
+      "reviews": [],
+      "issues": [
+        {
+          "n": 313,
+          "t": "Medium bug",
+          "s": "building"
+        },
+        {
+          "n": 594,
+          "t": "Small leftovers of #560",
+          "s": "building"
+        }
+      ]
     }
   ]
 }

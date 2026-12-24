@@ -188,7 +188,9 @@ Answers I gave (my reading, not his words):
 | 9:40 AM | Base | Night work, fifth list | Closed and on main: #541. Opened: #596. Running: 582 parts 2, 3 and 5 (in review; part 3 merges next); batch 424/371/301/307. |
 | 10:37 AM | Base | Night work, sixth list | Closed and on main: #307, #301, #424, #371, #294 (checked on GitHub: 5, the report said 6). #582 parts 2 and 3 on main. Running: 582 parts 4 and 5; 596 with 585; 595 with 266. The full suite waits for Pratham's word. |
 | 10:37 AM | Base | To raise at the release | The database set-up file gives the write login no DELETE right, so on clients set up that way the database refuses an approved SQL delete (Base's report). |
-| 11:33 AM | Base | Free disk space fell from 19 to 11 GB since 5:12 AM | Asked to remove its own finished scratch folders (4.7 GB, perhaps 2.3 GB more). No stop. Waiting for its line. |
+| 11:33 AM | Base | Free disk space fell from 19 to 11 GB since 5:12 AM | Done: Base removed 3.4 GB of its own finished scratch folders. |
+| 11:34 AM | Base | Seventh list | Closed and on main: #595, #266. #582 part 5 on main (deletes and customer-data writes wait for a click). Running: 582 parts 4 and 6; 596 with 585; 313 with 594. |
+| 11:34 AM | Darzi, Inventory | Tidy finished scratch folders | Sent: about 2.3 GB may be Darzi's and 1.7 GB may be Inventory's. |
 
 ## Heavy jobs
 
