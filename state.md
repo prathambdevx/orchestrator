@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:07 PM IST.
+Last update: 24/12/2026, 4:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -927,6 +927,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:04 PM | Eshopbox | His yes to set the 3 packed items to Ordered | Question 72: "Yes, update the 3 items". The page sends it to Eshopbox. Not confirmed done yet. |
 | 24/12, 4:06 PM | Eshopbox | 3 store items Ordered; staging PRs wait | Eshopbox: lines 1104251, 1104276, 1104277 are ORDERED at 4:05 PM (his yes); no BSC stock touched. New-POS stock fix: review clean, 3574 tests pass, fresh sign-off next. Staging PRs wait for his yes. |
 | 24/12, 4:07 PM | Eshopbox | Store reply for the 3 items needs his yes | Eshopbox: he saw the text but did not approve it; Darzi told to hold it and report if already posted. |
+| 24/12, 4:08 PM | Darzi | His yes to merge the generic reply | Question 74: "Yes, merge it". The page sends it to Darzi; merge not confirmed yet. |
 
 ## Heavy jobs
 
