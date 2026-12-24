@@ -545,12 +545,12 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Final check",
+      "stageNote": "Simpler rule: never delete an unmerged branch",
       "issues": [
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],

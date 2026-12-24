@@ -1142,6 +1142,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:26 PM | Base | #602 in sign-off | 11:36 PM: #602 and #600 in sign-off. |
 | 24/12, 11:26 PM | Base | #600: sign-off found two rare leaks | A reminder was not checked, and one store's words could reach another store. Base fixes, verifies, then merges. #602 in sign-off. |
 | 24/12, 11:30 PM | Base | #605/#606 in review; one question held | Build of #605 with #606 done; correctness and security reviews run. #604 review found 7 points (one common); #600, #603, approved deletes fixing; #602 in sign-off; Pulse building. One non-blocking question held; Base keeps today's behaviour. |
+| 24/12, 11:30 PM | Base | #602: simpler rule chosen by Base | Sign-off found a false sentence at each GitHub Retry and three rare ways to lose a developer's commits. Base's choice: the agent never deletes a branch that is not merged. |
 
 ## Heavy jobs
 
