@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:01 PM IST.
+Last update: 24/12/2026, 7:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -53,6 +53,7 @@ Last update: 24/12/2026, 7:01 PM IST.
 | 96 | Turn on the new-POS stock switch | Eshopbox | Turn on the Eshopbox stock fix for new POS orders in prod? It is one database row (eshopbox.newPosFcStock.enabled = true), off again any time, picked up within 5 seconds. Then each new POS item Enigma sends to Eshopbox takes 1 off the Eshopbox stock in Shopify (about 34 a day), and it is put back if it moves to a store, is reallocated or is cancelled in Enigma before shipping. Known gap: a cancel made in Shopify does not put the unit back, so Shopify shows 1 less until Eshopbox's sync; this never oversells. UAT passed. | Yes: it stops the oversell, and it can be turned off at once | Eshopbox | the stock fix taking effect | *Yes, turn it on // Not yet |
 | 97 | Reopen 3 PRs after 7:54 PM | Base | At 7:54 PM IST today Comet (still on the old version) will close three of its own PRs: posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 (one change: a 20 second timeout). Base cannot stop it from outside. May Base reopen them right after? | Yes: nothing is lost, their exact commits are saved | Base | 3 PRs stay closed | *Yes, reopen all three // No, leave them closed |
 | 98 | Fix 2 faults in Darzi's code | Darzi | May Darzi fix two faults in its code? (1) It posted an old question again although its own plan said to post nothing. (2) It does not start when a store replies in a thread that began with Darzi's own post (Kemps Corner waited about 10 minutes). | Yes, both | Darzi | the same faults can happen again | *Yes, fix both // No |
+| 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1051,6 +1052,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:43 PM | Eshopbox | Stock fix proven on prod | Eshopbox: IND-476244 routed to Eshopbox 6:41:55 PM, Enigma's -1 sent 6:42:02 (APPLIED), Shopify Eshopbox level changed 6:42:05 to 33. Darzi told. |
 | 24/12, 7:01 PM | Eshopbox | Second stock switch ON; a UAT restock finding | Eshopbox: addBackShopifyCancel = true about 7:20 PM after UAT test 3 (11 orders, no double count). Open: on UAT a refund with restock to the Eshopbox location set its stock to 0, switch on or off (prod unverified). Suggested CS rule: restock elsewhere or not at all. Order Issues fixes and the #75 replay running. |
 | 24/12, 7:01 PM | Eshopbox | Correct the time of the second switch | Eshopbox wrote 7:20 PM, but the message arrived about 7:00 PM, so the switch went on before 7:01 PM. |
+| 24/12, 7:02 PM | Eshopbox | Restock question; second switch time | Eshopbox: the second switch went on about 7:00 PM (not 7:20). New question on the UAT restock finding. |
 
 ## Heavy jobs
 
