@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:34 AM IST.
+Last update: 25/12/2026, 3:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -70,6 +70,7 @@ Last update: 25/12/2026, 3:34 AM IST.
 | 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
+| 125 | Ask Vinay for a Sensory admin invite | Base | Sensory's bot cannot send screenshots because no viewer login exists, and only an admin can make it. May Agents - Client post this in #sensory-devs as you? draft 40 | Yes | Agents - Client | Sensory screenshots | *Yes, send it // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -699,6 +700,10 @@ Last update: 25/12/2026, 3:34 AM IST.
 
 > @Kaushal Pls hold this one for now. comet's AWS account is shared with other clients, so the agent would see their infra too. it needs a fix in base first, i'll ping you when it's ready
 
+### Draft 40, Ask Vinay for a Sensory admin invite (NOT sent)
+
+> @Vinay Pls invite me as an admin on the sensory prod admin panel (pos-admin). need it to set up a read only login for the sensory bot so it can send screenshots
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -1223,6 +1228,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:18 AM | Base | Both Sensory fixes pushed | He typed the yes. 1c9f0ff removes 'IS'; eb7d3eb sends incidents to #sensory-incidents. Live restart not confirmed yet. Rachit turned the aws plugin on (b9d5bea); cloudwatch still off until the read test. (Withdrawn: question 123.) (Withdrawn: question 124.) |
 | 25/12, 3:33 AM | Base | Sensory screenshot test | Pratham to Agents - Client from the page: test whether the Sensory bot can send screenshots (Medusa or whatever is installed) in its test channel. |
 | 25/12, 3:34 AM | Base | Sensory screenshot failed: check its server | Pratham to Agents - Client from the page: why could it not send a screenshot; check its server; open the AWS login and Pratham will sign in. |
+| 25/12, 3:38 AM | Base | Sensory screenshots: needs an admin invite | Server is fine (Chrome, Node, screenshot switch on). Missing: Medusa plugin, secret key and viewer login, which need a signed-in admin; on Sensory prod only Vinay and Suhad. Shopify admin screenshots are not supported by base. |
 
 ## Heavy jobs
 
