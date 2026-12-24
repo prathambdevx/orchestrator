@@ -237,6 +237,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:58 AM | Eshopbox | Question 34 (wrong Eshopbox stock) | He asked: "where will u send warninig to us and eshopbox where exactly?" Not a yes. Eshopbox checks the exact places; then the question comes back with them. |
 | 24/12, 11:58 AM | Eshopbox | Mail to Mittal (question 35) | Yes from Pratham to draft 6, sent from the page into the Eshopbox terminal. Waiting for the send time and the read-back. |
 | 24/12, 11:59 AM | Darzi | Wrong "Done" reply after a refusal (question 27) | Yes from Pratham, sent from the page: fix, review and merge. Waiting for Darzi's report. |
+| 24/12, 11:59 AM | Darzi | Does Base have the same bug? | His words to Darzi, from the page: "and also ask base session if it has the same bug". I read it as the wrong "Done" reply (question 27). Darzi asks Base. Waiting for the result. |
 
 ## Heavy jobs
 
