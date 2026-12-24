@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:54 AM IST.
+Last update: 25/12/2026, 2:57 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1209,6 +1209,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:44 AM | Base | #604 merged | Merged to main as 4f9ecbc78 at 2:43 AM, ahead of time; not released. Left: /update, Pulse, Shopify, skills check. |
 | 25/12, 2:49 AM | Base | /update in review | Built and joined with main. All times unchanged. |
 | 25/12, 2:54 AM | Base | Skills check waits to merge last | Fixes done and checked; merges last. 18 earlier changes still need skill text or a written reason. All times unchanged. |
+| 25/12, 2:57 AM | Base | Remove duplicate Sensory Studio entry | Pratham from the page with a screenshot: delete the not-reporting duplicate 'sensory' row. Passed to Agents - Client, which first checks whether the new Sensory setup reports as 'sensory'. |
 
 ## Heavy jobs
 
