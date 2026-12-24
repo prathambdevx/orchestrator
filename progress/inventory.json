@@ -1,8 +1,8 @@
 {
   "title": "Eshopbox Inventory loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 11:56 AM IST",
-  "release": "Approved for prod, after Darzi marks guessed matches",
+  "updated": "24/12/2026, 12:00 PM IST",
+  "release": "On UAT only. The whole vendor stock flow must go to prod together",
   "stages": [
     "Plan",
     "Build",
@@ -18,7 +18,7 @@
       "level": "",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Approved for prod; the mark in Darzi's change list comes first",
+      "stageNote": "On UAT; prod needs the whole flow together (question 37)",
       "issues": [
         {
           "n": 1,
