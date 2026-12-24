@@ -894,6 +894,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:56 PM | Darzi | Who can approve tickets in #desk-approvals | Darzi checked the live server: Pratham, Kartik, Jinang (and Mridul, not in the channel) are on the approver list. Jinang and Mridul cannot approve plans with a money, stock or checker flag (no board login). 39 of 838 approvals were flagged. |
 | 24/12, 2:56 PM | Base | TWT test done: 8 of 8 answered; timing draft ready | Base's report: 21 commands since the update, 0.3 to 2.4 s each, no errors, no restart. Answers 7 and 8 match 23 Dec. 11 TWT data checks are refused until a developer approves them again (not from this update). Secret-file ask not done. Draft not posted. |
 | 24/12, 2:59 PM | Darzi | All four approve any plan, also from the board | Pratham to Darzi from the page. Includes: post the board link and the bsc@devxlabs.ai login with its password in #desk-approvals, tagging Jinang. The password is not copied here. (Withdrawn: question 68.) |
+| 24/12, 2:59 PM | Base | Timing post approved | Question 69: "Yes, post it". Base posts it in #twt-bot-test; not confirmed yet. |
 
 ## Heavy jobs
 
