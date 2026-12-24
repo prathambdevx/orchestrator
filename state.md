@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:57 PM IST.
+Last update: 24/12/2026, 12:58 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -22,6 +22,9 @@ Last update: 24/12/2026, 12:57 PM IST.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
 | 46 | Timeline mail for Amol and Mayur | Eshopbox | Send draft 14 to Amol and Mayur, as a reply to all in the mail thread "Re: Unfulfilled Orders"? It has the timeline of BOM-SHI-RE-6674-NAVY-40, where Shopify kept showing 3. Point 5 now asks what you wanted: when they did not import one parcel of an order and we create a new -RM order for it, should it use the new channel id, and how is the stock counted? It has order numbers but no customer names. The others from the mail from Amol stay in Cc. | Yes: we need their answer before we change the channel id | Eshopbox | the channel id change, and the answer on the wrong stock | *Yes, send it as it is // Change it first // No, do not send |
+| 47 | Hotfix: all clients or TWT first? | Base | The slow bot is a fault in our base since 22/12, so every Linux client on v0.3.39 or later should have it. When the full test passes, shall Base put the fix (v0.3.42) on all clients, or on TWT first? You already said to release it as soon as the test passes; this is only about where. | All clients: they should all have the same slowness, and secret files stay blocked in the test | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
+| 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
+| 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -240,6 +243,10 @@ Last update: 24/12/2026, 12:57 PM IST.
 > Thanks,
 > Pratham
 
+### Draft 15, Correction in the TWT developers' thread (NOT sent)
+
+> Ignore this one. WhatsApp should stay on the profile number, so no change is needed.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -432,6 +439,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:55 PM | Eshopbox | Timeline mail for Amol | Corrected by Eshopbox; the draft is on Pratham's page. Not sent. |
 | 24/12, 12:57 PM | Eshopbox | Channel id for late-item orders (question 45) | No yes to build: Pratham asks which id exchanges use, and wants Mayur to confirm the case where one parcel of an order was not imported. Question 46 is off the page until point 5 of the mail describes this case and Mayur is in To. |
 | 24/12, 12:57 PM | Eshopbox | Timeline mail for Amol and Mayur | New text is ready: point 5 describes the case where one parcel of an order was not imported; Mayur is in To. On Pratham's page, not sent. |
+| 24/12, 12:58 PM | Base | Urgent hotfix v0.3.42: slow bot on Linux clients | Pratham told Base directly: "if that test is passseed then we have to release this asap". Six commands took 178.7 s before and 2.0 s after (Base's test on Linux). Full test run alone on the Mac 12:54 to about 1:50 PM; no other heavy job until then. The big release moves past 5 PM and still needs his separate word. |
 
 ## Heavy jobs
 
