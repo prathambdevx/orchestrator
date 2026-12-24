@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:13 PM IST.
+Last update: 24/12/2026, 12:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,6 +21,7 @@ Last update: 24/12/2026, 12:13 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 41 | Go for the last vendor stock part | Inventory | You asked what is new before the deploy. New for the team: (1) a Bulk Create screen that makes many fabrics from one Excel; (2) fabric codes are cleaned up, and Darzi asks when a code can mean two fabrics; (3) vendor codes also match by one word; (4) hold and release of a fabric, with its history on the Edit Fabric page; (5) vendor metres are set as free stock, and reserved stock is not touched; (6) the approver's name is saved; (7) Darzi's flow in #vendor-stock, which works on UAT only. All of this is already on staging. Only one part is left: when Darzi matched a code by one word, it marks that line, so that a person checks it. May Darzi merge that mark when its review is clean? | Yes: it only adds a warning mark, and the flow stays on UAT | Inventory | the last part of the vendor stock flow | *Yes, merge it when the review is clean // Wait, I have a question first |
+| 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -123,6 +124,14 @@ Last update: 24/12/2026, 12:13 PM IST.
 > thanks janak, clear.
 > 1. bulk update: ok, both fabric and design level. please share the excel when it is ready, with the field names (the new metafields too), which level each field is on (fabric or design), the allowed values, and 2-3 sample rows. we will build the bulk update upload on that format, same style as bulk create.
 > 2. bulk create: ok, we will add a design type column to the excel, so one upload can have different design types (for example shirts and trousers). each row then copies the design of its own type.
+
+### Draft 10, Replace an exposed access token (NOT sent)
+
+> hi kartik, the bitbucket token in product-module's bitbucket-pipelines.yml is still in the staging copy (line 97) and in the git history. you removed it from master on 17/12.
+> 1. was the token itself revoked and replaced, or only moved to SCM_PASSWORD?
+> 2. if not: can you please ask the owner of that account to create a new one, put it in SCM_PASSWORD first, check one release, and then revoke the old one? otherwise the release step can fail.
+> 3. please also remove it from the staging copy.
+> please don't paste the token in slack.
 
 ## Decisions log
 
@@ -296,6 +305,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37): list of new things | Inventory's list is ready. All Enigma parts are already on staging; only the Darzi word-match mark is not merged (its review runs). The list and the go question are on his page. Go-live doc update is running. No prod step. |
 | 24/12, 12:13 PM | Eshopbox | Team list: Enigma Migration removed | Removed on Pratham's word from the page; the session runs on and its place in the session manager is unchanged. This row is about the team, not about Eshopbox. |
 | 24/12, 12:13 PM | Inventory | Correction: a product-module merge to master deploys to prod by itself | Inventory corrected itself; question 37 told Pratham the opposite. Checked by the Orchestrator in bitbucket-pipelines.yml on origin/master. So every master merge there is a prod release and needs his yes first. The Darzi mark has a clean sign-off; its merge waits for question 41. Old deploy token should be rotated. |
+| 24/12, 12:14 PM | Inventory | Access token in product-module's release file | Inventory's report: an Atlassian API token in bitbucket-pipelines.yml line 97 on staging (commit fcde602a) and in the git history. Kartik took it out of master on 17/12 (302b5a3e). Owner account and rights are not known. Asked Pratham, with a message to Kartik as a draft. |
 
 ## Heavy jobs
 
