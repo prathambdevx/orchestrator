@@ -25,7 +25,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | 25 | Vendor code matching to prod | Inventory | Release the vendor code matching (product-module PR #610) to prod? It is signed off, 292 tests pass, and it works on UAT: `TW9812` finds the stored `Testcloth - TW9812`, exact codes work as before, and range ends are refused. On prod data (read-only check) 715 more codes find one fabric, 19 ask a person to pick, and 120 range ends are refused. A merge to master deploys to prod by itself. | Yes, after question 26, so that the approver sees the guessed matches from the first day | Inventory | prod go-live of the vendor stock flow | *Yes, after the note of question 26 is in // Yes, release now // No, not now |
 | 26 | Show guessed fabric matches | Inventory | When a code matched only one word of the stored code, should Darzi's change list say "matched one word" next to that fabric? It is a small Darzi change. | Yes: the approver sees which fabric was a guess before the stock changes | Inventory | nothing | *Yes, show the note // No, leave it |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
-| 28 | Correct the FOS mail to Mittal | Eshopbox | The cause in the mail to Mittal (24/12, about 3:20 AM) is wrong for the 8 website and app orders. Send draft 4 as a reply-all on the same thread? It says that the website was not at fault, that Jinang's POS point stays, and that the repeated sale is the likely cause, not a proven one. It also says that we are asking Eshopbox for the reason, so your yes includes that question to them. | Yes, today: Mittal has a wrong cause now, and Mridul has a point that is not his | Eshopbox | the correction to Mittal | *Yes, send draft 4 as it is // I tell Mittal myself // No correction |
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
 | 30 | Hide phone numbers in PRs | Darzi | Merge the fix that hides phone numbers in Darzi's GitHub PRs? Today some phone number formats could get into a PR text. It is signed off, and Darzi reports a clean full test run. A merge deploys to the live Darzi. | Yes: it only hides more customer data | Darzi | nothing | *Yes, merge it // Not now |
 
@@ -47,7 +46,7 @@ Last update: 24/12/2026, about 3:57 AM.
 >
 > @Mittal , Juhu also wants the mustard corduroy shirt 40 marked delivered. it takes 1 unit from Juhu's non-sellable bin. ok to go ahead?
 
-### Draft 4, correction to Mittal, reply-all on the FOS thread, as Pratham (NOT sent)
+### Draft 4, correction to Mittal (NOT sent, replaced: he wants it shorter)
 > Hi Mittal,
 >
 > A correction to my earlier mail on BOM-LON-HE-1754-BLACK-M.
@@ -113,6 +112,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:58 AM | Night work, while Pratham sleeps | "ok so now im sleeping do not ask any session to stop , once base session is done fixing issues ask it to pickup more bugs but obiovusly first verify if that issue is still valid then fix it, and dont forget to close the bugs that merged in main" | From the page, to the Orchestrator. My reading: no holds from me tonight (the `mac-guard.py` hook still limits new heavy jobs); questions wait on the page; no release (his words of 4:20 AM stay in force). |
 | 24/12, 11:51 AM | Stop adding bugs, prepare the release (question 32) | "I choose: Yes, stop new bugs and prepare the release" | His answer on the page, sent to Base |
 | 24/12, 11:51 AM | New PR layout for POS and platform (question 31) | "I choose: Merge and switch it on" | His answer on the page, sent to Darzi |
+| 24/12, 11:52 AM | Correct the FOS mail to Mittal (question 28) | "write a simple mail ,shorter dont mention likely cause if we are sure about eshopbox fault's" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -197,6 +197,7 @@ Answers I gave (my reading, not his words):
 | 11:51 AM | Base | Release preparation (question 32) | Yes from Pratham, sent from the page. Estimate: ready at 4 to 5 PM IST. |
 | 11:51 AM | Darzi | "can u ask darzi if everthing is done and why was not message postedin bsc devs as darzi bot" | Asked. Waiting for its answer. |
 | 11:51 AM | Darzi | New PR layout (question 31) | Yes from Pratham, sent from the page: merge and switch on. Waiting for Darzi's report. Question 30 (phone numbers) is still open. |
+| 11:53 AM | Eshopbox | Correction to Mittal (question 28) | He wants a shorter, simple mail without "likely cause". Draft 4 is not approved. A short text is suggested to Eshopbox; the final text comes back as a new question. Nothing is sent. |
 
 ## Heavy jobs
 
