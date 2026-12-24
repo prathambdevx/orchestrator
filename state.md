@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:55 AM IST.
+Last update: 24/12/2026, 11:56 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,6 +24,7 @@ Last update: 24/12/2026, 11:55 AM IST.
 | 26 | Mark guessed fabric matches | Inventory | Should Darzi mark a guessed fabric in its change list? Example: Janak writes `TW9812`, and Enigma has the fabric as `Testcloth - TW9812`. The code is not exactly the same, so the match is a guess from one word. With the mark, the person who approves the stock change sees "matched one word" next to that fabric and can check it. It is a small Darzi change. | Yes: a wrong guess would change the stock of the wrong fabric, and the approver could not see it | Inventory | nothing | *Yes, show the mark // No, leave it |
 | 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
 | 34 | When Eshopbox stock is wrong | Eshopbox | This week Shopify said that Eshopbox had 1 shirt, but Eshopbox could not ship it. 8 customers bought it. This can happen again when Eshopbox's stock is wrong. What should we do? | Get a warning, and ask Eshopbox why it happened. With the warning, a person can stop the sale after the 2nd order, not after the 8th. | Eshopbox | the fix | *Send us a warning when it happens, and ask Eshopbox why // Enigma stops selling the item by itself (risk: it can hide shirts that we really have) // Only ask Eshopbox why |
+| 35 | Mail to Mittal, one line changed | Eshopbox | Send draft 6 as a reply-all on the same FOS thread? It is the mail that you approved a few minutes ago, with one line changed. The Kalaghoda order was sold in Shopify's own POS app, not in Jinang's new POS, so Jinang has nothing to fix. The old line was wrong, and the mail was held before it went out. | Yes, today: Mittal still has the wrong cause | Eshopbox | the correction to Mittal | *Yes, send it as it is // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -74,6 +75,21 @@ Last update: 24/12/2026, 11:55 AM IST.
 > - Eshopbox: we are asking them why their stock was wrong.
 > - @Mridul Sehgal, nothing is needed from you on this. Please ignore that point in my earlier mail.
 > - @Jinang Vohera, the POS point for the Kalaghoda order (IND-475201) stays as it was.
+> - The asks for the 9 open orders stay as they were.
+>
+> Pratham
+
+### Draft 6, Mail to Mittal, one line changed (NOT sent)
+
+> Hi Mittal,
+>
+> A correction to my earlier mail on BOM-LON-HE-1754-BLACK-M.
+>
+> The website and app were not at fault for the 8 orders. Each time, Eshopbox's stock in Shopify showed 1 unit of this size, but Eshopbox could not ship it. That is why the orders were accepted and then moved to the factory. Eshopbox set this size to 0 on 22/12 at 8:17 PM.
+>
+> - Eshopbox: we are asking them why their stock was wrong.
+> - @Mridul Sehgal, nothing is needed from you on this. Please ignore that point in my earlier mail.
+> - @Jinang Vohera, nothing is needed from you either: the Kalaghoda order (IND-475201) was sold in Shopify's own POS app, not in the new POS.
 > - The asks for the 9 open orders stay as they were.
 >
 > Pratham
@@ -217,6 +233,7 @@ Answers I gave (my reading, not his words):
 | 11:54 AM | Darzi | Stock-step fix (question 24) | His answer is in the decisions log, sent from the page. Waiting for Darzi's report. |
 | 24/12, 11:55 AM | Darzi | All done? (his question) and questions 30, 31 | PR layout and phone mask live since 11:54 AM (`859bc911`); the switch is being set. The mask was part of the same signed-off branch, so it went live with his yes to 31; question 30 is withdrawn. Stock fix (24): tested with the new main, then merged. Nothing was posted in `#bsc-devs`, and Darzi advises against a post. |
 | 24/12, 11:55 AM | Eshopbox | Mail to Mittal (question 33) and question 29 | He approved draft 5. A moment later Darzi found that the Kalaghoda order was sold in Shopify's own POS app, so the Jinang line may be wrong. Eshopbox is asked to hold the mail. Question 29 was not clear to him; asked again in simple words. |
+| 24/12, 11:56 AM | Eshopbox | Mail to Mittal | Not sent. Confirmed by Eshopbox: the Kalaghoda order was sold in Shopify's own POS app. Draft 6 changes only the Jinang line; it waits for Pratham. |
 
 ## Heavy jobs
 
