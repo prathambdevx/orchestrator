@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:15 PM IST.
+Last update: 24/12/2026, 3:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -898,6 +898,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:03 PM | Base | Timing post sent in #twt-bot-test | Base's report: posted by Truth Bot about 3:02 PM. The bot first refused: a post for a person may have at most 300 characters. On Pratham's word in Base it posted as the bot, and now fixes the limit for the big release. |
 | 24/12, 3:05 PM | Darzi | Board logins done; Slack approval of flagged plans in build | Darzi's report: board link and the view-only bsc@ login posted in #desk-approvals; all four can approve on the board; Mridul added to the channel; own logins made for Jinang and Mridul (passwords only in Pratham's Keychain). Slack approval of flagged plans (pop-up with flags) is in build. |
 | 24/12, 3:15 PM | Eshopbox | Two builders on the new-POS stock fix | Eshopbox's report: order proxy endpoint and production-module hook, behind switches that are off; architect review done. Nothing pushed. Opus review, sign-off, replay and staging test next. |
+| 24/12, 3:17 PM | Base | New issue: bot should know what is said in other channels about a ticket | Pratham to Base from the page, with a screenshot: when a store channel asks for status, the bot can say in plain words that devs are discussing it. Raise a GitHub issue, then fix. |
 
 ## Heavy jobs
 
