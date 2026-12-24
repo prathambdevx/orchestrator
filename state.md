@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:15 PM IST.
+Last update: 24/12/2026, 2:19 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -799,6 +799,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:12 PM | Eshopbox | New POS does not reduce Shopify stock: message to Jinang posted | Eshopbox's report: posted in #bsc-retailos-internal at 2:12 PM on Pratham's "yes send it". Affected: BLACK-M and NAVY-40. The Orchestrator asks Eshopbox if the two mails to Eshopbox now need a correction. The PO/STO mail to Shivani still waits for his yes. |
 | 24/12, 2:14 PM | Eshopbox | Stock-too-high cause is on our side; Shivani mail needs a newer document | Eshopbox's report: new POS orders never took stock off in Shopify (NAVY-40 proven; BLACK-M likely, exact count not proven). Call with Shivani at 1:38 PM: verbal OK for -RM orders on channel CH10740; Pratham said he sends a mail with the updated Word document. So the old draft with the 21/12 file is taken off the page. Correction drafts are in Eshopbox's terminal. Nothing sent. (Withdrawn: question 59.) |
 | 24/12, 2:15 PM | Eshopbox | Three drafts: Shivani mail, correction to Eshopbox, correction to Mittal | On Pratham's page. Nothing sent. The Orchestrator softened two lines: 'We are fixing' became 'We have asked for a fix'; 'That is why' became 'That is most likely why'. |
+| 24/12, 2:19 PM | Darzi | Raj asked a question in the DM | Pratham asked from the page: draft a reply and show him before sending. Passed to Darzi. |
 
 ## Heavy jobs
 
