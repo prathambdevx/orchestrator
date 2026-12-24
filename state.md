@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:35 PM IST.
+Last update: 24/12/2026, 10:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -799,6 +799,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:23 PM | Who owns client AWS access | "rachit is repsonsible for momobara and eume" | Kaushal: Comet. Rachit: Mokobara and Eume. |
 | 24/12, 10:32 PM | AWS access on shared accounts | "(from Rachit's issue #606, checked by Base)" | The aws plugin stays off on Eume and Comet until #606 is built. |
 | 24/12, 10:32 PM | #606 | "inform rachit that im picking this issue and start fixing" | Pratham takes #606; Base builds it. |
+| 24/12, 10:37 PM | While he rests (24/12, about 10:36 PM) | "try to not ask me any quesitons and make sure base keeps on doing its work and keeps the blocked answers for later" | Hold questions; work goes on; no release, post or access change without his word. |
 
 Answers I gave (my reading, not his words):
 
@@ -1132,6 +1133,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:33 PM | Base | #606 in one branch with #605 | From Base: building #605 and #606 together, security review to follow. |
 | 24/12, 10:34 PM | Base | Database answer for shared accounts; Mokobara names | Agents - Client: Rachit told he takes #606 (10:34 PM). Database: Eume and Comet share a prod Postgres server with separate databases and logins (not checked live; asked Rachit). UAT: they share the UAT account and base allows one agent route per account (sent to Base). TWT firewall fix live 10:27 PM. |
 | 24/12, 10:35 PM | Base | #607: UAT database route per client in a shared account | From Base: Eume and Comet share one UAT account and base allows one private UAT database route per account, so the second bot gets no UAT database. No leak: setup refuses. Not built. Prod cross-database access still unchecked (asked Rachit). |
+| 24/12, 10:37 PM | Base | He is resting: Base keeps working, questions held | Pratham from the page: no questions for now; Base keeps working and keeps blocked items for later. Told Base and Agents - Client. |
 
 ## Heavy jobs
 
