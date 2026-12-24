@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 11:46 AM IST",
+  "updated": "24/12/2026, 3:19 PM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -429,6 +429,24 @@
           "s": "building"
         }
       ]
+    },
+    {
+      "id": "600",
+      "name": "Knows what is said in both threads",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Started 3:20 PM, branch fix/both-threads",
+      "issues": [
+        {
+          "n": 600,
+          "t": "Agent knows the discussion in the store and developers' threads",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ]
 }
