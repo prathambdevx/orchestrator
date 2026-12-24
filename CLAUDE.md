@@ -135,7 +135,7 @@ Pratham sees you in the saved view **"Orchestrator"** (id `2ff92e45-86de-4863-8d
 | Orchestrator | `custom-1798064425658` | you |
 | Orchestrated sessions | `custom-1798064425659` | every session you manage |
 
-To add a session: `PUT http://127.0.0.1:4321/api/sessions/<sessionId>/meta` with `{"boardTags":{"saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa":"custom-1798064425659"}}`. The tags merge, so the session's other views stay as they are. To take a session off, send the same call with the value `null`.
+To add a session: `PUT http://127.0.0.1:4321/api/sessions/<sessionId>/meta` with `{"boardTags":{"saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa":"custom-1798064425659"}}`. The tags merge, so the session's other views stay as they are. Never take a session off or delete anything there. Pratham, 24/12: "when i remove a essson from orchesatror it should never be removed from claude session manager page, nothing should be deleted from there".
 
 ## Your scripts: `~/Desktop/Repos/orchestrator/scripts/`
 

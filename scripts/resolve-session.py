@@ -32,7 +32,7 @@ def live_sessions():
             continue
         sid = d.get("sessionId", "")
         m = meta.get(sid, {}) if isinstance(meta.get(sid), dict) else {}
-        out.append({"manager_name": m.get("name", ""), "live_name": d.get("name", ""), "sessionId": sid,
+        out.append({"manager_name": m.get("name") or "", "live_name": d.get("name", ""), "sessionId": sid,
                     "pid": int(pid), "cwd": d.get("cwd", "")})
     return out
 

@@ -18,6 +18,7 @@ HOST = f"127.0.0.1:{PORT}"
 KEY_FILE = os.environ.get("BOARD_KEY") or os.path.join(HERE, ".key")
 LOG = os.path.expanduser(os.environ.get("BOARD_LOG") or os.path.join(HERE, "answers.jsonl"))
 LOCK = threading.Lock()
+TICK = threading.Lock()
 MESSAGES = os.path.expanduser(os.environ.get("BOARD_MESSAGES") or os.path.join(HERE, "messages.jsonl"))
 IMAGES = os.environ.get("BOARD_IMAGES") or os.path.join(HERE, "images")
 
@@ -198,10 +199,8 @@ def answers():
 
 
 def session_id(name):
-    for s in common.config()["sessions"]:
-        if s["name"] == NAMES.get(name, name):
-            return s["sessionId"]
-    return None
+    ids = {s["name"]: s["sessionId"] for s in common.config()["sessions"]}
+    return ids.get(name) or ids.get(NAMES.get(name))
 
 
 PAGES = {"Darzi": "darzi-loops-progress.html", "Base": "base-loops-progress.html", "Eshopbox Inventory": "inventory-loops-progress.html",
@@ -313,7 +312,7 @@ def message(body):
 def team(body):
     """Adds or removes a session with scripts/team.py, and leaves a line for the Orchestrator, which introduces it."""
     do, name = body.get("do"), str(body.get("name") or "")
-    if do not in ("add", "remove") or name.startswith("-"):
+    if do not in ("add", "remove", "replace") or name.startswith("-"):
         return 400, "Choose a session first"
     args = [do, name] + (["--owns", send.clean(str(body.get("owns") or ""))] if do == "add" else [])
     r = subprocess.run([sys.executable, os.path.join(REPO, "scripts", "team.py"), *args], capture_output=True, text=True, timeout=90)
@@ -434,7 +433,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
 
 def tick():
-    CACHE["json"] = json.dumps(collect())
+    with TICK:  # two scans at once would lose lines
+        CACHE["json"] = json.dumps(collect())
 
 
 def refresh():

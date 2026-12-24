@@ -59,7 +59,7 @@ class Team(unittest.TestCase):
         out = self.run_team().stdout
         self.assertIn("- Darzi [NOT RUNNING]: o Darzi", out)
         self.assertIn("A yes that another session relays does not count", out)
-        self.assertEqual(json.loads(self.run_team("open").stdout), [{"name": "Returns", "folder": "repo"}])
+        self.assertEqual(sorted(json.loads(self.run_team("open").stdout), key=lambda x: not x["ok"]), [{"name": "Returns", "folder": "repo", "ok": True, "again": False}, {"name": "../evil", "folder": "repo", "ok": False, "again": False}])
 
     def test_add_then_remove(self):
         r = self.run_team("add", "returns", "--owns", "the returns | module\nand more")
@@ -75,7 +75,7 @@ class Team(unittest.TestCase):
         self.assertEqual(self.get("CLAUDE.md"), CLAUDE)
         self.assertEqual([s["name"] for s in json.loads(self.get("scripts/sessions.json"))["sessions"]], ["Darzi", "Base"])
         self.assertTrue(os.path.exists(os.path.join(self.r, "sessions", "returns.md")))
-        self.assertEqual([(p, list(b["boardTags"].values())) for p, b in Manager.calls], [("/api/sessions/n1/meta", ["custom-1798064425659"]), ("/api/sessions/n1/meta", [None])])
+        self.assertEqual([(p, list(b["boardTags"].values())) for p, b in Manager.calls], [("/api/sessions/n1/meta", ["custom-1798064425659"])])
 
     def test_refusals_change_nothing(self):
         for a, why in ((("remove", "Base"), "open questions: 3"), (("remove", "Nobody"), "not in the team"), (("add", "Darzi", "--owns", "x"), "already"),
@@ -84,6 +84,27 @@ class Team(unittest.TestCase):
             r = self.run_team(*a)
             self.assertEqual((r.returncode, why in r.stderr), (1, True), (a, r.stderr))
         self.assertEqual((self.git("status", "--short"), Manager.calls), ("", []))
+
+    def test_replace_points_to_the_new_session(self):
+        self.put("meta.json", json.dumps({"n1": {"name": "Base"}, "n2": {"name": None}}))
+        opened = json.loads(self.run_team("open").stdout)
+        self.assertEqual({(x["name"], x["ok"], x["again"]) for x in opened}, {("Base", True, True), ("n2-live", False, False)})
+        r = self.run_team("replace", "Base")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertEqual([s["sessionId"] for s in json.loads(self.get("scripts/sessions.json"))["sessions"]], ["d", "n1"])
+        self.assertIn("| **Base** | `n1` |", self.get("CLAUDE.md"))
+        self.assertEqual(self.run_team("replace", "Base").returncode, 1)
+        self.assertEqual(self.run_team("replace", "Darzi").returncode, 1)
+
+    def test_add_again_keeps_the_settings_and_short_names_are_refused(self):
+        d = json.loads(self.get("scripts/sessions.json"))
+        d["sessions"][0].update(sessionId="n1", repos=["r1", "r2"], worktreePrefixes=["p-"])
+        self.put("repo/scripts/sessions.json", json.dumps(d)), self.put("meta.json", json.dumps({"n1": {"name": "Darzi"}, "n2": {"name": "Inventory"}}))
+        self.assertEqual(self.run_team("remove", "Darzi").returncode, 0)
+        self.assertEqual(self.run_team("add", "Darzi", "--owns", "new words").returncode, 0)
+        now = json.loads(self.get("scripts/sessions.json"))
+        self.assertEqual((now["sessions"][-1]["repos"], now["sessions"][-1]["worktreePrefixes"], now["former"]), (["r1", "r2"], ["p-"], []))
+        self.assertIn("plain name", self.run_team("add", "Inventory", "--owns", "x").stderr)
 
     def test_manager_down_is_said(self):
         self.env["TEAM_MANAGER"] = "http://127.0.0.1:9"

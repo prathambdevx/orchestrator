@@ -210,8 +210,8 @@ function teamView() {
   const bubble = (n) => `<span class="lb">${SHORT[n] || esc(n.slice(0, 2).toUpperCase())}</span>`;
   return { ic: "hub", t: "Sessions", sub: `${count(team.length, "session")} in the team`, body:
     `<p class="lbl">In the team</p>${team.map((s) => `<div class="rw">${bubble(s.name)}<div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs wrap">${esc(s.owns || "Not written down")}</div></div><button class="btn sm" data-out="${esc(s.name)}" ${moving ? "disabled" : ""}>${sure === s.name ? "Yes, remove" : "Remove"}</button></div>`).join("")}` +
-    `<p class="lbl">Running now, not in the team</p>` + (free.length ? free.map((s) => `<div class="rw">${bubble(s.name)}<div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs">${esc(s.folder)}</div></div><button class="btn sm" data-in="${esc(s.name)}" aria-pressed="${chosen === s.name}" ${moving ? "disabled" : ""}>${chosen === s.name ? "Chosen" : "Add"}</button></div>`).join("") : `<p class="txt">None. Start a session and give it a name in the session manager. It then shows here.</p>`) +
-    (chosen ? `<div class="reply own"><textarea id="owns" rows="2" maxlength="300" aria-label="What does ${esc(chosen)} own?" placeholder="What does ${esc(chosen)} own? For example: the returns module">${esc(owns)}</textarea><div class="acts"><span class="note">The other sessions get this line, so that they know what to ask it.</span><button class="btn pri" data-join ${moving || !owns.trim() ? "disabled" : ""}>${moving ? "Adding…" : "Add " + esc(chosen)}</button></div></div>` : "") };
+    `<p class="lbl">Running now, not in the team</p>` + (free.length ? free.map((s) => `<div class="rw">${bubble(s.name)}<div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs wrap">${s.again ? "A new session with the name of a team member" : s.ok ? esc(s.folder) : "Give it a plain name in the session manager first"}</div></div>${s.again ? `<button class="btn sm" data-new="${esc(s.name)}" ${moving ? "disabled" : ""}>Use this one</button>` : s.ok ? `<button class="btn sm" data-in="${esc(s.name)}" aria-pressed="${chosen === s.name}" ${moving ? "disabled" : ""}>${chosen === s.name ? "Chosen" : "Add"}</button>` : ""}</div>`).join("") : `<p class="txt">None. Start a session and give it a name in the session manager. It then shows here.</p>`) +
+    (chosen ? `<div class="reply own"><textarea id="owns" rows="2" maxlength="300" aria-label="What does ${esc(chosen)} own?" placeholder="What does ${esc(chosen)} own? For example: the returns module"></textarea><div class="acts"><span class="note">The other sessions get this line, so that they know what to ask it.</span><button class="btn pri" data-join>${moving ? "Adding…" : "Add " + esc(chosen)}</button></div></div>` : "") };
 }
 async function changeTeam(what, name) {
   moving = true; panel("t:all", true);
@@ -303,7 +303,7 @@ function panel(key, refresh) {
   asked = now;
   const html = `<header class="chd"><span class="badge">${ICON[c.ic]}</span><div><h2 class="cct" id="ptitle">${esc(c.t)}</h2><p class="ccs">${esc(c.sub)}</p></div><button class="xbtn" data-close aria-label="Close">${ICON.x}</button></header><div class="sbody">${c.body}</div>${c.foot ? `<footer class="dfoot">${c.foot}</footer>` : ""}`;
   if (!refresh && !openKey) lastFocus = document.activeElement?.dataset?.open || null;
-  if (html !== drawn) { const typing = document.activeElement?.id === "say", y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus({ preventScroll: true }); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus({ preventScroll: true }); } drawPics(); acts(); }
+  if (html !== drawn) { const typing = document.activeElement?.id === "say", at = document.activeElement?.id === "owns" ? document.activeElement.selectionStart : -1, y = $("panel").querySelector(".sbody")?.scrollTop || 0, had = $("panel").contains(document.activeElement); $("panel").innerHTML = drawn = html; if (refresh) { $("panel").querySelector(".sbody").scrollTop = y; if (had) $("panel").querySelector(".xbtn").focus({ preventScroll: true }); } const t = $("say"); if (t) { t.value = typed[t.dataset.id] || ""; if (refresh && typing) t.focus({ preventScroll: true }); } const o = $("owns"); if (o) { o.value = owns; document.querySelector("[data-join]").disabled = moving || !owns.trim(); if (refresh && at >= 0) { o.focus({ preventScroll: true }); o.setSelectionRange(at, at); } } drawPics(); acts(); }
   openKey = key; $("panel").classList.add("on"); $("scrim").classList.add("on");
   if (!refresh) $("panel").querySelector(".xbtn").focus({ preventScroll: true });
 }
@@ -364,11 +364,12 @@ async function sendAnswer(id, text, yes) {
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-out],[data-in],[data-join],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-out],[data-in],[data-new],[data-join],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
   if (t.dataset.out) { if (sure === t.dataset.out) return changeTeam("remove", sure); sure = t.dataset.out; panel(openKey, true); return document.querySelector(`[data-out="${CSS.escape(sure)}"]`)?.focus({ preventScroll: true }); }
   if (t.dataset.in) { chosen = chosen === t.dataset.in ? "" : t.dataset.in; owns = ""; sure = ""; panel(openKey, true); return $("owns")?.focus(); }
+  if (t.dataset.new) return changeTeam("replace", t.dataset.new);
   if ("join" in t.dataset) return changeTeam("add", chosen);
   if (t.dataset.file) { e.preventDefault(); return openFile(t.dataset.session, t.dataset.file); }
   if (t.dataset.more) { more.has(t.dataset.more) ? more.delete(t.dataset.more) : more.add(t.dataset.more); panel(openKey, true); return document.querySelector("[data-more]")?.focus({ preventScroll: true }); }

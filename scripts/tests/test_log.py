@@ -136,6 +136,13 @@ class Log(unittest.TestCase):
         self.assertIn("(question 7) | \"Yes, go ahead as recommended.\" to: \"Yes\"", s)
         self.assertIn("| 24/12, 12:03 PM | Topic | \"his words\" | use |\n\nAnswers I gave", s)
 
+    def test_a_yes_must_send_the_new_draft(self):
+        self.refused("base", {"ask": [{"name": "N", "question": "Replace draft 1 with {draft}?", "recommended": "Yes", "draft": "new"}]}, "before any other draft number")
+        self.refused("base", {"edit": {"6": {"question": "Send draft 1?"}}}, "must stay the same")
+
+    def test_withdraw_refuses_an_answered_question(self):
+        self.refused("base", {"item": "a", "status": "b", "withdraw": [7]}, "has an answer")
+
     def test_refusals_write_nothing(self):
         ok = {"item": "a", "status": "b"}
         self.refused("base", {**ok, "closed": {"12": ""}}, "#12 is not closed")

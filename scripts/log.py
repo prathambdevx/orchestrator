@@ -61,7 +61,9 @@ def questions(state, u, session):
         q = next((r for r in board.table(board.section(state, title)) if r["#"] == str(n)), None)
         need(q, f"edit: question {n} is not open")
         need(not any(a["id"] == str(n) and a["question"] == q["Question"] for a in close_question.answers()), f"edit: question {n} already has an answer. Ask a new one")
+        before = board.draft_of(q, {})[0]
         q.update({ASK[k]: v for k, v in fields.items()})
+        need(board.draft_of(q, {})[0] == before, f"edit {n}: the first draft number in the question must stay the same")
         check_question(q)
         state = re.sub(rf"(?m)^\| {re.escape(str(n))} \| .*$", lambda m: line(q), state, count=1)
     used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title)) + re.findall(r"\(question (\d+)\)", state)]
@@ -81,6 +83,7 @@ def questions(state, u, session):
         q = {"#": n, "Session": session, "Yes in": session, "Blocks": "nothing", "Options": "", "Short name": "", "Question": "", "Recommended": ""}
         q.update({ASK[k]: v for k, v in a.items()})
         need(q["Short name"], "ask: name is needed")
+        need(not text or board.draft_of(q, {})[0] == str(d), "ask: name {draft} before any other draft number, because a yes sends the first one")
         check_question(q)
         state = add_row(state, title, line(q))
         added.append(n)
@@ -224,6 +227,8 @@ def plan(session, u):
             raise Bad(str(e))
     for n in u.get("withdraw") or []:
         need(u.get("item"), "withdraw: say why in item and status")
+        q = next((r for r in board.table(board.section(state, "Questions held for Pratham")) if r["#"] == str(n)), None)
+        need(not q or not any(a["id"] == str(n) and a["question"] == q["Question"] for a in close_question.answers()), f"withdraw: question {n} has an answer. Use answered")
         state, c = re.subn(rf"(?m)^\| {int(n)} \| .*\n", "", state, count=1)
         need(c == 1, f"withdraw: question {n} is not open")
     state, added = questions(state, u, short)

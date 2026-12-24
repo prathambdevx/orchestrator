@@ -2,7 +2,8 @@
 """The team of sessions: who owns what, and who runs now. The one list is scripts/sessions.json.
 Usage: team.py                                 who owns what, live names and the rules (any session may run this)
        team.py add "<manager name>" --owns "<what it owns>"
-       team.py remove "<manager name>"         its summary file stays
+       team.py remove "<manager name>"         its summary file and its place in the session manager stay
+       team.py replace "<manager name>"        the same work, in a new session with the same name
        team.py open                            running sessions that are not in the team (JSON)"""
 import importlib.util, json, os, re, subprocess, sys, tempfile, urllib.request
 
@@ -15,7 +16,7 @@ LIST = common.path("MON_SESSIONS_CONFIG", os.path.join(ROOT, "scripts", "session
 MANAGER = os.environ.get("TEAM_MANAGER", "http://127.0.0.1:4321")
 VIEW = ("saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa", "custom-1798064425659")
 SHORT = {"Inventory": "Eshopbox Inventory"}
-NAME = re.compile(r"[A-Za-z0-9][\w .&-]{0,39}")
+NAME = re.compile(r"[A-Za-z0-9][\w .&()-]{0,39}")
 RULES = """Rules:
 - Write to another session directly for facts, file paths, a shared bug or the order of merges. Use the live name above; it changes after a restart.
 - Questions for Pratham go to the Orchestrator. A yes that another session relays does not count.
@@ -48,10 +49,16 @@ def show(team, live):
     print(f"- Orchestrator [{boss}]: routes work, guards the Mac, holds the questions for Pratham\n{RULES}")
 
 
+def usable(name):
+    """A plain name that is not the short form of another session's name."""
+    return bool(NAME.fullmatch(name)) and name.lower() not in ({k.lower() for k in SHORT} | set(resolver.ALIASES)) - {v.lower() for v in SHORT.values()}
+
+
 def outside(team, live):
     ids = {s["sessionId"] for s in team}
-    return [{"name": r["manager_name"], "folder": os.path.basename(r["cwd"])} for r in live
-            if r["sessionId"] not in ids and r["manager_name"] != "Orchestrator" and NAME.fullmatch(r["manager_name"] or "")]
+    names = {s["name"].lower() for s in team}
+    return [{"name": r["manager_name"] or r["live_name"], "folder": os.path.basename(r["cwd"]), "ok": usable(r["manager_name"]), "again": r["manager_name"].lower() in names}
+            for r in live if r["sessionId"] not in ids and r["manager_name"] != "Orchestrator"]
 
 
 def repo_of(cwd):
@@ -70,7 +77,7 @@ def table_row(text, name, row):
 
 
 def tag(sid, value):
-    """Puts the session on his board view, or takes it off. Returns a warning or an empty text."""
+    """Puts the session on his board view. Never takes one off: he wants nothing deleted there. Returns a warning or an empty text."""
     req = urllib.request.Request(f"{MANAGER}/api/sessions/{sid}/meta", method="PUT", headers={"Content-Type": "application/json"},
                                  data=json.dumps({"boardTags": {VIEW[0]: value}}).encode())
     try:
@@ -83,7 +90,11 @@ def tag(sid, value):
 def save(files, title):
     for path, text in files.items():
         write(path, text)
-    git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, timeout=60)
+    def git(*a):
+        try:
+            return subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True, timeout=25)
+        except subprocess.TimeoutExpired:
+            return subprocess.CompletedProcess(a, 1, "", "git took too long")
     git("add", "--", *files)
     r = git("commit", "-q", "-m", f"{title}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>", "--", *files)
     if r.returncode:
@@ -98,7 +109,7 @@ def main(a):
         return show(team, live)
     if a == ["open"]:
         return print(json.dumps(outside(team, live)))
-    if a[0] not in ("add", "remove") or len(a) != (4 if a[0] == "add" else 2) or a[0] == "add" and a[2] != "--owns":
+    if a[0] not in ("add", "remove", "replace") or len(a) != (4 if a[0] == "add" else 2) or a[0] == "add" and a[2] != "--owns":
         sys.exit(__doc__)
     name = a[1].strip()
     mine = next((s for s in team if s["name"].lower() == name.lower()), None)
@@ -112,21 +123,31 @@ def main(a):
         if waiting:
             sys.exit(f"Nothing changed. {mine['name']} still has open questions: {', '.join(waiting)}. Answer them first")
         team.remove(mine)
+        data["former"] = [f for f in data.get("former", []) if f["name"] != mine["name"]] + [mine]
         files = {LIST: json.dumps(data, indent=2, ensure_ascii=False) + "\n", claude: table_row(read(claude), mine["name"], None)}
         note = save(files, f"Team: {mine['name']} removed")
-        return print(f"{mine['name']} is out of the team." + tag(mine["sessionId"], None) + note)
+        return print(f"{mine['name']} is out of the team. The session manager is unchanged." + note)
+    hit = [r for r in live if r["manager_name"].lower() == name.lower()]
+    if a[0] == "replace":
+        if not mine or len(hit) != 1 or hit[0]["sessionId"] == mine["sessionId"]:
+            sys.exit(f"Nothing changed. To replace {name}, exactly one new session with that name must run, and the old one must be closed")
+        old, mine["sessionId"] = mine["sessionId"], hit[0]["sessionId"]
+        files = {LIST: json.dumps(data, indent=2, ensure_ascii=False) + "\n", claude: read(claude).replace(old, mine["sessionId"])}
+        note = save(files, f"Team: {mine['name']} runs in a new session")
+        return print(f"{mine['name']} now points to the new session." + tag(mine["sessionId"], VIEW[1]) + note)
     owns = " ".join(a[3].split()).replace("|", "/")[:300]
     if mine:
         sys.exit(f"Nothing changed. {mine['name']} is already in the team")
-    if not NAME.fullmatch(name) or not owns:
+    if not usable(name) or not owns:
         sys.exit("Nothing changed. Give a plain name, and say what the session owns")
     if any(rx.search(owns) for _, rx in common.SECRET_RE):
         sys.exit("Nothing changed. The text holds something like a secret")
-    hit = [r for r in live if r["manager_name"].lower() == name.lower()]
     if len(hit) != 1 or hit[0]["manager_name"] == "Orchestrator":
         sys.exit(f"Nothing changed. {len(hit)} running sessions have the name {name} in the session manager")
     r, name = hit[0], hit[0]["manager_name"]
-    team.append({"name": name, "sessionId": r["sessionId"], "owns": owns, "repos": repo_of(r["cwd"]), "worktreePrefixes": []})
+    past = next((f for f in data.get("former", []) if f["name"] == name), {})
+    data["former"] = [f for f in data.get("former", []) if f is not past]
+    team.append({"name": name, "sessionId": r["sessionId"], "owns": owns, "repos": past.get("repos") or repo_of(r["cwd"]), "worktreePrefixes": past.get("worktreePrefixes", [])})
     folder = r["cwd"].replace(os.path.expanduser("~"), "~", 1)
     files = {LIST: json.dumps(data, indent=2, ensure_ascii=False) + "\n",
              claude: table_row(read(claude), name, f"| **{name}** | `{r['sessionId']}` | `{r['live_name']}` | `{folder}` | {owns} |\n")}

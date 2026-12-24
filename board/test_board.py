@@ -2,7 +2,9 @@
 import base64, http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP, BOARD_MESSAGES=os.path.join(TMP, "messages.jsonl"))
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP, BOARD_MESSAGES=os.path.join(TMP, "messages.jsonl"), MON_SESSIONS_CONFIG=os.path.join(TMP, "sessions.json"))
+with open(os.environ["MON_SESSIONS_CONFIG"], "w") as f:
+    json.dump({"sessions": [{"name": n, "sessionId": "id-" + n, "repos": [], "worktreePrefixes": []} for n in ("Eshopbox", "Eshopbox Inventory", "Darzi", "Base")]}, f)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import board, send
 
@@ -109,6 +111,31 @@ class Board(unittest.TestCase):
         self.assertEqual(board.message({"to": "Darzi", "text": "hi"})[0], 409)
         self.assertEqual(len(self.sent), 1)
         self.assertEqual(board.answers(), {})
+
+    def test_team_change_runs_the_script_and_leaves_an_event(self):
+        calls, code = [], [0]
+        real, board.subprocess = board.subprocess, type("S", (), {"run": staticmethod(lambda a, **k: calls.append(a) or type("R", (), {"returncode": code[0], "stdout": "Done.\n", "stderr": "x\nNothing changed. Why\n"}))})
+        try:
+            self.assertEqual(board.team({"do": "add", "name": "New", "owns": "a\x1b b"}), (200, "Done."))
+            self.assertEqual(calls[0][2:4] + [calls[0][4]], ["add", "New", "--owns"])
+            self.assertNotIn("\x1b", calls[0][5])
+            code[0] = 1
+            self.assertEqual(board.team({"do": "remove", "name": "New"}), (409, "Nothing changed. Why"))
+            for bad in ({}, {"do": "open", "name": "x"}, {"do": "remove", "name": "--owns"}):
+                self.assertEqual(board.team(bad)[0], 400)
+            self.assertEqual(len(calls), 2)
+        finally:
+            board.subprocess = real
+        with open(board.MESSAGES) as f:
+            events = [json.loads(l) for l in f if "event" in l]
+        self.assertEqual([(e["event"], e["name"]) for e in events], [("team add", "New")])
+
+    def test_exact_name_comes_before_the_short_name(self):
+        real, board.common.config = board.common.config, lambda: {"sessions": [{"name": "Eshopbox Inventory", "sessionId": "a"}, {"name": "Inventory", "sessionId": "b"}]}
+        try:
+            self.assertEqual((board.session_id("Inventory"), board.session_id("Eshopbox Inventory"), board.session_id("No")), ("b", "a", None))
+        finally:
+            board.common.config = real
 
     def test_talks_between_sessions(self):
         p, f = board.pages, os.path.join(TMP, "talk.jsonl")
