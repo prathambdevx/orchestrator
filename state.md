@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:24 AM IST.
+Last update: 25/12/2026, 1:25 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1179,6 +1179,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:18 AM | Base | One-token safety answer | Base: all four clients are in propose mode (every write waits); Shopify on for Mokobara, Eume, Comet, off for TWT; no noClick list anywhere. Only the server holds the token. Remaining: merged plugin code could read server secrets. Security check will try to break it. |
 | 25/12, 1:21 AM | Base | Release effect on Shopify | Base: new clients can add shopDomain and secret now (lookups), writes after release with approval. Must not add 'writes' to config on v0.3.42 without a second token: it stops with an error. Not breaking by design; not yet proven. Dev Dashboard apps' 24-hour tokens not supported. Live scopes not checked. |
 | 25/12, 1:24 AM | Base | Catalogue answer | Built and merged, not released. Checked 24/12 on read-only copies (main ce8f4717b): all 4 build and load; writes without click 0; Comet 0->123, Eume 0->128, Mokobara 0->200, TWT 141->213. Not checked live. Gaps: TWT misses 9 routes, 3 writes still off until a repo edit, 7 private packages unchecked; custom routes outside /admin left out (#584). At TWT 53 calls incl. Razorpay refunds become available with a click: tell them at rollout. |
+| 25/12, 1:25 AM | Base | Setup and update skills must update client repos | Pratham to Base from the page: make sure the setup and update skills are done, so /update brings a client repo the new json files. |
 
 ## Heavy jobs
 
