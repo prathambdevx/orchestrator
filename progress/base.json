@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 11:34 AM IST",
+  "updated": "24/12/2026, 11:46 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -54,7 +54,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Parts 1, 2, 3 and 5 of 6 are on main. Parts 4 and 6 are running",
+      "stageNote": "Parts 1, 2, 3 and 5 of 6 are on main. Parts 4 and 6 are built; review is next",
       "issues": [
         {
           "n": 582,
@@ -368,17 +368,17 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Being built",
+      "stageNote": "Built; security review is next",
       "issues": [
         {
           "n": 596,
           "t": "A route that changes data can be listed as a read",
-          "s": "building"
+          "s": "built"
         },
         {
           "n": 585,
           "t": "Finding client APIs",
-          "s": "building"
+          "s": "built"
         }
       ],
       "confidence": [],
