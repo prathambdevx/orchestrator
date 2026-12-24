@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 5:05 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 7:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE. For the release after this: the video reader's memory limit.",
+  "updated": "25/12/2026, 5:10 AM IST",
+  "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:00 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
     "Build",
@@ -619,7 +619,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Removing a fixed-words check",
+      "stageNote": "Word-based number check removed; testing",
       "issues": [
         {
           "n": 0,
@@ -699,7 +699,7 @@
       "level": "L3",
       "active": false,
       "stage": "Sign-off",
-      "stageNote": "Ready; merges last, after /update",
+      "stageNote": "Waits for the three above",
       "issues": [
         {
           "n": 0,
@@ -718,7 +718,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Fixes in; fresh review running",
+      "stageNote": "Final review since 5:07",
       "issues": [
         {
           "n": 612,
@@ -737,7 +737,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "5 fixes in; 144 of 144 route tests",
+      "stageNote": "Final review since 5:05",
       "issues": [
         {
           "n": 607,
