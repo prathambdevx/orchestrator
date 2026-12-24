@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:17 PM IST.
+Last update: 24/12/2026, 4:18 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -959,6 +959,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:15 PM | Eshopbox | His yes for the routing retry fix | Question 78: "Yes, build it". Staging only. The page sends it to Eshopbox. |
 | 24/12, 4:15 PM | Eshopbox | Find the staff email for the 10 items | Pratham to Eshopbox from the page: "try to find the correct staff email for all of them". |
 | 24/12, 4:17 PM | Darzi | Two store posts from Darzi | Darzi: a correction to DLF Midtown (IND-475907), and a question to 4 stores for the staff emails. Both need his yes. |
+| 24/12, 4:18 PM | Darzi | His yes to the DLF Midtown correction | Question 82: "Yes, post it". The page sends it to Darzi; not confirmed posted. |
 
 ## Heavy jobs
 
