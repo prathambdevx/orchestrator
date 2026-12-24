@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:34 PM IST.
+Last update: 24/12/2026, 9:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -780,6 +780,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 8:04 PM | Message to Janak about testing | "Yes, send it tag him as well" | Send the draft in #vendor-stock as Pratham, with an @Janak tag. |
 | 24/12, 8:15 PM | Restock rule for Eshopbox refunds | "so nothing to change right" | Nothing changes: no prod refund restocks to the Eshopbox location. |
 | 24/12, 9:16 PM | Sensory brain repo | "make a github repo for sensory brain repo follow our naming convention and give me link and make rachit shah owner of that repo" | Private repo in devx-commerce; Rachit gets admin. |
+| 24/12, 9:36 PM | companyOS-base #604 | "yes 604 should be fixed" | Base fixes #604. |
 
 Answers I gave (my reading, not his words):
 
@@ -1086,6 +1087,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:28 PM | Base | #600: 13 faults fixed, re-check | From Base: all 13 review faults fixed (22636bc92); reviewers check the fixes, then one sign-off. |
 | 24/12, 9:31 PM | Base | Loop page texts corrected | From Base at 9:30 PM. |
 | 24/12, 9:34 PM | Base | #603: 3 faults from review | From Base: main fault, a new question could be held back for ever; fixing. |
+| 24/12, 9:36 PM | Base | He says fix #604 | Pratham to Base from the page: "yes 604 should be fixed". The page sends it to Base. |
 
 ## Heavy jobs
 
