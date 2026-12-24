@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:27 PM IST.
+Last update: 24/12/2026, 4:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -972,6 +972,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:26 PM | Eshopbox | Move Eshopbox items without the staff email | Pratham from the page: if possible in BSC and in Eshopbox, move to Ordered and later states without the staff email; Darzi asks the stores in technology-questions and saves the email from their reply. The Eshopbox part stays here; the Darzi part is passed to Darzi. (Withdrawn: question 86.) |
 | 24/12, 4:26 PM | Darzi | Darzi can save the store's answer; auto-ask needs code | Darzi: a store reply that tags Darzi saves the email under normal approval (existing playbook step); an untagged reply is ignored, so Darzi watches the 4 threads. Asking stores by itself needs a small code change. |
 | 24/12, 4:27 PM | Darzi | His yes: post the 4 store questions once from Darzi's server | Question 87: "Yes, this once from Darzi's server". The page sends it to Darzi; not confirmed posted. |
+| 24/12, 4:28 PM | Darzi | 4 store questions posted | Darzi's report: posted 4:27 PM, once each, read back. Darzi watches the threads and saves emails under normal approval. |
 
 ## Heavy jobs
 
