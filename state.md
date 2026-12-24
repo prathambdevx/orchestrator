@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:13 PM IST.
+Last update: 24/12/2026, 4:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -942,6 +942,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:13 PM | Darzi | Both Darzi changes live; two login questions | Darzi: live since 4:11 PM (789c32f1); approver list checked on the server; pop-up not yet seen in real Slack. Open: Mridul's login, view-only password. |
 | 24/12, 4:13 PM | Darzi | Darzi rule for late staff emails | Darzi asks to teach a rule; needs his yes. |
 | 24/12, 4:13 PM | Eshopbox | His yes for the 11 stuck items | Question 77: "Yes, update the 11 items". The page sends it to Eshopbox. Not confirmed done yet. |
+| 24/12, 4:14 PM | Eshopbox | Only 1 of the 11 items moved | Eshopbox: 1104347 (IND-475907) ORDERED at 4:13 PM. 10 items have no staff email and were not changed; the earlier 'email saved' was wrong. Darzi asks the stores; then the 10 are moved under the same yes. |
 
 ## Heavy jobs
 

@@ -1,9 +1,9 @@
 # Eshopbox
 
-Updated 24/12/2026, 4:13 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 4:14 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** sets the 11 stuck items to Ordered (his yes on question 77).
-- **Last result:** 24/12, 4:05 PM: the 3 packed store items are Ordered.
+- **Current work:** waits for staff emails for 10 items (Darzi asks the stores), then sets them to Ordered.
+- **Last result:** 24/12, 4:13 PM: the item of IND-475907 is Ordered.
 - **Waits for Pratham:** the routing retry fix (question 78), a staff email for IND-476070 before 6 AM, the correction to Mittal (67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
