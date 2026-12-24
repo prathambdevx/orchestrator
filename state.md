@@ -20,6 +20,7 @@ Last update: 24/12/2026, 12:09 PM IST.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
+| 41 | Go for the last vendor stock part | Inventory | You asked what is new before the deploy. New for the team: (1) a Bulk Create screen that makes many fabrics from one Excel; (2) fabric codes are cleaned up, and Darzi asks when a code can mean two fabrics; (3) vendor codes also match by one word; (4) hold and release of a fabric, with its history on the Edit Fabric page; (5) vendor metres are set as free stock, and reserved stock is not touched; (6) the approver's name is saved; (7) Darzi's flow in #vendor-stock, which works on UAT only. All of this is already on staging. Only one part is left: when Darzi matched a code by one word, it marks that line, so that a person checks it. May Darzi merge that mark when its review is clean? | Yes: it only adds a warning mark, and the flow stays on UAT | Inventory | the last part of the vendor stock flow | *Yes, merge it when the review is clean // Wait, I have a question first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -291,6 +292,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37), corrected | His full answer: deploy all the finished work to staging, update the go-live doc without showing it, and before the deploy tell him what is new. My first message to Inventory (plan page first) was wrong and is corrected. Read as staging only: prod needs his own yes. |
 | 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Yes from Pratham, sent from the page to Eshopbox. Eshopbox sends the mail to Mayur alone. Not confirmed as sent yet. |
 | 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Sent 12:09 PM to Mayur alone; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
+| 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37): list of new things | Inventory's list is ready. All Enigma parts are already on staging; only the Darzi word-match mark is not merged (its review runs). The list and the go question are on his page. Go-live doc update is running. No prod step. |
 
 ## Heavy jobs
 
