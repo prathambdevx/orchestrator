@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:11 PM IST.
+Last update: 24/12/2026, 9:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -55,6 +55,7 @@ Last update: 24/12/2026, 9:11 PM IST.
 | 98 | Fix 2 faults in Darzi's code | Darzi | May Darzi fix two faults in its code? (1) It posted an old question again although its own plan said to post nothing. (2) It does not start when a store replies in a thread that began with Darzi's own post (Kemps Corner waited about 10 minutes). | Yes, both | Darzi | the same faults can happen again | *Yes, fix both // No |
 | 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
+| 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1078,6 +1079,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 8:53 PM | Base | fseventsd holds several GB | macOS file-events service (PID 324) holds 2.2 to 3.5 GB and limits how many tests can run. Only he can restart it (needs the Mac password). |
 | 24/12, 9:07 PM | Base | He restarted fseventsd; question 101 done | About 9:07 PM he ran it: 3.5 GB freed, 4.8 GB free. Base runs two tests again. (Withdrawn: question 101.) |
 | 24/12, 9:11 PM | Base | #603 in review; others fixing | From Base: #603 built (also fixes the untagged answer from the asked person); #602 and #600 fixing review findings; approved deletes last comparison. |
+| 24/12, 9:13 PM | Darzi | Darzi's two fixes live; video port question | Darzi: both fixes live 9:12 PM (25567dc3). Asks to port video reading from base; Darzi sees only a video's file name. Stores sent 6 videos in 5 tickets. |
 
 ## Heavy jobs
 
