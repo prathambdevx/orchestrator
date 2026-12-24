@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 11:24 PM IST",
+  "updated": "24/12/2026, 11:26 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation. To finish: #600, #602, #603, #604, approved deletes, the AWS reads (#605) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -544,13 +544,13 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "2 rare cases where a developer's commits could be lost",
+      "stage": "Sign-off",
+      "stageNote": "Final check",
       "issues": [
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
