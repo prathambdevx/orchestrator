@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 7:12 AM IST",
+  "updated": "24/12/2026, 8:29 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -54,7 +54,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Part 3 of 6, with #294: the server builds the catalogue itself",
+      "stageNote": "Parts 2, 3 and 5 of 6 are running; part 3 had a clean first review, its security review is next",
       "issues": [
         {
           "n": 582,
@@ -239,41 +239,41 @@
       "name": "Batch of smaller bugs",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Each one is checked on main first",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (b9cc2b22b), not released",
       "confidence": [],
       "reviews": [],
       "issues": [
         {
           "n": 422,
           "t": "A rename passes on the branch but breaks main",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 473,
           "t": "A cancelled reminder comes back",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 586,
           "t": "A tag in a closed thread is missed",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 565,
           "t": "Limits for UAT reads",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 551,
           "t": "False secret alert in a test",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 552,
           "t": "False secret alert in a test",
-          "s": "building"
+          "s": "merged"
         }
       ]
     },
@@ -282,24 +282,24 @@
       "name": "Sheet and double-send bugs",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (2acddec8e), not released",
       "issues": [
         {
           "n": 593,
           "t": "Sheet to store threads",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 587,
           "t": "An approved sheet goes out later with an unrelated reply",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 579,
           "t": "A reply can be posted twice",
-          "s": "building"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -311,13 +311,13 @@
       "branch": "",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "stage": "Review",
+      "stageNote": "Second round",
       "issues": [
         {
           "n": 541,
           "t": "The review misses stale test mocks",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
