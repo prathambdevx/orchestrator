@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 9:37 PM IST",
+  "updated": "24/12/2026, 9:39 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation. Five fixes to finish (#600, #602, #603, #604, approved deletes), then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -562,13 +562,13 @@
       "branch": "fix/write-login-delete",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Last old-against-new comparison",
+      "stage": "Review",
+      "stageNote": "Built; 74 new tests pass; security review, then sign-off",
       "issues": [
         {
           "n": 0,
           "t": "An approved SQL delete is refused by the write login",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
