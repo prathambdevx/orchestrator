@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:26 PM IST.
+Last update: 24/12/2026, 4:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -741,6 +741,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:14 PM | Darzi rule for late staff emails | "Yes teach it , but after code fix will it happen on its own" | Teach the rule now; he wants the code fix to make it automatic. |
 | 24/12, 4:15 PM | Routing retry fix (#75) | "Yes, build it" | Build it, staging only; prod needs a new yes. |
 | 24/12, 4:26 PM | Missing staff email on Eshopbox items | "if i nbsc and in eshopbox if its posible to move to ordered and ahead states without staff email then do so" | Do not block on the email where the systems allow it; Darzi asks the store and saves the email from the reply. |
+| 24/12, 4:27 PM | Posting a Darzi message with no thread | "Yes, this once from Darzi's server" | One time only, for these 4 store questions; the rule otherwise stays. |
 
 Answers I gave (my reading, not his words):
 
@@ -970,6 +971,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:24 PM | Base | Base loop states at 4:25 PM | From Base, written to the progress page. |
 | 24/12, 4:26 PM | Eshopbox | Move Eshopbox items without the staff email | Pratham from the page: if possible in BSC and in Eshopbox, move to Ordered and later states without the staff email; Darzi asks the stores in technology-questions and saves the email from their reply. The Eshopbox part stays here; the Darzi part is passed to Darzi. (Withdrawn: question 86.) |
 | 24/12, 4:26 PM | Darzi | Darzi can save the store's answer; auto-ask needs code | Darzi: a store reply that tags Darzi saves the email under normal approval (existing playbook step); an untagged reply is ignored, so Darzi watches the 4 threads. Asking stores by itself needs a small code change. |
+| 24/12, 4:27 PM | Darzi | His yes: post the 4 store questions once from Darzi's server | Question 87: "Yes, this once from Darzi's server". The page sends it to Darzi; not confirmed posted. |
 
 ## Heavy jobs
 
