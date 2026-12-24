@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:01 PM IST.
+Last update: 24/12/2026, 10:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1097,6 +1097,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:57 PM | Base | Test Eume agent's AWS access, all of it | Pratham from the page: message the Eume test channel; test every AWS capability base expects (RDS, server health, not only CloudWatch). Passed to Base. |
 | 24/12, 9:58 PM | Base | Eume AWS test posted | 3 messages, 14 read-only checks in #eume-test at 9:57 PM as Pratham. From config: Eume has the cloudwatch plugin but no aws plugin (TWT has both), so RDS, servers, load balancers, metrics and alarms are expected to fail. Answers pending. |
 | 24/12, 10:01 PM | Base | Eume AWS test: 2 of 14 work | Logs search works; 12 checks fail with 'Unable to locate credentials'. Eume's bundle has no aws plugin (TWT has it). Server role policy not checked. |
+| 24/12, 10:02 PM | Base | Same AWS test on Comet | Pratham from the page: do the same testing for Comet. Passed to Base (test channel only, read-only). |
 
 ## Heavy jobs
 
