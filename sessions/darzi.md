@@ -1,9 +1,9 @@
 # Darzi
 
-Updated 24/12/2026, 2:29 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 2:31 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** sends the customer-id reply to Raj on his word; final sign-off of the settings fix.
-- **Last result:** full tests on `79ea825f`: 3836 pass, 21 fail, same count per file on the old code. Pratham's rule on "mark delivered" is live in the brain.
+- **Current work:** final sign-off of the settings fix, then merge (his yes on question 58).
+- **Last result:** 24/12, 2:31 PM: the customer-id reply went to Raj in the DM.
 - **Waits for Pratham:** question 13 (three old branches, not urgent), and after Raj confirms the IPs: the whitelist in the MSG91 portal.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
 - **Loop docs:** `~/Desktop/Repos/enigma-ticket-desk/.claude/loops/`: `feat-one-developer-list.md`, `feat-one-developer-list-fixes.md`, `feat-gh-prod-pr-brief-v2.md`, `feat-gh-pr-proof-brief.md`
