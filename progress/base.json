@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 9:43 PM IST",
+  "updated": "24/12/2026, 10:08 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation. Five fixes to finish (#600, #602, #603, #604, approved deletes), then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -545,12 +545,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Review corrections; tests running",
+      "stageNote": "Last check of the fixes",
       "issues": [
         {
           "n": 602,
           "t": "The agent never closes a PR on its own",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -604,6 +604,24 @@
         {
           "n": 604,
           "t": "A ticket can end Completed although its plan never ran",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "pulse-plugin",
+      "name": "Pulse plugin (project tickets in the agent)",
+      "branch": "",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Beside the release; does not hold it",
+      "issues": [
+        {
+          "n": 0,
+          "t": "Pulse plugin for client agents",
           "s": "building"
         }
       ],

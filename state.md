@@ -1101,6 +1101,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:02 PM | Base | Same AWS test on Comet | Pratham from the page: do the same testing for Comet. Passed to Base (test channel only, read-only). |
 | 24/12, 10:04 PM | Base | Comet AWS test: 1 of 14 works | Same cause as Eume: no aws plugin. Comet's Logs Insights also fails (not checked why). Question 103 replaced by one for both clients, plus one about the setup default. (Withdrawn: question 103.) |
 | 24/12, 10:08 PM | Base | Same AWS test on TWT | Pratham from the page: test in TWT as well. Passed to Base. |
+| 24/12, 10:08 PM | Base | New loop: Pulse plugin | From Base: he asked there about 10:05 PM for a built-in Pulse plugin; runs beside the release, does not hold it. #602 last check. |
 
 ## Heavy jobs
 
