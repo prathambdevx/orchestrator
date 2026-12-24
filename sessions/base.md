@@ -8,4 +8,4 @@ Updated 24/12/2026, 3:19 PM IST, from the session's report. Questions: see `stat
 - **Before the release:** run the full suite once, alone, on Pratham's word. Tell him that the write login has no DELETE right on clients set up with the database set-up file, so an approved SQL delete is refused there.
 - **Loop docs:** `~/Desktop/Repos/companyOS-base/.claude/loops/` and the open worktrees `companyOS-base-wt-*`.
 - **Risk:** a loop doc inside a worktree is lost when the worktree is removed. Base copies it out first.
-- **Closed today:** 1 closed: #582.
+- **Closed today:** 6 closed: #582, #294, #596, #585, #313, #594.

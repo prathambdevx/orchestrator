@@ -52,14 +52,14 @@
       "name": "Client catalogues stay current",
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Parts 1, 2, 3 and 5 of 6 are on main. Parts 4 and 6 are built; review is next",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (864ba8d27)",
       "issues": [
         {
           "n": 582,
           "t": "Client catalogues never stay up to date",
-          "s": "review"
+          "s": "merged"
         },
         {
           "n": 294,
@@ -366,19 +366,19 @@
       "name": "Finding client APIs",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Built; security review is next",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (ce8f4717b)",
       "issues": [
         {
           "n": 596,
           "t": "A route that changes data can be listed as a read",
-          "s": "built"
+          "s": "merged"
         },
         {
           "n": 585,
           "t": "Finding client APIs",
-          "s": "built"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -412,21 +412,21 @@
       "name": "Issues 313 and 594",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (0756117f7)",
       "confidence": [],
       "reviews": [],
       "issues": [
         {
           "n": 313,
           "t": "Medium bug",
-          "s": "building"
+          "s": "merged"
         },
         {
           "n": 594,
           "t": "Small leftovers of #560",
-          "s": "building"
+          "s": "merged"
         }
       ]
     },
@@ -442,6 +442,24 @@
         {
           "n": 600,
           "t": "Agent knows the discussion in the store and developers' threads",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "say-long",
+      "name": "Long messages (300 character limit)",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Started 3:04 PM, branch fix/say-long-messages",
+      "issues": [
+        {
+          "n": 0,
+          "t": "Posts for a person are limited to 300 characters",
           "s": "building"
         }
       ],
