@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:38 PM IST.
+Last update: 24/12/2026, 11:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1144,6 +1144,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:30 PM | Base | #605/#606 in review; one question held | Build of #605 with #606 done; correctness and security reviews run. #604 review found 7 points (one common); #600, #603, approved deletes fixing; #602 in sign-off; Pulse building. One non-blocking question held; Base keeps today's behaviour. |
 | 24/12, 11:30 PM | Base | #602: simpler rule chosen by Base | Sign-off found a false sentence at each GitHub Retry and three rare ways to lose a developer's commits. Base's choice: the agent never deletes a branch that is not merged. |
 | 24/12, 11:38 PM | Base | Pulse in review; AWS reviews found 6 harmful points | Pulse built: 25 of 26 reads worked on the real UAT site, another project's card was refused. #605/#606: 6 harmful points being fixed. |
+| 24/12, 11:43 PM | Base | Approved deletes in fix review | All six review points fixed; security reviewer checks the fixes, then a fresh sign-off. |
 
 ## Heavy jobs
 
