@@ -30,6 +30,8 @@ Last update: 24/12/2026, 2:56 PM IST.
 | 65 | Reply to Raj: customer id by email | Darzi | One click to send draft 30 to Raj in the DM. You told me to send it, and Darzi needs your yes in its own session. This click reaches Darzi directly. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
 | 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 68 | Flagged plans: Jinang and Mridul | Darzi | Should Jinang and Mridul also approve the flagged plans (money, stock or checker flag)? Normal plans already work for Pratham, Kartik and Jinang. Flagged plans can be approved only on the Ticket Desk board, where only you and Kartik have a login. Mridul is also not in #desk-approvals, so Mridul does not see the posts. | Board logins for both, and add Mridul to the channel: no code change, and the flags are still read before a yes | Darzi | flagged plans for Jinang and Mridul | *Board logins for Jinang and Mridul, and add Mridul to the channel // Let all four approve flagged plans in Slack (code change) // Leave it as it is |
+| 69 | Timing post in TWT's test channel | Base | Post draft 33 as Truth Bot in #twt-bot-test, tagging the whole channel? Only the before times of 7 and 8 are measured. The other six before times are estimates (the time now plus 90 s for each command), and the post says so. | Yes | Base | the post you asked for | *Yes, post it // Change it first // No, do not post |
+| 70 | Test that a secret file is refused on TWT | Base | May Base ask the live TWT bot to open a secret file, to prove that it is refused? If the block fails, a real secret shows in the answer in the test channel. Base already saw all 5 secret-named files on the block list. | No: the block list was read, and a failed test would show a real secret | Base | nothing | *No, the list is enough // Yes, test it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -622,6 +624,19 @@ Last update: 24/12/2026, 2:56 PM IST.
 >
 > Pratham
 
+### Draft 33, Timing post in TWT's test channel (NOT sent)
+
+> @channel quick update: the bot is fast again after today's update. we tested it here with 8 questions, this is the time from question to answer:
+> 1. orders and cancellations on 23 Dec: about 2 min before, 32 s now
+> 2. three days of orders, COD vs prepaid and top SKUs: about 9 min before, 80 s now
+> 3. where the customer export is in the code: about 6.5 min before, 39 s now
+> 4. a follow-up in a thread: about 2.5 min before, 67 s now
+> 5. stock of one SKU: about 3.5 min before, 29 s now
+> 6. products published on the website: about 3.5 min before, 32 s now
+> 7. Magic orders on 21 Dec: 4 min 18 s before, 60 s now
+> 8. Magic orders on 22 Dec: 2 min 8 s before, 59 s now
+> 7 and 8 are the same questions we asked on 23 Dec, so those before times are measured. the others are estimates from how long each lookup took: about 90 s before, under 3 s now.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -877,6 +892,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:52 PM | Darzi | Settings fix live | Darzi's report: live since 2:51 PM (9f215f33); with 210 KB of settings a run started and finished, a blocked test file was refused, the settings folder was not visible to the run. Push hold lifted. |
 | 24/12, 2:52 PM | Darzi | Can Kartik, Jinang, Pratham approve any ticket? | Pratham asked from the page to confirm; he says it should be allowed. Passed to Darzi to check the live server. |
 | 24/12, 2:56 PM | Darzi | Who can approve tickets in #desk-approvals | Darzi checked the live server: Pratham, Kartik, Jinang (and Mridul, not in the channel) are on the approver list. Jinang and Mridul cannot approve plans with a money, stock or checker flag (no board login). 39 of 838 approvals were flagged. |
+| 24/12, 2:56 PM | Base | TWT test done: 8 of 8 answered; timing draft ready | Base's report: 21 commands since the update, 0.3 to 2.4 s each, no errors, no restart. Answers 7 and 8 match 23 Dec. 11 TWT data checks are refused until a developer approves them again (not from this update). Secret-file ask not done. Draft not posted. |
 
 ## Heavy jobs
 
