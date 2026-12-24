@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 6:34 AM IST",
+  "updated": "24/12/2026, 7:39 AM IST",
   "release": "The developer list and the prod PR step are live",
   "stages": [
     "Plan",
@@ -60,14 +60,14 @@
       "name": "PR template and proof from Base",
       "branch": "feat/gh-pr-proof",
       "level": "L3",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "active": false,
+      "stage": "Sign-off",
+      "stageNote": "Signed off; the merge waits for Pratham (question 31)",
       "issues": [
         {
           "n": 3,
           "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
-          "s": "building",
+          "s": "signed",
           "note": "not started",
           "url": "#C-plan"
         }
@@ -88,6 +88,25 @@
         {
           "n": 4,
           "t": "A refused status change must also skip the stock step",
+          "s": "signed",
+          "url": "#"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "E",
+      "name": "Hide phone numbers in PRs",
+      "branch": "",
+      "level": "",
+      "active": false,
+      "stage": "Sign-off",
+      "stageNote": "Signed off; the merge waits for Pratham (question 30)",
+      "issues": [
+        {
+          "n": 5,
+          "t": "Hide every phone number format in a PR text",
           "s": "signed",
           "url": "#"
         }
