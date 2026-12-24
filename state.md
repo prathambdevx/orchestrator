@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:52 PM IST.
+Last update: 24/12/2026, 2:56 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -29,6 +29,7 @@ Last update: 24/12/2026, 2:52 PM IST.
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
 | 65 | Reply to Raj: customer id by email | Darzi | One click to send draft 30 to Raj in the DM. You told me to send it, and Darzi needs your yes in its own session. This click reaches Darzi directly. | Yes | Darzi | the work of Raj | *Yes, send it // Change it first // No, do not send |
 | 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
+| 68 | Flagged plans: Jinang and Mridul | Darzi | Should Jinang and Mridul also approve the flagged plans (money, stock or checker flag)? Normal plans already work for Pratham, Kartik and Jinang. Flagged plans can be approved only on the Ticket Desk board, where only you and Kartik have a login. Mridul is also not in #desk-approvals, so Mridul does not see the posts. | Board logins for both, and add Mridul to the channel: no code change, and the flags are still read before a yes | Darzi | flagged plans for Jinang and Mridul | *Board logins for Jinang and Mridul, and add Mridul to the channel // Let all four approve flagged plans in Slack (code change) // Leave it as it is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -875,6 +876,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:49 PM | Base | Timing message for TWT's test channel | Pratham to Base from the page: after the tests, a message with before and after times for all tickets tested, tagging the whole channel, nothing about secrets; show the draft first. |
 | 24/12, 2:52 PM | Darzi | Settings fix live | Darzi's report: live since 2:51 PM (9f215f33); with 210 KB of settings a run started and finished, a blocked test file was refused, the settings folder was not visible to the run. Push hold lifted. |
 | 24/12, 2:52 PM | Darzi | Can Kartik, Jinang, Pratham approve any ticket? | Pratham asked from the page to confirm; he says it should be allowed. Passed to Darzi to check the live server. |
+| 24/12, 2:56 PM | Darzi | Who can approve tickets in #desk-approvals | Darzi checked the live server: Pratham, Kartik, Jinang (and Mridul, not in the channel) are on the approver list. Jinang and Mridul cannot approve plans with a money, stock or checker flag (no board login). 39 of 838 approvals were flagged. |
 
 ## Heavy jobs
 
