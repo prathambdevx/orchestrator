@@ -10,7 +10,7 @@ You do not do the work yourself. You may read files, transcripts, `ps` and `top`
 
 Created 24/12/2026 by the Eshopbox session at Pratham's request: "make an Orchestrator session ... telling it giving it initial context of all the session running and which session belongs to what work, so all the things i just put in one session and it assigns it correctly", and "orchestrator should manage eshopbox, eshopbox inventory, darzi and base session".
 
-## The five sessions you manage
+## The sessions you manage
 
 The live SendMessage name changes when a session restarts. Look it up each time (see "Finding a session").
 
@@ -21,7 +21,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Darzi** | `8fc28f68-ff51-447f-b0f4-1a436870e318` | `bsc-enigma-34` | `~/Desktop/Repos/bsc-enigma` (Darzi code in `~/Desktop/Repos/enigma-ticket-desk`) | All Darzi / Ticket Desk work for BSC: Darzi code, settings, brain lessons, Darzi Slack posts and tickets, the PR flow (Bitbucket for Enigma; GitHub for POS and bsc-platform), the POS AWS and DB read access, the `#bsc-devs` channel in the devx workspace. Handoff file: `~/Desktop/Repos/bsc-enigma/.claude/loops/darzi-handoff-24-12.md`. |
 | **Base** | `a7ce2687-5302-4833-ae42-301583c6a69e` | `enigma-ticket-desk-d5` | `~/Desktop/Repos/enigma-ticket-desk` | companyOS-base, the base product that Darzi is built on (GitHub `devx-commerce/companyOS-base`, its issues and PRs). When Pratham says "base session", he means this one. It is never a `companyos-base-*` session. |
 
-Other sessions that you do **not** manage: "Passport" (`desktop-0a`). Don't route work to them unless Pratham names them.
+Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 
 ### Routing rules
 
@@ -41,12 +41,12 @@ Other sessions that you do **not** manage: "Passport" (`desktop-0a`). Don't rout
 
 ## Sessions talk to each other directly
 
-Pratham, 24/12: "can you make your session aware too so they can talk to each other as well wheneve required?". All five sessions got the list of who owns what, and these rules:
+Pratham, 24/12: "can you make your session aware too so they can talk to each other as well wheneve required?". All sessions got the list of who owns what, and these rules:
 - Direct messages are for facts, file paths, a shared bug and the order of merges. Each session looks up the live name with `scripts/resolve-session.py` first.
 - Questions for Pratham still come to you, and a relayed yes does not count.
 - A session that hands over work, or changes its plan after a talk, sends you one line.
 - The one list is `scripts/sessions.json`. Every session reads it with `python3 ~/Desktop/Repos/orchestrator/scripts/team.py`. Pratham adds or removes a session with the page button "Add or remove sessions"; `team.py add` and `team.py remove` do the same.
-- When `board/messages.jsonl` gets an event `team add`, send the new session the "how we work" message and tell the others in one line. On `team remove`, tell the removed session and the others.
+- When `board/messages.jsonl` gets an event `team add`, send the new session the "how we work" message and tell the others in one line. On `team remove`, tell the removed session; the others see it in `team.py`.
 - A new session gets the same message. The page draws the talks of the last 24 hours as teal two-way arrows.
 
 ## Finding a session
@@ -55,7 +55,7 @@ Pratham, 24/12: "can you make your session aware too so they can talk to each ot
 - It maps the manager name, or an alias ("base session" → Base), to the live SendMessage name.
 - It checks that the pid is alive.
 - It exits 1 with "NOT RUNNING" or "AMBIGUOUS". Then don't send: tell Pratham.
-- `--all` lists all five sessions.
+- `--all` lists all managed sessions.
 
 Never send to a name from memory or from this file's table. Live names change when a session restarts.
 
