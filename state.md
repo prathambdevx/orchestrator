@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:40 PM IST.
+Last update: 24/12/2026, 2:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -716,6 +716,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:21 PM | Darzi | Reply to Raj sent | Darzi's report: DM and thread reply sent 1:21 PM; no key in the channel. The DM text is the one Pratham saw in Darzi's terminal, not compared with the page's draft. Open: Raj confirms the IPs, Pratham whitelists them in MSG91, then the DM with the key is deleted on his word. |
 | 24/12, 1:37 PM | Darzi | Does Darzi have the same slow-command fault as base? | Pratham asked from the page at 1:38 PM: Darzi talks to Base, and if Darzi has the same issue it fixes it and can port the code. Darzi measures first. No tests until Base's full suite ends. |
 | 24/12, 1:40 PM | Darzi | Darzi and the slow-command fault | Darzi's report: no slowness (about 1.5 s for a command). But its settings argument is 113,745 bytes of 131,071 allowed on Linux, and grows. Darzi ports Base's commit 1acf78892; code only until the memory warning clears. Asked Pratham for the merge. |
+| 24/12, 2:03 PM | Eshopbox | Full STO thread forwarded to Shivani | Pratham asked in this terminal and said "send". The Orchestrator sent all six messages with both files to shivani@eshopbox.com at 2:03 PM. His own forward of 2:00 PM had only the last two messages. |
 
 ## Heavy jobs
 
