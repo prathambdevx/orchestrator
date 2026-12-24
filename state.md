@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:59 AM IST.
+Last update: 25/12/2026, 1:01 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1164,6 +1164,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:55 AM | Base | Pulse Slack mock-up ready | ~/Desktop/HTML View/pulse-in-devs-channel-slack-mockup.html, 9 threads. From code: read and find a ticket yes; fix from a link partly (short link-only message refused today; Base fixes and tests before merge); PR as today; move/comment/assign/create/delete yes with one Approve; auto-move after PR not built. |
 | 25/12, 12:58 AM | Base | CSMs create Pulse cards without approval | Pratham to Base from the page: a simple client-repo option (project id plus csm list) so CSMs and developers create cards without approval from any channel; asks Base's suggestion. |
 | 25/12, 12:59 AM | Base | CSM list for Pulse being built | Base builds it in this release: plugins.json pulse config projectId plus csm names (matched to real Slack accounts). Developers and CSMs create cards without approval from any channel or DM (not in answer mode). Other changes and client-mailing cards still need Approve. Also fixing 'fix this <link>' and a parent delete removing child cards without saying so. |
+| 25/12, 1:01 AM | Base | #605 and #606 merged | Merged to main as fac863c6d at 1:00 AM, not released. Approved deletes: sign-off done, merging next. Pulse, #603, #604 fixing. |
 
 ## Heavy jobs
 
