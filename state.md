@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:26 PM IST.
+Last update: 24/12/2026, 6:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1030,6 +1030,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:23 PM | Eshopbox | He says: make things live in prod without asking | Pratham to Eshopbox from the page: "you dont need my yes for anything just make things live in prod and also update me about that unproven things that were left for testing on staging". The page sends it to Eshopbox. |
 | 24/12, 6:26 PM | Eshopbox | He asks about S9 (recorded) and S-E2 (not run) | From the page with a screenshot; sent to Eshopbox. I also asked it to check UAT finding 2 on prod (a re-route or Reallocate failed after a location shift; prod unverified) now that the switch is on. |
 | 24/12, 6:26 PM | Eshopbox | UAT location shift does not happen on prod | Eshopbox, read-only on 8 recent prod orders: the fulfilment order stays at 96163365027. The UAT shift comes from the QA Eshopbox account pointing at the old staging location. The switch stays on. |
+| 24/12, 6:27 PM | Base | Base loop states at 6:27 PM | Long messages in sign-off; #600 and #602 building; #601 waits; three done cards moved to Merged. |
 
 ## Heavy jobs
 

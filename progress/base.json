@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 6:14 PM IST",
+  "updated": "24/12/2026, 6:27 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, no open blocker; long messages and #600 to finish, then the full test run, then Pratham's word",
   "stages": [
     "Plan",
@@ -97,7 +97,7 @@
       "level": "",
       "active": false,
       "stage": "Merged",
-      "stageNote": "On main (a7cfd87a2), not released",
+      "stageNote": "Real videos tested 6:20 PM: model 2 of 2 right, Linux passes; Slack test after release",
       "issues": [
         {
           "n": 580,
@@ -442,7 +442,7 @@
         {
           "n": 600,
           "t": "Agent knows the discussion in the store and developers' threads",
-          "s": "fixing"
+          "s": "building"
         }
       ],
       "confidence": [],
@@ -454,13 +454,13 @@
       "branch": "fix/say-long-messages",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Sign-off found 1 fault: a Slack link in the message redirects the post",
+      "stage": "Sign-off",
+      "stageNote": "Last fault fixed; final check with the real model, then merge",
       "issues": [
         {
           "n": 0,
           "t": "Posts for a person are limited to 300 characters",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
@@ -473,12 +473,12 @@
       "level": "",
       "active": false,
       "stage": "Plan",
-      "stageNote": "Plan v2 written; first a count on past tickets; waits for #600",
+      "stageNote": "Waits for #600",
       "issues": [
         {
           "n": 601,
           "t": "Keep the agent aware of tickets, threads and PRs",
-          "s": "building"
+          "s": "planning"
         }
       ],
       "confidence": [],
@@ -490,13 +490,13 @@
       "branch": "fix/release-small",
       "level": "",
       "active": false,
-      "stage": "Sign-off",
+      "stage": "Merged",
       "stageNote": "On main (35eead280) since 4:47 PM; not released",
       "issues": [
         {
           "n": 0,
           "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
-          "s": "signed"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -508,13 +508,13 @@
       "branch": "",
       "level": "",
       "active": false,
-      "stage": "Sign-off",
-      "stageNote": "Done: 1 blocker found",
+      "stage": "Merged",
+      "stageNote": "Done: 1 blocker found and fixed",
       "issues": [
         {
           "n": 0,
           "t": "Linux checks on the test server",
-          "s": "signed"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -526,13 +526,13 @@
       "branch": "fix/release-program-starts",
       "level": "",
       "active": false,
-      "stage": "Sign-off",
+      "stage": "Merged",
       "stageNote": "On main (812618a90) since 5:14 PM; not released",
       "issues": [
         {
           "n": 0,
           "t": "Program built on the Mac fails on Linux",
-          "s": "signed"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -545,7 +545,7 @@
       "level": "L3",
       "active": true,
       "stage": "Build",
-      "stageNote": "3 ways it closes a PR today; all removed, 2 reminders, then it only watches",
+      "stageNote": "Code being written",
       "issues": [
         {
           "n": 602,
