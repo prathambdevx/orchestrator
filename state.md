@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:08 PM IST.
+Last update: 24/12/2026, 10:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -57,7 +57,7 @@ Last update: 24/12/2026, 10:08 PM IST.
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
 | 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
 | 104 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same 14 checks again. It needs your AWS login for each account. | Yes, both | Base | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
-| 105 | AWS read access on by default | Base | Should base's setup turn AWS read access on by itself for every new client? Today it does so only when a person sets up alert metrics and says yes, so new clients miss it. | Yes, as a change after the big release | Base | nothing | *Yes, after the big release // Yes, in this release // No |
+| 106 | Fix base's AWS reads (#605) | Base | Fix base's AWS reads (#605) for all clients? On TWT, whose access is right, 5 of 14 checks work, 4 partly and 5 fail: base cannot list load balancers, read security groups or the firewall, or count logs, and it says '0 unhealthy targets' also when none was checked. It also covers turning AWS access on for new clients. | Yes, right after the big release | Base | agents cannot check these for any client | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1102,6 +1102,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:04 PM | Base | Comet AWS test: 1 of 14 works | Same cause as Eume: no aws plugin. Comet's Logs Insights also fails (not checked why). Question 103 replaced by one for both clients, plus one about the setup default. (Withdrawn: question 103.) |
 | 24/12, 10:08 PM | Base | Same AWS test on TWT | Pratham from the page: test in TWT as well. Passed to Base. |
 | 24/12, 10:08 PM | Base | New loop: Pulse plugin | From Base: he asked there about 10:05 PM for a built-in Pulse plugin; runs beside the release, does not hold it. #602 last check. |
+| 24/12, 10:12 PM | Base | TWT AWS test: 5 work, 4 partly, 5 fail | No failure is a permission problem; the gaps are in base's AWS reads (issue #605, not built). One wrong statement: '0 unhealthy targets' also when none was checked. Question 105 replaced by the #605 question. (Withdrawn: question 105.) |
 
 ## Heavy jobs
 
