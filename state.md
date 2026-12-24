@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:06 PM IST.
+Last update: 24/12/2026, 2:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -744,6 +744,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:05 PM | Eshopbox | New mail to Shivani with the latest Word document | Pratham asked at about 2:05 PM: Eshopbox session writes a separate mail to Shivani, Mayur and Mittal in Cc, with the latest Word document and what we need from them, in simple words. Draft first. |
 | 24/12, 2:05 PM | Base | v0.3.42 released on GitHub, not on any client | Base's report: tag commit 9f80fa23a; suite ended 2:00 PM with 17 failures and 8 errors in 7 files, which all pass when run alone. npm publish waits for Pratham's sign-in (page open in the work profile). Roll-out waits for question 53. |
 | 24/12, 2:06 PM | Eshopbox | STO mail to Shivani with the latest Word document | Draft ready in Eshopbox and on Pratham's page. Not sent. |
+| 24/12, 2:12 PM | Base | v0.3.42 on npm, not on any client | Base's report: on npm as latest at 2:10 PM. Roll-out waits for question 53. |
 
 ## Heavy jobs
 
