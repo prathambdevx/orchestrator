@@ -1003,6 +1003,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:43 PM | Eshopbox | HTML page for the stock fix opened | Eshopbox: opened in Chrome at 5:45 PM: bsc-enigma/docs/html/eshopbox/newpos-fc-stock-fix.html. Proxy release running; #2844 and #2845 next; switch question after. |
 | 24/12, 6:01 PM | Eshopbox | Staff-email fix live on prod | Eshopbox: release finished 6:01 PM; IND-476070's 2 lines went ORDERED by routing at 5:59 PM with empty email. Stock fix #2845 merged, release running, inert until the switch. #2846 held. Darzi found a lost dispatch on IND-475912. |
 | 24/12, 6:06 PM | Darzi | Darzi taught; asks to tell 3 stores the email is not needed | Darzi: rule saved and live 6:05 PM (98380d6b); not yet seen on a new ticket. New question about 3 threads. |
+| 24/12, 6:06 PM | Eshopbox | Teach Darzi the new stock rules | Pratham to Eshopbox from the page: "teach darzi as well about our new rules for stock". The page sends it to Eshopbox. |
 
 ## Heavy jobs
 

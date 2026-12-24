@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 6:01 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 6:06 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** releases the stock fix to prod; proves the routing retry fix and a replay of ignored Eshopbox events on UAT.
+- **Current work:** releases the stock fix; teaches Darzi the stock rules (what is true now, and what changes when the switch is on).
 - **Last result:** 24/12, 6:01 PM: a missing staff email no longer blocks Ordered (live).
 - **Waits for Pratham:** the switch-on yes (after the releases), the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
