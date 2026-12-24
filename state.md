@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:26 PM IST.
+Last update: 24/12/2026, 2:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -821,6 +821,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:23 PM | Darzi | Merge of the settings fix approved | His answer to question 58: "Yes, merge it after the tests and reviews". Passed to Darzi. |
 | 24/12, 2:24 PM | Eshopbox | Shivani mail sent; shorter reply to Shivani's call summary | Question 62 sent at 2:23 PM as a reply on Shivani's mail (Eshopbox's report). Shivani already summed up the call at 2:07 PM, with a written OK for -RM orders on the new channel ID, so the longer correction (61) is replaced by a short reply. (Withdrawn: question 61.) |
 | 24/12, 2:26 PM | Darzi | Raj's question is about a customer id API, not OTP email | Darzi read the DM (2:15 PM): Raj asks for an API that takes an email address and returns Enigma's customer id. Draft on the page. Not sent. |
+| 24/12, 2:28 PM | Base | All four clients on v0.3.42 | Base's report: TWT, Comet, Mokobara and Eume run v0.3.42 at 2:26 PM. Command time on TWT and the secret-file check wait for a ticket started after the update. Video test waits for the big release. Catalogue and approval card merges on main (4deba2654). |
 
 ## Heavy jobs
 
