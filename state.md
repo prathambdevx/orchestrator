@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:51 PM IST.
+Last update: 24/12/2026, 4:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,6 +45,7 @@ Last update: 24/12/2026, 4:51 PM IST.
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
 | 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
 | 90 | Ask the stores about 6 more orders | Darzi | May Darzi ask the stores about 6 more stuck orders that it had missed? Noida IND-475837, Andheri IND-475915, Gurugram IND-475922 and IND-475937, Kemps Corner IND-475961, Malad IND-476049. None is with Eshopbox. Same text as before. Gurugram and Kemps Corner use their existing threads; the other three need one post each from Darzi's server. | Yes | Darzi | 6 stuck orders | *Yes, ask them // No |
+| 91 | Prod: merge the staff-email fix | Eshopbox | Merge the staff-email fix to production-module master (PR #2844)? It goes live by itself on merge. After it, a missing seller email no longer stops a store order item (BSC or Eshopbox) from moving to Ordered. All other checks stay. Review and second check are clean. The UAT check is not done yet. | Wait for the UAT check: it is short, and the items stuck today need their emails either way | Eshopbox | go-live of the fix | *Wait for the UAT check, then merge // Yes, merge now // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -981,6 +982,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:48 PM | Base | Time correction: 35eead280 at 4:47 PM | Base: the commit went to main at 4:47 PM, not 4:52 PM. |
 | 24/12, 4:50 PM | Darzi | His yes to ask about the 6 more orders | Question 90: "Yes, ask them". The page sends it to Darzi; not confirmed posted. |
 | 24/12, 4:51 PM | Darzi | No ask needed once the staff email fix is live | Pratham to Darzi from the page: teach Darzi when the change goes live; check status with Eshopbox and get it live; then Darzi need not ask stores, the email is optional. (Withdrawn: question 89.) |
+| 24/12, 4:55 PM | Eshopbox | Staff-email fix: prod PR ready | Sign-off clean. production-module PR #2844 open, not merged. Staging merged (#2841, #2843); UAT deploy and check not done. |
 
 ## Heavy jobs
 
