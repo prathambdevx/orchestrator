@@ -137,6 +137,23 @@ class Board(unittest.TestCase):
         finally:
             board.common.config = real
 
+    def test_last_replies(self):
+        p, f = board.pages, os.path.join(TMP, "said.jsonl")
+        def line(text, stop="end_turn", **k):
+            return json.dumps({"type": "assistant", "timestamp": "2026-12-24T06:30:00.000Z", "message": {"stop_reason": stop, "content": [{"type": "text", "text": text}]}, **k}) + "\n"
+        with open(f, "w") as h:
+            h.write("".join(line(f"r{i}") for i in range(6)) + line("not yet", "tool_use") + line("agent", isSidechain=True) + line("") + line("a  b\nkey ghp_" + "a" * 36 + "\n  - c"))
+        real, p.common.transcripts = p.common.transcripts, lambda sid: [f]
+        try:
+            got = p.said("said")
+            self.assertEqual([r["text"] for r in got[1:]], ["r5", "r4", "r3"])
+            self.assertEqual(got[0]["at"], 1798093800.0)
+            lines = got[0]["text"].split("\n")
+            self.assertEqual((lines[0], lines[2]), ("a  b", "  - c"))
+            self.assertNotIn("ghp_a", lines[1])
+        finally:
+            p.common.transcripts = real
+
     def test_talks_between_sessions(self):
         p, f = board.pages, os.path.join(TMP, "talk.jsonl")
         def line(name, at, kind="queue-operation"):

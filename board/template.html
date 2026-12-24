@@ -23,7 +23,7 @@
 .wires path{fill:none;stroke:var(--border);stroke-width:1.5}
 .wires path.on{stroke:color-mix(in srgb,var(--accent) 45%,var(--border))}
 .wires circle{fill:var(--accent)}
-.rs.wrap{white-space:normal}.reply.own{margin-top:14px}.reply.own textarea{width:100%}.wires.talk{height:84px}.wires marker path{fill:var(--border);stroke:none}.wires marker.on path{fill:var(--accent)}.wires.talk path.on{stroke:var(--accent)}
+.rs.wrap{white-space:normal}.rich{font-size:14px;color:var(--text2);overflow-wrap:anywhere;margin-bottom:12px}.rich p{margin:0 0 8px}.rich b{color:var(--text);font-weight:500}.rich a{color:var(--accent)}.rich .li{display:flex;gap:8px;margin-bottom:4px}.rich .li>span:first-child{color:var(--muted);flex:none}.rich .qt{border-left:2px solid var(--border);padding-left:12px;margin-bottom:4px}.rich table{border-collapse:collapse;width:100%;margin:4px 0 12px;font-size:13px}.rich th,.rich td{text-align:left;vertical-align:top;padding:6px 10px 6px 0;border-bottom:1px solid var(--border)}.rich th{color:var(--muted);font-weight:500}.rich pre{overflow-x:auto;background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:11.5px;line-height:1.35;margin:0 0 10px}.reply.own{margin-top:14px}.reply.own textarea{width:100%}.wires.talk{height:84px}.wires marker path{fill:var(--border);stroke:none}.wires marker.on path{fill:var(--accent)}.wires.talk path.on{stroke:var(--accent)}
 .nodes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .lb.on{background:var(--accent);border-color:var(--accent);color:#fff}
 [data-theme=dark] .lb.on{color:#06201c}
@@ -222,6 +222,32 @@ async function changeTeam(what, name) {
   toast(message);
 }
 
+// The small part of Markdown that the sessions use. Text is escaped first; only web links become links.
+const linked = (s) => md(s).replace(/https?:\/\/[^\s<]*[^\s<.,;:)]/g, (u) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${u}</a>`);
+function rich(text) {
+  const L = text.split("\n"), out = [], cells = (l) => l.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map((c) => linked(c.trim().replace(/\\\|/g, "|")));
+  for (let i = 0; i < L.length; i++) {
+    const l = L[i];
+    if (/^\s*```/.test(l)) { const code = []; while (++i < L.length && !/^\s*```/.test(L[i])) code.push(L[i]); out.push(`<pre>${esc(code.join("\n"))}</pre>`); }
+    else if (/^\s*\|/.test(l) && /^\s*\|[\s:|-]+$/.test(L[i + 1] || "")) {
+      const head = cells(l), rows = []; i++;
+      while (/^\s*\|/.test(L[i + 1] || "")) rows.push(cells(L[++i]));
+      out.push(`<table>${head.some(Boolean) ? `<tr>${head.map((c) => `<th>${c}</th>`).join("")}</tr>` : ""}${rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join("")}</tr>`).join("")}</table>`);
+    }
+    else if (/^\s*([-*]|\d+\.) /.test(l)) { const [, sp, mark, t] = l.match(/^(\s*)([-*]|\d+\.) (.*)$/); out.push(`<p class="li" style="margin-left:${Math.min(3, sp.length / 2) * 14}px"><span>${/\d/.test(mark) ? mark : "•"}</span><span>${linked(t)}</span></p>`); }
+    else if (/^\s*>/.test(l)) { const t = l.replace(/^\s*> ?/, ""); if (t) out.push(`<p class="qt">${linked(t)}</p>`); }
+    else if (l.trim()) out.push(`<p>${linked(/^#+ /.test(l) ? "**" + l.replace(/^#+ |\*\*/g, "") + "**" : l)}</p>`);
+  }
+  return `<div class="rich">${out.join("")}</div>`;
+}
+const clock = (t) => new Date(t * 1000).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", hour: "numeric", minute: "2-digit", hour12: true, ...(Date.now() / 1000 - t > 72000 ? { day: "numeric", month: "short" } : {}) }).toUpperCase();
+function replies(s) {
+  const [first, ...rest] = s.said || [], key = "said:" + s.name, open = more.has(key);
+  if (!first) return "";
+  const one = (r, l) => `<p class="lbl">${l} · ${clock(r.at)}</p>${rich(r.text)}`;
+  return one(first, "Latest reply") + (rest.length ? `<button class="btn sm" data-more="${esc(key)}" aria-expanded="${open}">${open ? "Hide" : "Show"} ${count(rest.length, "earlier reply").replace("replys", "replies")}</button>${open ? rest.map((r) => one(r, "Reply")).join("") : ""}` : "");
+}
+
 const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>` : "";
 const reply = (id, hint, to) => `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="${esc(hint)}" placeholder="${esc(hint)}"></textarea><div class="acts"><span class="note">Goes to the ${esc(to)} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>`;
 const fileLink = (s, h) => `<a class="hl" href="file://${esc(encodeURI(h.path))}" title="${esc(h.path)}" data-file="${esc(h.path)}" data-session="${esc(s.name)}"><span>${esc(h.title)}</span><em>${ago(h.at)} ago</em></a>`;
@@ -236,6 +262,7 @@ function content(key) {
     const facts = s.live ? [["Address", s.address], ["Folder", s.cwd], ["CPU and memory", `${s.cpu}% · ${s.gb} GB`], ["Heavy jobs", s.jobs.join(", ") || "None"], ["Talked with", talked(s)], ["Status changed", s.since ? ago(s.since) + " ago" : ""]] : [["Status", "Not running " + s.why]];
     const mine = D.questions.filter((q) => (SESSION[q["Session"]] || q["Session"]) === id);
     return { ic: "hub", t: s.name, sub: state(s)[0], body:
+      replies(s) +
       (s.agents?.length ? `<p class="lbl">Agents active in the last 10 minutes</p>${s.agents.map((a) => `<div class="rw"><span class="lb on">${esc((a.type || "A").slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(a.name)}</div><div class="rs">${esc(a.type)}</div></div></div>`).join("")}` : "") +
       (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") + files(s) +
       s.summary.filter((x) => !/^Waits for Pratham/.test(x.k)).map((x) => field(esc(plain(x.k)), x.v)).join("") +

@@ -126,6 +126,7 @@ def sessions():
                        gb=round(sum(procs[i].rss for i in ids) / 1048576, 1), agents=agents(s["sessionId"]),
                        jobs=[f"{k} × {n}" for k, n in jobs.items()])
         row["heard"] = pages.heard(s["sessionId"])
+        row["said"] = pages.said(s["sessionId"])
         out.append(row)
     who = {r["address"]: r["name"] for r in out if r.get("address")}
     for r in out:

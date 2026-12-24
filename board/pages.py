@@ -1,9 +1,10 @@
-"""Reads each transcript: the HTML files a session named or wrote, and the sessions that wrote to it. Read-only."""
+"""Reads each transcript: the HTML files a session named or wrote, its last replies, and the sessions that wrote to it. Read-only."""
 import datetime, json, os, re, subprocess, time, urllib.parse
 import common
 
 FIRST = 20_000_000  # a transcript can be over 1 GB, so the first scan reads only the end
 KEEP = 20
+REPLIES = 4
 STATE = {}
 HOME = os.path.realpath(os.path.expanduser("~"))
 TICKS = re.compile(r"`([^`\n]+?\.html)`")
@@ -55,7 +56,27 @@ def sender(raw):
     """(live name, time) of the session that sent the message in this line, or None."""
     d = json.loads(raw)
     m = SENDER.match(str(d.get("content") or "")) if d.get("type") == "queue-operation" else None
-    return (m.group(1), datetime.datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp()) if m else None
+    return (m.group(1), when(d)) if m else None
+
+
+def when(d):
+    return datetime.datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).timestamp()
+
+
+def reply(raw):
+    """{at, text} when the line is the closing reply of a turn, else None. A line with something secret-like is masked."""
+    d = json.loads(raw)
+    m = d.get("message") or {}
+    if d.get("type") != "assistant" or d.get("isSidechain") or m.get("stop_reason") != "end_turn":
+        return None
+    text = "\n".join(b.get("text") or "" for b in m.get("content") or [] if isinstance(b, dict) and b.get("type") == "text").strip()
+    if not text:
+        return None
+    lines = []
+    for l in text[:8000].split("\n"):
+        safe = common.redact(l, 8000)
+        lines.append(l if safe == " ".join(l.split()) else safe)
+    return {"at": when(d), "text": "\n".join(lines)}
 
 
 def scan(sid):
@@ -67,7 +88,7 @@ def scan(sid):
     s = STATE.get(sid)
     size = os.path.getsize(path)
     if not s or s["file"] != path or size < s["at"]:
-        s = STATE[sid] = {"file": path, "at": max(0, size - FIRST), "found": {}, "heard": {}, "n": 0, "skip": size > FIRST}
+        s = STATE[sid] = {"file": path, "at": max(0, size - FIRST), "found": {}, "heard": {}, "said": [], "n": 0, "skip": size > FIRST}
     with open(path, "rb") as f:
         f.seek(s["at"])
         for raw in f:
@@ -85,6 +106,13 @@ def scan(sid):
                 if hit:
                     s["heard"][hit[0]] = hit[1]
                 continue
+            if b'"end_turn"' in raw:
+                try:
+                    r = reply(raw)
+                except (ValueError, AttributeError, TypeError, KeyError):
+                    r = None
+                if r:
+                    s["said"] = (s["said"] + [r])[-REPLIES:]
             if b".html" not in raw:
                 continue
             try:
@@ -101,6 +129,12 @@ def heard(sid):
     """{live name of the sender: time of its last message}"""
     scan(sid)
     return dict(STATE[sid]["heard"]) if sid in STATE else {}
+
+
+def said(sid):
+    """The last closing replies of the session, newest first."""
+    scan(sid)
+    return STATE[sid]["said"][::-1] if sid in STATE else []
 
 
 def title(path):
