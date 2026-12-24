@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:31 PM IST.
+Last update: 24/12/2026, 9:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1085,6 +1085,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:18 PM | Base | Sensory brain repo created | https://github.com/devx-commerce/companyOS-sensory-brain, private, rachitshah-devx has admin (no invite pending). Empty; setup needs Sensory's answers. |
 | 24/12, 9:28 PM | Base | #600: 13 faults fixed, re-check | From Base: all 13 review faults fixed (22636bc92); reviewers check the fixes, then one sign-off. |
 | 24/12, 9:31 PM | Base | Loop page texts corrected | From Base at 9:30 PM. |
+| 24/12, 9:34 PM | Base | #603: 3 faults from review | From Base: main fault, a new question could be held back for ever; fixing. |
 
 ## Heavy jobs
 
