@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 10:08 PM IST",
-  "release": "Live: v0.3.42. Next release: in preparation. Five fixes to finish (#600, #602, #603, #604, approved deletes), then one full test run and a last Linux check, then Pratham's word.",
+  "updated": "24/12/2026, 10:15 PM IST",
+  "release": "Live: v0.3.42. Next release: in preparation. To finish: #600, #602, #603, #604, approved deletes, the AWS reads (#605) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
     "Build",
@@ -617,11 +617,29 @@
       "level": "L3",
       "active": true,
       "stage": "Build",
-      "stageNote": "Beside the release; does not hold it",
+      "stageNote": "In the next release",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "605",
+      "name": "AWS reads that base lacks",
+      "branch": "",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "In the next release",
+      "issues": [
+        {
+          "n": 605,
+          "t": "AWS reads that base lacks",
           "s": "building"
         }
       ],

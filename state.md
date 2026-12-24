@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:12 PM IST.
+Last update: 24/12/2026, 10:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -57,7 +57,6 @@ Last update: 24/12/2026, 10:12 PM IST.
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
 | 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
 | 104 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same 14 checks again. It needs your AWS login for each account. | Yes, both | Base | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
-| 106 | Fix base's AWS reads (#605) | Base | Fix base's AWS reads (#605) for all clients? On TWT, whose access is right, 5 of 14 checks work, 4 partly and 5 fail: base cannot list load balancers, read security groups or the firewall, or count logs, and it says '0 unhealthy targets' also when none was checked. It also covers turning AWS access on for new clients. | Yes, right after the big release | Base | agents cannot check these for any client | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -784,6 +783,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 9:16 PM | Sensory brain repo | "make a github repo for sensory brain repo follow our naming convention and give me link and make rachit shah owner of that repo" | Private repo in devx-commerce; Rachit gets admin. |
 | 24/12, 9:36 PM | companyOS-base #604 | "yes 604 should be fixed" | Base fixes #604. |
 | 24/12, 9:57 PM | Testing an agent's AWS access | "whenever i say test if agent as all aws access u should test everything our base expects for client repos to give agent acdess to" | Test every capability base expects, read-only, in the client's test channel. |
+| 24/12, 10:15 PM | #605 and Pulse timing | "not after big release , this goes with next release itself, pulse also goes in next release" | Both go in the next release. |
 
 Answers I gave (my reading, not his words):
 
@@ -1103,6 +1103,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:08 PM | Base | Same AWS test on TWT | Pratham from the page: test in TWT as well. Passed to Base. |
 | 24/12, 10:08 PM | Base | New loop: Pulse plugin | From Base: he asked there about 10:05 PM for a built-in Pulse plugin; runs beside the release, does not hold it. #602 last check. |
 | 24/12, 10:12 PM | Base | TWT AWS test: 5 work, 4 partly, 5 fail | No failure is a permission problem; the gaps are in base's AWS reads (issue #605, not built). One wrong statement: '0 unhealthy targets' also when none was checked. Question 105 replaced by the #605 question. (Withdrawn: question 105.) |
+| 24/12, 10:15 PM | Base | #605 and Pulse in next release; new session Agents - Client | His words: base gaps for the AWS tests and Pulse go in the next release. New session 'Agents - Client' (companyos-notes-b3, folder companyOS-notes, opus) owns client agents, their repos, brains and testing. Question 106 answered by this. (Withdrawn: question 106.) |
 
 ## Heavy jobs
 
