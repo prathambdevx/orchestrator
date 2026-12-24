@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:29 PM IST.
+Last update: 24/12/2026, 2:30 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -832,6 +832,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:28 PM | Base | All four clients on v0.3.42 | Base's report: TWT, Comet, Mokobara and Eume run v0.3.42 at 2:26 PM. Command time on TWT and the secret-file check wait for a ticket started after the update. Video test waits for the big release. Catalogue and approval card merges on main (4deba2654). |
 | 24/12, 2:29 PM | Darzi | He says send the Raj draft | From the page: "ok send that draft msg tto raj" (question 64's text). Passed to Darzi. (Withdrawn: question 64.) |
 | 24/12, 2:29 PM | Darzi | One click needed for the Raj reply | Darzi needs his yes in its terminal; the question is back on the page so his click goes there. |
+| 24/12, 2:30 PM | Darzi | His click to send the Raj reply | Question 65: "Yes, send it". Darzi sends; not confirmed yet. |
 
 ## Heavy jobs
 
