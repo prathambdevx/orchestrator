@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:56 AM IST.
+Last update: 24/12/2026, 11:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -234,6 +234,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:55 AM | Eshopbox | Mail to Mittal (question 33) and question 29 | He approved draft 5. A moment later Darzi found that the Kalaghoda order was sold in Shopify's own POS app, so the Jinang line may be wrong. Eshopbox is asked to hold the mail. Question 29 was not clear to him; asked again in simple words. |
 | 24/12, 11:56 AM | Eshopbox | Mail to Mittal | Not sent. Confirmed by Eshopbox: the Kalaghoda order was sold in Shopify's own POS app. Draft 6 changes only the Jinang line; it waits for Pratham. |
 | 24/12, 11:56 AM | Inventory | Vendor codes to prod (question 25) | Yes from Pratham, after Darzi marks guessed matches. That also answers question 26, in my reading: build the mark. Order: the mark goes live in Darzi first, then PR #610 to prod. |
+| 24/12, 11:58 AM | Eshopbox | Question 34 (wrong Eshopbox stock) | He asked: "where will u send warninig to us and eshopbox where exactly?" Not a yes. Eshopbox checks the exact places; then the question comes back with them. |
 
 ## Heavy jobs
 
