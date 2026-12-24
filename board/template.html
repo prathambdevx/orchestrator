@@ -185,7 +185,7 @@ function wires(team) {
 
 // The sessions it talked with in the last 24 hours, newest first.
 const talked = (s) => D.sessions.filter((o) => o !== s).map((o) => [Math.max(s.heard?.[o.name] || 0, o.heard?.[s.name] || 0), o.name]).filter(([t]) => t).sort((a, b) => b[0] - a[0]).map(([t, n]) => `${n} ${ago(t)}`).join(", ");
-// Two-way arrows between the sessions. Teal: they talked in the last 24 hours. Moving dots: in the last 10 minutes.
+// Two-way arrows between the sessions. Teal: they talked in the last 24 hours. Moving dots: a message in the last minute.
 function talk(team) {
   const w = $("talk").clientWidth, n = team.length;
   if (!w || n < 2) return;
@@ -197,7 +197,7 @@ function talk(team) {
     if (j <= i) return;
     const ab = b.heard?.[a.name] || 0, ba = a.heard?.[b.name] || 0, on = Math.max(ab, ba) > 0, y = 22 + (j - i) * 20;
     const p = (from, to) => `M${from} 6C${from} ${y} ${to} ${y} ${to} 6`, d = p(x(i, j), x(j, i)), m = on ? "tipon" : "tip";
-    const dots = still ? "" : [[ab, d], [ba, p(x(j, i), x(i, j))]].filter(([t]) => now - t < 600).map(([, q]) => `<circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="${q}"/></circle>`).join("");
+    const dots = still ? "" : [[ab, d], [ba, p(x(j, i), x(i, j))]].filter(([t]) => now - t < 60).map(([, q]) => `<circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="${q}"/></circle>`).join("");
     lines.push([on, `<path class="${on ? "on" : ""}" d="${d}" marker-start="url(#${m})" marker-end="url(#${m})"><title>${esc(a.name)} and ${esc(b.name)}</title></path>${dots}`]);
   }));
   put("talk", `<defs>${head("tip", "")}${head("tipon", "on")}</defs>` + lines.sort((a, b) => a[0] - b[0]).map((l) => l[1]).join(""));
