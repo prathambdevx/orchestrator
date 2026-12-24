@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 2:44 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 3:15 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** designs the fix in Enigma for the Eshopbox deduction only (switch off in prod; no PR to master without his yes).
+- **Current work:** builds the Eshopbox stock fix in Enigma (two builders), switches off.
 - **Last result:** 24/12: the stock fix belongs in the new POS, not in Enigma.
 - **Waits for Pratham:** the correction to Mittal (new text) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
