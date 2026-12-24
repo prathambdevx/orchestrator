@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:15 PM IST.
+Last update: 24/12/2026, 1:18 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,7 +24,7 @@ Last update: 24/12/2026, 1:15 PM IST.
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
-| 56 | Reply to Raj, with the key | Darzi | Send draft 21 to Raj Kakadiya as you, in the devx Slack DM, with the MSG91 key of the live website? Darzi fills in the key only when it sends, straight from AWS. It is the only MSG91 key that our AWS access can read. So Raj would also test with the live key, and it stays in the Slack chat until somebody deletes the message. | Make a new key only for POS first: you can turn it off later without touching the website | Darzi | the work of Raj since yesterday | Yes, send it with the live website key // *Wait, I make a new MSG91 key for POS and save it in the Mac Keychain // Send it without the key, I give the key to Raj myself // Change it first |
+| 56 | Send the reply to Raj with the real key | Darzi | Send draft 22 to Raj Kakadiya as you, in the devx Slack DM, with the real MSG91 key in it? Raj gets the full key. It is hidden only here on the page and in the terminals, because they are saved in files. It is the live key of the website, the only one that our AWS access can read. The mobile number was only an example: the number of the customer who gets the SMS. It is now written in words. | Yes, and delete the message after Raj has saved the key | Darzi | the work of Raj since yesterday | *Yes, send it now with the real key // Wait, I make a new MSG91 key only for POS first // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -466,6 +466,17 @@ Last update: 24/12/2026, 1:15 PM IST.
 > for email, POS already has NODEMAILER_USER and NODEMAILER_APP_PASSWORD in its AWS Parameter Store (/bsc/uat/ and /bsc/prod/), use those
 > MSG91 only allows whitelisted IPs, so please confirm the POS server IPs: UAT 13.206.157.22, prod 13.207.128.228. i'll whitelist them once you confirm
 
+### Draft 22, Send the reply to Raj with the real key (NOT sent)
+
+> MSG91 details for OTP SMS, please add them in the POS AWS account:
+> - auth key: <the real MSG91 key goes here when it is sent>
+> - template id: 6a7da2ab50ecca6c93025763
+> - API: POST https://control.msg91.com/api/v5/flow (not the /otp API, our template doesn't work there)
+> - header: authkey
+> - body: { "template_id": "6a7da2ab50ecca6c93025763", "short_url": "0", "recipients": [{ "mobiles": "<customer's number with 91 in front>", "OTP": "<the code>" }] }
+> for email, POS already has NODEMAILER_USER and NODEMAILER_APP_PASSWORD in its AWS Parameter Store (/bsc/uat/ and /bsc/prod/), use those
+> MSG91 only allows whitelisted IPs, so please confirm the POS server IPs: UAT 13.206.157.22, prod 13.207.128.228. i'll whitelist them once you confirm
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -681,6 +692,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:14 PM | Darzi | Reply to Raj about MSG91 and email | Darzi's draft is on Pratham's page. Nothing is sent, and no key is copied. Storing the key in AWS needs his yes in the Darzi session. |
 | 24/12, 1:15 PM | Darzi | Reply to Raj (question 55) | Pratham changed it from the page: no greeting, we do not add the key to the POS AWS account (Raj does that), only give the details and confirm the IPs. Darzi writes a new draft. Nothing is sent. |
 | 24/12, 1:15 PM | Darzi | Reply to Raj, second draft | New draft on Pratham's page: no greeting, the details, the IP question. The key is a placeholder until sending. Not sent. |
+| 24/12, 1:18 PM | Darzi | Reply to Raj, third draft | Pratham: do not hide the key, Raj adds it in the POS AWS account; and what is the mobile number. The number was only an example and is now written in words. The key goes in when the message is sent. Not sent. |
 
 ## Heavy jobs
 
