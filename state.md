@@ -21,6 +21,7 @@ Last update: 24/12/2026, 12:57 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
+| 46 | Timeline mail for Amol and Mayur | Eshopbox | Send draft 14 to Amol and Mayur, as a reply to all in the mail thread "Re: Unfulfilled Orders"? It has the timeline of BOM-SHI-RE-6674-NAVY-40, where Shopify kept showing 3. Point 5 now asks what you wanted: when they did not import one parcel of an order and we create a new -RM order for it, should it use the new channel id, and how is the stock counted? It has order numbers but no customer names. The others from the mail from Amol stay in Cc. | Yes: we need their answer before we change the channel id | Eshopbox | the channel id change, and the answer on the wrong stock | *Yes, send it as it is // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -200,6 +201,41 @@ Last update: 24/12/2026, 12:57 PM IST.
 > 3. Why Shopify still showed 3: we cannot see this from our side. Our checks read 3 at 3:02 PM on 19/12, after the item of IND-473205 had left your location at 12:03 AM; 3 at 7:04 PM, after the item of IND-473151 had also left at 6:43 PM; and 3 again on 21/12 at 7:18 PM. Can your tech team check what set the quantity back to 3 each time? Your Shopify adjustment history for this item should show it.
 > 4. IND-474192 shows "fulfillable" since 19/12 3:02 PM but was never packed. Can you check it?
 > 5. Orders that we create directly in your API (the "-RM" ones) go on channel CH10399 today. Should we send them on CH10740 instead? And returns: we book them with no channel id. Should they carry a channel id, and which one?
+>
+> Thanks,
+> Pratham
+
+### Draft 14, Timeline mail for Amol and Mayur (NOT sent)
+
+> Hi Amol, Mayur,
+>
+> Here is the timeline for BOM-SHI-RE-6674-NAVY-40 from our side, for your tech team. All times are IST. "Our check" is the stock that our routing read from Shopify for your location "EShopbox Mumbai FC" (Shopify location 96163365027) at that moment.
+>
+> Friday 18/12
+> - 5:59:55 PM: our check read 3 available at your location. We moved the item of IND-473151 (order of 16/12) to your location (5:59:56 PM).
+>
+> Saturday 19/12
+> - 12:03:17 AM: our check read 3 available. We moved the item of IND-473205 (order of 16/12) to your location (12:03:18 AM).
+> - 12:03:36 AM: "Eshopbox Shipping" marked IND-473205 fulfilled in Shopify from your location (tracking SF4715103522ESX). You packed it at 11:55 AM and dispatched it on Sunday 20/12 at 6:31 PM.
+> - 12:05:24 AM: our system created IND-473151-RM1097744 directly in your order API, not through Shopify, because you had already taken IND-473151 on 16/12 without this item. You packed it at 12:23 PM and dispatched it at 6:43 PM. At 6:43:22 PM our app marked this item fulfilled in Shopify from your location (tracking GS1164588154).
+> - 3:02:31 PM: our check read 3 available. IND-474192 (placed 3:02:23 PM) was put at your location. You sent "fulfillable" at 3:02 PM, but it has not been packed since. Its Shopify fulfilment order is still open at your location.
+> - 7:04:45 PM: our check read 3 available. We moved the item of IND-474366 (POS order, KNK Chennai, placed 7:04:32 PM) to your location. At 7:05:02 PM "Eshopbox Shipping" marked it fulfilled in Shopify (tracking SF4747828375ESX). You packed it on 20/12 at 11:50 AM and dispatched it at 6:06 PM.
+> - 9:39:31 PM: IND-474477 (placed 9:39:23 PM) was put at your location by Shopify at checkout; our check read 2 available after it. You sent "unfulfillable" at 9:39:41 PM (event ESB-bfe0c30d0c7713faa394792e), and we cancelled it with you at 9:39:47 PM.
+>
+> Monday 21/12
+> - 7:18:18 PM: our check read 3 available. We moved IND-474477 to your location again (7:18:21 PM).
+> - 8:00:01 PM: IND-475296 (placed 7:59:54 PM) was put at your location; our check read 1 available after it. You sent "unfulfillable" at 9:32:19 PM (ESB-cf1b9c206181a2a41637e8f1), and we cancelled it at 9:32:23 PM.
+>
+> Tuesday 22/12
+> - 2:01:58 AM: our system created IND-474477-RM1100818 directly in your order API. You sent "unfulfillable" at 2:02:00 AM (ESB-d5e0f32a0c1954c4f18c7fd1).
+> - 8:06:27 PM: the stock at your location was last changed, to 0. On our call you said you ran a zero sync on 22/12 night.
+>
+> Your questions:
+> 1. IND-473151-RM1097744 is not in the adjustment history because we created it in your order API, not in Shopify. The Shopify item of that order was at your location from 18/12 5:59 PM, and it left your location in Shopify when we marked it fulfilled on 19/12 at 6:43 PM.
+> 2. "Bombay Shirt Company: BSC_Import_india_prod" is our app. In the Shopify order history of these orders it only moved items to your location (the times above) and marked IND-473151 fulfilled. Our own request logs for this item from 16/12 to 22/12 hold 22 stock updates, and none of them named your location.
+> 3. Why Shopify still showed 3: we cannot see this from our side. Our checks read 3 at 3:02 PM on 19/12, after the item of IND-473205 had left your location at 12:03 AM; 3 at 7:04 PM, after the item of IND-473151 had also left at 6:43 PM; and 3 again on 21/12 at 7:18 PM. Can your tech team check what set the quantity back to 3 each time? Your Shopify adjustment history for this item should show it.
+> 4. IND-474192 shows "fulfillable" since 19/12 3:02 PM but was never packed. Can you check it?
+> 5. Sometimes you have already imported a Shopify order without one of its items. We then move that item to your location in Shopify, and we also create a new order for it in your API, with -RM in the number (for example IND-473151-RM1097744), on channel CH10399. When you dispatch it, we mark the Shopify item fulfilled from your location. Should this -RM order go on CH10740, the channel we use for exchange orders? The item is also at your location in Shopify, so please confirm how your stock counts it, so that one unit is not counted twice or not at all. And returns: we book them with no channel id. Should they carry one, and which one?
 >
 > Thanks,
 > Pratham
@@ -395,6 +431,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:54 PM | Inventory | Darzi mark for a one-word match live (question 41) | Inventory's report: live since 12:53 PM (e1f89408), 370 tests pass on the merged result. Works with UAT; nothing went to Enigma prod. |
 | 24/12, 12:55 PM | Eshopbox | Timeline mail for Amol | Corrected by Eshopbox; the draft is on Pratham's page. Not sent. |
 | 24/12, 12:57 PM | Eshopbox | Channel id for late-item orders (question 45) | No yes to build: Pratham asks which id exchanges use, and wants Mayur to confirm the case where one parcel of an order was not imported. Question 46 is off the page until point 5 of the mail describes this case and Mayur is in To. |
+| 24/12, 12:57 PM | Eshopbox | Timeline mail for Amol and Mayur | New text is ready: point 5 describes the case where one parcel of an order was not imported; Mayur is in To. On Pratham's page, not sent. |
 
 ## Heavy jobs
 
