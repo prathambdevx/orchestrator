@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:59 PM IST.
+Last update: 24/12/2026, 3:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -895,6 +895,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:56 PM | Base | TWT test done: 8 of 8 answered; timing draft ready | Base's report: 21 commands since the update, 0.3 to 2.4 s each, no errors, no restart. Answers 7 and 8 match 23 Dec. 11 TWT data checks are refused until a developer approves them again (not from this update). Secret-file ask not done. Draft not posted. |
 | 24/12, 2:59 PM | Darzi | All four approve any plan, also from the board | Pratham to Darzi from the page. Includes: post the board link and the bsc@devxlabs.ai login with its password in #desk-approvals, tagging Jinang. The password is not copied here. (Withdrawn: question 68.) |
 | 24/12, 2:59 PM | Base | Timing post approved | Question 69: "Yes, post it". Base posts it in #twt-bot-test; not confirmed yet. |
+| 24/12, 3:03 PM | Base | Timing post sent in #twt-bot-test | Base's report: posted by Truth Bot about 3:02 PM. The bot first refused: a post for a person may have at most 300 characters. On Pratham's word in Base it posted as the bot, and now fixes the limit for the big release. |
 
 ## Heavy jobs
 
