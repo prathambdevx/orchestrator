@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:02 PM IST.
+Last update: 24/12/2026, 7:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1053,6 +1053,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:01 PM | Eshopbox | Second stock switch ON; a UAT restock finding | Eshopbox: addBackShopifyCancel = true about 7:20 PM after UAT test 3 (11 orders, no double count). Open: on UAT a refund with restock to the Eshopbox location set its stock to 0, switch on or off (prod unverified). Suggested CS rule: restock elsewhere or not at all. Order Issues fixes and the #75 replay running. |
 | 24/12, 7:01 PM | Eshopbox | Correct the time of the second switch | Eshopbox wrote 7:20 PM, but the message arrived about 7:00 PM, so the switch went on before 7:01 PM. |
 | 24/12, 7:02 PM | Eshopbox | Restock question; second switch time | Eshopbox: the second switch went on about 7:00 PM (not 7:20). New question on the UAT restock finding. |
+| 24/12, 7:37 PM | Base | Base states at 7:38 PM | Approved deletes in review; #602 and #600 code finished, last tests. Base may run two tests again. |
 
 ## Heavy jobs
 
