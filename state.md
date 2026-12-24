@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:20 PM IST.
+Last update: 24/12/2026, 2:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -639,6 +639,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 1:04 PM | Mail to Amol and Mayur, separate parcel added (question 52) | "tag Mayur and Shivani Karwa as well" | His answer on the page, sent to Eshopbox |
 | 24/12, 1:06 PM | Send the mail to Amol, Mayur and Shivani (question 54) | "I choose: Yes, send it now" | His answer on the page, sent to Eshopbox |
 | 24/12, 2:20 PM | v0.3.42 roll-out | "i have rolled out to all clients" | He did the roll-out himself; Base only verifies. |
+| 24/12, 2:23 PM | Shivani mail | "shivani has already sent me a mail for this updated doc , send in that mail as reply" | Reply on Shivani's mail thread, not a new mail. |
 
 Answers I gave (my reading, not his words):
 
@@ -802,6 +803,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:15 PM | Eshopbox | Three drafts: Shivani mail, correction to Eshopbox, correction to Mittal | On Pratham's page. Nothing sent. The Orchestrator softened two lines: 'We are fixing' became 'We have asked for a fix'; 'That is why' became 'That is most likely why'. |
 | 24/12, 2:19 PM | Darzi | Raj asked a question in the DM | Pratham asked from the page: draft a reply and show him before sending. Passed to Darzi. |
 | 24/12, 2:20 PM | Base | v0.3.42 on all clients, done by Pratham | His answer to question 53: "i have rolled out to all clients". Base checks the version per client, a real command time on TWT and the secret-file block. |
+| 24/12, 2:23 PM | Eshopbox | Shivani mail approved, as a reply to their mail | His answer to question 62: "Yes, send it" and "shivani has already sent me a mail for this updated doc , send in that mail as reply". Passed to Eshopbox. |
 
 ## Heavy jobs
 
