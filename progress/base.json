@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:55 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 5:15 AM, ready for Pratham's word about 8:00 AM IST (7:00 to 9:30). Skills read by 6:00; full tests, Linux check and notes by 8:00. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 2:05 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 5:45 AM, ready for Pratham's word about 8:30 AM IST. Skills read by 6:00; full tests, Linux check and notes by 8:30. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -699,19 +699,19 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Check built; found 2 merged changes with stale skills",
+      "stageNote": "Closing 5 gaps the review found",
       "issues": [
         {
           "n": 0,
           "t": "A check keeps setup and update skills current",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:15:00+05:30"
+      "etaAt": "2026-12-25T05:45:00+05:30"
     }
   ],
-  "eta": "All ready for your word about 8:00 AM IST (estimate)",
-  "etaAt": "2026-12-25T08:00:00+05:30"
+  "eta": "All ready for your word about 8:30 AM IST (estimate)",
+  "etaAt": "2026-12-25T08:30:00+05:30"
 }
