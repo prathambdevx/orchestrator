@@ -357,6 +357,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:49 PM | Eshopbox | Timeline mail for Mayur (question 44): wrong case | Pratham said no: he means the other case, from his Fathom call with Amol Mittal, where Shopify had 3 units. Draft 12 is not sent. Eshopbox finds the call and the case, then writes a new timeline. |
 | 24/12, 12:51 PM | Darzi | Stock warning in desk-ops live | Darzi's report: live since 12:48 PM, switch on since 12:49 PM (dbfbd078). No old event caused a post. Not proven until the first real case: that Slack tags the channel. |
 | 24/12, 12:54 PM | Eshopbox | Timeline for Amol (BOM-SHI-RE-6674-NAVY-40), and the channel id | Eshopbox found the case: call of 23/12, 11:30 AM, and Amol's mail. Draft for Amol sent back once: one line did not match its own times. Question 45 is replaced: Amol wrote that orders we create ourselves should not go on the Shopify channel, so the advice to keep it was wrong. |
+| 24/12, 12:54 PM | Inventory | Darzi mark for a one-word match live (question 41) | Inventory's report: live since 12:53 PM (e1f89408), 370 tests pass on the merged result. Works with UAT; nothing went to Enigma prod. |
 
 ## Heavy jobs
 
