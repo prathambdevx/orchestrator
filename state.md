@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:21 PM IST.
+Last update: 24/12/2026, 6:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -761,6 +761,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:12 PM | Agent closing PRs | "agent should never close PR on its own even if no one merges it , its fine keep it open it doesnt matter" | The agent never closes a PR by itself; base gets fixed. |
 | 24/12, 6:16 PM | Wrong email asks in store threads | "why did it ask again if its possible for us to move to ordered withotu staff email delete thst mag sand send correct msg for all threads" | Darzi deletes its email asks and posts the correct message in each thread. |
 | 24/12, 6:20 PM | New-POS stock switch | "Yes, turn it on" | eshopbox.newPosFcStock.enabled = true in prod; the second (Shopify cancel) switch stays off. |
+| 24/12, 6:23 PM | Eshopbox go-live permission | "you dont need my yes for anything just make things live in prod" | Eshopbox session: make its fixes live without asking again. It was said to Eshopbox only, not to other sessions. |
 
 Answers I gave (my reading, not his words):
 
@@ -1026,6 +1027,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:19 PM | Eshopbox | Stock fix released; switch off; turn-on question | Eshopbox: proxy #500 (6:02), staff email #2844 (6:01), stock fix #2845 (6:18 PM) live. Switch off, no row. #2846 held. |
 | 24/12, 6:20 PM | Eshopbox | Question 96: turn the stock switch on | His answer: "Yes, turn it on". The page sends it to Eshopbox; not confirmed done. |
 | 24/12, 6:21 PM | Eshopbox | Stock switch ON in prod | Eshopbox: on about 6:20 PM (row eshopbox.newPosFcStock.enabled = true); second switch off; watching the first real row. Sync message text ready, not sent. |
+| 24/12, 6:23 PM | Eshopbox | He says: make things live in prod without asking | Pratham to Eshopbox from the page: "you dont need my yes for anything just make things live in prod and also update me about that unproven things that were left for testing on staging". The page sends it to Eshopbox. |
 
 ## Heavy jobs
 
