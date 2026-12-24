@@ -1139,6 +1139,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:19 PM | Base | #600 in sign-off | 11:20 PM: last list fixed; fresh sign-off and a replay with the real model are running. |
 | 24/12, 11:24 PM | Base | #603 back to fixing; #600 replay 12 of 12 | 11:28 PM: the same-question check found a repeat in other words can still be posted, plus three rare points. #600 real-model replay gave 12 good of 12, one weak wording being fixed. |
 | 24/12, 11:26 PM | Base | #602 in sign-off | 11:36 PM: #602 and #600 in sign-off. |
+| 24/12, 11:26 PM | Base | #600: sign-off found two rare leaks | A reminder was not checked, and one store's words could reach another store. Base fixes, verifies, then merges. #602 in sign-off. |
 
 ## Heavy jobs
 

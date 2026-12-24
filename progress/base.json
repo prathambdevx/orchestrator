@@ -437,12 +437,12 @@
       "level": "",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Real-model replay 12 of 12; one wording fix",
+      "stageNote": "Two rare leaks found at sign-off; fixing",
       "issues": [
         {
           "n": 600,
           "t": "Agent knows the discussion in the store and developers' threads",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
