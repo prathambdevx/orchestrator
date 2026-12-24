@@ -5,7 +5,7 @@ Updated 24/12/2026, 4:21 AM IST, from the session's reports. Questions: see `sta
 - **Current work:** three builds, two are live.
   1. One developer list: live since 24/12, 4:51 AM IST (`b32eb878`).
   2. Prod PR step for POS and bsc-platform: live since 24/12, 6:11 AM IST (`ff0c1518`). Not proven on a real PR yet.
-  3. PR template and proof from Base: next.
+  3. PR template and proof from Base: being built.
 - **Last result:** full tests on `79ea825f`: 3836 pass, 21 fail, same count per file on the old code. Pratham's rule on "mark delivered" is live in the brain.
 - **Waits for Pratham:** questions 13, 23, 24 (stock fix, signed off) and 27.
 - **`#bsc-devs` post that tags Mridul:** on hold. The website was not at fault, so it is probably not needed (question 29).

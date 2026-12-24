@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 6:13 AM IST",
+  "updated": "24/12/2026, 6:34 AM IST",
   "release": "The developer list and the prod PR step are live",
   "stages": [
     "Plan",
@@ -62,12 +62,12 @@
       "level": "L3",
       "active": true,
       "stage": "Build",
-      "stageNote": "Next in line, now that the prod PR step is live",
+      "stageNote": "Being built",
       "issues": [
         {
           "n": 3,
           "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
-          "s": "planning",
+          "s": "building",
           "note": "not started",
           "url": "#C-plan"
         }
@@ -83,7 +83,7 @@
       "level": "L3",
       "active": false,
       "stage": "Sign-off",
-      "stageNote": "Signed off; the merge waits for Pratham (question 24)",
+      "stageNote": "Ready; only the merge is left, it waits for Pratham (question 24)",
       "issues": [
         {
           "n": 4,
