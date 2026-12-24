@@ -29,7 +29,6 @@ Last update: 24/12/2026, about 3:57 AM.
 | 29 | Who fixes the repeated sale | Eshopbox | What do we do so that one unit cannot sell again and again after "unfulfillable"? No item is in this state now, but there were 40 such events on 14 items in the last 60 days. An alert is small and low risk: it warns when an item gets a 2nd "unfulfillable" in 7 days and Shopify still shows stock. Setting the Shopify stock to 0 is medium risk: it writes live stock, Eshopbox's sync can overwrite it, and it can hide real stock. The website was not at fault, so the post for Mridul in `#bsc-devs` is not needed. | Ask Eshopbox and add the alert: it is the low-risk step, and the cause is not fully proven yet. This replaces my first advice to stop the sale automatically. | Eshopbox | the fix | *Ask Eshopbox why, add the alert, and drop the post for Mridul // Ask Eshopbox, and Enigma sets the stock to 0 by itself // Only ask Eshopbox, no Enigma change |
 | 30 | Hide phone numbers in PRs | Darzi | Merge the fix that hides phone numbers in Darzi's GitHub PRs? Today some phone number formats could get into a PR text. It is signed off, and Darzi reports a clean full test run. A merge deploys to the live Darzi. | Yes: it only hides more customer data | Darzi | nothing | *Yes, merge it // Not now |
 | 31 | New PR layout for POS and platform | Darzi | Merge the PR template and test proof from Base, for POS and bsc-platform? You asked for it, and it is signed off. The next Darzi PR then shows your layout, with proof from tests. One risk: code cannot detect a customer name in the PR text, so a person must read the first PRs for names. | Yes, merge and switch it on, after question 30, so that phone numbers are hidden from the first new PR | Darzi | the new PR layout | *Merge and switch it on // Merge it, but keep it switched off // Not now |
-| 32 | Stop adding bugs, prepare the release | Base | Should Base stop taking new bugs after the four that run now, and prepare a release? Its estimate: ready at about 4 to 5 PM IST today. That includes the Linux test, the full test run, and a check on copies of all 4 clients. The release itself still needs your separate word and your npm approval. | Yes: about 30 fixes wait on main, and each new bug moves the release back. The other bugs go into the next release. | Base | the release date | *Yes, stop new bugs and prepare the release // No, go on with more bugs first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -113,6 +112,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:37 AM | Darzi's CMS access (question 22, first text) | "why did cms refuse , give Darzi whatever prmission it needs" | Typed on the page, sent to Darzi. My reading: store access for Darzi's own CMS login; not an admin role and not a change to the check in the code. |
 | 24/12, 4:39 AM | Juhu's mustard shirt, customer message (question 22) | "mark it as delivered without customer message" | His answer on the page, sent to Darzi |
 | 24/12, 4:58 AM | Night work, while Pratham sleeps | "ok so now im sleeping do not ask any session to stop , once base session is done fixing issues ask it to pickup more bugs but obiovusly first verify if that issue is still valid then fix it, and dont forget to close the bugs that merged in main" | From the page, to the Orchestrator. My reading: no holds from me tonight (the `mac-guard.py` hook still limits new heavy jobs); questions wait on the page; no release (his words of 4:20 AM stay in force). |
+| 24/12, 11:51 AM | Stop adding bugs, prepare the release (question 32) | "I choose: Yes, stop new bugs and prepare the release" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -194,6 +194,8 @@ Answers I gave (my reading, not his words):
 | 11:34 AM | Darzi, Inventory | Tidy finished scratch folders | Done: Inventory freed 1.6 GB, Darzi 0.7 GB. The 2.3 GB folder `194996678970` is Eshopbox's; it freed 0.8 GB and kept the rest. Its check script used 4.8 GB of memory for about a minute (11:40 AM); ended. |
 | 11:46 AM | Base | "ask base if everythign is done" | Not yet. 31 closed (30 fixes on main, and #510 closed by rule). Running: 582 parts 4 and 6, 596 with 585 (all three built, reviews next), 313 with 594 (building). Estimate: ready for a release at 4 to 5 PM IST. The AWS login works. |
 | 11:46 AM | Base | Decisions at the release | (a) May the agent's database login delete rows? (b) GIFs in PRs: Base recommends off until one test on a real UAT page. (c) TWT has 3 of its own routes switched off, one is a refund: a PR there makes them wait for a click. |
+| 11:51 AM | Base | Release preparation (question 32) | Yes from Pratham, sent from the page. Estimate: ready at 4 to 5 PM IST. |
+| 11:51 AM | Darzi | "can u ask darzi if everthing is done and why was not message postedin bsc devs as darzi bot" | Asked. Waiting for its answer. |
 
 ## Heavy jobs
 
