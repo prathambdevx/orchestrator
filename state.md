@@ -941,6 +941,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:12 PM | Eshopbox | 11 more stuck Eshopbox items | Eshopbox (read-only): same cause as the 3 items; packed already. Lines 1104300-02, 1104226, 1104228, 1104347, 1104349-50, 1104356-58. Also: IND-476070 (2 lines) needs a staff email before 6 AM; Enigma bug #75 (no retry) needs his yes for a code fix. |
 | 24/12, 4:13 PM | Darzi | Both Darzi changes live; two login questions | Darzi: live since 4:11 PM (789c32f1); approver list checked on the server; pop-up not yet seen in real Slack. Open: Mridul's login, view-only password. |
 | 24/12, 4:13 PM | Darzi | Darzi rule for late staff emails | Darzi asks to teach a rule; needs his yes. |
+| 24/12, 4:13 PM | Eshopbox | His yes for the 11 stuck items | Question 77: "Yes, update the 11 items". The page sends it to Eshopbox. Not confirmed done yet. |
 
 ## Heavy jobs
 
