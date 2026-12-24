@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:16 PM IST.
+Last update: 24/12/2026, 6:18 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -49,6 +49,7 @@ Last update: 24/12/2026, 6:16 PM IST.
 | 92 | Tell 3 stores the email is not needed | Darzi | May Darzi post this in the 3 open threads where it asked for an email: Kemps Corner (IND-476070, IND-475961), Andheri (IND-475915), Malad (IND-476049)? 10 reserved items there do not move by themselves. draft 37 | Yes: those items wait because of our question | Darzi | 10 reserved items | *Yes, post it // Change it first // No |
 | 93 | 6 items the stores did not ask to move | Darzi | Should Darzi also move 6 waiting items that the stores did not ask to move: Kemps Corner IND-476070 and IND-475961 (5 items) and Gurugram IND-475937 (1)? Ordered starts production. | Ask those two stores first, because Ordered starts production | Darzi | 6 items | *Ask the two stores first // Yes, move them now // Leave them |
 | 94 | Reopen posx-comet-backend #521 | Base | Should Base reopen posx-comet-backend #521, which Comet closed by itself today at 6:10 PM? | Yes: you want it kept open, and reopening changes no code | Base | nothing | *Yes, reopen it // No |
+| 95 | Delete the 4 older email asks | Darzi | Should Darzi also delete the 4 older email asks: Malad 4:51 PM, Andheri 4:51 PM, Kemps Corner 4:27 PM and 4:51 PM? It deleted only the repeat one in Malad. | Yes: they still ask for an email that is not needed | Darzi | nothing | *Yes, delete the 4 // No, keep them |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1019,6 +1020,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:13 PM | Base | Never-close-a-PR in plan; long messages and #600 back to build | From Base, 6:22 PM: the 7-day close is in src/codefix/staging-watch.ts. Sign-off found one fault in long messages. #600 design changes: internal words never enter the store's session. |
 | 24/12, 6:14 PM | Base | #602: never close a PR, in build | From Base: issue #602. Base closes a staging PR itself in 3 cases (7 days unmerged, a later step fails, a retry). All three go; a person's Stop click may still close. Darzi has only case 2. |
 | 24/12, 6:16 PM | Darzi | Darzi asked for the email again | Pratham from the page, with a screenshot: a second email ask was posted in Malad IND-476049 (about 6:12 PM). He wants it deleted and the correct message sent in all threads. Passed to Darzi; cause asked. |
+| 24/12, 6:18 PM | Darzi | 7 items moved to Ordered; repeat ask deleted | Darzi: 7 items moved about 6:16 PM and read back on prod; stores replied. Cause of the repeat ask: the step that sends open questions (lowNotes > postAsk, src/tickets/auto.ts:485) posted an old question although the planner said nothing new is posted. Andheri: a wrong 6:08 PM message corrected at 6:18 PM. |
 
 ## Heavy jobs
 
