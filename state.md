@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:50 PM IST.
+Last update: 24/12/2026, 4:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -917,6 +917,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:46 PM | Base | Second tag: base works; not the same code as Darzi | Base: both messages are read before the answer (same on v0.3.42 and main; 69 tests pass; 4 real holds in TWT logs). Design is shared, commits differ. Darzi's later fix 61c7427b has 3 parts missing in base (read in code, not reproduced). Base changes its order line to 'Checking now.' (its test bans a promise). |
 | 24/12, 3:48 PM | Base | Base loop states at 3:48 PM | From Base, written to the progress page. |
 | 24/12, 3:50 PM | Darzi | Generic reply ready in Darzi, needs his click to merge | Branch fix/generic-first-reply (a1a7bfb4), new test fails on the old text, passes on the new. Darzi needs Pratham's own yes. |
+| 24/12, 4:02 PM | Base | release-small in fixing; test hold for Darzi | Base holds new tests until 4:14 PM. Review found 2 real problems in its fix; fixes written, tests after the hold. 'Checking now.' not on main yet. |
 
 ## Heavy jobs
 

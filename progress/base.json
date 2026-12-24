@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 3:48 PM IST",
+  "updated": "24/12/2026, 4:02 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, waits for Pratham's word",
   "stages": [
     "Plan",
@@ -490,13 +490,13 @@
       "branch": "fix/release-small",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Committed 6960db86a; 655 tests pass; one review, then main",
+      "stage": "Review",
+      "stageNote": "Review found 2 problems, fixed; tests after 4:14 PM. Reply wording not on main yet",
       "issues": [
         {
           "n": 0,
           "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
-          "s": "building"
+          "s": "fixing"
         }
       ],
       "confidence": [],
