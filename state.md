@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:42 PM IST.
+Last update: 24/12/2026, 7:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1060,6 +1060,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:40 PM | Base | #603 raised; no-start fault not in base | Base: issue #603 for the repeat question; the edited-tag case works in base (followTagEdit, tested). One related case added to #603. Darzi: fix started on fix/repeat-ask-and-edit-tag; #75 live since 7:37 PM. |
 | 24/12, 7:40 PM | Eshopbox | Retry fix #75 live | Darzi reports #75 (stuck Eshopbox items) live in prod since 7:37 PM; its rule is going into Darzi's playbook. |
 | 24/12, 7:42 PM | Base | Approved deletes back to fixing; #603 building | From Base: the review found 2 faults (an update could still delete rows without a click in 3 unusual ways). New design: the server counts deleted rows and undoes everything if nobody approved. |
+| 24/12, 7:47 PM | Base | #600 back in review | From Base: new design built on newest main; two reviewers plus a real-model test. |
 
 ## Heavy jobs
 
