@@ -12,11 +12,11 @@ ROOT = board.ROOT
 BUILD = os.path.expanduser("~/.claude/skills/loops-progress/scripts/build.py")
 PROGRESS = {"Darzi": "data", "Base": "base", "Eshopbox Inventory": "inventory"}
 SHORT = {"Eshopbox Inventory": "Inventory"}
-KEYS = {"item", "status", "summary", "remove", "closed", "loops", "release", "ask", "edit", "answered", "decision", "message"}
+KEYS = {"item", "status", "summary", "remove", "closed", "loops", "release", "ask", "edit", "answered", "withdraw", "decision", "message"}
 ASK = {"name": "Short name", "question": "Question", "recommended": "Recommended", "blocks": "Blocks", "options": "Options", "yes_in": "Yes in"}
 STAGES = {"Plan", "Build", "Review", "Sign-off", "Merged"}
 STATES = {"planning", "building", "built", "review", "fixing", "signoff", "signed", "merged", "invalid"}
-TYPES = {"summary": dict, "remove": list, "closed": dict, "loops": list, "ask": list, "edit": dict, "answered": list, "decision": list}
+TYPES = {"summary": dict, "remove": list, "closed": dict, "loops": list, "ask": list, "edit": dict, "answered": list, "withdraw": list, "decision": list}
 LOOP = {"id", "name", "stage", "note", "active", "state", "issues", "reviews", "branch", "level"}
 
 
@@ -213,6 +213,10 @@ def plan(session, u):
             state = close_question.close(state, n, close_question.answers())
         except ValueError as e:
             raise Bad(str(e))
+    for n in u.get("withdraw") or []:
+        need(u.get("item"), "withdraw: say why in item and status")
+        state, c = re.subn(rf"(?m)^\| {int(n)} \| .*\n", "", state, count=1)
+        need(c == 1, f"withdraw: question {n} is not open")
     state, added = questions(state, u, short)
     if u.get("decision"):
         need(len(u["decision"]) == 3, "decision: give [topic, his exact words, how it is used]")

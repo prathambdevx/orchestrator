@@ -41,5 +41,6 @@ EOF
 | `ask` | New questions: `name`, `question`, `recommended`, `options` (`*A // B`), `blocks`, `yes_in`. The script gives the number |
 | `edit` | Changes open questions: {number: fields as in `ask`} |
 | `answered` | Moves answered questions into the decisions log |
+| `withdraw` | Takes questions off the page without an answer; `item` and `status` say why |
 | `decision` | [topic, his exact words, how it is used] |
 | `message` | The commit title |

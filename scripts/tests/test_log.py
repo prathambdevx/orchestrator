@@ -185,6 +185,14 @@ class Log(unittest.TestCase):
     def test_an_answered_question_cannot_be_edited(self):
         self.refused("base", {"edit": {"7": {"recommended": "No"}}}, "already has an answer")
 
+    def test_withdraw(self):
+        self.refused("base", {"withdraw": [6]}, "say why")
+        self.refused("base", {"withdraw": [70], "item": "a", "status": "b"}, "not open")
+        self.log("base", {"withdraw": [6], "item": "a", "status": "b"})
+        s = self.get("state.md")
+        self.assertNotIn("| 6 | Seat", s)
+        self.assertIn("| 7 | Merge", s)
+
     def test_small_guards(self):
         self.refused("base", {"answered": 7}, "must be a list")
         self.refused("base", {"loops": [{"id": "10", "state": "merged"}]}, "use closed")
