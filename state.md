@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:01 PM IST.
+Last update: 24/12/2026, 6:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -46,6 +46,7 @@ Last update: 24/12/2026, 6:01 PM IST.
 | 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
 | 90 | Ask the stores about 6 more orders | Darzi | May Darzi ask the stores about 6 more stuck orders that it had missed? Noida IND-475837, Andheri IND-475915, Gurugram IND-475922 and IND-475937, Kemps Corner IND-475961, Malad IND-476049. None is with Eshopbox. Same text as before. Gurugram and Kemps Corner use their existing threads; the other three need one post each from Darzi's server. | Yes | Darzi | 6 stuck orders | *Yes, ask them // No |
 | 91 | Prod: merge the staff-email fix | Eshopbox | Merge the staff-email fix to production-module master (PR #2844)? It goes live by itself on merge. After it, a missing seller email no longer stops a store order item (BSC or Eshopbox) from moving to Ordered. All other checks stay. Review and second check are clean. The UAT check is not done yet. | Wait for the UAT check: it is short, and the items stuck today need their emails either way | Eshopbox | go-live of the fix | *Wait for the UAT check, then merge // Yes, merge now // No |
+| 92 | Tell 3 stores the email is not needed | Darzi | May Darzi post this in the 3 open threads where it asked for an email: Kemps Corner (IND-476070, IND-475961), Andheri (IND-475915), Malad (IND-476049)? 10 reserved items there do not move by themselves. draft 37 | Yes: those items wait because of our question | Darzi | 10 reserved items | *Yes, post it // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -663,6 +664,10 @@ Last update: 24/12/2026, 6:01 PM IST.
 
 > @<store> , No staff member is saved on <orders>, so the items can't move to ordered. Who sold them? pls send their bombayshirts email.
 
+### Draft 37, Tell 3 stores the email is not needed (NOT sent)
+
+> @<store> , The staff email isn't needed anymore. pls refresh CMS and move the items in <orders> to ordered.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -997,6 +1002,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:40 PM | Darzi | MSG91: whitelist both server IPs | Pratham from the page: add UAT and prod IPs in his open MSG91 tab. Passed to Darzi. |
 | 24/12, 5:43 PM | Eshopbox | HTML page for the stock fix opened | Eshopbox: opened in Chrome at 5:45 PM: bsc-enigma/docs/html/eshopbox/newpos-fc-stock-fix.html. Proxy release running; #2844 and #2845 next; switch question after. |
 | 24/12, 6:01 PM | Eshopbox | Staff-email fix live on prod | Eshopbox: release finished 6:01 PM; IND-476070's 2 lines went ORDERED by routing at 5:59 PM with empty email. Stock fix #2845 merged, release running, inert until the switch. #2846 held. Darzi found a lost dispatch on IND-475912. |
+| 24/12, 6:06 PM | Darzi | Darzi taught; asks to tell 3 stores the email is not needed | Darzi: rule saved and live 6:05 PM (98380d6b); not yet seen on a new ticket. New question about 3 threads. |
 
 ## Heavy jobs
 
