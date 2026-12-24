@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 2:05 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 2:06 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** drafts a mail to Shivani (Cc Mayur, Mittal) with the latest Word document and what we need from Eshopbox.
+- **Current work:** none running. The STO mail to Shivani waits for Pratham.
 - **Last result:** UAT PO inward works on Eshopbox QA (24/12, 4:31 AM): `enigma-po-sto/qa-tests-2026-12-24.jsonl`. Not tested: receipt and outward (Eshopbox's `filePath` limit of 256). Before that: Hemming to RTW for 9666 and 8243 done on prod (24/12, 4:18 AM): 652 lines, 2 designs, 2 Shopify products. Undo files: `~/Desktop/Repos/bsc-enigma/.claude/loops/hem2rtw-9666-8243/`.
 - **Waits for Pratham:** question 6 (GitHub seat).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
