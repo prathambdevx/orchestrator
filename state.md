@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:13 AM IST.
+Last update: 25/12/2026, 12:15 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1150,6 +1150,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:09 AM | Base | #604 in fix review | #604: all 7 points fixed, check of the fixes then sign-off. #603: one fault left (an answer to the store could be lost), joining with #600. |
 | 25/12, 12:13 AM | Base | He asked for the loop page | Pratham from the page to Base: update loop html. Rebuilt at this time; #600 removed from the release list as merged. |
 | 25/12, 12:13 AM | Base | Loop page: Base's corrections | Release line and stage notes set as Base gave them. |
+| 25/12, 12:15 AM | Base | #604: three smaller faults | The 7 points are fixed; 3 smaller faults in the new parts being fixed, then fresh sign-off and merge. |
 
 ## Heavy jobs
 
