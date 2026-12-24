@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:34 PM IST.
+Last update: 24/12/2026, 6:35 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -766,6 +766,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:32 PM | Base copying 3 Darzi second-tag fixes | "After the big release" | Base ports them only after the big release. |
 | 24/12, 6:32 PM | Older email asks | "Yes, delete the 4" | Delete Malad and Andheri 4:51 PM, Kemps Corner 4:27 PM and 4:51 PM. |
 | 24/12, 6:33 PM | posx-comet-backend #521 | "Yes, reopen it" | Base reopens #521; nothing else changes. |
+| 24/12, 6:35 PM | PRs Comet closes at 7:54 PM | "Yes, reopen all three" | Base reopens posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 right after Comet closes them. |
 
 Answers I gave (my reading, not his words):
 
@@ -1040,6 +1041,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:32 PM | Darzi | Question 95: delete the 4 older email asks | His answer: "Yes, delete the 4". The page sends it to Darzi. |
 | 24/12, 6:33 PM | Base | Question 94: reopen #521 | His answer: "Yes, reopen it". The page sends it to Base. |
 | 24/12, 6:34 PM | Base | #521 reopened; 3 more PRs close at 7:54 PM | Base: #521 open again (branch restored, same commit). The bot stopped its work on it. Comet's server runs the old version and will close #522, posx-comet-admin #139 and posx-comet-store #308 at 7:54 PM. |
+| 24/12, 6:35 PM | Base | Question 97: reopen all three after 7:54 PM | His answer: "Yes, reopen all three". The page sends it to Base. |
 
 ## Heavy jobs
 
