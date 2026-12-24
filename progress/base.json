@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:14 AM IST",
-  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse and Shopify one token; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 1:26 AM IST",
+  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse, Shopify one token and /update; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -663,6 +663,24 @@
         {
           "n": 0,
           "t": "One Shopify token; every write waits for approval",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "update-writes-shape",
+      "name": "/update writes the new files",
+      "branch": "feat/update-writes-shape",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "In this release",
+      "issues": [
+        {
+          "n": 0,
+          "t": "/update cleans old write settings in client repos",
           "s": "building"
         }
       ],
