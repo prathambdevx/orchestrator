@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:15 PM IST.
+Last update: 24/12/2026, 4:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -41,6 +41,8 @@ Last update: 24/12/2026, 4:15 PM IST.
 | 79 | Mridul's board login | Darzi | How should Mridul get the own board login? It can approve plans with money and stock. In #desk-approvals the other people in the channel could also sign in as Mridul, and the approval would show Mridul's name. | Send it to Mridul by DM: only Mridul then has it | Darzi | Mridul cannot use the board | *Send it to Mridul by DM // Post it in #desk-approvals // Not now |
 | 80 | New password for the view-only login | Darzi | Replace the short password of the view-only board login with a long one? The board is open to the internet, so the short password can be guessed, and tickets can then be read. The login cannot approve anything. Jinang would need the new password. | Yes | Darzi | nothing | *Yes, replace it // Keep it |
 | 81 | Teach Darzi: move items after a late staff email | Darzi | May Darzi learn this rule? After it saves a staff email on an Eshopbox item that is stuck at pre-confirmed pending, the same plan also moves the item to Ordered, and Darzi never says that it moves by itself. It stops the repeat today, before the Enigma code is fixed. The move still goes through approval. | Yes | Darzi | new cases stay stuck until someone moves them | *Yes, teach it // No, wait for the Enigma fix |
+| 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
+| 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -650,6 +652,14 @@ Last update: 24/12/2026, 4:15 PM IST.
 
 > @kalaghodastore done, the 3 items in IND-475872 and IND-475878 are now at ordered. eshopbox has already packed them, so they will ship from there; nothing needed from your side.
 
+### Draft 35, Correction to the DLF Midtown store (NOT sent)
+
+> @DLF Midtown , The dark blue gingham check shirt 38 in IND-475907 is at ordered now. Eshopbox has packed it and will ship it from there.
+
+### Draft 36, Ask 4 stores for the staff email (NOT sent)
+
+> @<store> , No staff member is saved on <orders>, so the items can't move to ordered. Who sold them? pls send their bombayshirts email.
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -948,6 +958,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:14 PM | Darzi | His yes to teach the rule, and a question | Question 81: "Yes teach it , but after code fix will it happen on its own". Asked Eshopbox how the fix would behave. |
 | 24/12, 4:15 PM | Eshopbox | His yes for the routing retry fix | Question 78: "Yes, build it". Staging only. The page sends it to Eshopbox. |
 | 24/12, 4:15 PM | Eshopbox | Find the staff email for the 10 items | Pratham to Eshopbox from the page: "try to find the correct staff email for all of them". |
+| 24/12, 4:17 PM | Darzi | Two store posts from Darzi | Darzi: a correction to DLF Midtown (IND-475907), and a question to 4 stores for the staff emails. Both need his yes. |
 
 ## Heavy jobs
 
