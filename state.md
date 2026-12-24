@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:18 PM IST.
+Last update: 24/12/2026, 1:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -693,6 +693,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:15 PM | Darzi | Reply to Raj (question 55) | Pratham changed it from the page: no greeting, we do not add the key to the POS AWS account (Raj does that), only give the details and confirm the IPs. Darzi writes a new draft. Nothing is sent. |
 | 24/12, 1:15 PM | Darzi | Reply to Raj, second draft | New draft on Pratham's page: no greeting, the details, the IP question. The key is a placeholder until sending. Not sent. |
 | 24/12, 1:18 PM | Darzi | Reply to Raj, third draft | Pratham: do not hide the key, Raj adds it in the POS AWS account; and what is the mobile number. The number was only an example and is now written in words. The key goes in when the message is sent. Not sent. |
+| 24/12, 1:20 PM | Darzi | Reply to Raj: his words from the page | 1:19 PM, to the Orchestrator: "yes approved send to both him in dm and in another channel he just tagged me in reply int hat thread". Darzi needs his yes in its own terminal (question 56). For the channel thread, Darzi first checks who can read it; the Orchestrator advises no key there. |
 
 ## Heavy jobs
 
