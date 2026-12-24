@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:20 PM IST.
+Last update: 24/12/2026, 10:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1112,6 +1112,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:19 PM | Base | TWT side fixed; a secret in twt-infra | Agents - Client: TWT already had the read-only policy and 4 repos; added the firewall name to the aws plugin (companyOS-twt-brain 2210fd2, not yet live at 10:19 PM). twt-infra not added (repo rule). twt-infra alerts_lambda.tf:42 holds a Slack webhook URL in plain text. Question 104 moved to Agents - Client. (Withdrawn: question 104.) |
 | 24/12, 10:20 PM | Base | Question 107: shared Pulse token | His answer: use the shared token; the code keeps the bot to its project. The page sends it to Base. |
 | 24/12, 10:20 PM | Base | Question 108: Rachit does it | His answer: "Rachit does it, msg him in mokobara devs channel". The page sends it to Agents - Client. I asked it to check first that only DevX people are in that channel, since the message names two other clients. |
+| 24/12, 10:21 PM | Base | Rachit asked for Eume and Comet AWS access | Agents - Client posted in mokobara-devs at 10:21 PM (5 DevX members plus the bot, not shared outside): https://devxconsultancy.slack.com/archives/C0CNA06QWE4/p1798131070490849. The 14 checks run again when Rachit reports done. |
 
 ## Heavy jobs
 
