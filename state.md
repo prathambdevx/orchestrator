@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:18 PM IST.
+Last update: 24/12/2026, 9:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1083,6 +1083,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:13 PM | Darzi | Darzi's two fixes live; video port question | Darzi: both fixes live 9:12 PM (25567dc3). Asks to port video reading from base; Darzi sees only a video's file name. Stores sent 6 videos in 5 tickets. |
 | 24/12, 9:16 PM | Base | New Sensory brain repo, Rachit admin | Pratham from the page: make a GitHub repo for the Sensory brain, our naming, link, Rachit Shah as owner. Passed to Base (private, devx-commerce, admin role for Rachit). |
 | 24/12, 9:18 PM | Base | Sensory brain repo created | https://github.com/devx-commerce/companyOS-sensory-brain, private, rachitshah-devx has admin (no invite pending). Empty; setup needs Sensory's answers. |
+| 24/12, 9:28 PM | Base | #600: 13 faults fixed, re-check | From Base: all 13 review faults fixed (22636bc92); reviewers check the fixes, then one sign-off. |
 
 ## Heavy jobs
 
