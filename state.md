@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:32 PM IST.
+Last update: 24/12/2026, 10:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -60,6 +60,7 @@ Last update: 24/12/2026, 10:32 PM IST.
 | 108 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same checks again. It needs your AWS login for each account. | Yes, both | Agents - Client | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
 | 109 | Slack webhook written in twt-infra | Base | twt-infra has a Slack webhook address written in plain text (alerts_lambda.tf line 42). Anyone with the repo can post to that Slack channel. Should Agents - Client make a new one, keep it in Secrets Manager and turn the old one off? Not tested whether the old one still works. | Yes | Agents - Client | nothing | *Yes, replace it // No, leave it |
 | 110 | Tell Kaushal to hold the Comet access | Base | Comet's AWS account is shared with other clients, so full read access would show Comet's agent their infrastructure (base issue #606). Kaushal still has the open request. May Agents - Client post this in the comet-devs thread as you? draft 39 | Yes: do not turn it on until base can limit it | Agents - Client | Kaushal may turn it on | *Yes, send it // Change it first // No |
+| 111 | #606 in the next release | Base | Should the shared AWS account fix (#606) go in the next release? It is built in the same branch as #605, which you already put in this release. Eume and Comet can get AWS access only after it. It adds build and review time. | Yes | Base | release plan; Eume and Comet access | *Yes, in the next release // No, right after it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1126,6 +1127,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:27 PM | Base | Eume and Comet share an AWS account: hold the access | Rachit: Eume and Comet share one AWS account with other clients, so full read access would show each agent the others' infrastructure. Rachit held both and opened companyOS-base #606. Base told. Agents - Client asked Rachit who picks #606 up. |
 | 24/12, 10:32 PM | Base | Base: AWS plugin stays off for Eume and Comet until #606 | Base withdrew its yes (shared AWS account). #606 has no builder yet. #600 second round of fixes in review; #605 and Pulse building. |
 | 24/12, 10:32 PM | Base | He picks up #606; database question | Pratham from the page: tell Rachit he picks up #606 and start fixing; check whether shared accounts have a similar database problem, ask Rachit only if needed. Base builds, Agents - Client informs and checks. |
+| 24/12, 10:33 PM | Base | #606 in one branch with #605 | From Base: building #605 and #606 together, security review to follow. |
 
 ## Heavy jobs
 
