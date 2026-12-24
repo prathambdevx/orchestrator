@@ -437,7 +437,8 @@ class Handler(http.server.BaseHTTPRequestHandler):
         if page:
             with open(page, encoding="utf-8") as f:
                 # Its own origin: a script in a progress page can never read the key or send an answer.
-                return self.reply(200, f.read(), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"), *FRAME.items()))
+                # Room beside the theme toggle for the wrapper's Refresh button.
+                return self.reply(200, f.read().replace('<button class="tgl" id="tg"', '<span style="width:34px;flex:none"></span><button class="tgl" id="tg"'), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"), *FRAME.items()))
         self.reply(404, "{}")
 
     def do_POST(self):
