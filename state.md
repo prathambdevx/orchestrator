@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:27 AM IST.
+Last update: 25/12/2026, 4:40 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1247,6 +1247,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:15 AM | Base | #607 finish 7:15, skills 7:40 | Shopify fixing 5:00, #612 5:30, Pulse 6:10, overall 10:00. |
 | 25/12, 4:15 AM | Base | Q111: #606 already done | Pratham asked if 606 is done: yes, merged with #605 (fac863c6d), not released. Question closed. |
 | 25/12, 4:27 AM | Base | #612 in review | Built and tested: 273 simulated conversations against the old version, production unchanged. Finish 5:30. |
+| 25/12, 4:40 AM | Base | Shopify merged 4:40 | Merged (88031de5d), not released. #607 in review (131/131 route tests). Others unchanged; overall 10:00. |
 
 ## Heavy jobs
 

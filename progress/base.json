@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 4:27 AM IST",
+  "updated": "25/12/2026, 4:40 AM IST",
   "release": "Live: v0.3.42. Estimate (25/12): all merged by 7:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
@@ -659,14 +659,14 @@
       "name": "Shopify: one token",
       "branch": "feat/shopify-one-token",
       "level": "L3",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "Signed off; 5 small fixes, then merge",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Merged to main (88031de5d), not released",
       "issues": [
         {
           "n": 0,
           "t": "One Shopify token; every write waits for approval",
-          "s": "fixing"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -736,13 +736,13 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Build",
-      "stageNote": "In this release",
+      "stage": "Review",
+      "stageNote": "131 of 131 route tests pass; 2 reviewers",
       "issues": [
         {
           "n": 607,
           "t": "UAT database route for each client in a shared account",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
