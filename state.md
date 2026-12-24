@@ -651,6 +651,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:04 PM | Eshopbox | Mail to Amol and Mayur (question 52) | Pratham adds a recipient: "tag Mayur and Shivani Karwa as well". The text is unchanged. Eshopbox looks up Shivani's address; then one last yes with the full list of recipients. |
 | 24/12, 1:04 PM | Eshopbox | Mail to Amol, Mayur and Shivani: last yes | Eshopbox found Shivani's address in a real mail. Recipients and full text are on Pratham's page. Not sent. |
 | 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54); call with Shivani | Yes from Pratham: send it now. Not confirmed as sent yet. The Orchestrator booked a call with Shivani on his word: 24/12, 1:15 to 1:45 PM, invite sent; Shivani has not accepted yet. |
+| 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54) | Sent 1:06 PM in the thread "Re: Unfulfilled Orders"; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
 
 ## Heavy jobs
 
