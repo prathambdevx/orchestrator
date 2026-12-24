@@ -36,6 +36,8 @@ Last update: 24/12/2026, 4:12 PM IST.
 | 74 | Merge the generic reply in Darzi | Darzi | Merge the reply change in Darzi? "Checking the order now, I'll come back here." becomes "Checking now, I'll come back here.", with a test. You asked for it already; this click reaches Darzi directly, and Darzi needs that before it changes what stores read. | Yes | Darzi | the merge | *Yes, merge it // No |
 | 75 | Staging PRs for the Eshopbox stock fix | Eshopbox | May Eshopbox raise and merge the staging pull requests of the new-POS stock fix, so it can be tested on UAT? The switches stay off in prod. The first review found no harmful fault and all tests pass. The second sign-off is still to come. | Yes, after the sign-off is clean | Eshopbox | the UAT test | *Yes, after the sign-off is clean // Show me the test page first // No |
 | 76 | Store reply: 3 items are Ordered | Eshopbox | Post draft 34 as Darzi in the store's thread? You saw this text in the Eshopbox session but did not approve it. Darzi was told to hold it. | Yes | Darzi | the store waits for an answer | *Yes, post it // Change it first // No, do not post |
+| 77 | Prod: set 11 packed items to Ordered | Eshopbox | Set 11 more Eshopbox items to Ordered in prod Enigma (orders IND-475833, 475861, 475907, 475909, 475912)? Same problem as the 3 you approved: a staff email was missing on 23/12, routing stopped at 6 AM, and Eshopbox has already packed them. One status update per item. It is a prod write. | Yes | Eshopbox | 11 packed items | *Yes, update the 11 items // No, do not change prod |
+| 78 | Fix: routing never retries Eshopbox items | Eshopbox | Should Eshopbox build a fix for the cause? When routing fails and the 6 AM job moves an item to pre-confirmed pending, routing never tries it again, so packed items stay stuck. This is Enigma issue 75. The build goes to staging only. | Yes, build it | Eshopbox | this will happen again | *Yes, build it // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -933,6 +935,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:09 PM | Eshopbox | His yes to post the store reply | Question 76: "Yes, post it". The page sends it to Darzi; not confirmed posted yet. |
 | 24/12, 4:11 PM | Darzi | Store reply posted; reply change and flagged approval merged | Darzi's report: reply posted 4:10 PM; 789c32f1 merged 4:11 PM, not live until the server is idle. Test slot free. Darzi's earlier message to the store of IND-475907 was wrong; a correction follows after the Eshopbox lines are moved. |
 | 24/12, 4:12 PM | Base | Release blocker: program does not start on Linux | Base: a release-style build of main 4deba2654 made on the Mac fails on Linux (SyntaxError: 'le'). Live v0.3.42 not affected. Other Linux checks passed; a code-fix run can still create a .git folder through Python (the later check refuses the change). |
+| 24/12, 4:12 PM | Eshopbox | 11 more stuck Eshopbox items | Eshopbox (read-only): same cause as the 3 items; packed already. Lines 1104300-02, 1104226, 1104228, 1104347, 1104349-50, 1104356-58. Also: IND-476070 (2 lines) needs a staff email before 6 AM; Enigma bug #75 (no retry) needs his yes for a code fix. |
 
 ## Heavy jobs
 
