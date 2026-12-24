@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:04 PM IST.
+Last update: 24/12/2026, 10:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1100,6 +1100,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:01 PM | Base | Eume AWS test: 2 of 14 work | Logs search works; 12 checks fail with 'Unable to locate credentials'. Eume's bundle has no aws plugin (TWT has it). Server role policy not checked. |
 | 24/12, 10:02 PM | Base | Same AWS test on Comet | Pratham from the page: do the same testing for Comet. Passed to Base (test channel only, read-only). |
 | 24/12, 10:04 PM | Base | Comet AWS test: 1 of 14 works | Same cause as Eume: no aws plugin. Comet's Logs Insights also fails (not checked why). Question 103 replaced by one for both clients, plus one about the setup default. (Withdrawn: question 103.) |
+| 24/12, 10:08 PM | Base | Same AWS test on TWT | Pratham from the page: test in TWT as well. Passed to Base. |
 
 ## Heavy jobs
 
