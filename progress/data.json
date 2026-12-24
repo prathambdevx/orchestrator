@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 12:42 PM IST",
+  "updated": "24/12/2026, 12:48 PM IST",
   "release": "Live: the developer list, the prod PR step, and the PR layout with the phone mask",
   "stages": [
     "Plan",
@@ -138,9 +138,9 @@
       "name": "Stock warning in desk-ops",
       "branch": "",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Sign-off",
-      "stageNote": "Signed off (dbfbd078); waits for Pratham's yes to merge and switch on",
+      "stageNote": "His yes to question 43; Darzi merges it and switches it on",
       "issues": [
         {
           "n": 7,
