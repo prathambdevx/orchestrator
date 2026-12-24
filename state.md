@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 5:40 PM IST.
+Last update: 24/12/2026, 5:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -995,6 +995,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:37 PM | Base | Long messages: 2 small faults left | From Base, 5:39 PM: works with the real model (27 runs correct, Slack simulated); 2 blocking faults left (a login inside a link; words changed without telling). |
 | 24/12, 5:38 PM | Eshopbox | UAT passed; prod merges running | Eshopbox: stock fix and staff-email UAT passed; merging on his 'if the staging test has passed then merge to prod' (said to Eshopbox). Proxy #500 merged (23b975d, deploying); then #2844, then #2845. #75 (#2846) held: not tested on UAT. Switch stays off until a separate yes; second switch stays off (S9 failed to restock on a Shopify cancel). |
 | 24/12, 5:40 PM | Darzi | MSG91: whitelist both server IPs | Pratham from the page: add UAT and prod IPs in his open MSG91 tab. Passed to Darzi. |
+| 24/12, 5:43 PM | Eshopbox | HTML page for the stock fix opened | Eshopbox: opened in Chrome at 5:45 PM: bsc-enigma/docs/html/eshopbox/newpos-fc-stock-fix.html. Proxy release running; #2844 and #2845 next; switch question after. |
 
 ## Heavy jobs
 
