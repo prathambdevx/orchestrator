@@ -2,7 +2,7 @@
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
   "updated": "25/12/2026, 12:13 AM IST",
-  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600. To finish: #602, #603, #604, approved deletes, the AWS reads (#605, #606) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
+  "release": "Live: v0.3.42. Next release: in preparation. Merged and waiting: #600. To finish: #602, #603, #604, approved deletes, AWS reads (#605, #606) and Pulse; then one full test run, the Linux check and the release notes. The release itself waits for Pratham's word and his npm approval.",
   "stages": [
     "Plan",
     "Build",
@@ -473,7 +473,7 @@
       "level": "",
       "active": false,
       "stage": "Plan",
-      "stageNote": "#600 is merged; this waits its turn",
+      "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
       "issues": [
         {
           "n": 601,
@@ -545,7 +545,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Simpler rule: never delete an unmerged branch",
+      "stageNote": "Building the simpler rule: an unmerged branch is never deleted",
       "issues": [
         {
           "n": 602,
@@ -563,7 +563,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "One small fault from the last fix",
+      "stageNote": "Fixing one small fault from the last fix",
       "issues": [
         {
           "n": 0,
@@ -581,7 +581,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "One fault: an answer to the store could be lost",
+      "stageNote": "Fixing the last fault and joining with #600",
       "issues": [
         {
           "n": 603,
@@ -599,7 +599,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "7 points fixed; check then sign-off",
+      "stageNote": "7 points fixed; reviewer checks them",
       "issues": [
         {
           "n": 604,
@@ -617,7 +617,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Project wall held; fixing assign, mention, plan, client-mail faults",
+      "stageNote": "Fixing 9 points of two reviews; the wall between projects held",
       "issues": [
         {
           "n": 0,
@@ -635,7 +635,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "14 of 14 reads match AWS on TWT; two wordings left",
+      "stageNote": "14 of 14 reads match TWT's real AWS; correcting two wordings",
       "issues": [
         {
           "n": 605,

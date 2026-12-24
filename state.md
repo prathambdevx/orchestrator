@@ -1149,6 +1149,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:00 AM | Base | #603 in fix review; AWS reads proven on TWT | #603: 4 points fixed, 6 of 6 real-model cases right. #605/#606: review points fixed; all 14 reads answered and matched AWS on TWT (read only); two wordings left. |
 | 25/12, 12:09 AM | Base | #604 in fix review | #604: all 7 points fixed, check of the fixes then sign-off. #603: one fault left (an answer to the store could be lost), joining with #600. |
 | 25/12, 12:13 AM | Base | He asked for the loop page | Pratham from the page to Base: update loop html. Rebuilt at this time; #600 removed from the release list as merged. |
+| 25/12, 12:13 AM | Base | Loop page: Base's corrections | Release line and stage notes set as Base gave them. |
 
 ## Heavy jobs
 
