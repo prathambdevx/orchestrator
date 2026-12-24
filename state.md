@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:19 PM IST.
+Last update: 24/12/2026, 6:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -760,6 +760,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:10 PM | Stores waiting for Ordered | "make sure all stores that wanted to move something to oredered that step darzi does for them and replies to them" | Darzi moves the items (after checking state per item) and replies in each thread. |
 | 24/12, 6:12 PM | Agent closing PRs | "agent should never close PR on its own even if no one merges it , its fine keep it open it doesnt matter" | The agent never closes a PR by itself; base gets fixed. |
 | 24/12, 6:16 PM | Wrong email asks in store threads | "why did it ask again if its possible for us to move to ordered withotu staff email delete thst mag sand send correct msg for all threads" | Darzi deletes its email asks and posts the correct message in each thread. |
+| 24/12, 6:20 PM | New-POS stock switch | "Yes, turn it on" | eshopbox.newPosFcStock.enabled = true in prod; the second (Shopify cancel) switch stays off. |
 
 Answers I gave (my reading, not his words):
 
@@ -1023,6 +1024,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:16 PM | Darzi | Darzi asked for the email again | Pratham from the page, with a screenshot: a second email ask was posted in Malad IND-476049 (about 6:12 PM). He wants it deleted and the correct message sent in all threads. Passed to Darzi; cause asked. |
 | 24/12, 6:18 PM | Darzi | 7 items moved to Ordered; repeat ask deleted | Darzi: 7 items moved about 6:16 PM and read back on prod; stores replied. Cause of the repeat ask: the step that sends open questions (lowNotes > postAsk, src/tickets/auto.ts:485) posted an old question although the planner said nothing new is posted. Andheri: a wrong 6:08 PM message corrected at 6:18 PM. |
 | 24/12, 6:19 PM | Eshopbox | Stock fix released; switch off; turn-on question | Eshopbox: proxy #500 (6:02), staff email #2844 (6:01), stock fix #2845 (6:18 PM) live. Switch off, no row. #2846 held. |
+| 24/12, 6:20 PM | Eshopbox | Question 96: turn the stock switch on | His answer: "Yes, turn it on". The page sends it to Eshopbox; not confirmed done. |
 
 ## Heavy jobs
 

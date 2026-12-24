@@ -1,10 +1,10 @@
 # Eshopbox
 
-Updated 24/12/2026, 6:19 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 6:20 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** releases the stock fix; teaches Darzi the stock rules (what is true now, and what changes when the switch is on).
+- **Current work:** turns on the new-POS stock switch (his yes) and watches the first real rows.
 - **Last result:** 6:18 PM: the stock fix is released to prod, switched off.
-- **Waits for Pratham:** the switch-on yes, the correction to Mittal (question 67) and the short reply to Shivani (63).
+- **Waits for Pratham:** the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
 - **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`
