@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 11:43 PM IST",
+  "updated": "24/12/2026, 11:55 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation. To finish: #600, #602, #603, #604, approved deletes, the AWS reads (#605) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -563,12 +563,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Six points fixed; security check of the fixes",
+      "stageNote": "One small fault from the last fix",
       "issues": [
         {
           "n": 0,
           "t": "An approved SQL delete is refused by the write login",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -617,12 +617,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Built; 25 of 26 reads on UAT; reviews run",
+      "stageNote": "Project wall held; fixing assign, mention, plan, client-mail faults",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
