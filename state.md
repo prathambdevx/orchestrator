@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:12 PM IST.
+Last update: 24/12/2026, 2:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -25,7 +25,6 @@ Last update: 24/12/2026, 2:12 PM IST.
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 58 | Fix a limit before Darzi stops | Darzi | Darzi is not slow: a simple command takes about 1.5 s. But it is close to a second fault that Base already fixed. Darzi passes its settings to each run in one piece, and Linux allows only so much: it is at 87% of the limit, and it grows each day. At 100% no run starts and Darzi answers nobody. May Darzi merge the fix from Base, after its tests, review and security review? | Yes: it is the same fix that Base made on 22/12, and a full stop would be silent until somebody asks Darzi | Darzi | the merge of this fix | *Yes, merge it after the tests and reviews // Show me the change first // No |
-| 59 | STO mail to Shivani with the latest document | Eshopbox | Send draft 24 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: Eshopbox-QA-Failed-Calls-21-12-2026.docx, the latest Word document. It lists 8 open points. | Yes | Eshopbox | the STO work | *Yes, send it as it is // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -746,6 +745,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:06 PM | Eshopbox | STO mail to Shivani with the latest Word document | Draft ready in Eshopbox and on Pratham's page. Not sent. |
 | 24/12, 2:12 PM | Base | v0.3.42 on npm, not on any client | Base's report: on npm as latest at 2:10 PM. Roll-out waits for question 53. |
 | 24/12, 2:12 PM | Eshopbox | New POS does not reduce Shopify stock: message to Jinang posted | Eshopbox's report: posted in #bsc-retailos-internal at 2:12 PM on Pratham's "yes send it". Affected: BLACK-M and NAVY-40. The Orchestrator asks Eshopbox if the two mails to Eshopbox now need a correction. The PO/STO mail to Shivani still waits for his yes. |
+| 24/12, 2:14 PM | Eshopbox | Stock-too-high cause is on our side; Shivani mail needs a newer document | Eshopbox's report: new POS orders never took stock off in Shopify (NAVY-40 proven; BLACK-M likely, exact count not proven). Call with Shivani at 1:38 PM: verbal OK for -RM orders on channel CH10740; Pratham said he sends a mail with the updated Word document. So the old draft with the 21/12 file is taken off the page. Correction drafts are in Eshopbox's terminal. Nothing sent. (Withdrawn: question 59.) |
 
 ## Heavy jobs
 
