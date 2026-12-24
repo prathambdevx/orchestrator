@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:42 PM IST.
+Last update: 24/12/2026, 4:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,8 @@ Last update: 24/12/2026, 4:42 PM IST.
 | 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
 | 87 | How to post the 4 store questions | Darzi | How should the 4 store questions be posted in #technology-questions? Darzi's board can only reply in an existing thread, and these orders have none. Posting straight from Darzi's server breaks your rule that Darzi replies are never posted through the server, so it needs your explicit yes. IND-476070 can get stuck from about 2 AM. | Once, from Darzi's server, as Darzi: the stores see Darzi, and you approved the text | Darzi | 10 packed items and IND-476070 | *Yes, this once from Darzi's server // From my Slack account, with Darzi tagged // I post them myself |
-| 88 | Darzi asks stores by itself | Darzi | Should Darzi ask the store by itself whenever an order has no staff email? Today it does not, and somebody has to notice. It needs a small code change in Darzi. | Yes | Darzi | nothing today | *Yes, build it // Not now |
+| 89 | Automatic email ask: build or not | Darzi | Should Darzi still ask stores by itself when a staff email is missing? Darzi counted: none in about 1,800 store orders from 17 to 22 December, 17 on 23 December, 3 today and none since 1:33 PM. It looks temporary: Shopify POS stopped offering staff assignment (not proven order by order). | Do not build: ask only for the affected orders, and count again tomorrow | Darzi | nothing today | *Do not build, count again tomorrow // Build it, a reply needs no tag |
+| 90 | Ask the stores about 6 more orders | Darzi | May Darzi ask the stores about 6 more stuck orders that it had missed? Noida IND-475837, Andheri IND-475915, Gurugram IND-475922 and IND-475937, Kemps Corner IND-475961, Malad IND-476049. None is with Eshopbox. Same text as before. Gurugram and Kemps Corner use their existing threads; the other three need one post each from Darzi's server. | Yes | Darzi | 6 stuck orders | *Yes, ask them // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -975,6 +976,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:28 PM | Darzi | 4 store questions posted | Darzi's report: posted 4:27 PM, once each, read back. Darzi watches the threads and saves emails under normal approval. |
 | 24/12, 4:36 PM | Base | Loop changes from Base | From Base at about 4:35 PM. |
 | 24/12, 4:42 PM | Base | Base loop states at 4:43 PM | From Base, written to the progress page. #560 and #575 passed on the Linux server today. |
+| 24/12, 4:47 PM | Darzi | Missing staff email looks temporary; 6 more orders | Darzi counted on prod: 0 of about 1,800 orders 17-22/12; 17 on 23/12; 3 on 24/12, none since 1:33 PM. Likely cause (not proven): Shopify POS stopped offering staff assignment. Question 88 replaced. (Withdrawn: question 88.) |
 
 ## Heavy jobs
 
