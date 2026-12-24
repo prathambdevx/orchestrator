@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:05 AM IST.
+Last update: 25/12/2026, 1:06 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -803,6 +803,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:32 PM | #606 | "inform rachit that im picking this issue and start fixing" | Pratham takes #606; Base builds it. |
 | 24/12, 10:37 PM | While he rests (24/12, about 10:36 PM) | "try to not ask me any quesitons and make sure base keeps on doing its work and keeps the blocked answers for later" | Hold questions; work goes on; no release, post or access change without his word. |
 | 25/12, 12:58 AM | Who creates Pulse cards without approval | "csms ... should be allowed to create pulse cards without anyone's approval, developers hould be allowed too" | A per-client csm list plus developers create cards with no approval, from any channel. |
+| 25/12, 1:06 AM | Pulse csm design | "ok i agree with ur pulse design" | plugins.json pulse projectId plus csm list; create skips approval for developers and CSMs. |
 
 Answers I gave (my reading, not his words):
 
@@ -1166,6 +1167,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:59 AM | Base | CSM list for Pulse being built | Base builds it in this release: plugins.json pulse config projectId plus csm names (matched to real Slack accounts). Developers and CSMs create cards without approval from any channel or DM (not in answer mode). Other changes and client-mailing cards still need Approve. Also fixing 'fix this <link>' and a parent delete removing child cards without saying so. |
 | 25/12, 1:01 AM | Base | #605 and #606 merged | Merged to main as fac863c6d at 1:00 AM, not released. Approved deletes: sign-off done, merging next. Pulse, #603, #604 fixing. |
 | 25/12, 1:05 AM | Base | Approved deletes merged | Merged to main at 1:05 AM, not released. Left before the full test run: #603, #604, Pulse. At the release, each live client database needs DELETE for the write login; needs his yes then. |
+| 25/12, 1:06 AM | Base | He agrees with the Pulse design | Pratham to Base from the page. |
 
 ## Heavy jobs
 
