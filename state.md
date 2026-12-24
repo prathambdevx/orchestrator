@@ -745,6 +745,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:05 PM | Base | v0.3.42 released on GitHub, not on any client | Base's report: tag commit 9f80fa23a; suite ended 2:00 PM with 17 failures and 8 errors in 7 files, which all pass when run alone. npm publish waits for Pratham's sign-in (page open in the work profile). Roll-out waits for question 53. |
 | 24/12, 2:06 PM | Eshopbox | STO mail to Shivani with the latest Word document | Draft ready in Eshopbox and on Pratham's page. Not sent. |
 | 24/12, 2:12 PM | Base | v0.3.42 on npm, not on any client | Base's report: on npm as latest at 2:10 PM. Roll-out waits for question 53. |
+| 24/12, 2:12 PM | Eshopbox | New POS does not reduce Shopify stock: message to Jinang posted | Eshopbox's report: posted in #bsc-retailos-internal at 2:12 PM on Pratham's "yes send it". Affected: BLACK-M and NAVY-40. The Orchestrator asks Eshopbox if the two mails to Eshopbox now need a correction. The PO/STO mail to Shivani still waits for his yes. |
 
 ## Heavy jobs
 
