@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:06 PM IST.
+Last update: 24/12/2026, 1:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -652,6 +652,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:04 PM | Eshopbox | Mail to Amol, Mayur and Shivani: last yes | Eshopbox found Shivani's address in a real mail. Recipients and full text are on Pratham's page. Not sent. |
 | 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54); call with Shivani | Yes from Pratham: send it now. Not confirmed as sent yet. The Orchestrator booked a call with Shivani on his word: 24/12, 1:15 to 1:45 PM, invite sent; Shivani has not accepted yet. |
 | 24/12, 1:06 PM | Eshopbox | Mail to Amol, Mayur and Shivani (question 54) | Sent 1:06 PM in the thread "Re: Unfulfilled Orders"; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
+| 24/12, 1:09 PM | Eshopbox | Call with Shivani renamed | Now "Eshopbox Stock Sync", 1:15 to 1:45 PM, same link. Pratham's word from the page. |
 
 ## Heavy jobs
 
