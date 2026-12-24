@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 7:37 PM IST.
+Last update: 24/12/2026, 7:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -770,6 +770,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:33 PM | posx-comet-backend #521 | "Yes, reopen it" | Base reopens #521; nothing else changes. |
 | 24/12, 6:35 PM | PRs Comet closes at 7:54 PM | "Yes, reopen all three" | Base reopens posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 right after Comet closes them. |
 | 24/12, 6:39 PM | SQL deletes | "what iwa nted is that even the delete calls should hve been sent to approval" | A delete goes to approval like other writes, and an approved delete must work. |
+| 24/12, 7:39 PM | Darzi's two reply faults | "Yes, fix both ask base as well if it hs this bug" | Darzi fixes both; Base checks and fixes the same if it has them. |
 
 Answers I gave (my reading, not his words):
 
@@ -1054,6 +1055,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 7:01 PM | Eshopbox | Correct the time of the second switch | Eshopbox wrote 7:20 PM, but the message arrived about 7:00 PM, so the switch went on before 7:01 PM. |
 | 24/12, 7:02 PM | Eshopbox | Restock question; second switch time | Eshopbox: the second switch went on about 7:00 PM (not 7:20). New question on the UAT restock finding. |
 | 24/12, 7:37 PM | Base | Base states at 7:38 PM | Approved deletes in review; #602 and #600 code finished, last tests. Base may run two tests again. |
+| 24/12, 7:39 PM | Darzi | Question 98: fix both faults, and check base | His answer: "Yes, fix both ask base as well if it hs this bug". The page sends it to Darzi; I asked Base to check both. |
 
 ## Heavy jobs
 
