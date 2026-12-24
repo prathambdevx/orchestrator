@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:14 AM IST.
+Last update: 25/12/2026, 1:18 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1176,6 +1176,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:10 AM | Base | Shopify token questions | Pratham asked Base: does base alone stop writes with the client's full-scope Shopify token; how would a client set up a read-only app; how would approved writes work later. Base answers; suggestion only. |
 | 25/12, 1:10 AM | Base | Shopify tokens: Base's answers | Agent never gets the token; writes need a second secret (writeSecret) and an Approve. Suggestion: a read-only app at setup, a write app later. Gap: new Shopify apps (since 01/01/2026, per Base's reading of Shopify docs) give 24-hour tokens; base accepts only fixed tokens. |
 | 25/12, 1:14 AM | Base | New loop: Shopify one token | Base reports he decided in its session: one Shopify admin token per client for reads and writes, every write waits for approval; second token optional. In this release. At rollout, clients whose token has write scopes get approved Shopify changes. 24-hour token question (116) still open. |
+| 25/12, 1:18 AM | Base | One-token safety answer | Base: all four clients are in propose mode (every write waits); Shopify on for Mokobara, Eume, Comet, off for TWT; no noClick list anywhere. Only the server holds the token. Remaining: merged plugin code could read server secrets. Security check will try to break it. |
 
 ## Heavy jobs
 
