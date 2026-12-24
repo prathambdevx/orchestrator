@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:21 PM IST.
+Last update: 24/12/2026, 1:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -713,6 +713,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:20 PM | Darzi | Reply to Raj: DM and thread in one question | Darzi found the thread: #bsc-retailos-internal, private, 31 members, nobody from outside. One question now covers both messages. Not sent. (Withdrawn: question 56.) |
 | 24/12, 1:21 PM | Darzi | Reply to Raj: yes to both messages | Pratham wrote to Darzi from the page at 1:21 PM: "yes send both" (DM with the real key, thread reply without it). Not confirmed as sent yet. (Withdrawn: question 57.) |
 | 24/12, 1:21 PM | Darzi | Reply to Raj sent | Darzi's report: DM and thread reply sent 1:21 PM; no key in the channel. The DM text is the one Pratham saw in Darzi's terminal, not compared with the page's draft. Open: Raj confirms the IPs, Pratham whitelists them in MSG91, then the DM with the key is deleted on his word. |
+| 24/12, 1:37 PM | Darzi | Does Darzi have the same slow-command fault as base? | Pratham asked from the page at 1:38 PM: Darzi talks to Base, and if Darzi has the same issue it fixes it and can port the code. Darzi measures first. No tests until Base's full suite ends. |
 
 ## Heavy jobs
 
