@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:57 AM IST.
+Last update: 25/12/2026, 2:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -70,6 +70,7 @@ Last update: 25/12/2026, 2:57 AM IST.
 | 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
+| 122 | Delete the duplicate 'sensory' row | Base | Type 'yes, delete sensory from the panel' in the Agents - Client session. It is safe: the row and its unused enrol link come from a link nobody used. It edits two files on the live admin server, with a backup, and it asks you to confirm once more. | Yes | Agents - Client | the duplicate row stays; its link works until 25/12 9:21 PM | *I typed it there // Leave the row |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1210,6 +1211,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:49 AM | Base | /update in review | Built and joined with main. All times unchanged. |
 | 25/12, 2:54 AM | Base | Skills check waits to merge last | Fixes done and checked; merges last. 18 earlier changes still need skill text or a written reason. All times unchanged. |
 | 25/12, 2:57 AM | Base | Remove duplicate Sensory Studio entry | Pratham from the page with a screenshot: delete the not-reporting duplicate 'sensory' row. Passed to Agents - Client, which first checks whether the new Sensory setup reports as 'sensory'. |
+| 25/12, 2:58 AM | Base | Sensory duplicate: safe to delete, needs his yes there | 'sensory' is unused (from a link nobody used); Rachit's bot reports as sensory-studio. No delete button: files edited on the companyOS-admin server, with backup. Sensory brain pushed, agent deployed (v0.3.41, propose); aws and log plugins not on. |
 
 ## Heavy jobs
 
