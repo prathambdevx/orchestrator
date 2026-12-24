@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:59 AM IST.
+Last update: 24/12/2026, 12:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -20,7 +20,7 @@ Last update: 24/12/2026, 11:59 AM IST.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 34 | When Eshopbox stock is wrong | Eshopbox | This week Shopify said that Eshopbox had 1 shirt, but Eshopbox could not ship it. 8 customers bought it. This can happen again when Eshopbox's stock is wrong. What should we do? | Get a warning, and ask Eshopbox why it happened. With the warning, a person can stop the sale after the 2nd order, not after the 8th. | Eshopbox | the fix | *Send us a warning when it happens, and ask Eshopbox why // Enigma stops selling the item by itself (risk: it can hide shirts that we really have) // Only ask Eshopbox why |
+| 36 | Where the stock warning goes | Eshopbox | When Eshopbox says twice in 7 days that it cannot ship the same size, and Shopify still shows stock there, who gets a warning, and where? Enigma sends nothing to Slack today. New: the Darzi bot posts one message in a Slack channel, for example: "Eshopbox said it cannot ship BOM-XXX-M twice in 7 days, but Shopify still shows 1 unit. New orders may fail again. Please check the count with Eshopbox." Eshopbox gets nothing automatically: we write a mail to Mayur, and you see it before it goes. | Darzi posts it in `#desk-devs`, because you and the other three approvers already work there. If the BSC ops team should act on it, type the name of their channel instead. | Eshopbox | the warning | *Darzi posts it in #desk-devs, and you show me the mail to Mayur first // No warning, only the mail to Mayur // Do nothing |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -238,6 +238,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:58 AM | Eshopbox | Mail to Mittal (question 35) | Yes from Pratham to draft 6, sent from the page into the Eshopbox terminal. Waiting for the send time and the read-back. |
 | 24/12, 11:59 AM | Darzi | Wrong "Done" reply after a refusal (question 27) | Yes from Pratham, sent from the page: fix, review and merge. Waiting for Darzi's report. |
 | 24/12, 11:59 AM | Darzi | Does Base have the same bug? | His words to Darzi, from the page: "and also ask base session if it has the same bug". I read it as the wrong "Done" reply (question 27). Darzi asks Base. Waiting for the result. |
+| 24/12, 12:00 PM | Eshopbox | Mail to Mittal and the stock warning | Done: draft 6 sent at 11:58 AM IST, reply-all, read back, same text (Eshopbox's report). Question 34 is replaced: it now names the exact places for the warning. |
 
 ## Heavy jobs
 
