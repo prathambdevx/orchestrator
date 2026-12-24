@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:33 PM IST.
+Last update: 24/12/2026, 6:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -51,6 +51,7 @@ Last update: 24/12/2026, 6:33 PM IST.
 | 94 | Reopen posx-comet-backend #521 | Base | Should Base reopen posx-comet-backend #521, which Comet closed by itself today at 6:10 PM? | Yes: you want it kept open, and reopening changes no code | Base | nothing | *Yes, reopen it // No |
 | 95 | Delete the 4 older email asks | Darzi | Should Darzi also delete the 4 older email asks: Malad 4:51 PM, Andheri 4:51 PM, Kemps Corner 4:27 PM and 4:51 PM? It deleted only the repeat one in Malad. | Yes: they still ask for an email that is not needed | Darzi | nothing | *Yes, delete the 4 // No, keep them |
 | 96 | Turn on the new-POS stock switch | Eshopbox | Turn on the Eshopbox stock fix for new POS orders in prod? It is one database row (eshopbox.newPosFcStock.enabled = true), off again any time, picked up within 5 seconds. Then each new POS item Enigma sends to Eshopbox takes 1 off the Eshopbox stock in Shopify (about 34 a day), and it is put back if it moves to a store, is reallocated or is cancelled in Enigma before shipping. Known gap: a cancel made in Shopify does not put the unit back, so Shopify shows 1 less until Eshopbox's sync; this never oversells. UAT passed. | Yes: it stops the oversell, and it can be turned off at once | Eshopbox | the stock fix taking effect | *Yes, turn it on // Not yet |
+| 97 | Reopen 3 PRs after 7:54 PM | Base | At 7:54 PM IST today Comet (still on the old version) will close three of its own PRs: posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 (one change: a 20 second timeout). Base cannot stop it from outside. May Base reopen them right after? | Yes: nothing is lost, their exact commits are saved | Base | 3 PRs stay closed | *Yes, reopen all three // No, leave them closed |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1038,6 +1039,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:32 PM | Base | Question 73: copy Darzi's 3 fixes after the big release | His answer: "After the big release". The page sends it to Base. |
 | 24/12, 6:32 PM | Darzi | Question 95: delete the 4 older email asks | His answer: "Yes, delete the 4". The page sends it to Darzi. |
 | 24/12, 6:33 PM | Base | Question 94: reopen #521 | His answer: "Yes, reopen it". The page sends it to Base. |
+| 24/12, 6:34 PM | Base | #521 reopened; 3 more PRs close at 7:54 PM | Base: #521 open again (branch restored, same commit). The bot stopped its work on it. Comet's server runs the old version and will close #522, posx-comet-admin #139 and posx-comet-store #308 at 7:54 PM. |
 
 ## Heavy jobs
 
