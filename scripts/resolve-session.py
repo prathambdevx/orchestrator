@@ -3,9 +3,10 @@
 # Usage: resolve-session.py <name|alias|sessionId> [--json] | --all
 import glob, json, os, sys
 
-META = os.path.expanduser("~/Desktop/Repos/claude-session-manager/data/meta.json")
-SESSIONS = os.path.expanduser("~/.claude/sessions/*.json")
-MANAGED = ["Eshopbox", "Eshopbox Inventory", "Darzi", "Base", "Enigma Migration", "Orchestrator"]
+META = os.path.expanduser(os.environ.get("TEAM_META") or "~/Desktop/Repos/claude-session-manager/data/meta.json")
+SESSIONS = os.path.join(os.path.expanduser(os.environ.get("MON_SESSIONS_DIR") or "~/.claude/sessions"), "*.json")
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sessions.json")) as _f:
+    MANAGED = [s["name"] for s in json.load(_f)["sessions"]] + ["Orchestrator"]
 ALIASES = {"base session": "Base", "ticket desk prod": "Base", "ticket desk production": "Base",
            "inventory": "Eshopbox Inventory", "eshopbox inventory": "Eshopbox Inventory"}
 

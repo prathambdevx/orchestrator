@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The Orchestrator page at http://127.0.0.1:4340/. It reads every session, and types into one only when Pratham answers a question or writes a message there.
 Its Clean up button runs his own mac-cleanup script."""
-import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, sys, threading, time, urllib.parse
+import base64, hmac, http.server, importlib.util, json, os, re, secrets, shutil, subprocess, sys, threading, time, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
@@ -110,7 +110,7 @@ def sessions():
     out = []
     for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
         d = live.get(s["sessionId"])
-        row = {"name": s["name"], "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
+        row = {"name": s["name"], "owns": s.get("owns", ""), "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
                "progress": "/progress/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else "",
                "html": pages.latest(s["sessionId"], {os.path.realpath(p) for p in map(progress, PAGES) if p})}
         if d:
@@ -152,6 +152,7 @@ def collect():
 
     part("sessions", sessions, [])
     part("mac", mac, None)
+    part("outside", outside, [])
     try:
         state = read("state.md")
     except OSError:
@@ -309,6 +310,26 @@ def message(body):
                 {"at": time.time(), "to": to, "text": said})
 
 
+def team(body):
+    """Adds or removes a session with scripts/team.py, and leaves a line for the Orchestrator, which introduces it."""
+    do, name = body.get("do"), str(body.get("name") or "")
+    if do not in ("add", "remove") or name.startswith("-"):
+        return 400, "Choose a session first"
+    args = [do, name] + (["--owns", send.clean(str(body.get("owns") or ""))] if do == "add" else [])
+    r = subprocess.run([sys.executable, os.path.join(REPO, "scripts", "team.py"), *args], capture_output=True, text=True, timeout=90)
+    if r.returncode:
+        return 409, (r.stderr.strip().splitlines() or ["Not changed"])[-1][:300]
+    with open(MESSAGES, "a", encoding="utf-8") as f:
+        f.write(json.dumps({"at": time.time(), "to": "Orchestrator", "event": f"team {do}", "name": name}) + "\n")
+    return 200, r.stdout.strip()[:300]
+
+
+def outside():
+    """Running sessions that are not in the team, for the page."""
+    r = subprocess.run([sys.executable, os.path.join(REPO, "scripts", "team.py"), "open"], capture_output=True, text=True, timeout=20)
+    return json.loads(r.stdout)
+
+
 def open_page(body):
     """Opens one of the HTML files listed for that session, and nothing else."""
     s = next((s for s in json.loads(CACHE["json"]).get("sessions", []) if s["name"] == body.get("session")), None)
@@ -385,7 +406,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin") != "http://" + HOST or not hmac.compare_digest(self.headers.get("X-Key") or "", KEY):
             return self.reply(403, json.dumps({"message": "Reload the page and try again"}))
-        if self.path not in ("/answer", "/message", "/open", "/clean"):
+        if self.path not in ("/answer", "/message", "/open", "/clean", "/team"):
             return self.reply(404, "{}")
         try:
             size = int(self.headers.get("Content-Length") or 0)
@@ -399,7 +420,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 code, text = open_page(body)
             else:
                 with LOCK:
-                    code, text = (answer if self.path == "/answer" else message)(body)
+                    code, text = {"/answer": answer, "/message": message, "/team": team}[self.path](body)
                     try:
                         tick()
                     except Exception:
