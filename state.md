@@ -290,6 +290,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:09 PM | Inventory | Vendor stock flow to prod (question 37) | Pratham chose: release all parts together, go-live plan first. Inventory writes the plan. No prod step before he has seen it and says yes. |
 | 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37), corrected | His full answer: deploy all the finished work to staging, update the go-live doc without showing it, and before the deploy tell him what is new. My first message to Inventory (plan page first) was wrong and is corrected. Read as staging only: prod needs his own yes. |
 | 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Yes from Pratham, sent from the page to Eshopbox. Eshopbox sends the mail to Mayur alone. Not confirmed as sent yet. |
+| 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Sent 12:09 PM to Mayur alone; Eshopbox read it back and it matches the approved text. Waits for the answer from Eshopbox (3PL). |
 
 ## Heavy jobs
 
