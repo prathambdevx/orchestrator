@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 6:20 AM IST",
+  "updated": "24/12/2026, 7:12 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -52,9 +52,9 @@
       "name": "Client catalogues stay current",
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Build",
-      "stageNote": "Part 1 of 6 is on main (f113041dd); part 3 is next",
+      "stageNote": "Part 3 of 6, with #294: the server builds the catalogue itself",
       "issues": [
         {
           "n": 582,
@@ -126,14 +126,14 @@
       "name": "Secret files in code-fix folders",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Review found a Linux size problem; being fixed",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (b5c619414), not released; not run on Linux yet",
       "issues": [
         {
           "n": 560,
           "t": "A committed secret file is readable by the fix run",
-          "s": "fixing"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -144,14 +144,19 @@
       "name": "Team answers after a failed start",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Review fixes, together with #124",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (9bc1a6c01), not released",
       "issues": [
         {
           "n": 574,
           "t": "Team answers say a ticket started when the start failed",
-          "s": "fixing"
+          "s": "merged"
+        },
+        {
+          "n": 124,
+          "t": "Fixed together with #574",
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -216,14 +221,14 @@
       "name": "Sheets into a store channel",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "In review",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (b6a71ca55), not released",
       "issues": [
         {
           "n": 588,
           "t": "Send a data sheet into a store channel after an approval click",
-          "s": "review"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -271,6 +276,52 @@
           "s": "building"
         }
       ]
+    },
+    {
+      "id": "593",
+      "name": "Sheet and double-send bugs",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built",
+      "issues": [
+        {
+          "n": 593,
+          "t": "Sheet to store threads",
+          "s": "building"
+        },
+        {
+          "n": 587,
+          "t": "An approved sheet goes out later with an unrelated reply",
+          "s": "building"
+        },
+        {
+          "n": 579,
+          "t": "A reply can be posted twice",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "541",
+      "name": "Code-fix review and staging",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Being built",
+      "issues": [
+        {
+          "n": 541,
+          "t": "The review misses stale test mocks",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ]
 }

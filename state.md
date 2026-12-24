@@ -180,6 +180,7 @@ Answers I gave (my reading, not his words):
 | 6:20 AM | Base | Night work, second list | On main: #581 (closed), #582 part 1 of 6. #510 closed by Pratham's rule. Running: 560, 124 with 574, 588, batch 422/473/586/565/551/552. Two shared tests were skipped in earlier merge checks because of an old path; run on main since, they pass (Base's report). |
 | 6:27 AM | Eshopbox | Correction to Mittal (questions 28, 29) | Draft received; sent back, because it stated two unproven points as facts and promised an Enigma change that Pratham has not chosen. New text received (draft 4). Kalaghoda was set to 0 at 3:47 PM and sold at 4:32 PM on 21/12, so the POS point stays. Waits for Pratham. |
 | 6:34 AM | Darzi | Stock-step fix (question 24) | Ready: full tests run, only the merge is left. Part 3 (PR template and proof) is being built. No `#bsc-devs` post is planned. |
+| 7:12 AM | Base | Night work, third list | Closed and on main: #588, #124, #574, #560 (not run on Linux yet). Opened: #593, #594. Running: 582 part 3 with 294; 593 with 587 and 579; batch 473/586/565/422/551/552; 541. |
 
 ## Heavy jobs
 
