@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:36 PM IST.
+Last update: 24/12/2026, 4:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -974,6 +974,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:27 PM | Darzi | His yes: post the 4 store questions once from Darzi's server | Question 87: "Yes, this once from Darzi's server". The page sends it to Darzi; not confirmed posted. |
 | 24/12, 4:28 PM | Darzi | 4 store questions posted | Darzi's report: posted 4:27 PM, once each, read back. Darzi watches the threads and saves emails under normal approval. |
 | 24/12, 4:36 PM | Base | Loop changes from Base | From Base at about 4:35 PM. |
+| 24/12, 4:42 PM | Base | Base loop states at 4:43 PM | From Base, written to the progress page. #560 and #575 passed on the Linux server today. |
 
 ## Heavy jobs
 

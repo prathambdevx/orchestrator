@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:36 PM IST",
+  "updated": "24/12/2026, 4:42 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, 1 blocker being fixed, then it waits for Pratham's word",
   "stages": [
     "Plan",
@@ -133,7 +133,7 @@
       "level": "",
       "active": false,
       "stage": "Merged",
-      "stageNote": "On main (b5c619414), not released; not run on Linux yet",
+      "stageNote": "On main; passed on the Linux server 24/12",
       "issues": [
         {
           "n": 560,
@@ -169,12 +169,12 @@
     },
     {
       "id": "575",
-      "name": "Fix #575",
+      "name": "Sheets that need a script fail on Linux",
       "branch": "",
       "level": "",
       "active": false,
       "stage": "Merged",
-      "stageNote": "On main (c0b8c827b), not released",
+      "stageNote": "On main; passed on the Linux server 24/12",
       "issues": [
         {
           "n": 575,
@@ -187,7 +187,7 @@
     },
     {
       "id": "576",
-      "name": "Fix #576",
+      "name": "After a send-back, the bot says a post shows the new plan when none does",
       "branch": "",
       "level": "",
       "active": false,
@@ -437,7 +437,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Store privacy gap closed (c10cb1df1); final tests and simulation left",
+      "stageNote": "Code and simulation done; final checks, then review",
       "issues": [
         {
           "n": 600,
@@ -453,9 +453,9 @@
       "name": "Long messages (300 character limit)",
       "branch": "fix/say-long-messages",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Review",
-      "stageNote": "Built (07dd0a8ee); waits for review",
+      "stageNote": "Built: up to 3,000 characters in the asker's words; review running",
       "issues": [
         {
           "n": 0,
@@ -491,7 +491,7 @@
       "level": "",
       "active": true,
       "stage": "Review",
-      "stageNote": "Last finding fixed (563a48000); merge checks running",
+      "stageNote": "552 tests pass; last simulation, then main",
       "issues": [
         {
           "n": 0,
@@ -526,13 +526,13 @@
       "branch": "fix/release-program-starts",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Built (a0d458830); proof with the real program running",
+      "stage": "Review",
+      "stageNote": "Fix proved on Mac and Linux; review, then sign-off",
       "issues": [
         {
           "n": 0,
           "t": "Program built on the Mac fails on Linux",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
