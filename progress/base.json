@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 4:55 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 7:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 5:05 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 7:40 AM, ready for Pratham's word about 10:00 AM IST. Skills read next; full tests, Linux check and notes by 10:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE. For the release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
     "Build",
@@ -717,18 +717,18 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "3 small fixes after review",
+      "stage": "Sign-off",
+      "stageNote": "Fixes in; fresh review running",
       "issues": [
         {
           "n": 612,
           "t": "A reply on a UAT ticket is written but never sent",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:50:00+05:30"
+      "etaAt": "2026-12-25T06:00:00+05:30"
     },
     {
       "id": "607",
@@ -736,18 +736,18 @@
       "branch": "",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Clients stay apart; 5 setup fixes",
+      "stage": "Sign-off",
+      "stageNote": "5 fixes in; 144 of 144 route tests",
       "issues": [
         {
           "n": 607,
           "t": "UAT database route for each client in a shared account",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T07:15:00+05:30"
+      "etaAt": "2026-12-25T06:45:00+05:30"
     }
   ],
   "eta": "All ready for your word about 10:00 AM IST (estimate)",

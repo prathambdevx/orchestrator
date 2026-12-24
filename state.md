@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:55 AM IST.
+Last update: 25/12/2026, 5:05 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1251,6 +1251,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:43 AM | Base | #612 later: 5:50 | Review found a true answer could be replaced by a fixed 'test site' line (e.g. outside service down on UAT); 3 small fixes, then sign-off. No write without a click. Overall 10:00. |
 | 25/12, 4:46 AM | Base | #607 fixing after review | Both reviews done; the two clients stay apart in all simulated runs; 5 setup-command points being fixed (main: an edited record file could remove another client's route after a yes). 7:15 unchanged. |
 | 25/12, 4:55 AM | Base | Pulse 6:20 | Removing a check that guessed numbers from fixed English words; then check, sign-off, run on the Pulse test site. Overall 10:00. |
+| 25/12, 5:05 AM | Base | Sign-offs started; loop page rebuilt | #612 sign-off, 6:00. #607 sign-off, 6:45 (144/144 route tests). Pulse 6:20. Skills 7:40. Overall 10:00. |
 
 ## Heavy jobs
 
