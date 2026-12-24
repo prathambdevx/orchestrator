@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:11 AM IST.
+Last update: 25/12/2026, 4:13 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1237,6 +1237,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:11 AM | Base | Sensory screenshots work; disk cleaned | Agents - Client made the read-only viewer login with his yes; 2 screenshots sent 3:48 AM; red mark still wrong; UAT replies wait for #612. No message to Vinay. Disk: items 1,2,3,4,6,7 deleted (6.5 to 38.3 GB free); VS Code app in Downloads/Installers kept because it runs from there. Repo list given to him; no repo deleted. |
 | 25/12, 4:11 AM | Darzi | Port video reading to Darzi: yes | Pratham answered Q119 on the page: yes, with ffmpeg on the server; covers merge after tests and review. |
 | 25/12, 4:11 AM | Darzi | Fix plan completed without running: yes | Pratham answered Q118: yes, fix it; if Base already fixed it, port the code. Covers merge after tests and review. |
+| 25/12, 4:13 AM | Base | Shopify signed off, merge 5:00 | Final sign-off yes (0 harmful); 5 small fixes then merge at 5:00. Skills waits for last merges, 6:40. Overall 9:00. |
 
 ## Heavy jobs
 
