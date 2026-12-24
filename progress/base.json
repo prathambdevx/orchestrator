@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 5:10 AM IST",
+  "updated": "25/12/2026, 5:17 AM IST",
   "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:00 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
@@ -718,17 +718,17 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Final review since 5:07",
+      "stageNote": "2 rare cases; then merge",
       "issues": [
         {
           "n": 612,
           "t": "A reply on a UAT ticket is written but never sent",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T06:00:00+05:30"
+      "etaAt": "2026-12-25T06:10:00+05:30"
     },
     {
       "id": "607",
@@ -737,17 +737,17 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Final review since 5:05",
+      "stageNote": "1 rare firewall-rule case; then merge",
       "issues": [
         {
           "n": 607,
           "t": "UAT database route for each client in a shared account",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T06:45:00+05:30"
+      "etaAt": "2026-12-25T06:30:00+05:30"
     }
   ],
   "eta": "All ready for your word about 10:00 AM IST (estimate)",
