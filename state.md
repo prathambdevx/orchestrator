@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:47 AM IST.
+Last update: 25/12/2026, 3:49 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1231,6 +1231,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:38 AM | Base | Sensory screenshots: needs an admin invite | Server is fine (Chrome, Node, screenshot switch on). Missing: Medusa plugin, secret key and viewer login, which need a signed-in admin; on Sensory prod only Vinay and Suhad. Shopify admin screenshots are not supported by base. |
 | 25/12, 3:39 AM | Base | /update in sign-off, review clean | 0 harmful findings; ran on scratch copies of all four client repos: every write waits for a click, no setting lost. Times unchanged. |
 | 25/12, 3:47 AM | Base | New loop #612: UAT reply written but not sent | Pratham asked for it in Agents - Client about 3:45 AM; in this release; finish 5:30. |
+| 25/12, 3:49 AM | Base | /update later: 5:25 | Sign-off found one rare path where a held-back change could later run without a click (fix mode only; all four clients are in propose). Overall 8:45 unchanged. |
 
 ## Heavy jobs
 
