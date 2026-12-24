@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:47 PM IST.
+Last update: 24/12/2026, 12:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,7 +24,7 @@ Last update: 24/12/2026, 12:47 PM IST.
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
 | 43 | Switch on the stock warning | Darzi | Merge the stock warning and switch it on? Darzi then posts draft 11 in #desk-ops and tags the whole channel (8 people) when Eshopbox could not ship the same size twice in 7 days and Shopify still shows stock. It would have posted at most 8 times in the last 60 days. It posts only from 10 AM to 8 PM, and for one size at most once in 7 days. One risk: if real new stock comes within 24 hours after a refusal, it tags everybody without need. Not tested: if Slack lets Darzi tag the channel; the first real post shows it. | Yes: this week it would have come after 2 of the 9 orders | Darzi | the stock warning | *Yes, merge and switch it on // Merge it, but leave the switch off // No, change something first |
 | 44 | Timeline mail for Mayur's tech team | Eshopbox | Send draft 12 to Mayur, as a reply in the same mail thread? It gives the exact day and time for each of the 9 orders, from the order to the cancel, and asks three questions. It has order numbers but no customer names. | Yes: their tech team asked for the times | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, do not send |
-| 45 | New channel id: also for returns and late items? | Eshopbox | Only exchanges use the new channel id (CH10740) today. Two other things that we send to Eshopbox ourselves do not use it. (1) Late items: when Eshopbox does not pick up a Shopify order in time, we create it there with the old id (38 in 10 days). (2) Returns: we book them with no channel id (80 in 10 days). The note from Mittal on 16/12 says that the new id is for exchanges only. Keep it like this? | Keep it: it follows the note from Mittal, and Eshopbox accepts these orders and returns today | Eshopbox | nothing | *Keep it as it is // Ask Eshopbox first which id they want for returns and late items // Use the new id for both |
+| 45 | New channel id: also for returns and late items? | Eshopbox | Only exchanges use the new channel id (CH10740) today. Two other things that we send to Eshopbox ourselves do not use it. (1) Late items: when Eshopbox does not pick up a Shopify order in time, we create it there with the old id (38 in 10 days). (2) Returns: we book them with no channel id (80 in 10 days). The note from Mittal on 16/12 says that the new id is for exchanges only. Keep it like this? | Keep it: it follows the note from Mittal, and we know of no problem with it | Eshopbox | nothing | *Keep it as it is // Ask Eshopbox first which id they want for returns and late items // Use the new id for both |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
