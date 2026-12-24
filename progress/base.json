@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 12:00 AM IST",
+  "updated": "25/12/2026, 12:09 AM IST",
   "release": "Live: v0.3.42. Next release: in preparation. To finish: #600, #602, #603, #604, approved deletes, the AWS reads (#605) and the Pulse plugin, then one full test run and a last Linux check, then Pratham's word.",
   "stages": [
     "Plan",
@@ -581,12 +581,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "4 points fixed; 6 of 6 real-model cases",
+      "stageNote": "One fault: an answer to the store could be lost",
       "issues": [
         {
           "n": 603,
           "t": "The same question is posted a second time",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -599,12 +599,12 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "Review found 7 points, one common",
+      "stageNote": "7 points fixed; check then sign-off",
       "issues": [
         {
           "n": 604,
           "t": "A ticket can end Completed although its plan never ran",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],
