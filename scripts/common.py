@@ -92,6 +92,7 @@ def redact(text, limit=80):
         text = rx.sub(f"[{kind}]", text)
     text = re.sub(r"eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_.-]{8,}", "[jwt]", text)
     text = re.sub(r"(?i)(token|secret|passw(?:or)?d|pwd|api[_-]?key|authorization|cookie)([\"']?\s*[=:]\s*[\"']?)(?:(?:bearer|basic|token)\s+)?[^\s\"']+", r"\1\2[hidden]", text)
+    text = re.sub(r"(?i)(\bauth[ _-]?key\b[^A-Za-z0-9]{0,6}(?:is\s+)?)(?=[A-Za-z0-9._-]*\d)[A-Za-z0-9._-]{16,}", r"\1[hidden]", text)
     text = re.sub(r"(?i)(\bbearer\s+|\s-u\s+[^\s:]+:|--(?:token|password|secret)\s+)[^\s\"']+", r"\1[hidden]", text)
     text = re.sub(r"(?i)\b(\w*(?:key|pass|secret|token|pwd|credential)\w*=)(?:\"[^\"]*\"|'[^']*'|\S+)", r"\1[hidden]", text)
     text = re.sub(r"(?i)(\b(?:mysql\w*|mariadb|sshpass)\b.*?\s-p)(?=\S)\S+", r"\1[hidden]", text)
