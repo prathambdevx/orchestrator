@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:31 PM IST.
+Last update: 24/12/2026, 2:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -834,6 +834,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:29 PM | Darzi | One click needed for the Raj reply | Darzi needs his yes in its terminal; the question is back on the page so his click goes there. |
 | 24/12, 2:30 PM | Darzi | His click to send the Raj reply | Question 65: "Yes, send it". Darzi sends; not confirmed yet. |
 | 24/12, 2:31 PM | Darzi | Customer-id reply sent to Raj | Darzi's report: sent once at 2:31 PM, read back, matches the draft. |
+| 24/12, 2:33 PM | Eshopbox | Jinang: the inventory_behaviour fix belongs in Enigma | Pratham asked from the page to check and confirm. Passed to Eshopbox, read-only. |
 
 ## Heavy jobs
 
