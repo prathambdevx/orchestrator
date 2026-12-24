@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:37 PM IST.
+Last update: 24/12/2026, 10:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1134,6 +1134,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:34 PM | Base | Database answer for shared accounts; Mokobara names | Agents - Client: Rachit told he takes #606 (10:34 PM). Database: Eume and Comet share a prod Postgres server with separate databases and logins (not checked live; asked Rachit). UAT: they share the UAT account and base allows one agent route per account (sent to Base). TWT firewall fix live 10:27 PM. |
 | 24/12, 10:35 PM | Base | #607: UAT database route per client in a shared account | From Base: Eume and Comet share one UAT account and base allows one private UAT database route per account, so the second bot gets no UAT database. No leak: setup refuses. Not built. Prod cross-database access still unchecked (asked Rachit). |
 | 24/12, 10:37 PM | Base | He is resting: Base keeps working, questions held | Pratham from the page: no questions for now; Base keeps working and keeps blocked items for later. Told Base and Agents - Client. |
+| 24/12, 10:48 PM | Base | Base works on while he rests | 10:49 PM: #600 both reviews found nothing blocking, one short fix list then sign-off. #602, #603, #604, approved deletes, #605 with #606, and Pulse are in progress. #606 is built with #605 until he answers question 111. |
 
 ## Heavy jobs
 
