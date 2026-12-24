@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:48 PM IST.
+Last update: 24/12/2026, 12:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,7 +21,6 @@ Last update: 24/12/2026, 12:48 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
-| 44 | Timeline mail for Mayur's tech team | Eshopbox | Send draft 12 to Mayur, as a reply in the same mail thread? It gives the exact day and time for each of the 9 orders, from the order to the cancel, and asks three questions. It has order numbers but no customer names. | Yes: their tech team asked for the times | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, do not send |
 | 45 | New channel id: also for returns and late items? | Eshopbox | Only exchanges use the new channel id (CH10740) today. Two other things that we send to Eshopbox ourselves do not use it. (1) Late items: when Eshopbox does not pick up a Shopify order in time, we create it there with the old id (38 in 10 days). (2) Returns: we book them with no channel id (80 in 10 days). The note from Mittal on 16/12 says that the new id is for exchanges only. Keep it like this? | Keep it: it follows the note from Mittal, and we know of no problem with it | Eshopbox | nothing | *Keep it as it is // Ask Eshopbox first which id they want for returns and late items // Use the new id for both |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -232,6 +231,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 12:13 PM | Adding and removing sessions | "session manager board when i remove a essson from orchesatror it should never be removed from claude session manager page, nothing should be deleted from there ... and adding a session should always add a sesssion in claudee session managercolumn" | team.py: add puts the session in the Orchestrated sessions column; remove changes nothing in the session manager |
 | 24/12, 12:47 PM | Go for the last vendor stock part (question 41) | "I choose: Yes, merge it when the review is clean" | His answer on the page, sent to Inventory |
 | 24/12, 12:48 PM | Switch on the stock warning (question 43) | "I choose: Yes, merge and switch it on" | His answer on the page, sent to Darzi |
+| 24/12, 12:49 PM | Timeline mail for Mayur's tech team (question 44) | "no actaully not his i was talking about other report for which amol mittal and i iscussed on fathom call, that shopify had 3 units it didnt had that issue" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -354,6 +354,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:47 PM | Eshopbox | Channel ids and the timeline for Mayur | Eshopbox answered both. Channels: mostly as Pratham thinks, two exceptions (late-item orders on the old channel, returns with no channel id). The timeline mail is a draft on his page; not sent. |
 | 24/12, 12:48 PM | Inventory | Darzi mark for a one-word match (question 41) | Yes from Pratham: merge it when the review is clean. Its sign-off had 0 harmful findings. Inventory merges it to Darzi main after telling Darzi. |
 | 24/12, 12:48 PM | Darzi | Stock warning in desk-ops (question 43) | Yes from Pratham: merge it and switch it on. Not confirmed as live yet. |
+| 24/12, 12:49 PM | Eshopbox | Timeline mail for Mayur (question 44): wrong case | Pratham said no: he means the other case, from his Fathom call with Amol Mittal, where Shopify had 3 units. Draft 12 is not sent. Eshopbox finds the call and the case, then writes a new timeline. |
 
 ## Heavy jobs
 
