@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 1:37 PM IST.
+Last update: 24/12/2026, 1:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -24,6 +24,7 @@ Last update: 24/12/2026, 1:37 PM IST.
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
+| 58 | Fix a limit before Darzi stops | Darzi | Darzi is not slow: a simple command takes about 1.5 s. But it is close to a second fault that Base already fixed. Darzi passes its settings to each run in one piece, and Linux allows only so much: it is at 87% of the limit, and it grows each day. At 100% no run starts and Darzi answers nobody. May Darzi merge the fix from Base, after its tests, review and security review? | Yes: it is the same fix that Base made on 22/12, and a full stop would be silent until somebody asks Darzi | Darzi | the merge of this fix | *Yes, merge it after the tests and reviews // Show me the change first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -714,6 +715,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:21 PM | Darzi | Reply to Raj: yes to both messages | Pratham wrote to Darzi from the page at 1:21 PM: "yes send both" (DM with the real key, thread reply without it). Not confirmed as sent yet. (Withdrawn: question 57.) |
 | 24/12, 1:21 PM | Darzi | Reply to Raj sent | Darzi's report: DM and thread reply sent 1:21 PM; no key in the channel. The DM text is the one Pratham saw in Darzi's terminal, not compared with the page's draft. Open: Raj confirms the IPs, Pratham whitelists them in MSG91, then the DM with the key is deleted on his word. |
 | 24/12, 1:37 PM | Darzi | Does Darzi have the same slow-command fault as base? | Pratham asked from the page at 1:38 PM: Darzi talks to Base, and if Darzi has the same issue it fixes it and can port the code. Darzi measures first. No tests until Base's full suite ends. |
+| 24/12, 1:40 PM | Darzi | Darzi and the slow-command fault | Darzi's report: no slowness (about 1.5 s for a command). But its settings argument is 113,745 bytes of 131,071 allowed on Linux, and grows. Darzi ports Base's commit 1acf78892; code only until the memory warning clears. Asked Pratham for the merge. |
 
 ## Heavy jobs
 
