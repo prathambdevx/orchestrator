@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:54 AM IST",
+  "updated": "25/12/2026, 1:55 AM IST",
   "release": "Live: v0.3.42. Estimate (25/12): all merged by 5:15 AM, ready for Pratham's word about 8:00 AM IST (7:00 to 9:30). Skills read by 6:00; full tests, Linux check and notes by 8:00. Merged and waiting: #600, #602, #605, #606, approved deletes. To finish: #603, #604, Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
@@ -600,17 +600,17 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Joined with main; final review",
+      "stageNote": "Moved to 3:30: a ticket with no fix needed would never close",
       "issues": [
         {
           "n": 604,
           "t": "A ticket can end Completed although its plan never ran",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T03:00:00+05:30"
+      "etaAt": "2026-12-25T03:30:00+05:30"
     },
     {
       "id": "pulse-plugin",

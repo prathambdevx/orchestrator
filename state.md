@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:54 AM IST.
+Last update: 25/12/2026, 1:55 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1191,6 +1191,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:47 AM | Base | ETA to finish: about 8:00 AM | Base's estimates: #603 2:30, #604 3:00, Shopify 4:00, Pulse 4:30, /update 4:45, skills 5:15 AM; then skills read, full tests, Linux, release notes; all ready about 8:00 AM (7:00-9:30), not counting his approval. |
 | 25/12, 1:48 AM | Base | Live ETAs on the loop page | Time left at the top and on each open card, counted by the page each minute; 'Late, new time coming' after a time passes; none on merged. Changed the shared loops-progress build.py (backup in the session scratchpad). Checked with a headless screenshot. |
 | 25/12, 1:54 AM | Base | Stale-skills check built; found 2 | The check already named two merged changes whose skills were not updated; Base fixes them before the release. All ETAs unchanged. |
+| 25/12, 1:55 AM | Base | #604 later: 3:30 AM | Final review found the opposite fault (a ticket whose fix is not needed never closes); small fix back to main's behaviour. Overall 8:00 unchanged. |
 
 ## Heavy jobs
 
