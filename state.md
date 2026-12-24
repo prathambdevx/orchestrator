@@ -1238,6 +1238,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:11 AM | Darzi | Port video reading to Darzi: yes | Pratham answered Q119 on the page: yes, with ffmpeg on the server; covers merge after tests and review. |
 | 25/12, 4:11 AM | Darzi | Fix plan completed without running: yes | Pratham answered Q118: yes, fix it; if Base already fixed it, port the code. Covers merge after tests and review. |
 | 25/12, 4:13 AM | Base | Shopify signed off, merge 5:00 | Final sign-off yes (0 harmful); 5 small fixes then merge at 5:00. Skills waits for last merges, 6:40. Overall 9:00. |
+| 25/12, 4:13 AM | Darzi | Two Darzi builds started | Darzi: builders running for Q118 (plan closed without running) and Q119 (video reading), separate worktrees. Q117 and Q120 still wait for Pratham. |
 
 ## Heavy jobs
 
