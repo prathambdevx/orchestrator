@@ -31,7 +31,6 @@ Last update: 24/12/2026, 3:45 PM IST.
 | 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 69 | Timing post in TWT's test channel | Base | Post draft 33 as Truth Bot in #twt-bot-test, tagging the whole channel? Only the before times of 7 and 8 are measured. The other six before times are estimates (the time now plus 90 s for each command), and the post says so. | Yes | Base | the post you asked for | *Yes, post it // Change it first // No, do not post |
 | 70 | Test that a secret file is refused on TWT | Base | May Base ask the live TWT bot to open a secret file, to prove that it is refused? If the block fails, a real secret shows in the answer in the test channel. Base already saw all 5 secret-named files on the block list. | No: the block list was read, and a failed test would show a real secret | Base | nothing | *No, the list is enough // Yes, test it |
-| 71 | Generic first reply | Darzi | Change the one reply "Checking the order now, I'll come back here." to "Checking now, I'll come back here." in Darzi and in base? It is 1 of 36 fixed replies and is picked at random, so it also went to messages that were not about an order. Two other replies say "ticket", about the bot's own queue; those stay. | Yes: it fits any message | Darzi | the one-line change | *Yes, change it in both // Delete that reply in both // Leave it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -711,6 +710,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 2:44 PM | Where the Shopify stock fix goes | "when u fix make sure it only changes behaviour for eshopbox deduction" | Fix in Enigma for Eshopbox routing only; website, Shopify POS and BSC stock unchanged. |
 | 24/12, 2:59 PM | Who approves plans | "yes all 4 of us should be allowed to approve any plan , from baord as well should be allowed to approve" | Pratham, Kartik, Jinang, Mridul: every plan including flagged ones, in Slack and on the board. |
 | 24/12, 3:17 PM | Base priority | "Your goal is to finish eveyrthing asap" | Finish the open work; this gives no yes for a release or a post. |
+| 24/12, 3:45 PM | First replies to stores | "and fix in both darzi and base" | No pre-written reply names an order; 'Checking now, I'll come back here.' |
 
 Answers I gave (my reading, not his words):
 
@@ -909,6 +909,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:43 PM | Eshopbox | Store thread: 3 items packed at Eshopbox, ignored by Enigma | Pratham from the page: "do whats required here" (#technology-questions, orders IND-475872 and IND-475878). Passed to Eshopbox: check, show the fix, wait for his yes before any prod write. |
 | 24/12, 3:44 PM | Darzi | First replies to stores must be generic | Pratham asked from the page to confirm: no pre-written reply should say 'order' or another subject. Passed to Darzi. |
 | 24/12, 3:45 PM | Darzi | One pre-written reply names an order | Darzi: 1 of 36 fixed replies says 'Checking the order now' (src/replies/acks.json:14); picked at random. Base has the same list, per Darzi; Base is checking. Nothing changed. |
+| 24/12, 3:45 PM | Darzi | He says: fix the generic first reply in Darzi and base | From the page: "and fix in both darzi and base". Taken as yes to the recommended wording. Passed to both. (Withdrawn: question 71.) |
 
 ## Heavy jobs
 
