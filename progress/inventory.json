@@ -1,8 +1,8 @@
 {
   "title": "Eshopbox Inventory loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 4:59 AM IST",
-  "release": "Vendor stock flow: on UAT only, not on prod",
+  "updated": "24/12/2026, 11:56 AM IST",
+  "release": "Approved for prod, after Darzi marks guessed matches",
   "stages": [
     "Plan",
     "Build",
@@ -16,9 +16,9 @@
       "name": "Vendor code matching",
       "branch": "vaf-word-match",
       "level": "",
-      "active": false,
+      "active": true,
       "stage": "Sign-off",
-      "stageNote": "Tested on UAT; prod waits for Pratham (question 25)",
+      "stageNote": "Approved for prod; the mark in Darzi's change list comes first",
       "issues": [
         {
           "n": 1,
