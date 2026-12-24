@@ -1,7 +1,7 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 11:55 AM IST",
+  "updated": "24/12/2026, 11:59 AM IST",
   "release": "Live: the developer list, the prod PR step, and the PR layout with the phone mask",
   "stages": [
     "Plan",
@@ -108,6 +108,25 @@
           "n": 5,
           "t": "Hide every phone number format in a PR text",
           "s": "merged",
+          "url": "#"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "F",
+      "name": "No wrong Done reply",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Approved by Pratham (question 27); after the stock fix",
+      "issues": [
+        {
+          "n": 6,
+          "t": "After a partly refused plan, Approve in Slack must not send the prepared Done reply",
+          "s": "planning",
           "url": "#"
         }
       ],

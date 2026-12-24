@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:58 AM IST.
+Last update: 24/12/2026, 11:59 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -20,7 +20,6 @@ Last update: 24/12/2026, 11:58 AM IST.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 27 | Wrong Done reply after a refusal | Darzi | When a plan is partly refused, the Approve button in Slack can still send the store the prepared "Done" reply. May Darzi fix and merge this? It did not happen in the 7 partly refused runs since 26/11. A merge deploys to the live Darzi. | Yes: it is small, the board's Approve button already checks this, and a wrong "Done" misleads a store | Darzi | nothing | *Yes, fix, review and merge // Build it, but ask me before the merge // Not now |
 | 34 | When Eshopbox stock is wrong | Eshopbox | This week Shopify said that Eshopbox had 1 shirt, but Eshopbox could not ship it. 8 customers bought it. This can happen again when Eshopbox's stock is wrong. What should we do? | Get a warning, and ask Eshopbox why it happened. With the warning, a person can stop the sale after the 2nd order, not after the 8th. | Eshopbox | the fix | *Send us a warning when it happens, and ask Eshopbox why // Enigma stops selling the item by itself (risk: it can hide shirts that we really have) // Only ask Eshopbox why |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -143,6 +142,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 11:55 AM | Who fixes the repeated sale (question 29) | "i dont undestastand ur ques explain simply" | His answer on the page, sent to Eshopbox |
 | 24/12, 11:55 AM | Vendor code matching to prod (question 25) | "I choose: Yes, after Darzi marks guessed matches" | His answer on the page, sent to Inventory |
 | 24/12, 11:58 AM | Mail to Mittal, one line changed (question 35) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
+| 24/12, 11:59 AM | Wrong Done reply after a refusal (question 27) | "I choose: Yes, fix, review and merge" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -236,6 +236,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:56 AM | Inventory | Vendor codes to prod (question 25) | Yes from Pratham, after Darzi marks guessed matches. That also answers question 26, in my reading: build the mark. Order: the mark goes live in Darzi first, then PR #610 to prod. |
 | 24/12, 11:58 AM | Eshopbox | Question 34 (wrong Eshopbox stock) | He asked: "where will u send warninig to us and eshopbox where exactly?" Not a yes. Eshopbox checks the exact places; then the question comes back with them. |
 | 24/12, 11:58 AM | Eshopbox | Mail to Mittal (question 35) | Yes from Pratham to draft 6, sent from the page into the Eshopbox terminal. Waiting for the send time and the read-back. |
+| 24/12, 11:59 AM | Darzi | Wrong "Done" reply after a refusal (question 27) | Yes from Pratham, sent from the page: fix, review and merge. Waiting for Darzi's report. |
 
 ## Heavy jobs
 
