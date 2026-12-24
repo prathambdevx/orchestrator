@@ -1,8 +1,8 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 5:52 AM IST",
-  "release": "The developer list is live. The prod PR step is approved by Pratham and in review",
+  "updated": "24/12/2026, 6:13 AM IST",
+  "release": "The developer list and the prod PR step are live",
   "stages": [
     "Plan",
     "Build",
@@ -38,14 +38,14 @@
       "name": "Prod PR step for POS and bsc-platform",
       "branch": "feat/gh-prod-pr",
       "level": "L3",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "Sign-off found one wrong text; fixed, the re-check is running",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Live and switched on since 24/12, 6:11 AM; not proven on a real PR yet",
       "issues": [
         {
           "n": 2,
           "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
-          "s": "signoff",
+          "s": "merged",
           "url": "#B-plan"
         }
       ],
@@ -60,9 +60,9 @@
       "name": "PR template and proof from Base",
       "branch": "feat/gh-pr-proof",
       "level": "L3",
-      "active": false,
+      "active": true,
       "stage": "Build",
-      "stageNote": "Not started. Builds on loop B.",
+      "stageNote": "Next in line, now that the prod PR step is live",
       "issues": [
         {
           "n": 3,
