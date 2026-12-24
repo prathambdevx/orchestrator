@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:48 PM IST.
+Last update: 24/12/2026, 3:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -33,6 +33,7 @@ Last update: 24/12/2026, 3:48 PM IST.
 | 70 | Test that a secret file is refused on TWT | Base | May Base ask the live TWT bot to open a secret file, to prove that it is refused? If the block fails, a real secret shows in the answer in the test channel. Base already saw all 5 secret-named files on the block list. | No: the block list was read, and a failed test would show a real secret | Base | nothing | *No, the list is enough // Yes, test it |
 | 72 | Prod: set 3 packed items to Ordered | Eshopbox | Set the 3 items of IND-475872 and IND-475878 to Ordered in prod Enigma (lines 1104251, 1104276, 1104277)? Eshopbox already packed them this morning, and Enigma ignored that because of the status. This is one status update per item. It is a prod write. | Yes: the items are packed, and Eshopbox's next event then moves them on | Eshopbox | 3 packed items of the store | *Yes, update the 3 items // No, do not change prod |
 | 73 | Three second-tag fixes from Darzi | Base | Should base copy 3 small fixes from Darzi before the next release? (1) With two team messages, base passes on only the latest. (2) Base can post an approval card while a newer message is waiting. (3) A message that was already read can hold a reply again. Base found these by reading the code; it has not reproduced them. | Copy them after the big release, so the release is not delayed | Base | nothing | *After the big release // Now, into this release // Do not copy them |
+| 74 | Merge the generic reply in Darzi | Darzi | Merge the reply change in Darzi? "Checking the order now, I'll come back here." becomes "Checking now, I'll come back here.", with a test. You asked for it already; this click reaches Darzi directly, and Darzi needs that before it changes what stores read. | Yes | Darzi | the merge | *Yes, merge it // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -915,6 +916,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:46 PM | Eshopbox | 3 stuck items of the store thread | Eshopbox: stuck at PRE_CONFIRMED_PENDING since routing lacked a staff email on 23/12; Eshopbox packed them today 9:04 and 9:10 AM. Fix: status update to ORDERED for lines 1104251, 1104276, 1104277. Waits for Pratham's yes. |
 | 24/12, 3:46 PM | Base | Second tag: base works; not the same code as Darzi | Base: both messages are read before the answer (same on v0.3.42 and main; 69 tests pass; 4 real holds in TWT logs). Design is shared, commits differ. Darzi's later fix 61c7427b has 3 parts missing in base (read in code, not reproduced). Base changes its order line to 'Checking now.' (its test bans a promise). |
 | 24/12, 3:48 PM | Base | Base loop states at 3:48 PM | From Base, written to the progress page. |
+| 24/12, 3:50 PM | Darzi | Generic reply ready in Darzi, needs his click to merge | Branch fix/generic-first-reply (a1a7bfb4), new test fails on the old text, passes on the new. Darzi needs Pratham's own yes. |
 
 ## Heavy jobs
 
