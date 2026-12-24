@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 24/12/2026, 4:55 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 4:57 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** runs the UAT check, then merges PR #2844 (his yes), checks one real line and tells Darzi.
+- **Current work:** finishes staging, runs the UAT test of the stock fix and builds the HTML page; also the UAT check of the staff-email fix.
 - **Last result:** 24/12, 4:13 PM: the item of IND-475907 is Ordered.
 - **Waits for Pratham:** the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).

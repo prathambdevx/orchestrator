@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:56 PM IST.
+Last update: 24/12/2026, 4:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -745,6 +745,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:27 PM | Posting a Darzi message with no thread | "Yes, this once from Darzi's server" | One time only, for these 4 store questions; the rule otherwise stays. |
 | 24/12, 4:51 PM | Automatic staff email ask | "its ok it could be optional" | Not built. Once the Enigma change is live, Darzi does not ask for the email; teach Darzi then. |
 | 24/12, 4:55 PM | Staff-email fix go-live | "Wait for the UAT check, then merge" | Merge production-module PR #2844 only after a passing UAT check. |
+| 24/12, 4:57 PM | New-POS Eshopbox stock fix go-live | "then make that change live so inventory stays in sync make sure uat tests are passed then show me html" | UAT first, then the page; prod merge and switch-on confirmed once with what exactly changes. |
 
 Answers I gave (my reading, not his words):
 
@@ -986,6 +987,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:55 PM | Eshopbox | Staff-email fix: prod PR ready | Sign-off clean. production-module PR #2844 open, not merged. Staging merged (#2841, #2843); UAT deploy and check not done. |
 | 24/12, 4:55 PM | Eshopbox | His yes: merge the staff-email fix after the UAT check | Question 91: "Wait for the UAT check, then merge". The page sends it to Eshopbox. |
 | 24/12, 4:56 PM | Base | Release blocker in sign-off | From Base, 4:57 PM. |
+| 24/12, 4:57 PM | Eshopbox | He wants the stock fix live after UAT, then the HTML | From the page: make the change live so inventory stays in sync, UAT tests passed first, then show the HTML. Prod merge and switch need one clear yes after he sees the page. |
 
 ## Heavy jobs
 
