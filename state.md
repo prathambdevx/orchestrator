@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:33 PM IST.
+Last update: 24/12/2026, 2:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -835,6 +835,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:30 PM | Darzi | His click to send the Raj reply | Question 65: "Yes, send it". Darzi sends; not confirmed yet. |
 | 24/12, 2:31 PM | Darzi | Customer-id reply sent to Raj | Darzi's report: sent once at 2:31 PM, read back, matches the draft. |
 | 24/12, 2:33 PM | Eshopbox | Jinang: the inventory_behaviour fix belongs in Enigma | Pratham asked from the page to check and confirm. Passed to Eshopbox, read-only. |
+| 24/12, 2:36 PM | Eshopbox | Confirmed: the new POS creates the Shopify order, not Enigma | Eshopbox's report: Shopify order events show the new POS app creating IND-474192 and IND-476075; Enigma only moves the fulfillment location seconds later. Fix in BSC POS jobs/push-pos-order-outbox.ts createOrder body. |
 
 ## Heavy jobs
 

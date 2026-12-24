@@ -1,9 +1,9 @@
 # Eshopbox
 
-Updated 24/12/2026, 2:33 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 2:36 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** checks whether Shopify orders for the new POS are created by Enigma or by the POS app, to confirm where the stock fix goes.
-- **Last result:** 24/12, 2:23 PM: the updated STO document went to Shivani as a reply on Shivani's mail.
+- **Current work:** none running.
+- **Last result:** 24/12: the stock fix belongs in the new POS, not in Enigma.
 - **Waits for Pratham:** the corrections to Mittal (question 60) and to Eshopbox (the short reply), and a yes before the channel id change for -RM orders.
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
