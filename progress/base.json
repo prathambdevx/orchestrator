@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:42 PM IST",
+  "updated": "24/12/2026, 4:47 PM IST",
   "release": "Live: v0.3.42. Next release: in preparation, 1 blocker being fixed, then it waits for Pratham's word",
   "stages": [
     "Plan",
@@ -454,13 +454,13 @@
       "branch": "fix/say-long-messages",
       "level": "",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Built: up to 3,000 characters in the asker's words; review running",
+      "stage": "Build",
+      "stageNote": "Review found 3 faults: lost links and emoji, old words on a changed follow-up, an unproven 'exact words' relay",
       "issues": [
         {
           "n": 0,
           "t": "Posts for a person are limited to 300 characters",
-          "s": "review"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -489,14 +489,14 @@
       "name": "Small release fixes and reply wording",
       "branch": "fix/release-small",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "552 tests pass; last simulation, then main",
+      "active": false,
+      "stage": "Sign-off",
+      "stageNote": "On main (35eead280) since 4:52 PM; not released",
       "issues": [
         {
           "n": 0,
           "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
-          "s": "review"
+          "s": "signed"
         }
       ],
       "confidence": [],
