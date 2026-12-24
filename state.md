@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:03 PM IST.
+Last update: 24/12/2026, 12:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,7 +21,6 @@ Last update: 24/12/2026, 12:03 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 37 | Vendor stock flow to prod | Inventory | You said yes to releasing the vendor code matching. Inventory now finds that it does nothing on prod alone: the parts below it (the fabric hold API, four more PRs) are only on staging, and Darzi's vendor stock flow talks only to UAT today. How do we go to prod? I was also wrong on one point: a merge does not deploy this module by itself, a person starts the release. | All parts together, with one go-live plan that you see first. The matching keeps working on UAT, where Janak tests. | Inventory | prod go-live of the vendor stock flow | *Release all parts together: show me the go-live plan first // Release the fabric hold parts now, and Darzi's switch to prod later |
-| 38 | Ask Eshopbox about the wrong stock | Eshopbox | Send draft 7 to Mayur at Eshopbox, once? Your mail to Mittal says "we are asking them why their stock was wrong", but nobody at Eshopbox got that mail, so nobody has asked. You said no mail to Mayur for the warning; this is one separate question, not the warning. | Yes: the mail to Mittal promises it, and without an answer the wrong stock can come back | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, I will ask them myself |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -158,6 +157,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 11:58 AM | Mail to Mittal, one line changed (question 35) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 | 24/12, 11:59 AM | Wrong Done reply after a refusal (question 27) | "I choose: Yes, fix, review and merge" | His answer on the page, sent to Darzi |
 | 24/12, 12:01 PM | Where the stock warning goes (question 36) | "darzi should post in desk-ops, no need to mail mayur, darzi should post in desk ops and tag entire channel" | His answer on the page, sent to Eshopbox |
+| 24/12, 12:04 PM | Ask Eshopbox about the wrong stock (question 38) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -258,6 +258,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:02 PM | Eshopbox | Stock warning (question 36) | He decided: Darzi posts in desk-ops and tags the whole channel; no mail to Mayur. Darzi builds it with the switch off, Eshopbox gives the queries. Open: who asks Eshopbox why its stock was wrong. |
 | 24/12, 12:02 PM | Darzi | Does Base have the same bug? And the stock warning | Base answered Darzi directly: no, Base does not have the wrong "Done" reply bug (checked on main 25eb69f9e). New work for Darzi: the stock warning in desk-ops, after questions 24 and 27. |
 | 24/12, 12:03 PM | Eshopbox | Who asks Eshopbox why its stock was wrong | Nobody yet: no one from Eshopbox is on the mail to Mittal (Eshopbox's check). Asked Pratham, with a short mail to Mayur as a draft. Darzi has the replay data for the stock warning. |
+| 24/12, 12:05 PM | Eshopbox | Mail to Mayur (question 38) | Yes from Pratham to draft 7, sent from the page. Eshopbox checks the facts, then sends it. |
 
 ## Heavy jobs
 
