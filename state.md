@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:51 PM IST.
+Last update: 24/12/2026, 12:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,7 +21,7 @@ Last update: 24/12/2026, 12:51 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
-| 45 | New channel id: also for returns and late items? | Eshopbox | Only exchanges use the new channel id (CH10740) today. Two other things that we send to Eshopbox ourselves do not use it. (1) Late items: when Eshopbox does not pick up a Shopify order in time, we create it there with the old id (38 in 10 days). (2) Returns: we book them with no channel id (80 in 10 days). The note from Mittal on 16/12 says that the new id is for exchanges only. Keep it like this? | Keep it: it follows the note from Mittal, and we know of no problem with it | Eshopbox | nothing | *Keep it as it is // Ask Eshopbox first which id they want for returns and late items // Use the new id for both |
+| 45 | Move late-item orders to the new channel id | Eshopbox | New fact: Amol from Eshopbox wrote that an order we create there ourselves should not be on the Shopify channel. Our late-item orders are (38 in the last 10 days). They are the orders with -RM in the number. May the Eshopbox session prepare the change to the new channel id now? It goes to prod only after Eshopbox confirms the id, and after a second yes from you. This replaces question 45, where I said keep it as it is. | Yes, prepare it: it is one small setting in the code, and the mail to Amol asks for the confirmation | Eshopbox | the fix for late-item orders | *Yes, prepare it, but nothing to prod yet // Wait for the answer from Amol first // No, keep it as it is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -356,6 +356,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:48 PM | Darzi | Stock warning in desk-ops (question 43) | Yes from Pratham: merge it and switch it on. Not confirmed as live yet. |
 | 24/12, 12:49 PM | Eshopbox | Timeline mail for Mayur (question 44): wrong case | Pratham said no: he means the other case, from his Fathom call with Amol Mittal, where Shopify had 3 units. Draft 12 is not sent. Eshopbox finds the call and the case, then writes a new timeline. |
 | 24/12, 12:51 PM | Darzi | Stock warning in desk-ops live | Darzi's report: live since 12:48 PM, switch on since 12:49 PM (dbfbd078). No old event caused a post. Not proven until the first real case: that Slack tags the channel. |
+| 24/12, 12:54 PM | Eshopbox | Timeline for Amol (BOM-SHI-RE-6674-NAVY-40), and the channel id | Eshopbox found the case: call of 23/12, 11:30 AM, and Amol's mail. Draft for Amol sent back once: one line did not match its own times. Question 45 is replaced: Amol wrote that orders we create ourselves should not go on the Shopify channel, so the advice to keep it was wrong. |
 
 ## Heavy jobs
 
