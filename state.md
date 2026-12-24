@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:55 AM IST.
+Last update: 25/12/2026, 12:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -802,6 +802,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:32 PM | AWS access on shared accounts | "(from Rachit's issue #606, checked by Base)" | The aws plugin stays off on Eume and Comet until #606 is built. |
 | 24/12, 10:32 PM | #606 | "inform rachit that im picking this issue and start fixing" | Pratham takes #606; Base builds it. |
 | 24/12, 10:37 PM | While he rests (24/12, about 10:36 PM) | "try to not ask me any quesitons and make sure base keeps on doing its work and keeps the blocked answers for later" | Hold questions; work goes on; no release, post or access change without his word. |
+| 25/12, 12:58 AM | Who creates Pulse cards without approval | "csms ... should be allowed to create pulse cards without anyone's approval, developers hould be allowed too" | A per-client csm list plus developers create cards with no approval, from any channel. |
 
 Answers I gave (my reading, not his words):
 
@@ -1161,6 +1162,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:51 AM | Base | Slack mock-up of Pulse requests | Pratham from the page: a new local Slack-like HTML with examples of what devs can ask once Pulse is live, and whether a ticket link or search can lead to a fix and PR. Passed to Base. |
 | 25/12, 12:52 AM | Base | #603 design cut to one rule | Sign-off found 3 faults in the extra bookkeeping; Base cut to one rule whose worst case is today's behaviour. Pulse: project wall holds, one rare token leak to close. |
 | 25/12, 12:55 AM | Base | Pulse Slack mock-up ready | ~/Desktop/HTML View/pulse-in-devs-channel-slack-mockup.html, 9 threads. From code: read and find a ticket yes; fix from a link partly (short link-only message refused today; Base fixes and tests before merge); PR as today; move/comment/assign/create/delete yes with one Approve; auto-move after PR not built. |
+| 25/12, 12:58 AM | Base | CSMs create Pulse cards without approval | Pratham to Base from the page: a simple client-repo option (project id plus csm list) so CSMs and developers create cards without approval from any channel; asks Base's suggestion. |
 
 ## Heavy jobs
 
