@@ -59,7 +59,6 @@ Last update: 25/12/2026, 4:15 AM IST.
 | 108 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same checks again. It needs your AWS login for each account. | Yes, both | Agents - Client | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
 | 109 | Slack webhook written in twt-infra | Base | twt-infra has a Slack webhook address written in plain text (alerts_lambda.tf line 42). Anyone with the repo can post to that Slack channel. Should Agents - Client make a new one, keep it in Secrets Manager and turn the old one off? Not tested whether the old one still works. | Yes | Agents - Client | nothing | *Yes, replace it // No, leave it |
 | 110 | Tell Kaushal to hold the Comet access | Base | Comet's AWS account is shared with other clients, so full read access would show Comet's agent their infrastructure (base issue #606). Kaushal still has the open request. May Agents - Client post this in the comet-devs thread as you? draft 39 | Yes: do not turn it on until base can limit it | Agents - Client | Kaushal may turn it on | *Yes, send it // Change it first // No |
-| 111 | #606 in the next release | Base | Should the shared AWS account fix (#606) go in the next release? It is built in the same branch as #605, which you already put in this release. Eume and Comet can get AWS access only after it. It adds build and review time. | Yes | Base | release plan; Eume and Comet access | *Yes, in the next release // No, right after it |
 | 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
 | 115 | Sensory AWS login and password | Base | Log in to Sensory's AWS so it can be checked: run `aws login --profile sensory --region ap-south-1`, then use IAM user Pratham, the password in Kris's DM and your MFA code. That password was also printed in one local session log by mistake: change it after you log in and delete the DM message. | Log in, then change the password | Agents - Client | the Sensory server check | *I have logged in // It says access denied // Later |
 | 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
@@ -818,6 +817,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:13 AM | Build #607 (UAT database per client) (question 113) | "I choose: Yes, in the big release (release gets later) but firt show what would changei n client repo for this what json would show show before vs after" | His answer on the page, sent to Base |
 | 25/12, 4:14 AM | Mokobara: load balancer and firewall names (question 112) | "I choose: Yes, ask Rachit tell this to rachit in mokobara devs to add whatever is required, and also inform him that after our next release these are the things he can add in mokobara aws to give it access to all this. things , write in short concise simple enlgish" | His answer on the page, sent to Agents - Client |
 | 25/12, 4:14 AM | OK to start #607 (question 126) | "I choose: OK, start" | His answer on the page, sent to Base |
+| 25/12, 4:15 AM | #606 in the next release (question 111) | "isnt 606 done already?" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1245,6 +1245,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:14 AM | Base | Ask Rachit for Mokobara names: yes | Pratham answered Q112: yes; tell Rachit in Mokobara devs to add what is required, and what he can add in Mokobara AWS after the next release; short simple English. Delivered to Agents - Client from the page. |
 | 25/12, 4:14 AM | Base | #607 build started | Pratham: OK, start (Q126). In this release; all ready about 10:00 AM. |
 | 25/12, 4:15 AM | Base | #607 finish 7:15, skills 7:40 | Shopify fixing 5:00, #612 5:30, Pulse 6:10, overall 10:00. |
+| 25/12, 4:15 AM | Base | Q111: #606 already done | Pratham asked if 606 is done: yes, merged with #605 (fac863c6d), not released. Question closed. |
 
 ## Heavy jobs
 
