@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:20 PM IST.
+Last update: 24/12/2026, 6:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1025,6 +1025,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:18 PM | Darzi | 7 items moved to Ordered; repeat ask deleted | Darzi: 7 items moved about 6:16 PM and read back on prod; stores replied. Cause of the repeat ask: the step that sends open questions (lowNotes > postAsk, src/tickets/auto.ts:485) posted an old question although the planner said nothing new is posted. Andheri: a wrong 6:08 PM message corrected at 6:18 PM. |
 | 24/12, 6:19 PM | Eshopbox | Stock fix released; switch off; turn-on question | Eshopbox: proxy #500 (6:02), staff email #2844 (6:01), stock fix #2845 (6:18 PM) live. Switch off, no row. #2846 held. |
 | 24/12, 6:20 PM | Eshopbox | Question 96: turn the stock switch on | His answer: "Yes, turn it on". The page sends it to Eshopbox; not confirmed done. |
+| 24/12, 6:21 PM | Eshopbox | Stock switch ON in prod | Eshopbox: on about 6:20 PM (row eshopbox.newPosFcStock.enabled = true); second switch off; watching the first real row. Sync message text ready, not sent. |
 
 ## Heavy jobs
 
