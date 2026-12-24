@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:27 PM IST.
+Last update: 24/12/2026, 12:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -22,6 +22,7 @@ Last update: 24/12/2026, 12:27 PM IST.
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 41 | Go for the last vendor stock part | Inventory | You asked what is new before the deploy. New for the team: (1) a Bulk Create screen that makes many fabrics from one Excel; (2) fabric codes are cleaned up, and Darzi asks when a code can mean two fabrics; (3) vendor codes also match by one word; (4) hold and release of a fabric, with its history on the Edit Fabric page; (5) vendor metres are set as free stock, and reserved stock is not touched; (6) the approver's name is saved; (7) Darzi's flow in #vendor-stock, which works on UAT only. All of this is already on staging. Only one part is left: when Darzi matched a code by one word, it marks that line, so that a person checks it. May Darzi merge that mark when its review is clean? | Yes: it only adds a warning mark, and the flow stays on UAT | Inventory | the last part of the vendor stock flow | *Yes, merge it when the review is clean // Wait, I have a question first |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
+| 43 | Switch on the stock warning | Darzi | Merge the stock warning and switch it on? Darzi then posts draft 11 in #desk-ops and tags the whole channel (8 people) when Eshopbox could not ship the same size twice in 7 days and Shopify still shows stock. It would have posted at most 8 times in the last 60 days. It posts only from 10 AM to 8 PM, and for one size at most once in 7 days. One risk: if real new stock comes within 24 hours after a refusal, it tags everybody without need. Not tested: if Slack lets Darzi tag the channel; the first real post shows it. | Yes: this week it would have come after 2 of the 9 orders | Darzi | the stock warning | *Yes, merge and switch it on // Merge it, but leave the switch off // No, change something first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -132,6 +133,10 @@ Last update: 24/12/2026, 12:27 PM IST.
 > 2. if not: can you please ask the owner of that account to create a new one, put it in SCM_PASSWORD first, check one release, and then revoke the old one? otherwise the release step can fail.
 > 3. please also remove it from the staging copy.
 > please don't paste the token in slack.
+
+### Draft 11, Switch on the stock warning (NOT sent)
+
+> @channel Eshopbox could not ship BOM-LON-HE-1754-BLACK-M for 2 orders in 7 days (IND-474877, IND-475167), but Shopify now shows 1 unit at the Eshopbox location. New orders for this size may fail again. Please check this size's count with Eshopbox.
 
 ## Decisions log
 
@@ -308,6 +313,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:14 PM | Inventory | Access token in product-module's release file | Inventory's report: an Atlassian API token in bitbucket-pipelines.yml line 97 on staging (commit fcde602a) and in the git history. Kartik took it out of master on 17/12 (302b5a3e). Owner account and rights are not known. Asked Pratham, with a message to Kartik as a draft. |
 | 24/12, 12:25 PM | Base | TWT bot's reply to Prerna in a Slack thread | Pratham asked Base directly from the page at 12:25 PM (with a screenshot): make sure that the TWT bot replies correctly. He does the AWS sign-in for TWT himself. |
 | 24/12, 12:27 PM | Darzi | Wrong Done reply (question 27) live; stock warning in fix check | Darzi's report: 27 live since 12:26 PM (6f80256a), signed off; not tested on a real refused plan. Stock warning (36): review found a false warning on a real restock, fixed; the reviewer checks the fixes, then a fresh sign-off. Do not ask Pratham before that. |
+| 24/12, 12:42 PM | Darzi | Stock warning in desk-ops: signed off | Darzi's report: signed off (dbfbd078), not merged, switch off. The switch-on question is on Pratham's page. |
 
 ## Heavy jobs
 
