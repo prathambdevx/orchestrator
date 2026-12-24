@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:22 AM IST.
+Last update: 25/12/2026, 12:23 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -64,6 +64,7 @@ Last update: 25/12/2026, 12:22 AM IST.
 | 112 | Mokobara: load balancer and firewall names | Base | May Agents - Client ask Rachit to add the load balancer and firewall names to Mokobara's agent config? Without them it cannot check load balancer health or blocked IPs. | Yes | Agents - Client | two Mokobara checks | *Yes, ask Rachit // No |
 | 113 | Build #607 (UAT database per client) | Base | Build #607, a UAT database route for each client in a shared account? Eume and Comet share one UAT account, so the second bot cannot get its UAT database. Nothing leaks and prod is not affected. | Yes, right after the big release | Base | one of Eume or Comet has no UAT database | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
 | 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
+| 115 | Sensory AWS login and password | Base | Log in to Sensory's AWS so it can be checked: run `aws login --profile sensory --region ap-south-1`, then use IAM user Pratham, the password in Kris's DM and your MFA code. That password was also printed in one local session log by mistake: change it after you log in and delete the DM message. | Log in, then change the password | Agents - Client | the Sensory server check | *I have logged in // It says access denied // Later |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1154,6 +1155,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:20 AM | Base | AWS work in sign-off; TWT database storage low | #605/#606: 15 of 15 answers true on TWT, sign-off running. Base found TWT's prod database free-storage alarm on since 03/08: 18.7 of 100 GB free (19%), auto-grows to 1,000 GB; not urgent, nobody told. Noted to Agents - Client. |
 | 25/12, 12:21 AM | Base | Approved deletes in sign-off | All review points fixed, joined with main; fresh sign-off running. #605/#606 also in sign-off. |
 | 25/12, 12:22 AM | Base | Sensory bot: AWS and brain repo progress | Pratham from the page: check Sensory's AWS (Kris sent details in a DM; he can do an SSO login) and the brain repo Rachit half set up. Passed to Agents - Client, read only. |
+| 25/12, 12:23 AM | Base | Sensory progress: about half | Channels, names, Slack app and Rachit's AWS access done; brain repo empty; Shopify key from Prachi not seen; bot does not answer yet. Server side needs his login: aws login --profile sensory --region ap-south-1 (IAM user in account 017164420252, not SSO). Kris's DM password was printed in Agents - Client's local transcript; not used or sent; advise changing it. |
 
 ## Heavy jobs
 
