@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:08 PM IST.
+Last update: 24/12/2026, 4:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -720,6 +720,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 2:59 PM | Who approves plans | "yes all 4 of us should be allowed to approve any plan , from baord as well should be allowed to approve" | Pratham, Kartik, Jinang, Mridul: every plan including flagged ones, in Slack and on the board. |
 | 24/12, 3:17 PM | Base priority | "Your goal is to finish eveyrthing asap" | Finish the open work; this gives no yes for a release or a post. |
 | 24/12, 3:45 PM | First replies to stores | "and fix in both darzi and base" | No pre-written reply names an order; 'Checking now, I'll come back here.' |
+| 24/12, 4:09 PM | Staging PRs for the new-POS stock fix | "Yes, after the sign-off is clean" | Raise and merge the staging PRs only after a clean sign-off; no prod step. |
 
 Answers I gave (my reading, not his words):
 
@@ -928,6 +929,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:06 PM | Eshopbox | 3 store items Ordered; staging PRs wait | Eshopbox: lines 1104251, 1104276, 1104277 are ORDERED at 4:05 PM (his yes); no BSC stock touched. New-POS stock fix: review clean, 3574 tests pass, fresh sign-off next. Staging PRs wait for his yes. |
 | 24/12, 4:07 PM | Eshopbox | Store reply for the 3 items needs his yes | Eshopbox: he saw the text but did not approve it; Darzi told to hold it and report if already posted. |
 | 24/12, 4:08 PM | Darzi | His yes to merge the generic reply | Question 74: "Yes, merge it". The page sends it to Darzi; merge not confirmed yet. |
+| 24/12, 4:09 PM | Eshopbox | His yes for the staging PRs | Question 75: "Yes, after the sign-off is clean". The page sends it to Eshopbox. Prod switches stay off. |
 
 ## Heavy jobs
 
