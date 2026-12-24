@@ -804,6 +804,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:19 PM | Darzi | Raj asked a question in the DM | Pratham asked from the page: draft a reply and show him before sending. Passed to Darzi. |
 | 24/12, 2:20 PM | Base | v0.3.42 on all clients, done by Pratham | His answer to question 53: "i have rolled out to all clients". Base checks the version per client, a real command time on TWT and the secret-file block. |
 | 24/12, 2:23 PM | Eshopbox | Shivani mail approved, as a reply to their mail | His answer to question 62: "Yes, send it" and "shivani has already sent me a mail for this updated doc , send in that mail as reply". Passed to Eshopbox. |
+| 24/12, 2:23 PM | Darzi | Merge of the settings fix approved | His answer to question 58: "Yes, merge it after the tests and reviews". Passed to Darzi. |
 
 ## Heavy jobs
 
