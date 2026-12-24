@@ -285,6 +285,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:05 PM | Eshopbox | Mail to Mayur | Draft 7 was not sent: Eshopbox found two wrong facts (it was 9 orders, and we know the 1 unit only at the time of each order). Draft 8 waits for Pratham. |
 | 24/12, 12:06 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Pratham asked for the reply from the page at 12:05 PM. Inventory wrote a draft; it waits for his yes in that session. |
 | 24/12, 12:07 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Yes from Pratham to draft 9, sent from the page to Inventory. Inventory posts it. Building either part waits for his separate go. |
+| 24/12, 12:07 PM | Inventory | Reply to Janak's 11:05 AM message in #vendor-stock | Posted at 12:07 PM with the approved text (Inventory's report). Next: Janak sends the Excel. Building bulk update and the design type column waits for Pratham's go. |
 
 ## Heavy jobs
 
