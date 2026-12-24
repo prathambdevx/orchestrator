@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:38 AM IST.
+Last update: 25/12/2026, 3:39 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1229,6 +1229,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:33 AM | Base | Sensory screenshot test | Pratham to Agents - Client from the page: test whether the Sensory bot can send screenshots (Medusa or whatever is installed) in its test channel. |
 | 25/12, 3:34 AM | Base | Sensory screenshot failed: check its server | Pratham to Agents - Client from the page: why could it not send a screenshot; check its server; open the AWS login and Pratham will sign in. |
 | 25/12, 3:38 AM | Base | Sensory screenshots: needs an admin invite | Server is fine (Chrome, Node, screenshot switch on). Missing: Medusa plugin, secret key and viewer login, which need a signed-in admin; on Sensory prod only Vinay and Suhad. Shopify admin screenshots are not supported by base. |
+| 25/12, 3:39 AM | Base | /update in sign-off, review clean | 0 harmful findings; ran on scratch copies of all four client repos: every write waits for a click, no setting lost. Times unchanged. |
 
 ## Heavy jobs
 
