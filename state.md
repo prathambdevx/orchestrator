@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 3:45 PM IST.
+Last update: 24/12/2026, 3:46 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -31,6 +31,7 @@ Last update: 24/12/2026, 3:45 PM IST.
 | 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 69 | Timing post in TWT's test channel | Base | Post draft 33 as Truth Bot in #twt-bot-test, tagging the whole channel? Only the before times of 7 and 8 are measured. The other six before times are estimates (the time now plus 90 s for each command), and the post says so. | Yes | Base | the post you asked for | *Yes, post it // Change it first // No, do not post |
 | 70 | Test that a secret file is refused on TWT | Base | May Base ask the live TWT bot to open a secret file, to prove that it is refused? If the block fails, a real secret shows in the answer in the test channel. Base already saw all 5 secret-named files on the block list. | No: the block list was read, and a failed test would show a real secret | Base | nothing | *No, the list is enough // Yes, test it |
+| 72 | Prod: set 3 packed items to Ordered | Eshopbox | Set the 3 items of IND-475872 and IND-475878 to Ordered in prod Enigma (lines 1104251, 1104276, 1104277)? Eshopbox already packed them this morning, and Enigma ignored that because of the status. This is one status update per item. It is a prod write. | Yes: the items are packed, and Eshopbox's next event then moves them on | Eshopbox | 3 packed items of the store | *Yes, update the 3 items // No, do not change prod |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -910,6 +911,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 3:44 PM | Darzi | First replies to stores must be generic | Pratham asked from the page to confirm: no pre-written reply should say 'order' or another subject. Passed to Darzi. |
 | 24/12, 3:45 PM | Darzi | One pre-written reply names an order | Darzi: 1 of 36 fixed replies says 'Checking the order now' (src/replies/acks.json:14); picked at random. Base has the same list, per Darzi; Base is checking. Nothing changed. |
 | 24/12, 3:45 PM | Darzi | He says: fix the generic first reply in Darzi and base | From the page: "and fix in both darzi and base". Taken as yes to the recommended wording. Passed to both. (Withdrawn: question 71.) |
+| 24/12, 3:46 PM | Eshopbox | 3 stuck items of the store thread | Eshopbox: stuck at PRE_CONFIRMED_PENDING since routing lacked a staff email on 23/12; Eshopbox packed them today 9:04 and 9:10 AM. Fix: status update to ORDERED for lines 1104251, 1104276, 1104277. Waits for Pratham's yes. |
 
 ## Heavy jobs
 
