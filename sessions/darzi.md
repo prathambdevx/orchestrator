@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 24/12/2026, 2:31 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 2:48 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** final sign-off of the settings fix, then merge (his yes on question 58).
+- **Current work:** waits for the server to take the settings fix, then checks the sandbox on Linux.
 - **Last result:** 24/12, 2:31 PM: the customer-id reply went to Raj in the DM.
 - **Waits for Pratham:** question 13 (three old branches, not urgent), and after Raj confirms the IPs: the whitelist in the MSG91 portal.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
