@@ -185,6 +185,7 @@ Answers I gave (my reading, not his words):
 | 7:12 AM | Base | Night work, third list | Closed and on main: #588, #124, #574, #560 (not run on Linux yet). Opened: #593, #594. Running: 582 part 3 with 294; 593 with 587 and 579; batch 473/586/565/422/551/552; 541. |
 | 7:39 AM | Darzi | Night work | All built and signed off, as reported. Waits for Pratham: 23, 24, 27, 30 and 31. The Slack Approve fix (27) is not built yet. |
 | 8:29 AM | Base | Night work, fourth list | Closed and on main: #473, #586, #565, #422, #551, #552, #593, #587, #579. The batch broke a code rule test on main; repaired in 2006f0e9a (Base's report). Opened: #595. Running: 582 parts 2, 3 and 5; 541 second round. |
+| 9:40 AM | Base | Night work, fifth list | Closed and on main: #541. Opened: #596. Running: 582 parts 2, 3 and 5 (in review; part 3 merges next); batch 424/371/301/307. |
 
 ## Heavy jobs
 

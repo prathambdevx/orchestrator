@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 8:29 AM IST",
+  "updated": "24/12/2026, 9:40 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -53,13 +53,13 @@
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Parts 2, 3 and 5 of 6 are running; part 3 had a clean first review, its security review is next",
+      "stage": "Review",
+      "stageNote": "Part 3: security review clean, merge is next. Parts 2 and 5: in review",
       "issues": [
         {
           "n": 582,
           "t": "Client catalogues never stay up to date",
-          "s": "building"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -310,18 +310,51 @@
       "name": "Code-fix review and staging",
       "branch": "",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Second round",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (663dd997d), not released",
       "issues": [
         {
           "n": 541,
           "t": "The review misses stale test mocks",
-          "s": "review"
+          "s": "merged"
         }
       ],
       "confidence": [],
       "reviews": []
+    },
+    {
+      "id": "424",
+      "name": "Second batch of smaller bugs",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Each one is checked on main first",
+      "confidence": [],
+      "reviews": [],
+      "issues": [
+        {
+          "n": 424,
+          "t": "Redirect tests miss the cross-origin case",
+          "s": "building"
+        },
+        {
+          "n": 371,
+          "t": "Duplicate imports found by lint",
+          "s": "building"
+        },
+        {
+          "n": 301,
+          "t": "Small bug",
+          "s": "building"
+        },
+        {
+          "n": 307,
+          "t": "Small bug",
+          "s": "building"
+        }
+      ]
     }
   ]
 }
