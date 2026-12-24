@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 2:14 PM IST.
+Last update: 24/12/2026, 2:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -25,6 +25,9 @@ Last update: 24/12/2026, 2:14 PM IST.
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
 | 58 | Fix a limit before Darzi stops | Darzi | Darzi is not slow: a simple command takes about 1.5 s. But it is close to a second fault that Base already fixed. Darzi passes its settings to each run in one piece, and Linux allows only so much: it is at 87% of the limit, and it grows each day. At 100% no run starts and Darzi answers nobody. May Darzi merge the fix from Base, after its tests, review and security review? | Yes: it is the same fix that Base made on 22/12, and a full stop would be silent until somebody asks Darzi | Darzi | the merge of this fix | *Yes, merge it after the tests and reviews // Show me the change first // No |
+| 60 | Correction to Mittal, FOS | Eshopbox | Send draft 25 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? It says the cause is our new POS, not Eshopbox. I changed one line to "most likely", because it is not proven that the two orders explain the exact one extra unit. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
+| 61 | Correction to Eshopbox, NAVY-40 | Eshopbox | Send draft 26 to Amol, Mayur and Shivani as a reply to all on your 1:06 PM mail ("Unfulfilled Orders")? It says to ignore point 3, because the cause is our new POS. I changed "We are fixing" to "We have asked for a fix", because nobody has confirmed a fix yet. | Yes | Eshopbox | Eshopbox may be looking for a fault that is ours | *Yes, send it // Change it first // No, do not send |
+| 62 | STO mail to Shivani, updated document | Eshopbox | Send draft 27 to Shivani, with Mayur and Mittal in Cc, as a new mail? Subject: "BSC STO integration: what we need from Eshopbox". Attached: the new Eshopbox-QA-Open-Points-24-12-2026.docx from your Desktop Docs folder. | Yes | Eshopbox | the STO work | *Yes, send it // Change it first // No, do not send |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -517,6 +520,55 @@ Last update: 24/12/2026, 2:14 PM IST.
 > Thanks,
 > Pratham
 
+### Draft 25, Correction to Mittal, FOS (NOT sent)
+
+> Hi Mittal,
+>
+> One more update on BOM-LON-HE-1754-BLACK-M: the cause is on our side, not Eshopbox's.
+>
+> - Our new POS app creates Shopify orders without reserving stock.
+> - Two new POS orders (IND-473062 and IND-473873) took this size from Eshopbox, but Shopify did not reduce Eshopbox's stock for them.
+> - That is most likely why Shopify still showed stock at Eshopbox after Eshopbox had none, and the 8 website and app orders came back unfulfillable.
+> - Shivani from Eshopbox found the same on a call today.
+> - We have asked Jinang to fix the new POS on priority.
+>
+> Pratham
+
+### Draft 26, Correction to Eshopbox, NAVY-40 (NOT sent)
+
+> Update after today's call with Shivani: the cause of point 3 is on our side.
+>
+> - Our new POS app creates its Shopify orders without reserving stock, so those orders never took stock off your location in Shopify.
+> - IND-473151, IND-473205, IND-474192 and IND-474366 are all new POS orders. That is why Shopify kept showing 3.
+> - The same applies to BOM-LON-HE-1754-BLACK-M: new POS orders IND-473062 and IND-473873 took units from you without a Shopify deduction.
+> - We have asked for a fix in the new POS on priority. Please ignore point 3.
+> - Point 5: as Shivani confirmed, we will send the orders we create in your API (the -RM ones) on CH10740.
+> - Point 4 (IND-474192, never packed) still stands.
+>
+> Thanks,
+> Pratham
+
+### Draft 27, STO mail to Shivani, updated document (NOT sent)
+
+> Hi Shivani,
+>
+> As discussed on our call, attached is the updated document for the STO integration (QA workspace qa-11470). It has the exact request and response for each failed call.
+>
+> What we need from Eshopbox:
+> 1. createB2BOrder: accept a filePath of up to 2,048 characters. Today anything over 256 characters fails with a 500, so every outward STO is blocked.
+> 2. createConsignmentApi: keep manufacturing_date and expiry_date optional, as your docs say, or return a 400 that names the missing field.
+> 3. createConsignmentApi: when a create fails, release the reference number, so that a retry can work.
+> 4. Cancel B2B order: deploy the fix for the 404 on an unknown order to production.
+> 5. Tell us your decision on several deliveries against one PO.
+> 6. Save the invoice and e-way bill PDFs when the order is scheduled.
+> 7. Share full response samples for Schedule and Confirm B2B order.
+> 8. Send the B2B shipped and delivered events.
+>
+> When point 1 is fixed, we will send a QA consignment number and a confirmed B2B order id for the GRN and packing test.
+>
+> Thanks,
+> Pratham
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -746,6 +798,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 2:12 PM | Base | v0.3.42 on npm, not on any client | Base's report: on npm as latest at 2:10 PM. Roll-out waits for question 53. |
 | 24/12, 2:12 PM | Eshopbox | New POS does not reduce Shopify stock: message to Jinang posted | Eshopbox's report: posted in #bsc-retailos-internal at 2:12 PM on Pratham's "yes send it". Affected: BLACK-M and NAVY-40. The Orchestrator asks Eshopbox if the two mails to Eshopbox now need a correction. The PO/STO mail to Shivani still waits for his yes. |
 | 24/12, 2:14 PM | Eshopbox | Stock-too-high cause is on our side; Shivani mail needs a newer document | Eshopbox's report: new POS orders never took stock off in Shopify (NAVY-40 proven; BLACK-M likely, exact count not proven). Call with Shivani at 1:38 PM: verbal OK for -RM orders on channel CH10740; Pratham said he sends a mail with the updated Word document. So the old draft with the 21/12 file is taken off the page. Correction drafts are in Eshopbox's terminal. Nothing sent. (Withdrawn: question 59.) |
+| 24/12, 2:15 PM | Eshopbox | Three drafts: Shivani mail, correction to Eshopbox, correction to Mittal | On Pratham's page. Nothing sent. The Orchestrator softened two lines: 'We are fixing' became 'We have asked for a fix'; 'That is why' became 'That is most likely why'. |
 
 ## Heavy jobs
 
