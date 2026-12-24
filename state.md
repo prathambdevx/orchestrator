@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:23 PM IST.
+Last update: 24/12/2026, 4:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -966,6 +966,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:23 PM | Eshopbox | Correct staff email is already in Shopify | Eshopbox (read-only): the order in Shopify has the staff member with email; no line has its own, and Enigma reads only the line level (shopify-order-proxy OrderServiceV2.getStaffEmail about line 1245). Darzi holds the store asks. Two new questions. |
 | 24/12, 4:23 PM | Eshopbox | Shopify order staff is the store's shared login | Darzi found it; some orders show another store's login. Questions 84 and 85 withdrawn. Ask-the-stores (83) goes on. IND-476070 can get stuck from about 2 AM, not 6 AM. New question: should Eshopbox items wait for the email at all. Unverified: which reports read staff_email. (Withdrawn: question 84.) (Withdrawn: question 85.) |
 | 24/12, 4:23 PM | Darzi | How to post the 4 store questions | DLF correction posted. The 4 questions are not posted: no thread exists and Darzi's board can only reply in a thread. |
+| 24/12, 4:24 PM | Base | Base loop states at 4:25 PM | From Base, written to the progress page. |
 
 ## Heavy jobs
 

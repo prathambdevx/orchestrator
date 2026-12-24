@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:12 PM IST",
-  "release": "Live: v0.3.42. Next release: in preparation, waits for Pratham's word",
+  "updated": "24/12/2026, 4:24 PM IST",
+  "release": "Live: v0.3.42. Next release: in preparation, 1 blocker being fixed, then it waits for Pratham's word",
   "stages": [
     "Plan",
     "Build",
@@ -437,7 +437,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Committed db792cb10; closing one gap: one store's words must never reach another store",
+      "stageNote": "Store privacy gap closed (c10cb1df1); final tests and simulation left",
       "issues": [
         {
           "n": 600,
@@ -455,7 +455,7 @@
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Committed 6b18c8245; tests and simulated run now, then review and sign-off",
+      "stageNote": "Code done (3b38d3125); simulation running, then review",
       "issues": [
         {
           "n": 0,
@@ -473,7 +473,7 @@
       "level": "",
       "active": false,
       "stage": "Plan",
-      "stageNote": "Design review: build with changes; waits for #600; not in the big release",
+      "stageNote": "Plan v2 written; first a count on past tickets; waits for #600",
       "issues": [
         {
           "n": 601,
@@ -489,14 +489,14 @@
       "name": "Small release fixes and reply wording",
       "branch": "fix/release-small",
       "level": "",
-      "active": true,
+      "active": false,
       "stage": "Review",
-      "stageNote": "Review found 2 problems, fixed; tests after 4:14 PM. Reply wording not on main yet",
+      "stageNote": "2 findings fixed (1ab3e8bcd); reviewer checks them, then main",
       "issues": [
         {
           "n": 0,
           "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
-          "s": "fixing"
+          "s": "review"
         }
       ],
       "confidence": [],
@@ -523,11 +523,11 @@
     {
       "id": "linux-start",
       "name": "Release program does not start on Linux",
-      "branch": "",
+      "branch": "fix/release-program-starts",
       "level": "",
       "active": true,
       "stage": "Build",
-      "stageNote": "Cause being traced; live v0.3.42 not affected",
+      "stageNote": "Cause found (code that waits at load time); fix and a start check being written; v0.3.42 not affected",
       "issues": [
         {
           "n": 0,
