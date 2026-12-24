@@ -67,7 +67,6 @@ Last update: 25/12/2026, 4:11 AM IST.
 | 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 118 | Darzi: plan completed without running | Darzi | A Darzi plan at Needs approval can end Completed without running, after a board question and an answer that changes nothing. Fix it? A yes covers the merge after tests and review. | Yes | Darzi | tickets can look done when nothing ran | *Yes, fix it // Not now |
-| 119 | Darzi: read videos like Base | Darzi | Port video reading from Base to Darzi, with ffmpeg on Darzi's server? A yes covers the merge after tests and review. | Yes | Darzi | Darzi cannot read videos | *Yes // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 
@@ -817,6 +816,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 1:28 AM | Setup and update skills in base | "whenever we do sanything in base any changes we have to make sure that our update skill and other skills in setup are correctly updated and not stale" | Every base change also updates the setup and update skills; write it as a rule or hook in base. |
 | 25/12, 3:03 AM | Delete the duplicate 'sensory' row (question 122) | "I choose: I typed it there i cant find this setting open tab for me and open this for me i willll type" | His answer on the page, sent to Agents - Client |
 | 25/12, 4:10 AM | Ask Vinay for a Sensory admin invite (question 125) | "this is closed right" | His answer on the page, sent to Agents - Client |
+| 25/12, 4:10 AM | Darzi: read videos like Base (question 119) | "I choose: Yes" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1235,6 +1235,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:06 AM | Base | ETA now 9:00; disk list made | Pulse to 6:10 (long lists: over 50 cards refused, comment list reports failed, restart cut not told). /update merge about 4:20. Skills 6:40. Overall 9:00. Disk: 6.7 GB free; list of removable files given to him, nothing deleted. |
 | 25/12, 4:07 AM | Base | /update merged | Merged 4:07 AM (72488128c), not released; tested on copies of 4 client repos. |
 | 25/12, 4:11 AM | Base | Sensory screenshots work; disk cleaned | Agents - Client made the read-only viewer login with his yes; 2 screenshots sent 3:48 AM; red mark still wrong; UAT replies wait for #612. No message to Vinay. Disk: items 1,2,3,4,6,7 deleted (6.5 to 38.3 GB free); VS Code app in Downloads/Installers kept because it runs from there. Repo list given to him; no repo deleted. |
+| 25/12, 4:11 AM | Darzi | Port video reading to Darzi: yes | Pratham answered Q119 on the page: yes, with ffmpeg on the server; covers merge after tests and review. |
 
 ## Heavy jobs
 
