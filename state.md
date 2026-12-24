@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:49 AM IST.
+Last update: 25/12/2026, 4:06 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1232,6 +1232,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:39 AM | Base | /update in sign-off, review clean | 0 harmful findings; ran on scratch copies of all four client repos: every write waits for a click, no setting lost. Times unchanged. |
 | 25/12, 3:47 AM | Base | New loop #612: UAT reply written but not sent | Pratham asked for it in Agents - Client about 3:45 AM; in this release; finish 5:30. |
 | 25/12, 3:49 AM | Base | /update later: 5:25 | Sign-off found one rare path where a held-back change could later run without a click (fix mode only; all four clients are in propose). Overall 8:45 unchanged. |
+| 25/12, 4:06 AM | Base | ETA now 9:00; disk list made | Pulse to 6:10 (long lists: over 50 cards refused, comment list reports failed, restart cut not told). /update merge about 4:20. Skills 6:40. Overall 9:00. Disk: 6.7 GB free; list of removable files given to him, nothing deleted. |
 
 ## Heavy jobs
 

@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 3:49 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:15 AM, ready for Pratham's word about 8:45 AM IST. Skills read next; full tests, Linux check and notes by 8:45. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 4:06 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:40 AM, ready for Pratham's word about 9:00 AM IST. Skills read next; full tests, Linux check and notes by 9:00. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -619,7 +619,7 @@
       "level": "L3",
       "active": true,
       "stage": "Review",
-      "stageNote": "4 cases where CSM or developer still waits",
+      "stageNote": "3 gaps in long lists",
       "issues": [
         {
           "n": 0,
@@ -629,7 +629,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:20:00+05:30"
+      "etaAt": "2026-12-25T06:10:00+05:30"
     },
     {
       "id": "605",
@@ -660,13 +660,13 @@
       "branch": "feat/shopify-one-token",
       "level": "L3",
       "active": true,
-      "stage": "Review",
-      "stageNote": "Fixing wrong messages after a mistake or unclear refund",
+      "stage": "Sign-off",
+      "stageNote": "Every known hidden write refused",
       "issues": [
         {
           "n": 0,
           "t": "One Shopify token; every write waits for approval",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
@@ -680,17 +680,17 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "One rare no-click path in fix mode; fixing",
+      "stageNote": "Last gap fixed; final tests, then merge",
       "issues": [
         {
           "n": 0,
           "t": "/update cleans old write settings in client repos",
-          "s": "fixing"
+          "s": "signoff"
         }
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T05:25:00+05:30"
+      "etaAt": "2026-12-25T04:20:00+05:30"
     },
     {
       "id": "skills-never-stale",
@@ -709,7 +709,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T06:15:00+05:30"
+      "etaAt": "2026-12-25T06:40:00+05:30"
     },
     {
       "id": "612",
@@ -731,6 +731,6 @@
       "etaAt": "2026-12-25T05:30:00+05:30"
     }
   ],
-  "eta": "All ready for your word about 8:45 AM IST (estimate)",
-  "etaAt": "2026-12-25T08:45:00+05:30"
+  "eta": "All ready for your word about 9:00 AM IST (estimate)",
+  "etaAt": "2026-12-25T09:00:00+05:30"
 }
