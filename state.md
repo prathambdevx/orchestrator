@@ -1014,6 +1014,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:10 PM | Darzi | Every store that wanted a move to Ordered: do it and reply | Pratham from the page, with a screenshot: make sure Darzi does the move for all those stores and replies. Passed to Darzi; table of order, store, result, reply expected. |
 | 24/12, 6:11 PM | Darzi | Store moves in progress; 6 items not asked for | Darzi: 75 threads checked, 27 about Ordered, 18 items not there. Moving Malad IND-476049, Gurugram IND-475909, Pali Hill IND-475861, Kalaghoda IND-476042. Blocked: no stock (IND-475305, one of IND-475861), not reserved (IND-475922), no size (IND-475915, one of IND-476042). |
 | 24/12, 6:12 PM | Base | Agent must never close a PR by itself | Pratham from the page: agent should never close a PR on its own. Passed to Base. posx-comet-backend #521 is CLOSED (6:10 PM, base uat, branch fix/td-dev-hp5ong94or-2). |
+| 24/12, 6:12 PM | Darzi | Question 93: ask the two stores first | His answer: ask Kemps Corner and Gurugram before moving the 6 items. The page sends it to Darzi. |
 
 ## Heavy jobs
 
