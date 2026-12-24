@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:36 PM IST.
+Last update: 24/12/2026, 6:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -768,6 +768,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 6:32 PM | Older email asks | "Yes, delete the 4" | Delete Malad and Andheri 4:51 PM, Kemps Corner 4:27 PM and 4:51 PM. |
 | 24/12, 6:33 PM | posx-comet-backend #521 | "Yes, reopen it" | Base reopens #521; nothing else changes. |
 | 24/12, 6:35 PM | PRs Comet closes at 7:54 PM | "Yes, reopen all three" | Base reopens posx-comet-backend #522, posx-comet-admin #139 and posx-comet-store #308 right after Comet closes them. |
+| 24/12, 6:39 PM | SQL deletes | "what iwa nted is that even the delete calls should hve been sent to approval" | A delete goes to approval like other writes, and an approved delete must work. |
 
 Answers I gave (my reading, not his words):
 
@@ -1044,6 +1045,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:34 PM | Base | #521 reopened; 3 more PRs close at 7:54 PM | Base: #521 open again (branch restored, same commit). The bot stopped its work on it. Comet's server runs the old version and will close #522, posx-comet-admin #139 and posx-comet-store #308 at 7:54 PM. |
 | 24/12, 6:35 PM | Base | Question 97: reopen all three after 7:54 PM | His answer: "Yes, reopen all three". The page sends it to Base. |
 | 24/12, 6:36 PM | Darzi | Kemps Corner done; rules taught; 2 code faults to fix | Darzi: 5 Kemps Corner items Ordered about 6:31 PM. 3 of the 4 old asks deleted; Andheri's waits for a store reply (deleting it would delete the whole thread's question). Stock rules in the playbook as active. |
+| 24/12, 6:39 PM | Base | He wants approved deletes to work | Pratham to Base from the page: the database write login has no DELETE right, so an approved delete is refused; he wanted delete calls to be sent to approval too. The page sends it to Base. |
 
 ## Heavy jobs
 
