@@ -20,7 +20,6 @@ Last update: 24/12/2026, 12:09 PM IST.
 |---|---|---|---|---|---|---|---|
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
-| 39 | Mail to Mayur, two facts corrected | Eshopbox | Send draft 8 to Mayur alone, as a new mail? It is the mail that you just approved, with two facts corrected, and it was held before it went out. It was 9 orders, not 8: the POS order from Kalaghoda went to Eshopbox too. And we know that Shopify showed 1 unit when each order came in, not for the whole time. | Yes | Eshopbox | the answer from Eshopbox | *Yes, send it as it is // Change it first // No, I will ask them myself |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -181,6 +180,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 12:04 PM | Ask Eshopbox about the wrong stock (question 38) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 | 24/12, 12:07 PM | Reply to Janak (question 40) | "I choose: Yes, send it as it is" | His answer on the page, sent to Inventory |
 | 24/12, 12:08 PM | Vendor stock flow to prod (question 37) | "I choose: Release all parts together: show me the go-live plan first releae all the work thats done in this and deplyo in staging, and just update doc for go live no need to show me, but before deploying can u tell me what are the new things that u have added in this" | His answer on the page, sent to Inventory |
+| 24/12, 12:09 PM | Mail to Mayur, two facts corrected (question 39) | "I choose: Yes, send it as it is" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -289,6 +289,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:08 PM | Darzi | Stock fix live; stock warning and wrong Done reply built | Darzi's report: stock fix 5fd399f5 live since 11:56 AM. Stock warning built, switch off, at most 8 posts in the last 60 days, review running. Wrong Done reply built, review and full tests running. Wait for Darzi's sign-off before the switch-on question. |
 | 24/12, 12:09 PM | Inventory | Vendor stock flow to prod (question 37) | Pratham chose: release all parts together, go-live plan first. Inventory writes the plan. No prod step before he has seen it and says yes. |
 | 24/12, 12:09 PM | Inventory | Vendor stock flow (question 37), corrected | His full answer: deploy all the finished work to staging, update the go-live doc without showing it, and before the deploy tell him what is new. My first message to Inventory (plan page first) was wrong and is corrected. Read as staging only: prod needs his own yes. |
+| 24/12, 12:09 PM | Eshopbox | Mail to Mayur, draft 8 (question 39) | Yes from Pratham, sent from the page to Eshopbox. Eshopbox sends the mail to Mayur alone. Not confirmed as sent yet. |
 
 ## Heavy jobs
 
