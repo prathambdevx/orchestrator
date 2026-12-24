@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:24 PM IST.
+Last update: 24/12/2026, 10:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,6 +59,7 @@ Last update: 24/12/2026, 10:24 PM IST.
 | 107 | Pulse token per project | Base | The Pulse token from Malay opens every DevX project. Before the Pulse plugin goes live on a client, should Malay make a one-project token? | Yes: a client server should not hold a token that opens every project | Base | Pulse going live on a client, not the build | *Yes, ask Malay for a one-project token // No, use the shared token; our code keeps the bot to its project |
 | 108 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same checks again. It needs your AWS login for each account. | Yes, both | Agents - Client | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
 | 109 | Slack webhook written in twt-infra | Base | twt-infra has a Slack webhook address written in plain text (alerts_lambda.tf line 42). Anyone with the repo can post to that Slack channel. Should Agents - Client make a new one, keep it in Secrets Manager and turn the old one off? Not tested whether the old one still works. | Yes | Agents - Client | nothing | *Yes, replace it // No, leave it |
+| 110 | Tell Kaushal to hold the Comet access | Base | Comet's AWS account is shared with other clients, so full read access would show Comet's agent their infrastructure (base issue #606). Kaushal still has the open request. May Agents - Client post this in the comet-devs thread as you? draft 39 | Yes: do not turn it on until base can limit it | Agents - Client | Kaushal may turn it on | *Yes, send it // Change it first // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -684,6 +685,10 @@ Last update: 24/12/2026, 10:24 PM IST.
 
 > Hi Janak, did you get a chance to test the new fabric creation and the vendor stock update with Darzi? How did it go, and did anything not work?
 
+### Draft 39, Tell Kaushal to hold the Comet access (NOT sent)
+
+> @Kaushal Pls hold this one for now. comet's AWS account is shared with other clients, so the agent would see their infra too. it needs a fix in base first, i'll ping you when it's ready
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -1116,6 +1121,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:21 PM | Base | Rachit asked for Eume and Comet AWS access | Agents - Client posted in mokobara-devs at 10:21 PM (5 DevX members plus the bot, not shared outside): https://devxconsultancy.slack.com/archives/C0CNA06QWE4/p1798131070490849. The 14 checks run again when Rachit reports done. |
 | 24/12, 10:23 PM | Base | Comet goes to Kaushal; Rachit keeps Eume | Pratham from the page: send the same to Kaushal in comet devs for Comet only; edit Rachit's message to remove Comet (Rachit owns Mokobara and Eume). Sent to Agents - Client with a channel-member check. |
 | 24/12, 10:24 PM | Base | Kaushal asked for Comet; Rachit's message is Eume only | 10:23 PM in comet-devs (5 DevX members plus bot): https://devxconsultancy.slack.com/archives/C0CPXJHE6SE/p1798131229204729. Rachit's message now names only Eume. Mokobara already has the aws plugin. |
+| 24/12, 10:27 PM | Base | Eume and Comet share an AWS account: hold the access | Rachit: Eume and Comet share one AWS account with other clients, so full read access would show each agent the others' infrastructure. Rachit held both and opened companyOS-base #606. Base told. Agents - Client asked Rachit who picks #606 up. |
 
 ## Heavy jobs
 
