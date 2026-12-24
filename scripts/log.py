@@ -67,7 +67,16 @@ def questions(state, u, session):
     used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title)) + re.findall(r"\(question (\d+)\)", state)]
     added = []
     for a in u.get("ask") or []:
+        a = dict(a)
+        text = a.pop("draft", None)
         only(a, ASK, "ask")
+        if text:
+            need("{draft}" in a.get("question", ""), "ask: with a draft, the question must hold {draft}")
+            d = max(map(int, board.drafts(state)), default=0) + 1
+            a["question"] = a["question"].replace("{draft}", f"draft {d}")
+            body = "\n".join(("> " + l).rstrip() for l in text.strip().split("\n"))
+            need(state.count("\n## Decisions log") == 1, "state.md: no decisions log")
+            state = state.replace("\n## Decisions log", f"\n### Draft {d}, {cell(a.get('name', ''))} (NOT sent)\n\n{body}\n\n## Decisions log")
         n = max(used + added, default=0) + 1
         q = {"#": n, "Session": session, "Yes in": session, "Blocks": "nothing", "Options": "", "Short name": "", "Question": "", "Recommended": ""}
         q.update({ASK[k]: v for k, v in a.items()})

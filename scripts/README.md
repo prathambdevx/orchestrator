@@ -38,7 +38,7 @@ EOF
 | `closed` | Issue to commit (or ""). Checked on GitHub first; then set to merged and added to the closed list |
 | `loops` | Changes a loop by `id`: `name`, `stage`, `note`, `active`, `state` (all its open issues), `issues` {number: title}, `reviews`. A new loop needs `name` and `issues` |
 | `release` | The top line of the progress page |
-| `ask` | New questions: `name`, `question`, `recommended`, `options` (`*A // B`), `blocks`, `yes_in`. The script gives the number |
+| `ask` | New questions: `name`, `question`, `recommended`, `options` (`*A // B`), `blocks`, `yes_in`. The script gives the number. `draft` adds the exact text to approve; write `{draft}` in the question |
 | `edit` | Changes open questions: {number: fields as in `ask`} |
 | `answered` | Moves answered questions into the decisions log |
 | `withdraw` | Takes questions off the page without an answer; `item` and `status` say why |

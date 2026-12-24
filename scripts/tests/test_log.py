@@ -193,6 +193,13 @@ class Log(unittest.TestCase):
         self.assertNotIn("| 6 | Seat", s)
         self.assertIn("| 7 | Merge", s)
 
+    def test_draft(self):
+        self.refused("base", {"ask": [{"name": "Mail", "question": "Send it?", "recommended": "Yes", "draft": "Hi"}]}, "{draft}")
+        self.log("base", {"ask": [{"name": "Mail", "question": "Send {draft}?", "recommended": "Yes", "draft": "Hi,\n\n## a | b\nBye"}]})
+        s = self.get("state.md")
+        self.assertIn("| Send draft 2? |", s)
+        self.assertIn("### Draft 2, Mail (NOT sent)\n\n> Hi,\n>\n> ## a | b\n> Bye\n\n## Decisions log", s)
+
     def test_small_guards(self):
         self.refused("base", {"answered": 7}, "must be a list")
         self.refused("base", {"loops": [{"id": "10", "state": "merged"}]}, "use closed")
