@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 6:10 PM IST.
+Last update: 24/12/2026, 6:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -47,6 +47,7 @@ Last update: 24/12/2026, 6:10 PM IST.
 | 90 | Ask the stores about 6 more orders | Darzi | May Darzi ask the stores about 6 more stuck orders that it had missed? Noida IND-475837, Andheri IND-475915, Gurugram IND-475922 and IND-475937, Kemps Corner IND-475961, Malad IND-476049. None is with Eshopbox. Same text as before. Gurugram and Kemps Corner use their existing threads; the other three need one post each from Darzi's server. | Yes | Darzi | 6 stuck orders | *Yes, ask them // No |
 | 91 | Prod: merge the staff-email fix | Eshopbox | Merge the staff-email fix to production-module master (PR #2844)? It goes live by itself on merge. After it, a missing seller email no longer stops a store order item (BSC or Eshopbox) from moving to Ordered. All other checks stay. Review and second check are clean. The UAT check is not done yet. | Wait for the UAT check: it is short, and the items stuck today need their emails either way | Eshopbox | go-live of the fix | *Wait for the UAT check, then merge // Yes, merge now // No |
 | 92 | Tell 3 stores the email is not needed | Darzi | May Darzi post this in the 3 open threads where it asked for an email: Kemps Corner (IND-476070, IND-475961), Andheri (IND-475915), Malad (IND-476049)? 10 reserved items there do not move by themselves. draft 37 | Yes: those items wait because of our question | Darzi | 10 reserved items | *Yes, post it // Change it first // No |
+| 93 | 6 items the stores did not ask to move | Darzi | Should Darzi also move 6 waiting items that the stores did not ask to move: Kemps Corner IND-476070 and IND-475961 (5 items) and Gurugram IND-475937 (1)? Ordered starts production. | Ask those two stores first, because Ordered starts production | Darzi | 6 items | *Ask the two stores first // Yes, move them now // Leave them |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1009,6 +1010,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 6:07 PM | Darzi | Question 92: yes, or Darzi moves the items itself and tells the stores | His answer: "Yes, post it or you move it to oredered yourself if thats what stores wanted and then inform stores taht its done". The page sends it to Darzi. |
 | 24/12, 6:09 PM | Base | Long messages in sign-off; #600 back in review; video tested with the model | From Base, 6:14 PM. |
 | 24/12, 6:10 PM | Darzi | Every store that wanted a move to Ordered: do it and reply | Pratham from the page, with a screenshot: make sure Darzi does the move for all those stores and replies. Passed to Darzi; table of order, store, result, reply expected. |
+| 24/12, 6:11 PM | Darzi | Store moves in progress; 6 items not asked for | Darzi: 75 threads checked, 27 about Ordered, 18 items not there. Moving Malad IND-476049, Gurugram IND-475909, Pali Hill IND-475861, Kalaghoda IND-476042. Blocked: no stock (IND-475305, one of IND-475861), not reserved (IND-475922), no size (IND-475915, one of IND-476042). |
 
 ## Heavy jobs
 
