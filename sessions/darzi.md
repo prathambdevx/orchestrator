@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 24/12/2026, 3:05 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 24/12/2026, 3:44 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** builds Slack approval of flagged plans (pop-up with flags), then security review and sign-off.
+- **Current work:** lists the pre-written first replies to stores and finds any that assume an order.
 - **Last result:** 24/12: all four can approve any plan on the board.
 - **Waits for Pratham:** may Darzi send Jinang and Mridul their own passwords by DM (it asks in its terminal); question 13; the MSG91 whitelist after Raj confirms.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
