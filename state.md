@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 9:13 PM IST.
+Last update: 24/12/2026, 9:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -779,6 +779,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 7:39 PM | Darzi's two reply faults | "Yes, fix both ask base as well if it hs this bug" | Darzi fixes both; Base checks and fixes the same if it has them. |
 | 24/12, 8:04 PM | Message to Janak about testing | "Yes, send it tag him as well" | Send the draft in #vendor-stock as Pratham, with an @Janak tag. |
 | 24/12, 8:15 PM | Restock rule for Eshopbox refunds | "so nothing to change right" | Nothing changes: no prod refund restocks to the Eshopbox location. |
+| 24/12, 9:16 PM | Sensory brain repo | "make a github repo for sensory brain repo follow our naming convention and give me link and make rachit shah owner of that repo" | Private repo in devx-commerce; Rachit gets admin. |
 
 Answers I gave (my reading, not his words):
 
@@ -1080,6 +1081,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 9:07 PM | Base | He restarted fseventsd; question 101 done | About 9:07 PM he ran it: 3.5 GB freed, 4.8 GB free. Base runs two tests again. (Withdrawn: question 101.) |
 | 24/12, 9:11 PM | Base | #603 in review; others fixing | From Base: #603 built (also fixes the untagged answer from the asked person); #602 and #600 fixing review findings; approved deletes last comparison. |
 | 24/12, 9:13 PM | Darzi | Darzi's two fixes live; video port question | Darzi: both fixes live 9:12 PM (25567dc3). Asks to port video reading from base; Darzi sees only a video's file name. Stores sent 6 videos in 5 tickets. |
+| 24/12, 9:16 PM | Base | New Sensory brain repo, Rachit admin | Pratham from the page: make a GitHub repo for the Sensory brain, our naming, link, Rachit Shah as owner. Passed to Base (private, devx-commerce, admin role for Rachit). |
 
 ## Heavy jobs
 
