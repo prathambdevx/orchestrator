@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:17 PM IST.
+Last update: 24/12/2026, 10:19 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,8 +56,9 @@ Last update: 24/12/2026, 10:17 PM IST.
 | 99 | Restock rule for Eshopbox refunds | Eshopbox | On UAT, a Shopify refund with restock to the Eshopbox location set that location's stock to 0 a few seconds later. It is not our code and happened with our switches on or off; we suspect Eshopbox's app; prod is not checked. Until Eshopbox answers, should CS restock refunds of Eshopbox items to another location (or not restock them)? And should Eshopbox session ask Eshopbox about it? | Only ask Eshopbox: a CS rule for a problem not seen in prod may confuse staff; check prod first | Eshopbox | nothing | Yes to both // *Only ask Eshopbox // No |
 | 100 | Message to Janak about testing | Inventory | Post this to Janak in #vendor-stock as you? draft 38 | Yes, after Inventory checks that Janak has not already replied | Eshopbox Inventory | nothing | *Yes, send it // Change it first // No |
 | 102 | Darzi: read videos like base | Darzi | Port video reading from base to Darzi? Darzi sees only a video's file name today. It needs ffmpeg installed on Darzi's server, then merge after tests and review. Stores sent 6 videos in 5 tickets, 2 of them on 19/12. | Yes, port it | Darzi | Darzi cannot see what a video shows | *Yes, port it, install ffmpeg and merge after tests and review // Not now |
-| 104 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same 14 checks again. It needs your AWS login for each account. | Yes, both | Base | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
 | 107 | Pulse token per project | Base | The Pulse token from Malay opens every DevX project. Before the Pulse plugin goes live on a client, should Malay make a one-project token? | Yes: a client server should not hold a token that opens every project | Base | Pulse going live on a client, not the build | *Yes, ask Malay for a one-project token // No, use the shared token; our code keeps the bot to its project |
+| 108 | Full AWS read access for Eume and Comet | Base | Turn on full AWS read access for Eume and Comet? Today only logs work: Eume 2 of 14 checks, Comet 1 of 14. It means: turn on the aws plugin, add base's read-only policy to each server role, then run the same checks again. It needs your AWS login for each account. | Yes, both | Agents - Client | neither agent can check its database or servers | *Yes, both (read-only) // Rachit does it // Leave it |
+| 109 | Slack webhook written in twt-infra | Base | twt-infra has a Slack webhook address written in plain text (alerts_lambda.tf line 42). Anyone with the repo can post to that Slack channel. Should Agents - Client make a new one, keep it in Secrets Manager and turn the old one off? Not tested whether the old one still works. | Yes | Agents - Client | nothing | *Yes, replace it // No, leave it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1106,6 +1107,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:12 PM | Base | TWT AWS test: 5 work, 4 partly, 5 fail | No failure is a permission problem; the gaps are in base's AWS reads (issue #605, not built). One wrong statement: '0 unhealthy targets' also when none was checked. Question 105 replaced by the #605 question. (Withdrawn: question 105.) |
 | 24/12, 10:15 PM | Base | #605 and Pulse in next release; new session Agents - Client | His words: base gaps for the AWS tests and Pulse go in the next release. New session 'Agents - Client' (companyos-notes-b3, folder companyOS-notes, opus) owns client agents, their repos, brains and testing. Question 106 answered by this. (Withdrawn: question 106.) |
 | 24/12, 10:17 PM | Base | #605 building; Pulse token question | From Base: #605 build started; #602 fixing 2 rare cases where a developer's commits could be lost. Correction: TWT's '0 unhealthy targets' was a real check; the false zero is only for clients with no load balancer configured. |
+| 24/12, 10:19 PM | Base | TWT side fixed; a secret in twt-infra | Agents - Client: TWT already had the read-only policy and 4 repos; added the firewall name to the aws plugin (companyOS-twt-brain 2210fd2, not yet live at 10:19 PM). twt-infra not added (repo rule). twt-infra alerts_lambda.tf:42 holds a Slack webhook URL in plain text. Question 104 moved to Agents - Client. (Withdrawn: question 104.) |
 
 ## Heavy jobs
 
