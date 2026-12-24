@@ -1,6 +1,6 @@
 # Orchestrator scripts
 
-All are read-only. Exit code: 0 clean, 1 look at it, 2 the check itself failed. Times are IST.
+All checks are read-only (`log.py` writes this repo's own files). Exit code: 0 clean, 1 look at it, 2 the check itself failed. Times are IST.
 The managed sessions live in `sessions.json`; add a session there only.
 
 | Script | Checks | Run |
@@ -17,3 +17,29 @@ The managed sessions live in `sessions.json`; add a session there only.
 Tests: `python3 -B -m unittest discover -s scripts/tests`. State is in `scripts/state/` (safe to delete).
 
 `resolve-session.py` (helper): maps a manager name or alias (or `--all`) to the live SendMessage name; exits 1 on NOT RUNNING or AMBIGUOUS. Run `python3 scripts/resolve-session.py --all`.
+
+## `log.py`: one status update for every file
+
+It updates `state.md`, `sessions/<name>.md` and `progress/<name>.json`, rebuilds the progress page, commits only those files and pushes. If one part is wrong, nothing is written (exit 2). Exit 1 means that the page, the commit or the push failed. `--dry-run` only checks, `--no-push` does not push.
+
+```
+python3 scripts/log.py base <<'EOF'
+{"item": "Eighth list", "status": "Closed: #596. Running: 582 part 6.",
+ "closed": {"596": "25eb69f9e"},
+ "summary": {"Current work": "#582 part 6", "Waits for Pratham": "nothing"},
+ "loops": [{"id": "582", "note": "Part 6 is in review", "stage": "Review", "state": "review"}]}
+EOF
+```
+
+| Key | Does |
+|---|---|
+| `item`, `status` | A row in the routing log |
+| `summary` | Sets bullets of the session summary (a list gives numbered lines below it); `remove` deletes bullets |
+| `closed` | Issue to commit (or ""). Checked on GitHub first; then set to merged and added to the closed list |
+| `loops` | Changes a loop by `id`: `name`, `stage`, `note`, `active`, `state` (all its open issues), `issues` {number: title}, `reviews`. A new loop needs `name` and `issues` |
+| `release` | The top line of the progress page |
+| `ask` | New questions: `name`, `question`, `recommended`, `options` (`*A // B`), `blocks`, `yes_in`. The script gives the number |
+| `edit` | Changes open questions: {number: fields as in `ask`} |
+| `answered` | Moves answered questions into the decisions log |
+| `decision` | [topic, his exact words, how it is used] |
+| `message` | The commit title |
