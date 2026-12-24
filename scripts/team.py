@@ -2,7 +2,7 @@
 """The team of sessions: who owns what, and who runs now. The one list is scripts/sessions.json.
 Usage: team.py                                 who owns what, live names and the rules (any session may run this)
        team.py add "<manager name>" --owns "<what it owns>"
-       team.py remove "<manager name>"         its summary file and its place in the session manager stay
+       team.py remove "<manager name>"         moves it to the column "Removed from Orchestrator"; its summary file stays
        team.py replace "<manager name>"        the same work, in a new session with the same name
        team.py open                            running sessions that are not in the team (JSON)"""
 import importlib.util, json, os, re, subprocess, sys, tempfile, urllib.request
@@ -14,7 +14,9 @@ import common
 ROOT = os.path.expanduser(os.environ.get("BOARD_ROOT") or os.path.dirname(HERE))
 LIST = common.path("MON_SESSIONS_CONFIG", os.path.join(ROOT, "scripts", "sessions.json"))
 MANAGER = os.environ.get("TEAM_MANAGER", "http://127.0.0.1:4321")
-VIEW = ("saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa", "custom-1798064425659")
+VIEW = "2ff92e45-86de-4863-8deb-7f47c3f0c8aa"
+IN = {"id": "custom-1798064425659", "title": "Orchestrated sessions"}
+OUT = {"id": "custom-1798064425660", "title": "Removed from Orchestrator"}
 SHORT = {"Inventory": "Eshopbox Inventory"}
 NAME = re.compile(r"[A-Za-z0-9][\w .&()-]{0,39}")
 RULES = """Rules:
@@ -76,14 +78,22 @@ def table_row(text, name, row):
     return text[:m.start()] + "".join(lines) + text[m.end():]
 
 
-def tag(sid, value):
-    """Puts the session on his board view. Never takes one off: he wants nothing deleted there. Returns a warning or an empty text."""
-    req = urllib.request.Request(f"{MANAGER}/api/sessions/{sid}/meta", method="PUT", headers={"Content-Type": "application/json"},
-                                 data=json.dumps({"boardTags": {VIEW[0]: value}}).encode())
+def call(path, body=None):
+    req = urllib.request.Request(MANAGER + path, method="PUT" if body else "GET", headers={"Content-Type": "application/json"},
+                                 data=json.dumps(body).encode() if body else None)
+    with urllib.request.urlopen(req, timeout=5) as r:
+        return json.loads(r.read() or b"{}")
+
+
+def tag(sid, column):
+    """Moves the session to that column of his board view, and adds the column when it is missing. Deletes nothing. Returns a warning or an empty text."""
     try:
-        with urllib.request.urlopen(req, timeout=5):
-            return ""
-    except OSError as e:
+        view = next(v for v in call("/api/saved-views")["views"] if v["id"] == VIEW)
+        if column["id"] not in [c["id"] for c in view["columns"]]:
+            call("/api/saved-views/" + VIEW, {"columns": view["columns"] + [column]})
+        call(f"/api/sessions/{sid}/meta", {"boardTags": {"saved:" + VIEW: column["id"]}})
+        return ""
+    except (OSError, ValueError, KeyError, StopIteration) as e:
         return f" The session manager board was not updated ({type(e).__name__})."
 
 
@@ -126,7 +136,7 @@ def main(a):
         data["former"] = [f for f in data.get("former", []) if f["name"] != mine["name"]] + [mine]
         files = {LIST: json.dumps(data, indent=2, ensure_ascii=False) + "\n", claude: table_row(read(claude), mine["name"], None)}
         note = save(files, f"Team: {mine['name']} removed")
-        return print(f"{mine['name']} is out of the team. The session manager is unchanged." + note)
+        return print(f"{mine['name']} is out of the team." + tag(mine["sessionId"], OUT) + note)
     hit = [r for r in live if r["manager_name"].lower() == name.lower()]
     if a[0] == "replace":
         if not mine or len(hit) != 1 or hit[0]["sessionId"] == mine["sessionId"]:
@@ -134,7 +144,7 @@ def main(a):
         old, mine["sessionId"] = mine["sessionId"], hit[0]["sessionId"]
         files = {LIST: json.dumps(data, indent=2, ensure_ascii=False) + "\n", claude: read(claude).replace(old, mine["sessionId"])}
         note = save(files, f"Team: {mine['name']} runs in a new session")
-        return print(f"{mine['name']} now points to the new session." + tag(mine["sessionId"], VIEW[1]) + note)
+        return print(f"{mine['name']} now points to the new session." + (tag(old, OUT) or tag(mine["sessionId"], IN)) + note)
     owns = " ".join(a[3].split()).replace("|", "/")[:300]
     if mine:
         sys.exit(f"Nothing changed. {mine['name']} is already in the team")
@@ -155,7 +165,7 @@ def main(a):
     if not os.path.exists(summary):
         files[summary] = f"# {name}\n\nUpdated {common.ist(common.now())}, when it joined the team. Questions: see `state.md` by number.\n\n- **Current work:** not reported yet. It owns: {owns}\n- **Folder:** `{folder}`\n"
     note = save(files, f"Team: {name} added")
-    print(f"{name} is in the team." + tag(r["sessionId"], VIEW[1]) + note)
+    print(f"{name} is in the team." + tag(r["sessionId"], IN) + note)
 
 
 if __name__ == "__main__":

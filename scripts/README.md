@@ -24,7 +24,7 @@ Tests: `python3 -B -m unittest discover -s scripts/tests`. State is in `scripts/
 
 - `python3 scripts/team.py`: who owns what, the live names and the talk rules. Any session may run it.
 - `team.py add "<manager name>" --owns "<what it owns>"` and `team.py remove "<manager name>"`: the page button "Add or remove sessions" does the same. They update `sessions.json`, the table in `CLAUDE.md`, the summary file and the session manager board, then commit and push.
-- A session with open questions cannot be removed. Its summary file stays after a removal, and the session manager is never changed by a removal.
+- A session with open questions cannot be removed. Its summary file stays after a removal, and the session moves to the column "Removed from Orchestrator" in the session manager. Nothing is deleted there.
 - `team.py replace "<manager name>"`: the same work goes on in a new session with the same name (page button "Use this one").
 
 ## `log.py`: one status update for every file

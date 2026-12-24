@@ -127,14 +127,15 @@ Repo-level skills (e.g. `bsc-enigma/.claude/skills/`: `pr`, `eshopbox-health`, `
 
 ## Your board view in the session manager
 
-Pratham sees you in the saved view **"Orchestrator"** (id `2ff92e45-86de-4863-8deb-7f47c3f0c8aa`). It has two columns:
+Pratham sees you in the saved view **"Orchestrator"** (id `2ff92e45-86de-4863-8deb-7f47c3f0c8aa`). It has three columns:
 
 | Column | id | Who goes there |
 |---|---|---|
 | Orchestrator | `custom-1798064425658` | you |
 | Orchestrated sessions | `custom-1798064425659` | every session you manage |
+| Removed from Orchestrator | `custom-1798064425660` | sessions that you no longer manage |
 
-To add a session: `PUT http://127.0.0.1:4321/api/sessions/<sessionId>/meta` with `{"boardTags":{"saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa":"custom-1798064425659"}}`. The tags merge, so the session's other views stay as they are. Never take a session off or delete anything there. Pratham, 24/12: "when i remove a essson from orchesatror it should never be removed from claude session manager page, nothing should be deleted from there".
+To add a session: `PUT http://127.0.0.1:4321/api/sessions/<sessionId>/meta` with `{"boardTags":{"saved:2ff92e45-86de-4863-8deb-7f47c3f0c8aa":"custom-1798064425659"}}`. The tags merge, so the session's other views stay as they are. A removed session moves to the third column, "Removed from Orchestrator" (`custom-1798064425660`), which `team.py remove` does. Never delete anything there. Pratham, 24/12: "when i remove a essson from orchesatror it should never be removed from claude session manager page, nothing should be deleted from there".
 
 ## Your scripts: `~/Desktop/Repos/orchestrator/scripts/`
 

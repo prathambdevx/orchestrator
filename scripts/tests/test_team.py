@@ -2,16 +2,23 @@
 import http.server, json, os, shutil, subprocess, sys, tempfile, threading, unittest
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIEW = "2ff92e45-86de-4863-8deb-7f47c3f0c8aa"
 TEAM = os.path.join(REPO, "scripts", "team.py")
 CLAUDE = "# x\n\n| Manager name | sessionId | Live | Folder | Owns |\n|---|---|---|---|---|\n| **Darzi** | `d` | `l` | `f` | long text |\n| **Base** | `b` | `l` | `f` | more |\n\nAfter.\n"
 STATE = "## Questions held for Pratham\n\n| # | Short name | Session | Question | Recommended | Yes in | Blocks | Options |\n|---|---|---|---|---|---|---|---|\n| 3 | Q | Base | a \\| b? | Yes | Base | nothing |  |\n\n## Decisions log\n"
 
 
 class Manager(http.server.BaseHTTPRequestHandler):
-    calls = []
+    calls, columns = [], []
+
+    def do_GET(self):
+        self.send_response(200), self.end_headers()
+        self.wfile.write(json.dumps({"views": [{"id": "other", "columns": []}, {"id": VIEW, "columns": Manager.columns}]}).encode())
 
     def do_PUT(self):
-        Manager.calls.append((self.path, json.loads(self.rfile.read(int(self.headers["Content-Length"])))))
+        body = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+        Manager.calls.append((self.path, body))
+        Manager.columns = body.get("columns", Manager.columns)
         self.send_response(200), self.end_headers()
 
     def log_message(self, *a):
@@ -35,6 +42,7 @@ class Team(unittest.TestCase):
         self.srv = http.server.HTTPServer(("127.0.0.1", 0), Manager)
         threading.Thread(target=self.srv.serve_forever, daemon=True).start()
         Manager.calls.clear()
+        Manager.columns = [{"id": "his", "title": "His own"}, {"id": "custom-1798064425659", "title": "Orchestrated sessions"}]
         self.env = {**os.environ, "BOARD_ROOT": self.r, "TEAM_META": os.path.join(self.t, "meta.json"), "MON_SESSIONS_DIR": os.path.join(self.t, "live"),
                     "MON_REPOS_ROOT": self.t, "TEAM_MANAGER": f"http://127.0.0.1:{self.srv.server_port}"}
 
@@ -75,7 +83,10 @@ class Team(unittest.TestCase):
         self.assertEqual(self.get("CLAUDE.md"), CLAUDE)
         self.assertEqual([s["name"] for s in json.loads(self.get("scripts/sessions.json"))["sessions"]], ["Darzi", "Base"])
         self.assertTrue(os.path.exists(os.path.join(self.r, "sessions", "returns.md")))
-        self.assertEqual([(p, list(b["boardTags"].values())) for p, b in Manager.calls], [("/api/sessions/n1/meta", ["custom-1798064425659"])])
+        meta = [b["boardTags"] for p, b in Manager.calls if p == "/api/sessions/n1/meta"]
+        self.assertEqual(meta, [{"saved:" + VIEW: "custom-1798064425659"}, {"saved:" + VIEW: "custom-1798064425660"}])
+        self.assertEqual([c["title"] for c in Manager.columns], ["His own", "Orchestrated sessions", "Removed from Orchestrator"])
+        self.assertEqual(len(Manager.calls), 3)
 
     def test_refusals_change_nothing(self):
         for a, why in ((("remove", "Base"), "open questions: 3"), (("remove", "Nobody"), "not in the team"), (("add", "Darzi", "--owns", "x"), "already"),
