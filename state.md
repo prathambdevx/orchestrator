@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 12:44 PM IST.
+Last update: 24/12/2026, 12:45 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -315,6 +315,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 12:27 PM | Darzi | Wrong Done reply (question 27) live; stock warning in fix check | Darzi's report: 27 live since 12:26 PM (6f80256a), signed off; not tested on a real refused plan. Stock warning (36): review found a false warning on a real restock, fixed; the reviewer checks the fixes, then a fresh sign-off. Do not ask Pratham before that. |
 | 24/12, 12:42 PM | Darzi | Stock warning in desk-ops: signed off | Darzi's report: signed off (dbfbd078), not merged, switch off. The switch-on question is on Pratham's page. |
 | 24/12, 12:44 PM | Eshopbox | Check: stock moves at the Eshopbox location, and the new channel id | Pratham asked Eshopbox directly from the page at 12:44 PM: does every order, exchange and return move stock in and out of the Eshopbox location in Shopify, and does everything that is not from Shopify use the new channel id? Waits for Eshopbox's answer. |
+| 24/12, 12:45 PM | Eshopbox | Detailed timeline (RCA) for Mayur's tech team | Pratham asked Eshopbox directly from the page at 12:45 PM: the wrong stock of BOM-LON-HE-1754-BLACK-M, with the exact date, day and time in IST. The Eshopbox tech team needs the times to find the fault on their side. |
 
 ## Heavy jobs
 
