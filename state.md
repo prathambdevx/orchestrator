@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 10:27 PM IST.
+Last update: 24/12/2026, 10:32 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -794,6 +794,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 10:20 PM | Pulse token for client servers | "No, use the shared token; our code keeps the bot to its project" | Client servers get the shared Pulse token; the plugin must enforce the project limit. |
 | 24/12, 10:20 PM | Eume and Comet AWS access | "Rachit does it msg him in mokobara devs channel" | Agents - Client messages Rachit there, after checking the channel has only DevX people. |
 | 24/12, 10:23 PM | Who owns client AWS access | "rachit is repsonsible for momobara and eume" | Kaushal: Comet. Rachit: Mokobara and Eume. |
+| 24/12, 10:32 PM | AWS access on shared accounts | "(from Rachit's issue #606, checked by Base)" | The aws plugin stays off on Eume and Comet until #606 is built. |
 
 Answers I gave (my reading, not his words):
 
@@ -1122,6 +1123,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 10:23 PM | Base | Comet goes to Kaushal; Rachit keeps Eume | Pratham from the page: send the same to Kaushal in comet devs for Comet only; edit Rachit's message to remove Comet (Rachit owns Mokobara and Eume). Sent to Agents - Client with a channel-member check. |
 | 24/12, 10:24 PM | Base | Kaushal asked for Comet; Rachit's message is Eume only | 10:23 PM in comet-devs (5 DevX members plus bot): https://devxconsultancy.slack.com/archives/C0CPXJHE6SE/p1798131229204729. Rachit's message now names only Eume. Mokobara already has the aws plugin. |
 | 24/12, 10:27 PM | Base | Eume and Comet share an AWS account: hold the access | Rachit: Eume and Comet share one AWS account with other clients, so full read access would show each agent the others' infrastructure. Rachit held both and opened companyOS-base #606. Base told. Agents - Client asked Rachit who picks #606 up. |
+| 24/12, 10:32 PM | Base | Base: AWS plugin stays off for Eume and Comet until #606 | Base withdrew its yes (shared AWS account). #606 has no builder yet. #600 second round of fixes in review; #605 and Pulse building. |
 
 ## Heavy jobs
 
