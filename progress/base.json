@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "24/12/2026, 4:58 AM IST",
+  "updated": "24/12/2026, 6:20 AM IST",
   "release": "Night work: bugs are checked on main first, then fixed. No release until Pratham decides",
   "stages": [
     "Plan",
@@ -34,14 +34,14 @@
       "name": "A store's ok closes a ticket",
       "branch": "fix/581-answer-never-closes-unrun-plan",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Last review round",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "On main (95da190b0), not released",
       "issues": [
         {
           "n": 581,
           "t": "A store's ok closes the ticket although the plan never ran",
-          "s": "fixing"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -52,14 +52,14 @@
       "name": "Client catalogues stay current",
       "branch": "fix/582-catalogue-stays-current",
       "level": "",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Part 1: code review, then security review",
+      "active": false,
+      "stage": "Build",
+      "stageNote": "Part 1 of 6 is on main (f113041dd); part 3 is next",
       "issues": [
         {
           "n": 582,
           "t": "Client catalogues never stay up to date",
-          "s": "review"
+          "s": "building"
         }
       ],
       "confidence": [],
@@ -127,13 +127,13 @@
       "branch": "",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Being built",
+      "stage": "Review",
+      "stageNote": "Review found a Linux size problem; being fixed",
       "issues": [
         {
           "n": 560,
           "t": "A committed secret file is readable by the fix run",
-          "s": "building"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -145,13 +145,13 @@
       "branch": "",
       "level": "",
       "active": true,
-      "stage": "Build",
-      "stageNote": "Being built, together with #124",
+      "stage": "Review",
+      "stageNote": "Review fixes, together with #124",
       "issues": [
         {
           "n": 574,
           "t": "Team answers say a ticket started when the start failed",
-          "s": "building"
+          "s": "fixing"
         }
       ],
       "confidence": [],
@@ -210,6 +210,67 @@
       ],
       "confidence": [],
       "reviews": []
+    },
+    {
+      "id": "588",
+      "name": "Sheets into a store channel",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Review",
+      "stageNote": "In review",
+      "issues": [
+        {
+          "n": 588,
+          "t": "Send a data sheet into a store channel after an approval click",
+          "s": "review"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
+    },
+    {
+      "id": "422",
+      "name": "Batch of smaller bugs",
+      "branch": "",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Each one is checked on main first",
+      "confidence": [],
+      "reviews": [],
+      "issues": [
+        {
+          "n": 422,
+          "t": "A rename passes on the branch but breaks main",
+          "s": "building"
+        },
+        {
+          "n": 473,
+          "t": "A cancelled reminder comes back",
+          "s": "building"
+        },
+        {
+          "n": 586,
+          "t": "A tag in a closed thread is missed",
+          "s": "building"
+        },
+        {
+          "n": 565,
+          "t": "Limits for UAT reads",
+          "s": "building"
+        },
+        {
+          "n": 551,
+          "t": "False secret alert in a test",
+          "s": "building"
+        },
+        {
+          "n": 552,
+          "t": "False secret alert in a test",
+          "s": "building"
+        }
+      ]
     }
   ]
 }

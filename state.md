@@ -154,6 +154,7 @@ Answers I gave (my reading, not his words):
 | 5:55 AM | Darzi | Stock-step fix and prod PR step | Stock step: signed off (`6847cb58`), waits for question 24. Prod PR step: the sign-off found a wrong summary text; fixed, the re-check is running. |
 | 6:11 AM | Darzi | Prod PR step (question 2) | Done: signed off, merged (`ff0c1518`), live and switched on. A person merges every PR. Not proven on a real PR yet; POS #374 was opened before the switch, so its prod PR needs a press on the board after its merge. |
 | 6:11 AM | Darzi | `#bsc-devs` post that tags Mridul | On hold, also after 10 AM: its cause and fix look wrong (not proven). Shopify probably still showed stock until 8:17 PM on 22/12, after the last of the 8 orders. Eshopbox looks for the stock history. Then the new text goes to Pratham as one question. |
+| 6:20 AM | Base | Night work, second list | On main: #581 (closed), #582 part 1 of 6. #510 closed by Pratham's rule. Running: 560, 124 with 574, 588, batch 422/473/586/565/551/552. Two shared tests were skipped in earlier merge checks because of an old path; run on main since, they pass (Base's report). |
 
 ## Heavy jobs
 
