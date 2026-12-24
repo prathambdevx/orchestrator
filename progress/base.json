@@ -645,6 +645,24 @@
       ],
       "confidence": [],
       "reviews": []
+    },
+    {
+      "id": "606",
+      "name": "AWS reads show other clients on a shared account",
+      "branch": "",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "He picked it up; starting",
+      "issues": [
+        {
+          "n": 606,
+          "t": "AWS reads show other clients' infra on a shared account",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ]
 }
