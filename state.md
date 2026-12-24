@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 5:38 PM IST.
+Last update: 24/12/2026, 5:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -746,6 +746,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 24/12, 4:51 PM | Automatic staff email ask | "its ok it could be optional" | Not built. Once the Enigma change is live, Darzi does not ask for the email; teach Darzi then. |
 | 24/12, 4:55 PM | Staff-email fix go-live | "Wait for the UAT check, then merge" | Merge production-module PR #2844 only after a passing UAT check. |
 | 24/12, 4:57 PM | New-POS Eshopbox stock fix go-live | "then make that change live so inventory stays in sync make sure uat tests are passed then show me html" | UAT first, then the page; prod merge and switch-on confirmed once with what exactly changes. |
+| 24/12, 5:40 PM | MSG91 IP whitelist | "add both the uat and prod servr ip to whitelist" | Add 13.206.157.22 (UAT) and 13.207.128.228 (prod); change nothing else. |
 
 Answers I gave (my reading, not his words):
 
@@ -993,6 +994,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 5:22 PM | Base | #600 back to fixing | From Base, 5:23 PM: two reviews found 8 blocking faults (internal names, links or words could reach a store; the check could replace a good reply or drop a tag). |
 | 24/12, 5:37 PM | Base | Long messages: 2 small faults left | From Base, 5:39 PM: works with the real model (27 runs correct, Slack simulated); 2 blocking faults left (a login inside a link; words changed without telling). |
 | 24/12, 5:38 PM | Eshopbox | UAT passed; prod merges running | Eshopbox: stock fix and staff-email UAT passed; merging on his 'if the staging test has passed then merge to prod' (said to Eshopbox). Proxy #500 merged (23b975d, deploying); then #2844, then #2845. #75 (#2846) held: not tested on UAT. Switch stays off until a separate yes; second switch stays off (S9 failed to restock on a Shopify cancel). |
+| 24/12, 5:40 PM | Darzi | MSG91: whitelist both server IPs | Pratham from the page: add UAT and prod IPs in his open MSG91 tab. Passed to Darzi. |
 
 ## Heavy jobs
 
