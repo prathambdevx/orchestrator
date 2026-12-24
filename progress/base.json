@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 3:39 AM IST",
-  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:15 AM, ready for Pratham's word about 8:45 AM IST. Skills read next; full tests, Linux check and notes by 8:45. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update and the stale-skills check; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
+  "updated": "25/12/2026, 3:47 AM IST",
+  "release": "Live: v0.3.42. Estimate (25/12): all merged by 6:15 AM, ready for Pratham's word about 8:45 AM IST. Skills read next; full tests, Linux check and notes by 8:45. Merged and waiting: #600, #603, #604, #602, #605, #606, approved deletes. To finish: Pulse, Shopify one token, /update the stale-skills check and #612; then the client-skills read, full test run, Linux check and release notes. The release itself waits for Pratham's word and his npm approval. At release: his yes to give each client database's write login DELETE.",
   "stages": [
     "Plan",
     "Build",
@@ -710,6 +710,24 @@
       "confidence": [],
       "reviews": [],
       "etaAt": "2026-12-25T06:15:00+05:30"
+    },
+    {
+      "id": "612",
+      "name": "A reply on a UAT ticket is never sent on its own",
+      "branch": "",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "In this release",
+      "issues": [
+        {
+          "n": 612,
+          "t": "A reply on a UAT ticket is written but never sent",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ],
   "eta": "All ready for your word about 8:45 AM IST (estimate)",
