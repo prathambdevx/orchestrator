@@ -718,6 +718,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:40 PM | Darzi | Darzi and the slow-command fault | Darzi's report: no slowness (about 1.5 s for a command). But its settings argument is 113,745 bytes of 131,071 allowed on Linux, and grows. Darzi ports Base's commit 1acf78892; code only until the memory warning clears. Asked Pratham for the merge. |
 | 24/12, 2:03 PM | Eshopbox | Full STO thread forwarded to Shivani | Pratham asked in this terminal and said "send". The Orchestrator sent all six messages with both files to shivani@eshopbox.com at 2:03 PM. His own forward of 2:00 PM had only the last two messages. |
 | 24/12, 2:05 PM | Eshopbox | New mail to Shivani with the latest Word document | Pratham asked at about 2:05 PM: Eshopbox session writes a separate mail to Shivani, Mayur and Mittal in Cc, with the latest Word document and what we need from them, in simple words. Draft first. |
+| 24/12, 2:05 PM | Base | v0.3.42 released on GitHub, not on any client | Base's report: tag commit 9f80fa23a; suite ended 2:00 PM with 17 failures and 8 errors in 7 files, which all pass when run alone. npm publish waits for Pratham's sign-in (page open in the work profile). Roll-out waits for question 53. |
 
 ## Heavy jobs
 
