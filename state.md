@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 11:26 PM IST.
+Last update: 24/12/2026, 11:30 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 24/12/2026, 11:26 PM IST.
 | 111 | #606 in the next release | Base | Should the shared AWS account fix (#606) go in the next release? It is built in the same branch as #605, which you already put in this release. Eume and Comet can get AWS access only after it. It adds build and review time. | Yes | Base | release plan; Eume and Comet access | *Yes, in the next release // No, right after it |
 | 112 | Mokobara: load balancer and firewall names | Base | May Agents - Client ask Rachit to add the load balancer and firewall names to Mokobara's agent config? Without them it cannot check load balancer health or blocked IPs. | Yes | Agents - Client | two Mokobara checks | *Yes, ask Rachit // No |
 | 113 | Build #607 (UAT database per client) | Base | Build #607, a UAT database route for each client in a shared account? Eume and Comet share one UAT account, so the second bot cannot get its UAT database. Nothing leaks and prod is not affected. | Yes, right after the big release | Base | one of Eume or Comet has no UAT database | *Yes, after the big release // Yes, in the big release (release gets later) // Not now |
+| 114 | Close a ticket with an open PR? | Base | A store says 'ok done' while the code fix still has an open pull request. Should the ticket close? | No, keep it open until the fix is live | Base | nothing | *No, keep it open until the fix is live // Yes, close it as today |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1140,6 +1141,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 11:24 PM | Base | #603 back to fixing; #600 replay 12 of 12 | 11:28 PM: the same-question check found a repeat in other words can still be posted, plus three rare points. #600 real-model replay gave 12 good of 12, one weak wording being fixed. |
 | 24/12, 11:26 PM | Base | #602 in sign-off | 11:36 PM: #602 and #600 in sign-off. |
 | 24/12, 11:26 PM | Base | #600: sign-off found two rare leaks | A reminder was not checked, and one store's words could reach another store. Base fixes, verifies, then merges. #602 in sign-off. |
+| 24/12, 11:30 PM | Base | #605/#606 in review; one question held | Build of #605 with #606 done; correctness and security reviews run. #604 review found 7 points (one common); #600, #603, approved deletes fixing; #602 in sign-off; Pulse building. One non-blocking question held; Base keeps today's behaviour. |
 
 ## Heavy jobs
 
