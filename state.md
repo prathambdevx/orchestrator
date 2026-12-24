@@ -24,6 +24,7 @@ Last update: 24/12/2026, 1:15 PM IST.
 | 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 49 | Correction in the TWT developers' thread | Base | Post draft 15 from your account in the TWT developers' thread? The bot posted a wrong reading of Prerna's question there at 12:16 PM and offered to build it. Nothing is built, but a "yes" from anybody in that thread could start the wrong change. | Yes: it stops a wrong change | Base | nothing | *Yes, post it as it is // Change it first // No |
 | 53 | Hotfix: all clients or TWT first? With times | Base | Here are the times from Base. On a Linux test server like the one of TWT: one command took 29 s before and 0.1 to 0.2 s after; six commands in a row took 178.7 s before and 2.0 s after; one command with two tickets at once took 40 s before and 0.2 to 0.3 s after. Secret files stay blocked. On the live TWT server a command takes 90 to 100 s now, and took about 15 s before 22/12. The time on the live server with the fix is not known until it is there. When the full test passes, shall Base put the fix on all clients, or on TWT first? | All clients: every Linux client on v0.3.39 or later should have the same slowness | Base | the roll-out to the other clients | *All clients // TWT first, the others after one good real ticket |
+| 56 | Reply to Raj, with the key | Darzi | Send draft 21 to Raj Kakadiya as you, in the devx Slack DM, with the MSG91 key of the live website? Darzi fills in the key only when it sends, straight from AWS. It is the only MSG91 key that our AWS access can read. So Raj would also test with the live key, and it stays in the Slack chat until somebody deletes the message. | Make a new key only for POS first: you can turn it off later without touching the website | Darzi | the work of Raj since yesterday | Yes, send it with the live website key // *Wait, I make a new MSG91 key for POS and save it in the Mac Keychain // Send it without the key, I give the key to Raj myself // Change it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -455,6 +456,16 @@ Last update: 24/12/2026, 1:15 PM IST.
 > MSG91 only allows whitelisted IPs. can you confirm the outgoing IPs of the POS servers? from AWS i see UAT 13.206.157.22 and prod 13.207.128.228
 > for email, POS already has NODEMAILER_USER and NODEMAILER_APP_PASSWORD in Parameter Store (/bsc/uat/ and /bsc/prod/). does that work for you or do you need something else?
 
+### Draft 21, Reply to Raj, with the key (NOT sent)
+
+> MSG91 details for OTP SMS:
+> - auth key: <MSG91 auth key>
+> - template id: 6a7da2ab50ecca6c93025763
+> - API: POST https://control.msg91.com/api/v5/flow (not the /otp API, our template doesn't work there)
+> - header: authkey, body: { "template_id": "...", "short_url": "0", "recipients": [{ "mobiles": "91XXXXXXXXXX", "OTP": "123456" }] }
+> for email, POS already has NODEMAILER_USER and NODEMAILER_APP_PASSWORD in its AWS Parameter Store (/bsc/uat/ and /bsc/prod/), use those
+> MSG91 only allows whitelisted IPs, so please confirm the POS server IPs: UAT 13.206.157.22, prod 13.207.128.228. i'll whitelist them once you confirm
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -669,6 +680,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 1:11 PM | Darzi | MSG91 details for Raj (Slack DM, devx workspace) | Asked by Pratham from the page at 1:10 PM. Darzi reads Raj's DM, finds the MSG91 secret in the bsc-platform AWS account, and writes a draft that also asks for the POS UAT and prod server IPs. No secret value in the draft or in any session. Nothing is sent before his yes. |
 | 24/12, 1:14 PM | Darzi | Reply to Raj about MSG91 and email | Darzi's draft is on Pratham's page. Nothing is sent, and no key is copied. Storing the key in AWS needs his yes in the Darzi session. |
 | 24/12, 1:15 PM | Darzi | Reply to Raj (question 55) | Pratham changed it from the page: no greeting, we do not add the key to the POS AWS account (Raj does that), only give the details and confirm the IPs. Darzi writes a new draft. Nothing is sent. |
+| 24/12, 1:15 PM | Darzi | Reply to Raj, second draft | New draft on Pratham's page: no greeting, the details, the IP question. The key is a placeholder until sending. Not sent. |
 
 ## Heavy jobs
 
