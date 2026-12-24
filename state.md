@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 24/12/2026, 4:19 PM IST.
+Last update: 24/12/2026, 4:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,6 +43,8 @@ Last update: 24/12/2026, 4:19 PM IST.
 | 81 | Teach Darzi: move items after a late staff email | Darzi | May Darzi learn this rule? After it saves a staff email on an Eshopbox item that is stuck at pre-confirmed pending, the same plan also moves the item to Ordered, and Darzi never says that it moves by itself. It stops the repeat today, before the Enigma code is fixed. The move still goes through approval. | Yes | Darzi | new cases stay stuck until someone moves them | *Yes, teach it // No, wait for the Enigma fix |
 | 82 | Correction to the DLF Midtown store | Darzi | Post draft 35 in the DLF Midtown thread as Darzi? Darzi told this store earlier that the item moves by itself, which was wrong. It is Ordered since 4:13 PM. | Yes | Darzi | the store has a wrong answer | *Yes, post it // Change it first // No |
 | 83 | Ask 4 stores for the staff email | Darzi | Post draft 36 in #technology-questions as Darzi, one message for each of the 4 stores? Gurugram: IND-475833 and IND-475909. Pali Hill: IND-475861. Khan Market: IND-475912. Kemps Corner: IND-476070 (needed before 6 AM tomorrow). 10 packed items are stuck until a staff email is saved. | Yes | Darzi | 10 packed items | *Yes, ask the 4 stores // Change it first // No |
+| 84 | Prod: save Shopify's staff email and set items Ordered | Eshopbox | Save the staff email that Shopify already has (the person who made the sale) on the open items of IND-475833, 475861, 475909, 475912 and 476070, then set the 10 stuck Eshopbox items to Ordered? Only items with an empty email are changed. It is a prod write. Then no store has to be asked. | Yes: it is the email of the person who placed the order in Shopify | Eshopbox | 10 packed items, and IND-476070 before 6 AM | *Yes, save the emails and update the items // No |
+| 85 | Fix: read the order's staff member | Eshopbox | Fix the real cause in Enigma? When an item has no staff of its own, Enigma should use the order's staff member from Shopify. Then no store order gets stuck on "staff email missing". The build goes to staging first. | Yes, build it | Eshopbox | it will happen again | *Yes, build it // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -961,6 +963,7 @@ Answers I gave (my reading, not his words):
 | 24/12, 4:17 PM | Darzi | Two store posts from Darzi | Darzi: a correction to DLF Midtown (IND-475907), and a question to 4 stores for the staff emails. Both need his yes. |
 | 24/12, 4:18 PM | Darzi | His yes to the DLF Midtown correction | Question 82: "Yes, post it". The page sends it to Darzi; not confirmed posted. |
 | 24/12, 4:19 PM | Darzi | His yes to ask the 4 stores | Question 83: "Yes, ask the 4 stores". The page sends it to Darzi; not confirmed posted. |
+| 24/12, 4:23 PM | Eshopbox | Correct staff email is already in Shopify | Eshopbox (read-only): the order in Shopify has the staff member with email; no line has its own, and Enigma reads only the line level (shopify-order-proxy OrderServiceV2.getStaffEmail about line 1245). Darzi holds the store asks. Two new questions. |
 
 ## Heavy jobs
 
