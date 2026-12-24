@@ -40,15 +40,6 @@
       "worktreePrefixes": [
         "companyOS-"
       ]
-    },
-    {
-      "name": "Enigma Migration",
-      "sessionId": "6f285db1-9013-4c2e-8045-4b99c943921b",
-      "owns": "the plan to move Enigma modules to the new POS, and its AWS cost",
-      "repos": [
-        "bsc-enigma"
-      ],
-      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
@@ -60,5 +51,16 @@
   ],
   "normalFolders": [
     "claude-session-manager"
+  ],
+  "former": [
+    {
+      "name": "Enigma Migration",
+      "sessionId": "6f285db1-9013-4c2e-8045-4b99c943921b",
+      "owns": "the plan to move Enigma modules to the new POS, and its AWS cost",
+      "repos": [
+        "bsc-enigma"
+      ],
+      "worktreePrefixes": []
+    }
   ]
 }
