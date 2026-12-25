@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:25 AM IST.
+Last update: 25/12/2026, 10:27 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1273,6 +1273,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:17 AM | Base | Only the Linux check left | All merged and signed off; full tests no product bug; old-vs-new intended. Waits for his AWS login; 10:45 if by about 9:30. Release needs his word and npm approval. |
 | 25/12, 9:37 AM | Base | AWS login not done by 9:30 | Linux check still waits; finish time now moves with the login. |
 | 25/12, 10:25 AM | Base | AWS login done 10:25; Linux check starts | He said 'continue whatever is left'; the Orchestrator reopened the approval page, he approved. Base told to run the Linux check. Ready about 11:40. (Withdrawn: question 128.) |
+| 25/12, 10:27 AM | Base | Full suite restarted on the final commit | 8:55 run was on 64440f76d, before 46112bc60 and 57fc15bef. Rerun on 57fc15bef since about 10:29, expected 11:15; Linux check running; all done about 11:40. He releases after; release needs his word in Base. |
 
 ## Heavy jobs
 
