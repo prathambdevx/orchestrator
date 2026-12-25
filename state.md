@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 7:23 PM IST.
+Last update: 25/12/2026, 7:29 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,6 +67,7 @@ Last update: 25/12/2026, 7:23 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 138 | Send Comet AWS message | Base | Send the new AWS message to Kaushal in #comet-devs, then delete yesterday's? Comet shares its AWS account and one database server with other clients: including the database shows that server's status, CPU and storage to Comet's bot. | Yes, send as drafted | Agents - Client | testing Comet's AWS access | *Yes, send as drafted // Yes, but leave out the database |
+| 139 | Handle IND-469996 | Darzi | Oberoi Mall wants a delivered shirt restocked as non-sellable and refunded, and cannot pick its own store on the refund screen. Should Darzi do it (raise refund, cancel the Eshopbox pickup, restock at Oberoi Mall), as you approved for IND-469074? Either way Darzi's earlier instruction must be corrected. | Darzi does all three steps, then tells the store | Darzi | the store's refund | *Darzi does all three steps // Store raises the refund with Eshopbox, Darzi does the rest |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1365,6 +1366,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:08 PM | Base | Q137 answer: reads free, changes need approval | His answer went to Base. Note: these two reads themselves can rewrite the stored points total, so Base needs a read that does not write, or approval for those two. |
 | 25/12, 7:10 PM | Base | New Comet AWS message drafted | Not posted, old one not deleted. Needs his yes in Agents - Client. It also covers /update, so no separate /update message to Kaushal. |
 | 25/12, 7:23 PM | Darzi | Nagendra ticket Darzi cannot do | Pratham from the page: before anything, check logs whether the store tried it itself and hit an error. Sent to Darzi, read-only. |
+| 25/12, 7:29 PM | Darzi | IND-469996: store never submitted the refund | Refund screen opened 5:03, 5:15, 5:28 PM, never submitted; no server error. Darzi's instruction cannot be followed: for Eshopbox-shipped items the screen offers only the Eshopbox warehouse. Nothing changed or sent. |
 
 ## Heavy jobs
 
