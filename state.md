@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:38 PM IST.
+Last update: 25/12/2026, 12:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1282,6 +1282,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:32 PM | Base | v0.3.43 RELEASED | 12:33 PM: npm, GitHub (6 files, checksums match), admin panel list. No client rolled out; needs his yes in Base. Test server deleted. |
 | 25/12, 12:37 PM | Base | Send client test file to Rachit | Pratham from the page: send the test md file to Rachit in Mokobara devs with short bullets (AWS, screenshots, ...). Passed to Agents - Client; secret check before attaching. |
 | 25/12, 12:38 PM | Base | Test file sent to Rachit | 12:37 PM in #mokobara-devs, Rachit tagged, read back (per Agents - Client). No secrets; file lists other clients' names, channel ids and plugins; channel is private, DevX staff and the Mokobara bot only. |
+| 25/12, 12:48 PM | Base | Retest video in TWT test channel | Pratham from the page: new version is live on TWT; ask the bot whether it can see the video already there. Passed to Agents - Client, which checks TWT's running version first. |
 
 ## Heavy jobs
 
