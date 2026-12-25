@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:46 PM IST.
+Last update: 25/12/2026, 10:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -859,6 +859,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:34 PM | Refund Pending to Initiate Refund | "When a courier returns a parcel to Eshopbox and the item is at Refund Pending, may Darzi move it to Initiate Refund itself? I recommend yes, once Eshopbox shows the parcel is back.. Yes, and if a store asks to move to innitiate refund then it should" | 25/12, said to Darzi. |
 | 25/12, 10:42 PM | Test server on hold | "ok nvm dont put this on devx server for now just keep the setup ready i will decicde later" | 25/12. Keep, don't delete; no hook; sessions test on the Mac. |
 | 25/12, 10:46 PM | Delete the test server resources | "ok and this server u created whaever is ddeleted from devx awsserver? make sure whatver we acreated gets deleted" | 25/12. Delete only what the setup created; keep the code. |
+| 25/12, 10:47 PM | Procedure conversion output | "wait i do not want html per procedure topic epxlaied all this stuff, i just want u to convert them into treei will see progress" | 25/12, said to Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1427,6 +1428,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:44 PM | Eshopbox | Test server stopped | Stopped 10:44 PM, not deleted; about USD 9.12/month for the disk. Code at orchestrator 2d4a237. Trial stopped early; Base job cut off, reruns locally. |
 | 25/12, 10:46 PM | Eshopbox | Delete all test-server AWS resources | His words from the page, passed to Eshopbox. Not yet confirmed deleted. |
 | 25/12, 10:46 PM | Eshopbox | Delete list ready; waits for his yes in Eshopbox | Nothing deleted yet. |
+| 25/12, 10:47 PM | Darzi | No per-procedure explainer pages | His words to Darzi: only convert to tree; he follows the one progress page. |
 
 ## Heavy jobs
 
