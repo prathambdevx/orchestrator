@@ -21,6 +21,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Darzi** | `8fc28f68-ff51-447f-b0f4-1a436870e318` | `bsc-enigma-34` | `~/Desktop/Repos/bsc-enigma` (Darzi code in `~/Desktop/Repos/enigma-ticket-desk`) | All Darzi / Ticket Desk work for BSC: Darzi code, settings, brain lessons, Darzi Slack posts and tickets, the PR flow (Bitbucket for Enigma; GitHub for POS and bsc-platform), the POS AWS and DB read access, the `#bsc-devs` channel in the devx workspace. Handoff file: `~/Desktop/Repos/bsc-enigma/.claude/loops/darzi-handoff-24-12.md`. |
 | **Base** | `a7ce2687-5302-4833-ae42-301583c6a69e` | `enigma-ticket-desk-d5` | `~/Desktop/Repos/enigma-ticket-desk` | companyOS-base, the base product that Darzi is built on (GitHub `devx-commerce/companyOS-base`, its issues and PRs). When Pratham says "base session", he means this one. It is never a `companyos-base-*` session. |
 | **Agents - Client** | `3da5d528-18ea-41bc-b1c0-7821e9a68391` | `companyos-notes-b3` | `~/Desktop/Repos/companyOS-notes` | all live client agents: questions about them, their repos and brains, and testing them (not base code) |
+| **Darzi Trees** | `78f6b3a5-9926-476e-8da8-9bb6042548ab` | `bsc-enigma-68` | `~/Desktop/Repos/bsc-enigma` | converting Darzi procedures to tree format (helper of Darzi) |
 
 Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 

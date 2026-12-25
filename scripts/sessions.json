@@ -49,6 +49,15 @@
         "companyOS-notes"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Darzi Trees",
+      "sessionId": "78f6b3a5-9926-476e-8da8-9bb6042548ab",
+      "owns": "converting Darzi procedures to tree format (helper of Darzi)",
+      "repos": [
+        "bsc-enigma"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
