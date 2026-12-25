@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 6:00 PM IST.
+Last update: 25/12/2026, 7:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -833,6 +833,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:23 PM | POS hand-over tags (question 135) | "I choose: Leave as it is" | His answer on the page, sent to Darzi |
 | 25/12, 4:23 PM | POS hand-over tags | "I choose: Leave as it is" | Q135, 25/12: POS problems tag Jinang and Kartik only; do not add Kartik to #pos-darzi-devs. |
 | 25/12, 4:29 PM | Merging Darzi's two hand-over fixes | "merge and make both toegther live once done" | 25/12, said to Darzi: merge both and make them live together once the second is done. |
+| 25/12, 7:05 PM | Issue status in companyOS-base | "dont forhet to mark the bugs that u are working o nin progress and conce merged in main mark it as closed" | 25/12, said to Base. |
 
 Answers I gave (my reading, not his words):
 
@@ -1356,6 +1357,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 5:20 PM | Base | Reviews found faults in #618, #614; new #624 (high) | #618 8 points (a yes could build the wrong change), 8:45 PM; #614 2 points, 7:15; #615 5:45. #624: on main a saving call can be listed as a free read (shared package); not checked on live clients. #620/#621 about 10:15 PM. |
 | 25/12, 5:29 PM | Base | #624 check: TWT has 2 free reads that can change a number | TWT: GET loyalty-points/{id} and loyalty-transactions/{id} can reset a customer's stored points total with no approval (old saved list). Mokobara, Eume, Comet: none. Servers' own lists not read. #615, #616, #617 merged, not released. |
 | 25/12, 6:00 PM | Darzi | Both Darzi hand-over fixes live | Live 5:57 PM (58b9f213), merged on his yes; 576 tests pass, server active. No real case seen yet. Store has not replied since 4:19; code ends 11:30 PM. |
+| 25/12, 7:05 PM | Base | Mark issues in progress, close when merged | Pratham to Base from the page: mark the bugs in progress while worked on, close them once merged in main. |
 
 ## Heavy jobs
 
