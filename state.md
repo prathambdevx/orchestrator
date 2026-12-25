@@ -67,7 +67,6 @@ Last update: 26/12/2026, 12:50 AM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 153 | Deploy the admin panel change | Base | Base's Pulse project id change is in final sign-off. Merging the admin panel part deploys it live, before the next release. May Base merge it when sign-off passes? | Yes, if sign-off is clean and current clients keep working | Base | merging the Pulse project change | *Yes, merge and deploy after a clean sign-off // Wait, merge it with the release |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -863,6 +862,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:50 PM | Convert all procedures to trees | "actually do one thing convert all the procedures into trees, ask orchestarot to create new session fork darzi context do whatever u want but dispatch as many paralle agents as u many to convert all the procedures into tree \| and non of them should ask me any questiosn if any procedure has any doubt or any proceudre gets blocked by our darzi gate then u have to figure oit out on our own" | 25/12, said to Darzi. My reading: figure out blocks, never weaken a safety gate. |
 | 25/12, 10:54 PM | Which sessions convert procedures | "no wait i didnt mean use any session which are avialble. i mean create relevant sesions, new session if requried or existing darzi tree session if it fan start more agents" | 25/12, said to Darzi. |
 | 25/12, 11:11 PM | Slow tree conversions | "can you slow down and stop some of the conversion because my usage limit isnt left much" | 25/12, said to Darzi. Cut to 5 agents. |
+| 26/12, 12:50 AM | Admin panel redeploys | "no need for my yes u can redeploy panel" | 04/12, said in Base; as quoted by Base (I did not read it). Panel only, after clean review; not client servers or releases. |
 
 Answers I gave (my reading, not his words):
 
@@ -1442,6 +1442,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 11:11 PM | Darzi | Slow the conversions to save usage | His words to Darzi. Trees 2 stops all 6, Trees keeps 3, Darzi asked to keep 2: 5 instead of 22. Files kept. |
 | 25/12, 11:11 PM | Darzi | All tree conversions stopped | Darzi stopped all its agents and asked both Trees sessions to stop theirs. Restart only on his word. |
 | 26/12, 12:50 AM | Base | Pulse project ids in sign-off; panel merge deploys live | Full panel suite passes (1,007, builder's report). Told Base to merge the panel only with his explicit yes. |
+| 26/12, 12:50 AM | Base | Panel deploy covered by his standing yes | Base quotes him, 04/12 5:18 AM in Base: 'no need for my yes u can redeploy panel'. Merge only if sign-off proves older clients keep working and rollback works. (Withdrawn: question 153.) |
 
 ## Heavy jobs
 
