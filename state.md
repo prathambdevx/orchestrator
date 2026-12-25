@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:23 PM IST.
+Last update: 25/12/2026, 10:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 25/12/2026, 10:23 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 146 | Create the test server | Eshopbox | Create the test server in BSC Enigma's prod AWS account (714158626291, Mumbai): c7i.4xlarge at USD 0.714 an hour, about USD 9 a month disk, stops after 20 idle minutes, in its own new network with no access to prod? It needs your two confirmations in Eshopbox. | Yes, create it as planned | Eshopbox | the remote test setup | *Yes, create it as planned // No, use the DevX account |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -852,6 +851,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:10 PM | Refund method and reason | "Also darzi never has to do this part, the customer get a credit note or money back, and what is the reason? , whether customer getsrefund credit note or not is for the customer suport team eg and for that theres a different channel store credit, so darzi should only work till brining status till initate refund stahts it" | 25/12, said to Darzi. Answers question 144. |
 | 25/12, 10:20 PM | Run heavy tests on EC2 | "ok then do this quickly so we can start working fast" | 25/12, after my suggestion. Yes to build; creating the server still needs his yes with the price. |
 | 25/12, 10:22 PM | Where the test server lives | "create it on bsc-enigma aws server not devx consultany" | 25/12. BSC pays; non-BSC code would run there (said to him once). |
+| 25/12, 10:24 PM | Where the test server lives (changed) | "ok nvm actaully create in devx consultancy aws server itself" | 25/12, replaces 'create it on bsc-enigma aws server'. |
 
 Answers I gave (my reading, not his words):
 
@@ -1405,6 +1405,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:21 PM | Darzi | IND-469996 done; 10 tree conversions started | Refund raised and shirt restocked (scores 89, 92), item at Initiate Refund, store told. Trees 54 of 109; converting 74,75,66,46,79,53,76,67,18,22; about two 5-hour usage windows. |
 | 25/12, 10:22 PM | Eshopbox | Test server goes in the BSC Enigma AWS account | His words from the page, passed to Eshopbox. |
 | 25/12, 10:23 PM | Eshopbox | Test server: waits for two confirmations in Eshopbox | Account 714158626291 (holds prod), Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month disk, own new VPC, no inbound, SSM-only role. Finish 3-4 h after yes. Hook later, separate yes. |
+| 25/12, 10:24 PM | Eshopbox | Test server moves to devx-consultancy | His words from the page, passed to Eshopbox. BSC prod plan dropped; nothing was created. (Withdrawn: question 146.) |
 
 ## Heavy jobs
 
