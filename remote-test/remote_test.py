@@ -213,13 +213,16 @@ def run(argv=None):
     cmd_str = cmd[0] if len(cmd) == 1 else " ".join(_q(c) for c in cmd)
     local_cmd = cmd_str
     if a.shard:
-        local_cmd = f"python3 {shlex.quote(SHARD)} -j {min(4, a.shard)} -- {shlex.quote(cmd_str)}"
+        local_cmd = f"python3 {shlex.quote(SHARD)} -j {min(2, a.shard)} -- {shlex.quote(cmd_str)}"
         cmd_str = f"python3 .remote-test/shard_test.py -j {a.shard} -- {shlex.quote(cmd_str)}"
     if a.setup:
         cmd_str = f"{a.setup}; {cmd_str}"
 
     def unavailable(why):
         log(f"unavailable: {why}")
+        if not a.fallback_local:
+            log("nothing ran. Try again later, run `aws sso login --profile <profile>` if the login expired, "
+                "or ask Pratham to run `test-where mac` to use the Mac")
         if a.fallback_local:
             refused = mac_limits()
             if refused:

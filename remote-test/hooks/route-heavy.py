@@ -15,7 +15,7 @@ import sys
 RT = os.path.expanduser("~/.local/bin/remote-test")
 SHARD = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "shard_test.py")
 MODE_FILE = os.path.expanduser("~/.config/remote-test/mode")  # "server" (default) or "mac": set with `test-where`
-SERVER_GROUPS, MAC_GROUPS = 8, 4
+SERVER_GROUPS, MAC_GROUPS = 8, 2  # Mac: 2, not 4 (Base 26/12: one full run already takes most free memory)
 
 
 def mode():
@@ -55,7 +55,7 @@ def decide(cmd, cwd):
             return None  # Mac mode: only the full suite changes (4 groups); everything else runs as typed
         return f"cd {q} && python3 {shlex.quote(os.path.normpath(SHARD))} -j {MAC_GROUPS} -- {shlex.quote(core)}{tail}"
     shard = f"--shard {SERVER_GROUPS} " if kind == "full" else ""
-    return f"cd {q} && {RT} --fallback-local --timeout 5400 {shard}--setup {shlex.quote(INSTALL)} -- {shlex.quote(core)}{tail}"
+    return f"cd {q} && {RT} --timeout 5400 {shard}--setup {shlex.quote(INSTALL)} -- {shlex.quote(core)}{tail}"
 
 
 def goes_to_server(cmd, cwd):

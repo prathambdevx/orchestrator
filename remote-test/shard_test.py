@@ -14,6 +14,10 @@ import tempfile
 import threading
 import time
 
+# Base, 26/12: files that share port 4387 run in one group; timing-sensitive and fixed-path files run alone at the end.
+TOGETHER = [("src/core/required-secrets.test.ts", "src/plugins/github/sandbox-probes.test.ts")]
+SERIAL_NAMES = ("scripts/shadow-waiting.test.ts", "scripts/shadow-follow.test.ts", "src/brain/brain-home.test.ts")
+TIMED = re.compile(rb"(Date\.now\(\)|performance\.now\(\)|took|ms)[^;]{0,60}toBeLessThan\([0-9_]{2,5}\)")
 TEST = re.compile(r"(\.test|_test|\.spec|_spec)\.(ts|tsx|js|jsx|mjs|cjs|mts|cts)$")
 SKIP_DIRS = {"node_modules", ".git", "dist"}
 ENV = re.compile(r"^([A-Za-z_][A-Za-z0-9_]*)=(.*)$")
@@ -53,15 +57,34 @@ def find_tests(roots):
     return sorted({"./" + os.path.relpath(p) for p in out})
 
 
+def serial(path):
+    if path.lstrip("./") in SERIAL_NAMES:
+        return True
+    try:
+        with open(path, "rb") as f:
+            return bool(TIMED.search(f.read()))
+    except OSError:
+        return False
+
+
 def split(files, n):
-    """Greedy by file size (a rough stand-in for run time), biggest first; keeps whole folders apart only by size."""
-    groups = [[] for _ in range(n)]
-    load = [0] * n
-    for f in sorted(files, key=lambda p: -os.path.getsize(p)):
+    """Parallel groups (greedy by file size, TOGETHER pairs kept in one group) plus one serial group run alone at the end."""
+    tail = [f for f in files if serial(f)]
+    rest = [f for f in files if f not in tail]
+    units, used = [], set()
+    for pair in TOGETHER:
+        members = [f for f in rest if f.lstrip("./") in pair]
+        if members:
+            units.append(members)
+            used.update(members)
+    units += [[f] for f in rest if f not in used]
+    size = lambda u: sum(os.path.getsize(f) + 2000 for f in u)  # a file also has a fixed start-up cost
+    groups, load = [[] for _ in range(n)], [0] * n
+    for u in sorted(units, key=lambda u: -size(u)):
         k = load.index(min(load))
-        groups[k].append(f)
-        load[k] += os.path.getsize(f) + 2000  # each file also has a fixed start-up cost
-    return [sorted(g) for g in groups if g]
+        groups[k] += u
+        load[k] += size(u)
+    return [sorted(g) for g in groups if g], sorted(tail)
 
 
 def main(argv):
@@ -72,18 +95,34 @@ def main(argv):
     n = int(head[head.index("-j") + 1]) if "-j" in head else 8
     env_add, opts, roots = parse(" ".join(tail) if len(tail) > 1 else tail[0])
     files = find_tests(roots)
-    groups = split(files, max(1, n))
-    print(f"[shard] {len(files)} test files in {len(groups)} groups", file=sys.stderr, flush=True)
-    t0, lock, results = time.time(), threading.Lock(), {}
+    groups, tail_group = split(files, max(1, n))
+    print(f"[shard] {len(files)} test files: {len(groups)} parallel groups, then {len(tail_group)} timing-sensitive files alone",
+          file=sys.stderr, flush=True)
+    if os.environ.get("REMOTE_TEST_JOB"):  # on the server: one full suite at a time (fixed ports, fixed paths), Base 26/12
+        import fcntl
+        lock = open("/srv/cache/full-suite.lock", "w")
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            print("[shard] another full suite runs on the server: waiting for it", file=sys.stderr, flush=True)
+            fcntl.flock(lock, fcntl.LOCK_EX)
+    t0, lock_out, results = time.time(), threading.Lock(), {}
+    total = len(groups) + (1 if tail_group else 0)
 
     def run(k, group):
         tmp = tempfile.mkdtemp(prefix=f"shard{k}-")
         env = dict(os.environ, **env_add, TMPDIR=tmp)
         p = subprocess.run(["bun", "test", *opts, *group], env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         out = p.stdout.decode("utf-8", "replace")
-        with lock:
-            results[k] = (p.returncode, out)
-            sys.stdout.write(f"\n===== group {k + 1}/{len(groups)}: {len(group)} files, exit {p.returncode}, {time.time() - t0:.0f}s =====\n")
+        ran = re.findall(r"Ran \d+ tests? across (\d+) files?", out)
+        code = p.returncode
+        note = ""
+        if not ran or int(ran[-1]) < len(group):  # a group that died early or skipped files counts as failed
+            note = f" (ran {ran[-1] if ran else 0} of {len(group)} files: counted as failed)"
+            code = code or 1
+        with lock_out:
+            results[k] = (code, out)
+            sys.stdout.write(f"\n===== group {k + 1}/{total}: {len(group)} files, exit {code}{note}, {time.time() - t0:.0f}s =====\n")
             sys.stdout.write(out)
             sys.stdout.flush()
         subprocess.run(["rm", "-rf", tmp])
@@ -93,6 +132,8 @@ def main(argv):
         t.start()
     for t in threads:
         t.join()
+    if tail_group:
+        run(len(groups), tail_group)  # alone, after the parallel groups
     passed = failed = 0
     fails = []
     for code, out in results.values():
@@ -102,7 +143,7 @@ def main(argv):
         failed += int(f[-1]) if f else 0
         fails += [line for line in out.splitlines() if line.startswith("(fail)")]
     bad = [k + 1 for k, (code, _) in sorted(results.items()) if code != 0]
-    print(f"\n===== shard summary: {len(files)} files, {len(groups)} groups, {time.time() - t0:.0f}s =====")
+    print(f"\n===== shard summary: {len(files)} files, {total} groups, {time.time() - t0:.0f}s =====")
     print(f" {passed} pass\n {failed} fail")
     if bad:
         print(f"groups with a non-zero exit: {bad}")

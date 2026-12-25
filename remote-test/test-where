@@ -7,7 +7,7 @@ case "${1:-status}" in
   *) echo "usage: test-where server|mac|status"; exit 64;;
 esac
 if [ "$(cat "$F" 2>/dev/null || echo server)" = server ]; then
-  echo "  server: full suite in 8 groups, bun test with a folder or 3+ files; 1-2 files, lint, typecheck, repo checks stay on the Mac"
+  echo "  server: full suite in 8 groups (timing-sensitive files alone at the end), bun test with a folder or 3+ files; 1-2 files, lint, typecheck, repo checks stay on the Mac"
 else
-  echo "  mac: full suite in 4 groups on the Mac; everything else as typed"
+  echo "  mac: full suite in 2 groups on the Mac; everything else as typed"
 fi

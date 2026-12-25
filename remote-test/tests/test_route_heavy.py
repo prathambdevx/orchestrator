@@ -12,7 +12,8 @@ BASE = os.path.expanduser("~/Desktop/Repos/companyOS-base")
 class Decide(unittest.TestCase):
     def test_full_suite_in_base(self):
         new = rh.decide("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test 2>&1 | tail -40", BASE)
-        self.assertTrue(new.startswith(f"cd {BASE} && {rh.RT} --fallback-local"))
+        self.assertTrue(new.startswith(f"cd {BASE} && {rh.RT} --timeout"))
+        self.assertNotIn("--fallback-local", new)  # no surprise Mac run when the server is down (Base 26/12)
         self.assertTrue(new.endswith(" 2>&1 | tail -40"))
         self.assertIn("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test'", new)
 
@@ -33,7 +34,7 @@ class Decide(unittest.TestCase):
         old, rh.MODE_FILE = rh.MODE_FILE, f.name
         try:
             new = rh.decide("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test 2>&1 | tail -5", BASE)
-            self.assertIn("shard_test.py' -j 4 -- ", new.replace('shard_test.py -j', "shard_test.py' -j"))
+            self.assertIn("shard_test.py' -j 2 -- ", new.replace('shard_test.py -j', "shard_test.py' -j"))
             self.assertNotIn(".local/bin/remote-test", new)
             self.assertTrue(new.endswith(" 2>&1 | tail -5"))
             self.assertIsNone(rh.decide("bun test src/core", BASE))  # groups run as typed in Mac mode
