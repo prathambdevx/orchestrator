@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 9:51 PM IST.
+Last update: 25/12/2026, 9:53 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,8 @@ Last update: 25/12/2026, 9:51 PM IST.
 | 138 | Send Comet AWS message | Base | Send the new AWS message to Kaushal in #comet-devs, then delete yesterday's? Comet shares its AWS account and one database server with other clients: including the database shows that server's status, CPU and storage to Comet's bot. | Yes, send as drafted | Agents - Client | testing Comet's AWS access | *Yes, send as drafted // Yes, but leave out the database |
 | 139 | Handle IND-469996 | Darzi | Oberoi Mall wants a delivered shirt restocked as non-sellable and refunded, and cannot pick its own store on the refund screen. Should Darzi do it (raise refund, cancel the Eshopbox pickup, restock at Oberoi Mall), as you approved for IND-469074? Either way Darzi's earlier instruction must be corrected. | Darzi does all three steps, then tells the store | Darzi | the store's refund | *Darzi does all three steps // Store raises the refund with Eshopbox, Darzi does the rest |
 | 141 | Which Sensory project | Base | Sensory has two Pulse projects. Which id goes in the admin panel: Retail OS Setup (marked completed; the bot's POS code and Slack task links use it) or Website Development, Bed And Bath (active)? | Retail OS Setup | Base | adding Sensory in the panel | *Retail OS Setup // Website Development (active) |
+| 142 | Reply to Shivani (STO) | Eshopbox | Send the drafted reply asking Shivani to apply the filePath length fix on QA too? Without it every outward STO stays blocked on QA. The draft is on the STO/PO page. | Yes, send it | Eshopbox | outward STO testing | *Yes, send it // I will change it first |
+| 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1375,6 +1377,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:50 PM | Base | Pulse project id: Base suggests the panel only | The panel already stores which company uses which project. Client repo would keep only csm names. Not built. |
 | 25/12, 9:51 PM | Base | Pulse project id to the panel: this release | His words from the page, passed to Base to build. Not a yes to release. (Withdrawn: question 140.) |
 | 25/12, 9:51 PM | Base | Add Sensory's project id in the panel | His words from the page, passed to Base. Two Sensory projects; which one not said. |
+| 25/12, 9:53 PM | Eshopbox | Shivani's STO/PO reply retested on QA | 4 of 8 solved; outward STO still blocked: filePath over 256 characters answers 500 on QA. No code change, no prod write. HTML updated. |
 
 ## Heavy jobs
 
