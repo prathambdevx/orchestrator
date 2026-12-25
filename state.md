@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 5:20 PM IST.
+Last update: 25/12/2026, 5:29 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,6 +66,7 @@ Last update: 25/12/2026, 5:20 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
+| 137 | Gate two TWT reads | Base | Two calls TWT's agent may run without approval (read a customer's loyalty points and transactions) can rewrite the stored points total. May Base make both wait for approval, with a small PR in TWT's repo? Cost: the agent asks before reading a customer's points. | Yes | Base | the TWT agent can change a stored number with no approval | *Yes, make them wait for approval // No, leave as is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1353,6 +1354,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:26 PM | Darzi | Darzi tag fix ready to merge | Tested and reviewed; only developer messages change. Live about 2 minutes after merge. No-post fix still building. |
 | 25/12, 4:29 PM | Darzi | Merge both Darzi fixes together | His words to Darzi from the page. Covers the tag fix and the no-post fix, merged and live together once done. (Withdrawn: question 136.) |
 | 25/12, 5:20 PM | Base | Reviews found faults in #618, #614; new #624 (high) | #618 8 points (a yes could build the wrong change), 8:45 PM; #614 2 points, 7:15; #615 5:45. #624: on main a saving call can be listed as a free read (shared package); not checked on live clients. #620/#621 about 10:15 PM. |
+| 25/12, 5:29 PM | Base | #624 check: TWT has 2 free reads that can change a number | TWT: GET loyalty-points/{id} and loyalty-transactions/{id} can reset a customer's stored points total with no approval (old saved list). Mokobara, Eume, Comet: none. Servers' own lists not read. #615, #616, #617 merged, not released. |
 
 ## Heavy jobs
 
