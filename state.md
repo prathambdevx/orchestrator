@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 9:55 PM IST.
+Last update: 25/12/2026, 9:56 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -841,6 +841,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 7:08 PM | TWT loyalty reads | "no need to ask before reading customer's points, if its eidting those points or trying to chagne then only it needs apprroval as our designed approval chnle card" | Q137, 25/12, said to Base. My reading: reads stay free only if they change nothing. |
 | 25/12, 9:51 PM | Where the Pulse project id lives | "do this in this release itself" | 25/12, after Base's suggestion to keep it only in the admin panel. Build yes; release still needs his word. |
 | 25/12, 9:55 PM | Sensory's Pulse project and several per client | "it should use Retail OS Setup, and also pls give option to add multiple project IDs, because its possible agent might be connected to multiple projects for a client" | 25/12, said to Base. |
+| 25/12, 9:56 PM | Mail to Shivani | "ok send her this" | 25/12, said to Eshopbox about its draft in the STO/PO thread. |
 
 Answers I gave (my reading, not his words):
 
@@ -1379,6 +1380,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:53 PM | Eshopbox | Shivani's STO/PO reply retested on QA | 4 of 8 solved; outward STO still blocked: filePath over 256 characters answers 500 on QA. No code change, no prod write. HTML updated. |
 | 25/12, 9:54 PM | Eshopbox | Draft reply to Shivani in the same thread | Pratham asked Eshopbox from the page: a simple-English draft, replying only in that thread, for him to send. (Withdrawn: question 142.) |
 | 25/12, 9:55 PM | Base | Sensory uses Retail OS Setup; allow several projects per client | His words to Base from the page. Panel should let an admin add multiple Pulse project ids per client. (Withdrawn: question 141.) |
+| 25/12, 9:56 PM | Eshopbox | He said send the reply to Shivani | 'ok send her this', said to Eshopbox from the page. Not confirmed sent yet. |
 
 ## Heavy jobs
 
