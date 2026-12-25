@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 3:31 AM IST",
+ "updated": "26/12, 3:48 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -269,7 +269,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "6 round-2 fixes done; full comparison run, then round 3",
+   "stageNote": "Round-2 fixes done; full comparison running, then round 3",
    "issues": [
     {
      "n": 0,
@@ -282,7 +282,7 @@
     "Review round 2: fixes done, round 3 next"
    ],
    "state": "fixing",
-   "note": "6 round-2 fixes done; full comparison run, then round 3",
+   "note": "Round-2 fixes done; full comparison running, then round 3",
    "etaAt": "2026-12-26T06:00:00+05:30",
    "round": "Review round 2: fixes done, round 3 next"
   },
@@ -293,22 +293,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 3 checks the fixes",
+   "stageNote": "Pulse watch on many cards is always refused; fixing",
    "issues": [
     {
      "n": 598,
      "t": "No unneeded limits",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: checking the round-2 fixes"
+    "Review round 3: fixing 1 harmful, 2 minor"
    ],
-   "state": "review",
-   "note": "Round 3 checks the fixes",
-   "etaAt": "2026-12-26T05:00:00+05:30",
-   "round": "Review round 3: checking the round-2 fixes"
+   "state": "fixing",
+   "note": "Pulse watch on many cards is always refused; fixing",
+   "etaAt": "2026-12-26T06:00:00+05:30",
+   "round": "Review round 3: fixing 1 harmful, 2 minor"
   },
   {
    "id": "630",
