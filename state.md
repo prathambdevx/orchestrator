@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:10 PM IST.
+Last update: 25/12/2026, 4:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,7 +66,6 @@ Last update: 25/12/2026, 4:10 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
-| 134 | Sync FNFM on the till | Darzi | A store cannot apply the FNFM code: the till's list misses a customer added at 3:38 PM, and the code ends at 11:30 PM today. Sync it now? Either press sync in POS admin, Coupons, or have Uzma save FNFM once more in Shopify. | Press sync in POS admin, Coupons | Darzi | the store's discount today | *I will press sync // Ask Uzma to save FNFM again // Let Darzi do it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -828,6 +827,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 3:45 PM | Storing Malay's Pulse tokens in the DevX admin panel | "I choose: Yes, add prod and UAT" | Q133, 25/12. Said to Base. |
 | 25/12, 3:57 PM | Catalogue message to Rachit | "ok send this draft" | 25/12, after seeing the full draft. |
 | 25/12, 4:10 PM | Priority of the FNFM till sync | "and first this darzi needs to bfixed sync or whatever is needed" | 25/12. Priority only; the prod write still needs his yes in Darzi. |
+| 25/12, 4:11 PM | Sync FNFM on the till (question 134) | "is it possible for you to sync? do. u have access if yes then do so and reply in that thread as darzi" | His answer on the page, sent to Darzi |
+| 25/12, 4:11 PM | FNFM sync and reply | "is it possible for you to sync? do. u have access if yes then do so and reply in that thread as darzi" | Q134, 25/12, said to Darzi: sync if it has access, and reply in that one thread as Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1339,6 +1340,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:09 PM | Darzi | FNFM hand-over: cause found; till needs a sync today | Post went to #pos-darzi-devs at 4:02 PM, not desk-devs; a Darzi bug removed its tags at 4:04. Till's FNFM list (3:36 PM) misses one customer added 3:38. Code ends 11:30 PM today; nightly refresh 3 AM. Why the webhook was missed is unknown. |
 | 25/12, 4:09 PM | Base | Issue for lost developer tags | Pratham: ask base to raise a GitHub issue and give the link. Asked Base (read as the tag-removal bug; #620 already covers the no-post case). |
 | 25/12, 4:10 PM | Darzi | Sync first | Pratham: this needs to be fixed first. Sent to Darzi; the prod sync needs his yes in the Darzi session. |
+| 25/12, 4:11 PM | Darzi | Q134: sync and reply as Darzi | His answer went to Darzi's session from the page. Not yet confirmed done. |
 
 ## Heavy jobs
 
