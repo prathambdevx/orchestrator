@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:59 PM IST",
+  "updated": "25/12/2026, 2:04 PM IST",
   "release": "v0.3.43 released 25/12 (on TWT, Mokobara, Comet, Eume, Sensory per the admin panel). Next release: Pulse token only in the admin panel (needs your word); no client stores the token until then. Also open: #614 (Sensory catalogue), video reader's memory limit.",
   "stages": [
     "Plan",
@@ -767,8 +767,31 @@
       "confidence": [],
       "reviews": [],
       "etaAt": "2026-12-25T16:00:00+05:30"
+    },
+    {
+      "id": "say-reply-rules",
+      "name": "Replies follow the channel's rules; times; explain her",
+      "branch": "fix/say-reply-rules-and-times",
+      "level": "L3",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Also: no big paragraph to a person",
+      "issues": [
+        {
+          "n": 616,
+          "t": "Times shown in UTC",
+          "s": "building"
+        },
+        {
+          "n": 617,
+          "t": "'explain her' was refused",
+          "s": "building"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ],
-  "eta": "Pulse token change merged about 4:00 PM IST (estimate)",
-  "etaAt": "2026-12-25T16:00:00+05:30"
+  "eta": "New items merged about 6:00 PM IST (estimate)",
+  "etaAt": "2026-12-25T18:00:00+05:30"
 }
