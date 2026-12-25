@@ -791,9 +791,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T18:35:00+05:30",
-   "state": "signoff",
-   "note": "All 7 points fixed; final check, then last tests"
+   "etaAt": "2026-12-25T19:15:00+05:30",
+   "state": "fixing",
+   "note": "One blocking point from the final check"
   },
   {
    "id": "one-devs-post",
@@ -812,7 +812,7 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T18:50:00+05:30",
+   "etaAt": "2026-12-25T19:15:00+05:30",
    "state": "building",
    "note": "Code written, tests running; then review and final check"
   },
@@ -833,7 +833,7 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:05:00+05:30"
+   "etaAt": "2026-12-25T20:00:00+05:30"
   },
   {
    "id": "catalogue-subfolder",
@@ -871,9 +871,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:20:00+05:30"
+   "etaAt": "2026-12-25T20:00:00+05:30"
   }
  ],
- "eta": "All current items merged about 7:20 PM IST (estimate; tests paused for memory)",
- "etaAt": "2026-12-25T19:20:00+05:30"
+ "eta": "All current items merged about 8:00 PM IST (estimate)",
+ "etaAt": "2026-12-25T20:00:00+05:30"
 }
