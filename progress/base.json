@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "25/12/2026, 8:19 PM IST",
- "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #626, video reader. A release needs your word.",
+ "updated": "25/12, 8:56 PM IST",
+ "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626, video reader. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -904,21 +904,20 @@
    "name": "A saving call is never listed as a free read",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
+   "active": false,
+   "stage": "Merged",
    "stageNote": "Starts after #614",
    "issues": [
     {
      "n": 624,
      "t": "Saving call listed as free read",
-     "s": "planning"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "note": "Fixing 1 fault from the final review",
-   "etaAt": "2026-12-25T21:45:00+05:30",
-   "state": "fixing"
+   "note": "Merged; not released",
+   "state": "merged"
   },
   {
    "id": "post-closed-too-early",
@@ -940,6 +939,6 @@
    "etaAt": "2026-12-25T23:30:00+05:30"
   }
  ],
- "eta": "#624 about 9:45 PM, #627 about 11:30 PM IST (estimate)",
+ "eta": "Last item (#627) about 11:30 PM IST (estimate)",
  "etaAt": "2026-12-25T23:30:00+05:30"
 }
