@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:06 PM IST.
+Last update: 25/12/2026, 4:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1333,6 +1333,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:00 PM | Base | Eume board email given | He gave Rachit's email (likely devxlabs.ai; he typed devslabs). Passed to Agents - Client to retry once. |
 | 25/12, 4:00 PM | Base | Eume board login still refused | Three email spellings refused with the shared password; stopped. Needs his sign-in in the work Chrome profile, or a new login from Rachit (draft ready, not sent). |
 | 25/12, 4:06 PM | Darzi | 'Passed to developers' but no developer message (FNFM thread) | Pratham from the page: find why, fix, ask Base if it has it too. Sent to Darzi (urgent) and Base about 4:08 PM. |
+| 25/12, 4:09 PM | Base | #620: hand-over claimed with no developer post | Base has a smaller form: some wordings send with no developer post. Darzi's exact sentence is safe in base. Fix starts after #618 merges. Frequency on live clients not checked. |
 
 ## Heavy jobs
 
