@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:09 PM IST.
+Last update: 25/12/2026, 3:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1310,6 +1310,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:32 PM | Base | Delete old releases: now or after /update | He chose to keep only v0.3.43 (24 to delete). Base asked when; no answer yet. |
 | 25/12, 3:01 PM | Base | Example of a new test conversation after the fixes | Pratham to Base from the page: show how a new test-channel conversation would look when something is for the developers (code change etc.). |
 | 25/12, 3:09 PM | Base | Loop states 3:09 PM | Pulse: sign-off passed, merge 3:45 PM. Reply rules/#616/#617 build, 6:00. #618 build, 7:00. #615 and #614 need his yes; #601 planned. Release-removal script merged; nothing deleted. #619 open (rare). |
+| 25/12, 3:16 PM | Base | Pulse through panel merged | base 9100d2cb0, panel 71d46de; panel live and healthy 3:14 PM. For the next release: store token on panel, run setup once, link each client. Reply rules in review, 5:30 PM; #618 build, 7:00 PM. |
 
 ## Heavy jobs
 
