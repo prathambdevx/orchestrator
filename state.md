@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 9:54 PM IST.
+Last update: 25/12/2026, 9:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -68,7 +68,6 @@ Last update: 25/12/2026, 9:54 PM IST.
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 138 | Send Comet AWS message | Base | Send the new AWS message to Kaushal in #comet-devs, then delete yesterday's? Comet shares its AWS account and one database server with other clients: including the database shows that server's status, CPU and storage to Comet's bot. | Yes, send as drafted | Agents - Client | testing Comet's AWS access | *Yes, send as drafted // Yes, but leave out the database |
 | 139 | Handle IND-469996 | Darzi | Oberoi Mall wants a delivered shirt restocked as non-sellable and refunded, and cannot pick its own store on the refund screen. Should Darzi do it (raise refund, cancel the Eshopbox pickup, restock at Oberoi Mall), as you approved for IND-469074? Either way Darzi's earlier instruction must be corrected. | Darzi does all three steps, then tells the store | Darzi | the store's refund | *Darzi does all three steps // Store raises the refund with Eshopbox, Darzi does the rest |
-| 141 | Which Sensory project | Base | Sensory has two Pulse projects. Which id goes in the admin panel: Retail OS Setup (marked completed; the bot's POS code and Slack task links use it) or Website Development, Bed And Bath (active)? | Retail OS Setup | Base | adding Sensory in the panel | *Retail OS Setup // Website Development (active) |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -841,6 +840,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 7:08 PM | Gate two TWT reads (question 137) | "no need to ask before reading customer's points, if its eidting those points or trying to chagne then only it needs apprroval as our designed approval chnle card" | His answer on the page, sent to Base |
 | 25/12, 7:08 PM | TWT loyalty reads | "no need to ask before reading customer's points, if its eidting those points or trying to chagne then only it needs apprroval as our designed approval chnle card" | Q137, 25/12, said to Base. My reading: reads stay free only if they change nothing. |
 | 25/12, 9:51 PM | Where the Pulse project id lives | "do this in this release itself" | 25/12, after Base's suggestion to keep it only in the admin panel. Build yes; release still needs his word. |
+| 25/12, 9:55 PM | Sensory's Pulse project and several per client | "it should use Retail OS Setup, and also pls give option to add multiple project IDs, because its possible agent might be connected to multiple projects for a client" | 25/12, said to Base. |
 
 Answers I gave (my reading, not his words):
 
@@ -1378,6 +1378,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:51 PM | Base | Add Sensory's project id in the panel | His words from the page, passed to Base. Two Sensory projects; which one not said. |
 | 25/12, 9:53 PM | Eshopbox | Shivani's STO/PO reply retested on QA | 4 of 8 solved; outward STO still blocked: filePath over 256 characters answers 500 on QA. No code change, no prod write. HTML updated. |
 | 25/12, 9:54 PM | Eshopbox | Draft reply to Shivani in the same thread | Pratham asked Eshopbox from the page: a simple-English draft, replying only in that thread, for him to send. (Withdrawn: question 142.) |
+| 25/12, 9:55 PM | Base | Sensory uses Retail OS Setup; allow several projects per client | His words to Base from the page. Panel should let an admin add multiple Pulse project ids per client. (Withdrawn: question 141.) |
 
 ## Heavy jobs
 
