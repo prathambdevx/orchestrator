@@ -1,8 +1,8 @@
 # Base
 
-Updated 25/12/2026, 12:32 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 12:53 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** v0.3.43 released; client roll-out waits for Pratham's yes.
+- **Current work:** v0.3.43 on five clients; TWT video reading works.
 - **Last result:** 24/12, about 3:02 PM: the timing message is in #twt-bot-test.
 - **Waits for Pratham:** the timing post for TWT's test channel, the secret-file test, the unsent-answer bug and the correction in the TWT developers' thread. The big release needs his separate word.
 - **Before the release:** run the full suite once, alone, on Pratham's word. Tell him that the write login has no DELETE right on clients set up with the database set-up file, so an approved SQL delete is refused there.
