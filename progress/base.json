@@ -775,7 +775,7 @@
    "branch": "fix/say-reply-rules-and-times",
    "level": "L3",
    "active": true,
-   "stage": "Review",
+   "stage": "Sign-off",
    "stageNote": "Also: no big paragraph to a person",
    "issues": [
     {
@@ -792,8 +792,8 @@
    "confidence": [],
    "reviews": [],
    "etaAt": "2026-12-25T18:35:00+05:30",
-   "state": "fixing",
-   "note": "Fixing 7 review findings, then a final check"
+   "state": "signoff",
+   "note": "All 7 points fixed; final check, then last tests"
   },
   {
    "id": "one-devs-post",
