@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 7:10 PM IST.
+Last update: 25/12/2026, 7:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1364,6 +1364,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:07 PM | Base | Replace the Kaushal AWS message | Pratham from the page: delete yesterday's message in #comet-devs and send a full one. Passed to Agents - Client; not confirmed sent. |
 | 25/12, 7:08 PM | Base | Q137 answer: reads free, changes need approval | His answer went to Base. Note: these two reads themselves can rewrite the stored points total, so Base needs a read that does not write, or approval for those two. |
 | 25/12, 7:10 PM | Base | New Comet AWS message drafted | Not posted, old one not deleted. Needs his yes in Agents - Client. It also covers /update, so no separate /update message to Kaushal. |
+| 25/12, 7:23 PM | Darzi | Nagendra ticket Darzi cannot do | Pratham from the page: before anything, check logs whether the store tried it itself and hit an error. Sent to Darzi, read-only. |
 
 ## Heavy jobs
 
