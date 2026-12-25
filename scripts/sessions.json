@@ -67,6 +67,13 @@
         "bsc-enigma"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Test Server",
+      "sessionId": "a18cb0bd-9b99-495a-b4df-6dbe64ca7d5d",
+      "owns": "the test server (BSC dev), remote-test and its hook, the tests and hardware deck",
+      "repos": [],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
