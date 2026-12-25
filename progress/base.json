@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 3:52 AM IST",
+ "updated": "26/12, 3:53 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -341,32 +341,32 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 3 checks the fixes",
+   "stageNote": "A small harmful Excel file can use 4.4 GB; fixing",
    "issues": [
     {
      "n": 609,
      "t": "#609",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 611,
      "t": "#611",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 625,
      "t": "part of #625",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: checking the round-2 fixes"
+    "Review round 3: fixing 1 harmful, 5 minor"
    ],
-   "state": "review",
-   "note": "Round 3 checks the fixes",
-   "etaAt": "2026-12-26T04:00:00+05:30",
-   "round": "Review round 3: checking the round-2 fixes"
+   "state": "fixing",
+   "note": "A small harmful Excel file can use 4.4 GB; fixing",
+   "etaAt": "2026-12-26T06:00:00+05:30",
+   "round": "Review round 3: fixing 1 harmful, 5 minor"
   },
   {
    "id": "settings-from-slack",
