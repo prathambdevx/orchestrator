@@ -67,7 +67,8 @@ Last update: 25/12/2026, 10:33 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 149 | Put Procedure 74 tree live | Darzi | Put the tree of Procedure 74 (where is this online order) live in Darzi? No rule changes; exam 7 of 7 before and after; 17 past tickets walked with 0 gaps. Review page: ~/Desktop/HTML View/procedure-74-tree.html | Yes, put it live | Darzi | only Procedure 74 going live | *Yes, put it live // Not yet, I want to read it first |
+| 150 | Put trees 74 and 66 live | Darzi | Put the trees of Procedures 74 and 66 live in Darzi? Exam 7 of 7 and 6 of 6; no gaps on 31 past tickets. | Yes, both | Darzi | only those two trees going live | *Yes, both // Not yet, I want to read them first |
+| 151 | Refund Pending to Initiate Refund | Darzi | When the courier returns a parcel to Eshopbox and the item is at Refund Pending, may Darzi move it to Initiate Refund itself once Eshopbox shows the parcel is back? | Yes, once Eshopbox shows it is back | Darzi | that one step | *Yes, once Eshopbox shows the parcel is back // No, keep asking me each time |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1414,6 +1415,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:32 PM | Darzi | Procedure 74 tree ready for his yes | Exam 7/7 before and after, 17 past tickets walked, 0 gaps. No-permission wording fix live since 10:30 PM. 66 in last checks, 75 and 46 running. |
 | 25/12, 10:32 PM | Eshopbox | Test server works; held sessions released | i-0c780e59a655be490 in DevX Mumbai, up to 3 jobs. Base trial and security review running; hook needs his separate yes. Base, Darzi, Inventory told to go on. BSC code allowed (his yes in Eshopbox). (Withdrawn: question 147.) (Withdrawn: question 148.) |
 | 25/12, 10:33 PM | Eshopbox | Test server: Base only for now | His words from the page. Eshopbox scoped to Base; Darzi and Inventory told to keep running tests as before. |
+| 25/12, 10:33 PM | Darzi | Trees 74 and 66 ready; a refund-step question | Converting 75, 46, 53, 79, 67; then 76, 18, 22. Nothing on the test server. (Withdrawn: question 149.) |
 
 ## Heavy jobs
 
