@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:44 PM IST.
+Last update: 25/12/2026, 3:45 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 25/12/2026, 3:44 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 130 | Fix double send (#615) | Base | In a rare case one approved change (for example a refund) can reach the system twice, because Bun resends it when a reused connection drops. It is in every released version, and TWT already runs v0.3.43. May Base fix it now? A release still needs your word. | Yes, fix it now | Base | nothing; the risk stays until a release | *Yes, fix it now // Later |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
-| 133 | Add Pulse tokens to panel | Base | May Base store Malay's Pulse tokens (prod and UAT) in the DevX admin panel? Without it, Pulse through the panel does not work at the next release. | Yes | Base | Pulse for clients at the next release | *Yes, add prod and UAT // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -825,6 +824,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 1:07 PM | Where the Pulse token lives | "ok do this" | Said to Base 25/12 after its suggestion: token stays in the DevX admin panel, not on client servers. |
 | 25/12, 3:32 PM | Run /update in client repos (question 131) | "I choose: TWT now, ask Rachit and Kaushal for the rest" | His answer on the page, sent to Agents - Client |
 | 25/12, 3:32 PM | Running /update in client repos | "I choose: TWT now, ask Rachit and Kaushal for the rest" | Q131, 25/12. Pull requests only; nothing merged without him. |
+| 25/12, 3:45 PM | Add Pulse tokens to panel (question 133) | "I choose: Yes, add prod and UAT" | His answer on the page, sent to Base |
+| 25/12, 3:45 PM | Storing Malay's Pulse tokens in the DevX admin panel | "I choose: Yes, add prod and UAT" | Q133, 25/12. Said to Base. |
 
 Answers I gave (my reading, not his words):
 
@@ -1319,6 +1320,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:35 PM | Base | Sensory Pulse project id found | Retail OS Setup: 7cb9918c-7418-480e-9d73-e72be8c1684a (COMPLETED). Also Website Development - Bed And Bath: b73a51d0-632b-40f9-a366-2285a6e324e4 (ACTIVE). Read with Malay's token (Keychain pulse-company-os-prod), which sees 357 projects. |
 | 25/12, 3:37 PM | Base | Pulse audit: changes show as company os | Token belongs to company.os@devxlabs.ai; log shows that account, not the client or asker (panel logs the client). No real entry seen yet. Token not on the panel; Base asks to add prod and UAT. |
 | 25/12, 3:44 PM | Base | Start whatever work fits in memory | Pratham to Base from the page. |
+| 25/12, 3:45 PM | Base | Pulse tokens go on the panel: yes | His answer to question 133, sent to Base from the page. |
 
 ## Heavy jobs
 
