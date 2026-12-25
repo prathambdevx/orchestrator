@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:24 AM IST",
+ "updated": "26/12, 4:53 AM IST",
  "release": "v0.3.43 is live. 12 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -339,33 +339,33 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Checking only the round-3 fixes",
+   "stage": "Sign-off",
+   "stageNote": "Review passed; merge checks, merge about 5:10 AM",
    "issues": [
     {
      "n": 609,
      "t": "#609",
-     "s": "review"
+     "s": "signoff"
     },
     {
      "n": 611,
      "t": "#611",
-     "s": "review"
+     "s": "signoff"
     },
     {
      "n": 625,
      "t": "part of #625",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 4"
+    "Review round 4: passed, 3 minor"
    ],
-   "state": "review",
-   "note": "Checking only the round-3 fixes",
-   "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 4"
+   "state": "signoff",
+   "note": "Review passed; merge checks, merge about 5:10 AM",
+   "etaAt": "2026-12-26T05:10:00+05:30",
+   "round": "Review round 4: passed, 3 minor"
   },
   {
    "id": "settings-from-slack",
@@ -478,6 +478,34 @@
    "etaAt": "2026-12-26T06:30:00+05:30",
    "round": "No review yet",
    "title": "One command for the full test run (bun run test:full)"
+  },
+  {
+   "id": "linux-only-tests",
+   "name": "Tests that fail only on Linux",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "43 files; two could be real faults at a client",
+   "issues": [
+    {
+     "n": "new",
+     "num": "new",
+     "t": "Tests that fail only on Linux",
+     "title": "Tests that fail only on Linux",
+     "s": "building",
+     "url": ""
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "43 files; two could be real faults at a client",
+   "etaAt": "2026-12-26T06:30:00+05:30",
+   "round": "No review yet",
+   "title": "Tests that fail only on Linux"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
