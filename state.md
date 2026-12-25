@@ -68,6 +68,7 @@ Last update: 25/12/2026, 9:50 PM IST.
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 138 | Send Comet AWS message | Base | Send the new AWS message to Kaushal in #comet-devs, then delete yesterday's? Comet shares its AWS account and one database server with other clients: including the database shows that server's status, CPU and storage to Comet's bot. | Yes, send as drafted | Agents - Client | testing Comet's AWS access | *Yes, send as drafted // Yes, but leave out the database |
 | 139 | Handle IND-469996 | Darzi | Oberoi Mall wants a delivered shirt restocked as non-sellable and refunded, and cannot pick its own store on the refund screen. Should Darzi do it (raise refund, cancel the Eshopbox pickup, restock at Oberoi Mall), as you approved for IND-469074? Either way Darzi's earlier instruction must be corrected. | Darzi does all three steps, then tells the store | Darzi | the store's refund | *Darzi does all three steps // Store raises the refund with Eshopbox, Darzi does the rest |
+| 140 | Pulse project id in panel | Base | Keep the Pulse project id only in the DevX admin panel (a DevX admin picks it per client), leaving only CSM names in the client repo? Not built yet; it would go in the next release, before Pulse through the panel ships. | Yes, in the next release | Base | the next release's Pulse setup | *Yes, in the next release // No, keep it in the client repo |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1370,6 +1371,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 8:19 PM | Base | New loop #627: post closed too early | Developers' post was marked Fixed on an unrelated reply. Build, about 11:30 PM; #624 goes first. |
 | 25/12, 9:50 PM | Eshopbox | Shivani replied on STO/PO | Pratham from the page: read the reply, continue work and testing, update the HTML with what is solved. Passed to Eshopbox. |
 | 25/12, 9:50 PM | Base | Should the Pulse project id live in the admin panel? | Pratham asked Base from the page for its suggestion. |
+| 25/12, 9:50 PM | Base | Pulse project id: Base suggests the panel only | The panel already stores which company uses which project. Client repo would keep only csm names. Not built. |
 
 ## Heavy jobs
 
