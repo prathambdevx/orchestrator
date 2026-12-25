@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 4:30 AM IST.
+Last update: 26/12/2026, 4:34 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -869,6 +869,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 3:48 AM | Bot writes settings to protected main | "yes (saving straight to main in the client repos)" | As reported by Base, 26/12; his words not quoted. |
 | 26/12, 3:59 AM | Work while he sleeps | "so im sleeping now , dontstop, tell base to finish eveyrthing and i will release in morning" | Base goes on; the release is his; hold questions. |
 | 26/12, 4:30 AM | Tree conversions while he sleeps | "if by morning when everything is completed in base and merge in main if claude usage limit is still left convert 10 procedure to tree continue the work, if its still left then convert more but only till 85% usage limit, keep making trees live , if its again resets in between then again continue work till 85 , good night" | My reading: go when Base's morning-release work is merged; settings-from-Slack (runs to 27/12) does not block it. |
+| 26/12, 4:34 AM | Finished trees | "ok the ones that are converted in mac and tested start snding them to server to make them live, u can start thsi right now only" | Darzi sends the finished trees now. |
 
 Answers I gave (my reading, not his words):
 
@@ -1460,6 +1461,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:59 AM | Base | He is asleep: Base finishes everything, he releases in the morning | Sent to Base. No release without him; questions held for morning; main to stay releasable. |
 | 26/12, 4:05 AM | Base | Settings from Slack: later times, second held question | Parts 1-3 about 3:00 PM 26/12, all about 2:00 AM 27/12 (estimates). |
 | 26/12, 4:30 AM | Darzi | Trees resume after Base's morning merges, up to 85% usage | Darzi told to wait for go. ORCHESTRATOR TO DO: when Base's morning-release work is merged, send Darzi 'go', then watch usage (stop new ones at 85% of 5-hour or weekly; resume after a reset). |
+| 26/12, 4:34 AM | Darzi | Send the finished trees to the server now | Go sent to Darzi 26/12 about 4:33 AM for sending only. New conversions still wait for the second go. |
 
 ## Heavy jobs
 
