@@ -58,6 +58,15 @@
         "bsc-enigma"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Darzi Trees 2",
+      "sessionId": "77da24d7-24f2-4e4e-93fe-71e1fbe3f6bb",
+      "owns": "converting Darzi procedures to tree format (helper of Darzi)",
+      "repos": [
+        "bsc-enigma"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
