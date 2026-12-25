@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:24 PM IST.
+Last update: 25/12/2026, 2:29 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1304,6 +1304,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:14 PM | Base | Old releases: 22 to delete, awaiting his yes | v0.3.19-v0.3.40 to go; v0.3.41-43 stay; git tags and npm stay. First: /update in 5 client repos (VERSION files name old versions) and fix the removal script's login. No server runs a listed version. |
 | 25/12, 2:17 PM | Base | Mokobara AWS 14/14; catalogue filled | 2:15 PM: Mokobara bot's AWS checks all answered (not compared with AWS console); catalogue filled at Mokobara (2:10) and TWT; Comet not posted as of 2:13. |
 | 25/12, 2:24 PM | Base | /update in the five client repos: who and when | Needed before old releases are deleted. Servers already run v0.3.43; repos name older versions. TWT dry run clean. The other four need an AWS sign-in per account, or Rachit and Kaushal run it. Pull requests only. |
+| 25/12, 2:29 PM | Base | Test-channel thread: repeated 'would post in devs' and one devs post per issue | Pratham to Base from the page, with a screenshot: say what would be posted in devs only on the first message; one devs post per issue per thread, a new one only for a different issue. If it does not work so, raise a GitHub issue and fix. |
 
 ## Heavy jobs
 
