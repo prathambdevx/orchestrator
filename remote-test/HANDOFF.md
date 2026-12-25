@@ -23,7 +23,7 @@ context regarding this test and server test setup over there". This file is that
 - Server, 8 groups (unbalanced), 26/12: 1,551 files, 18,076 pass, 323 fail, **1,605 s (26.8 min)**. Balanced plan: 8 x ~10.1 min + 6.8 min alone, about 17 min (not yet run).
 - Log: `/private/tmp/claude-501/s/194996678970/scratchpad/rt/base-shard8b.log`; fail names `base-shard8b-fails.txt` (same folder).
 - Per-file run 1 (Bun 1.5.0, shared job HOME): 97 files, 39 pass alone, 58 fail alone: `base-perfile.txt`, `perfile-fails.txt`.
-- **Running when handed off:** per-file run 2 (the 58 files, Bun 1.3.6, own HOME per file, bwrap): output `base-perfile2.txt` in the same folder. Send the result to Base (`enigma-ticket-desk-d5`) when it is complete (last line `exit N`).
+- Per-file run 2 (the 58 files, Bun 1.3.6, own HOME per file, bwrap): **8 pass, 50 fail**, `base-perfile2.txt`. Sent to Base. A first try was invalid (Bun 1.3.6 could not read 1.5.0's package cache); fixed with one cache per Bun version (d00977a).
 - Root rerun on clean Ubuntu (root-owned copy at `/srv/cache/rootrun`, can be deleted): setup-sh-bun 6/9, updater-tools 8/4, route-check 14/1 (db.tunnel WARN line), setup-sh-rootfiles 5/1 (needs git), root-files 4/37. Base keeps these on the Mac. Logs `rootrun2.out`, `rootrun3.out`.
 
 ## Agreed with Base (enigma-ticket-desk-d5)
@@ -32,6 +32,12 @@ context regarding this test and server test setup over there". This file is that
 - Base builds `bun run test:full` in companyOS-base (`--groups N` / `TEST_GROUPS`, default 2, server 8, same rules). When it is on main: switch the hook and server to call it (one copy of the logic).
 - **Do not start a full run until Base says the final main is ready (about 8:00-10:00 AM IST 26/12).**
 - Later: a git setup on the server (origin/main files as a base commit, branch on top) so lint/typecheck can run there.
+
+## Pratham's request for the new session (26/12, about 4:35 AM IST, exact words)
+
+"use deck skill to make a small deck to epxlain me this cocnept of tests , core, memory , ram ,hardware, how many timers we can keep enabled in a server , base icnrease watcher till 1year, upto 1000 timers soemthing effect on that on core,memory ,hardware basically i want OS level understanding , i will  see this deck in morning"
+
+Skill `technical-deck`. Facts already measured: one Base test group = one bun process, up to ~2 GB RAM, under one core (mostly waiting, 7% CPU on 16 cores with 8 groups); Mac 10 cores, 16 GB, ~5 GB free with agents; server 16 vCPU, 32 GB. Base's "watcher up to 1 year, up to 1000 timers" must be read in Base's code (companyOS-base `src/watch/`) before any claim.
 
 ## Open points
 
