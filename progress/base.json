@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 2:13 AM IST",
+ "updated": "26/12, 2:24 AM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -946,7 +946,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Panel live; base part: last tests",
+   "stageNote": "Base part finished; last checks, then merge",
    "issues": [
     {
      "n": 0,
@@ -959,7 +959,7 @@
     "Review round 2: passed"
    ],
    "state": "signoff",
-   "note": "Panel live; base part: last tests",
+   "note": "Base part finished; last checks, then merge",
    "etaAt": "2026-12-26T03:00:00+05:30",
    "round": "Review round 2: passed"
   },
@@ -1037,23 +1037,23 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "313 simulated scenarios, no unintended difference",
+   "stage": "Review",
+   "stageNote": "Round 3 will check the fixes",
    "issues": [
     {
      "n": 630,
      "t": "Re-check and tell the store",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2 (final sign-off): reviewing"
+    "Review round 2: sign-off NO, fixing 2 rare findings"
    ],
-   "state": "signoff",
-   "note": "313 simulated scenarios, no unintended difference",
-   "etaAt": "2026-12-26T03:30:00+05:30",
-   "round": "Review round 2 (final sign-off): reviewing"
+   "state": "fixing",
+   "note": "Round 3 will check the fixes",
+   "etaAt": "2026-12-26T04:30:00+05:30",
+   "round": "Review round 2: sign-off NO, fixing 2 rare findings"
   },
   {
    "id": "creds-hang-words",
