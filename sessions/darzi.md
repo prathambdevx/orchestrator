@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 25/12/2026, 10:21 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 11:11 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** converts 10 procedures to tree format (54 of 109 done before these).
+- **Current work:** tree conversions stopped until Pratham asks; files kept.
 - **Last result:** IND-469996 at Initiate Refund; store told.
 - **Waits for Pratham:** the video port, Mridul's login, the view-only password, question 13, and the MSG91 mobile check.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.

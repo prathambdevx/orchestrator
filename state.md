@@ -1439,6 +1439,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 11:01 PM | Eshopbox | Test server resources deleted | His yes in Eshopbox; read back gone (server terminated). Nothing costs money now. Code kept, commit 41495c2. (Withdrawn: question 152.) |
 | 25/12, 11:08 PM | Darzi | No work lost if usage limit hits | His words to Darzi. Told both Trees sessions and Base to keep progress on disk and resume the same agents. |
 | 25/12, 11:11 PM | Darzi | Slow the conversions to save usage | His words to Darzi. Trees 2 stops all 6, Trees keeps 3, Darzi asked to keep 2: 5 instead of 22. Files kept. |
+| 25/12, 11:11 PM | Darzi | All tree conversions stopped | Darzi stopped all its agents and asked both Trees sessions to stop theirs. Restart only on his word. |
 
 ## Heavy jobs
 
