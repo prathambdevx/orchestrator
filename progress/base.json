@@ -813,7 +813,7 @@
    "reviews": [],
    "etaAt": "2026-12-25T20:15:00+05:30",
    "state": "fixing",
-   "note": "Fixing 2 faults from the last check"
+   "note": "Simulated run done, reading result; then a last check"
   },
   {
    "id": "change-sent-once",
@@ -898,7 +898,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "On top of #618; merges after it",
+   "note": "Tests running; merges after #618",
    "etaAt": "2026-12-25T21:30:00+05:30"
   },
   {
