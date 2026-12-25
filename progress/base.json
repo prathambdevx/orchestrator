@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "25/12, 8:09 PM IST",
- "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, video reader. A release needs your word.",
+ "updated": "25/12, 8:18 PM IST",
+ "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #626, video reader. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -879,26 +879,25 @@
    "name": "Hand-over always posts, tags stay",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
+   "active": false,
+   "stage": "Merged",
    "stageNote": "Starts after #618 merges",
    "issues": [
     {
      "n": 620,
      "t": "Hand-over claimed with no post",
-     "s": "planning"
+     "s": "merged"
     },
     {
      "n": 621,
      "t": "Status change removes tags",
-     "s": "planning"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "signoff",
-   "note": "Final review clean; last tests, then merge",
-   "etaAt": "2026-12-25T20:35:00+05:30"
+   "state": "merged",
+   "note": "Merged; not released"
   },
   {
    "id": "shared-package-reads",
@@ -917,11 +916,11 @@
    ],
    "confidence": [],
    "reviews": [],
-   "note": "8 points fixed; fresh sign-off",
-   "etaAt": "2026-12-25T21:15:00+05:30",
-   "state": "signoff"
+   "note": "Fixing 1 fault from the final review",
+   "etaAt": "2026-12-25T21:45:00+05:30",
+   "state": "fixing"
   }
  ],
- "eta": "All current items about 9:15 PM IST (estimate)",
- "etaAt": "2026-12-25T21:15:00+05:30"
+ "eta": "Last item (#624) about 9:45 PM IST (estimate)",
+ "etaAt": "2026-12-25T21:45:00+05:30"
 }
