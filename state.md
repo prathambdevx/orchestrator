@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:54 PM IST.
+Last update: 25/12/2026, 3:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -825,6 +825,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 3:32 PM | Running /update in client repos | "I choose: TWT now, ask Rachit and Kaushal for the rest" | Q131, 25/12. Pull requests only; nothing merged without him. |
 | 25/12, 3:45 PM | Add Pulse tokens to panel (question 133) | "I choose: Yes, add prod and UAT" | His answer on the page, sent to Base |
 | 25/12, 3:45 PM | Storing Malay's Pulse tokens in the DevX admin panel | "I choose: Yes, add prod and UAT" | Q133, 25/12. Said to Base. |
+| 25/12, 3:57 PM | Catalogue message to Rachit | "ok send this draft" | 25/12, after seeing the full draft. |
 
 Answers I gave (my reading, not his words):
 
@@ -1325,6 +1326,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:47 PM | Base | Pulse tokens on the panel | 3:47 PM: prod and UAT tokens stored on his yes; panel healthy; Pulse accepts both (357 and 216 projects). Base holds: tests one at a time, no new builds. |
 | 25/12, 3:53 PM | Base | Catalogue in client repos? (TWT, Sensory, Mokobara) | Pratham from the page. Passed to Agents - Client (read-only). |
 | 25/12, 3:54 PM | Base | Catalogue in client repos | TWT: in repo and server. Mokobara: repo almost empty (2 reads), server 91 reads/150 writes/14 deletes per its post. Sensory: neither (#614). Server fill stays on server by design. TWT PR #2 open; Mokobara main already on v0.3.43. |
+| 25/12, 3:57 PM | Base | Catalogue note to Rachit: send | He saw the draft and wrote 'ok send this draft'. Passed to Agents - Client to post in Mokobara devs; not confirmed sent yet. |
 
 ## Heavy jobs
 
