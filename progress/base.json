@@ -754,21 +754,20 @@
    "name": "Pulse token only in the admin panel",
    "branch": "",
    "level": "L4",
-   "active": true,
-   "stage": "Sign-off",
+   "active": false,
+   "stage": "Merged",
    "stageNote": "Panel done; base in review",
    "issues": [
     {
      "n": 0,
      "t": "Pulse token only in the admin panel",
-     "s": "review"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T15:45:00+05:30",
-   "state": "signoff",
-   "note": "Sign-off passed; 3 small points and one large-call answer being fixed, then merge"
+   "state": "merged",
+   "note": "Merged; panel live 3:14 PM; base goes with next release"
   },
   {
    "id": "say-reply-rules",
@@ -776,7 +775,7 @@
    "branch": "fix/say-reply-rules-and-times",
    "level": "L3",
    "active": true,
-   "stage": "Build",
+   "stage": "Review",
    "stageNote": "Also: no big paragraph to a person",
    "issues": [
     {
@@ -792,9 +791,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T18:00:00+05:30",
-   "state": "building",
-   "note": "Simulated runs; then one review and a final check"
+   "etaAt": "2026-12-25T17:30:00+05:30",
+   "state": "review",
+   "note": "Full review, then fixes and a final check"
   },
   {
    "id": "one-devs-post",
