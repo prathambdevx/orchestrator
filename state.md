@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:26 AM IST.
+Last update: 26/12/2026, 5:28 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -871,6 +871,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:30 AM | Tree conversions while he sleeps | "if by morning when everything is completed in base and merge in main if claude usage limit is still left convert 10 procedure to tree continue the work, if its still left then convert more but only till 85% usage limit, keep making trees live , if its again resets in between then again continue work till 85 , good night" | My reading: go when Base's morning-release work is merged; settings-from-Slack (runs to 27/12) does not block it. |
 | 26/12, 4:34 AM | Finished trees | "ok the ones that are converted in mac and tested start snding them to server to make them live, u can start thsi right now only" | Darzi sends the finished trees now. |
 | 26/12, 4:36 AM | Test server work | "create new session and put all ur context regarding this test and server test setup over there" | His words in Eshopbox, 26/12, read in its transcript. |
+| 26/12, 5:28 AM | Alerts and incidents | "goal is to make our alert and incident module smart 4enough to post any incident,alert server issue immdeitly and iwth our new rules agents have access to alll aws required things so check with base if theres gap in this module if yes fix it" | Base finds and fixes the gaps. |
 
 Answers I gave (my reading, not his words):
 
@@ -1469,6 +1470,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:13 AM | Base | TWT AWS: list ready, waits for his login and yes | Nothing changed yet. Production account, role twt-ec2: add 3 read-only log count actions. No client repo change. |
 | 26/12, 5:25 AM | Base | Will incident posts be better with AWS access? | Asked Agents - Client 26/12 about 5:25 AM to check the code and each client's setup. Answer pending. |
 | 26/12, 5:26 AM | Base | TWT AWS done and tested 14/14; incident posts answer | Production change 5:22 AM after his two yeses in Agents - Client; 14 of 14 at 5:25 AM. Automatic incident posts are only partly better. Finding: twt-ec2-sg-prod has SSH open to the internet; nothing changed. (Withdrawn: question 157.) |
+| 26/12, 5:28 AM | Base | Close gaps in alerts and incidents | Sent to Base 26/12 about 5:28 AM with Agents - Client's findings. Gap list, plan and estimate pending. |
 
 ## Heavy jobs
 
