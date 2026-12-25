@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 6:34 AM IST",
+  "updated": "25/12/2026, 7:01 AM IST",
   "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:15 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
@@ -617,14 +617,14 @@
       "name": "Pulse plugin (project tickets in the agent)",
       "branch": "",
       "level": "L3",
-      "active": true,
-      "stage": "Sign-off",
-      "stageNote": "3 rare cases; works on test site",
+      "active": false,
+      "stage": "Merged",
+      "stageNote": "Merged to main (049942793), not released",
       "issues": [
         {
           "n": 0,
           "t": "Pulse plugin for client agents",
-          "s": "fixing"
+          "s": "merged"
         }
       ],
       "confidence": [],
@@ -697,14 +697,14 @@
       "name": "Client skills never go stale",
       "branch": "feat/skills-never-stale",
       "level": "L3",
-      "active": false,
+      "active": true,
       "stage": "Sign-off",
-      "stageNote": "Waits for the three above",
+      "stageNote": "Last branch; final corrections",
       "issues": [
         {
           "n": 0,
           "t": "A check keeps setup and update skills current",
-          "s": "signoff"
+          "s": "fixing"
         }
       ],
       "confidence": [],
