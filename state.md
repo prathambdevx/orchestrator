@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:48 AM IST.
+Last update: 26/12/2026, 3:59 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -866,6 +866,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 2:43 AM | Risky settings changed from Slack | "i choose save at once, no second approval needed buuld this" | Settings-from-Slack in base: an admin's change saves at once. As quoted by Base. |
 | 26/12, 3:30 AM | Test server for Base full suite | "use that to run tests of our base so our work doesnt wait for slots" | BSC dev account; only companyOS-base full-suite runs go there. As quoted by Eshopbox. |
 | 26/12, 3:48 AM | Bot writes settings to protected main | "yes (saving straight to main in the client repos)" | As reported by Base, 26/12; his words not quoted. |
+| 26/12, 3:59 AM | Work while he sleeps | "so im sleeping now , dontstop, tell base to finish eveyrthing and i will release in morning" | Base goes on; the release is his; hold questions. |
 
 Answers I gave (my reading, not his words):
 
@@ -1454,6 +1455,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:21 AM | Eshopbox | Test server again, in BSC AWS | Sent to Eshopbox 26/12 about 2:44 AM. It shows account, size and price, then needs his login and yes there. Nothing created. |
 | 26/12, 3:30 AM | Eshopbox | Test server live in BSC dev; Base full runs routed to it | His yes in Eshopbox (BSC dev, 50 GB, hook). i-00b2d013f3fcbb46c, USD 0.714/hour while running plus USD 4.56/month disk. Login ends about 11:22 AM, then runs fall back to the Mac. First full run time pending. |
 | 26/12, 3:48 AM | Base | Protected main: yes given | He said yes in Base: the bot may save settings straight to main in client repos. Developers-channel first message approved. (Withdrawn: question 155.) |
+| 26/12, 3:59 AM | Base | He is asleep: Base finishes everything, he releases in the morning | Sent to Base. No release without him; questions held for morning; main to stay releasable. |
 
 ## Heavy jobs
 
