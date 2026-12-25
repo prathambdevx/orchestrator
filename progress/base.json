@@ -269,7 +269,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 3 will check the fixes",
+   "stageNote": "Fixing the round-2 findings",
    "issues": [
     {
      "n": 0,
@@ -279,12 +279,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: fixing 6 findings; round 3 checks them"
+    "Review round 2: fixing 6 findings"
    ],
    "state": "fixing",
-   "note": "Round 3 will check the fixes",
+   "note": "Fixing the round-2 findings",
    "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 2: fixing 6 findings; round 3 checks them"
+   "round": "Review round 2: fixing 6 findings"
   },
   {
    "id": "598",
@@ -293,22 +293,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 3 will check the fixes",
+   "stageNote": "Round 3 checks the fixes",
    "issues": [
     {
      "n": 598,
      "t": "No unneeded limits",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: sign-off NO, fixing 4 findings"
+    "Review round 3: checking the round-2 fixes"
    ],
-   "state": "fixing",
-   "note": "Round 3 will check the fixes",
-   "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 2: sign-off NO, fixing 4 findings"
+   "state": "review",
+   "note": "Round 3 checks the fixes",
+   "etaAt": "2026-12-26T05:00:00+05:30",
+   "round": "Review round 3: checking the round-2 fixes"
   },
   {
    "id": "630",
@@ -317,7 +317,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "No open finding now",
+   "stageNote": "Round 3 checks the fixes",
    "issues": [
     {
      "n": 630,
@@ -330,7 +330,7 @@
     "Review round 3: checking the round-2 fixes"
    ],
    "state": "review",
-   "note": "No open finding now",
+   "note": "Round 3 checks the fixes",
    "etaAt": "2026-12-26T04:30:00+05:30",
    "round": "Review round 3: checking the round-2 fixes"
   },
@@ -341,7 +341,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "No open finding now",
+   "stageNote": "Round 3 checks the fixes",
    "issues": [
     {
      "n": 609,
@@ -364,7 +364,7 @@
     "Review round 3: checking the round-2 fixes"
    ],
    "state": "review",
-   "note": "No open finding now",
+   "note": "Round 3 checks the fixes",
    "etaAt": "2026-12-26T04:00:00+05:30",
    "round": "Review round 3: checking the round-2 fixes"
   },
