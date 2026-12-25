@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 3:48 AM IST",
+ "updated": "26/12, 3:52 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -399,11 +399,11 @@
   {
    "id": "teach-without-learn",
    "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-   "branch": "",
+   "branch": "feat/teach-without-learn",
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Testing with the real model; result about 3:50 AM",
+   "stageNote": "Test: right in 16 of 45 cases without \"learn\"; building the fix",
    "issues": [
     {
      "n": "new",
@@ -419,8 +419,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Testing with the real model; result about 3:50 AM",
-   "etaAt": "2026-12-26T03:50:00+05:30",
+   "note": "Test: right in 16 of 45 cases without \"learn\"; building the fix",
+   "etaAt": "2026-12-26T10:00:00+05:30",
    "round": "No review yet",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   }
