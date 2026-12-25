@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 7:01 AM IST",
- "release": "v0.3.43 is ready (live: v0.3.42), main 57fc15bef. All preparation done: full tests 18,361 pass, 21 fail, none new; Linux check pass; old-against-new differences all intended; final review yes; notes final. Release: waits for Pratham (his word in the Base session, then npm approval). Nothing is released. Release after this: the video reader's memory limit.",
+ "release": "Releasing v0.3.43 (your word in Base about 12:09 PM). Built, signed, tried on the test box, tag pushed (5ed054976). Now: upload to GitHub, then npm publish (you approve in the browser), then the panel's version list. Client roll-out: not approved, needs your separate yes. Release after this: the video reader's memory limit.",
  "stages": [
   "Plan",
   "Build",
@@ -750,6 +750,6 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "eta": "Ready. Release: waits for Pratham",
+ "eta": "Releasing v0.3.43 now",
  "etaAt": ""
 }
