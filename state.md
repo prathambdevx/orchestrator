@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:10 PM IST.
+Last update: 25/12/2026, 10:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1397,6 +1397,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:08 PM | Darzi | No new approval rule for refund or cancel | His words to Darzi: keep things as they are; score 60 or more needs no approval. The planned 'refund or cancel always waits' rule is dropped. (Withdrawn: question 145.) |
 | 25/12, 10:09 PM | Darzi | Rule: 60 or more runs, otherwise approval card | His words to Darzi: remove the no-permission wording; never say it lacks permission; 60+ runs on its own, else it sends for approval. |
 | 25/12, 10:10 PM | Darzi | Darzi stops at Initiate Refund | Credit note or money back is customer support's job (store-credit channel). Darzi only brings the item to Initiate Refund and never asks the store about method or reason. (Withdrawn: question 144.) |
+| 25/12, 10:12 PM | Darzi | Convert 10 procedures to tree format + progress page | Pratham from the page. Sent to Darzi. Sending conversions to the brain needs his yes there. |
 
 ## Heavy jobs
 

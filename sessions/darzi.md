@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 25/12/2026, 7:23 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 10:12 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** checking whether the store tried Nagendra's ticket itself and what error it hit.
+- **Current work:** converts 10 procedures to the tree format and builds a progress page.
 - **Last result:** 9:12 PM: no repeated questions and a start on a store's reply are live.
 - **Waits for Pratham:** the video port, Mridul's login, the view-only password, question 13, and the MSG91 mobile check.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
