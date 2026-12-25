@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:25 PM IST.
+Last update: 25/12/2026, 10:32 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,7 @@ Last update: 25/12/2026, 10:25 PM IST.
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 147 | Create test server in DevX | Eshopbox | Create the test server in DevX's AWS account (Mumbai): c7i.4xlarge at USD 0.714 an hour plus about USD 9 a month, stops when idle, in its own new network? The account also runs live DevX services; the server is kept apart. | Yes, create it | Eshopbox | the remote test setup | *Yes, create it // No |
 | 148 | BSC code on the server | Eshopbox | May BSC code (Enigma repos, bsc-pos) be copied to DevX's AWS account to run tests there? If no, the command refuses BSC repos; the Base trial happens either way. | No, BSC tests stay on the Mac for now | Eshopbox | BSC tests on the server | *No, keep BSC on the Mac // Yes, allow BSC code |
+| 149 | Put Procedure 74 tree live | Darzi | Put the tree of Procedure 74 (where is this online order) live in Darzi? No rule changes; exam 7 of 7 before and after; 17 past tickets walked with 0 gaps. Review page: ~/Desktop/HTML View/procedure-74-tree.html | Yes, put it live | Darzi | only Procedure 74 going live | *Yes, put it live // Not yet, I want to read it first |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1411,6 +1412,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:24 PM | Eshopbox | Test server moves to devx-consultancy | His words from the page, passed to Eshopbox. BSC prod plan dropped; nothing was created. (Withdrawn: question 146.) |
 | 25/12, 10:25 PM | Eshopbox | Test server in DevX: waits for his yes | Account 735902244362, Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month. Own network, no inbound, SSM only. The account also runs Vaultwarden, companyOS-admin, wazuh, rms-prod-db. Nothing created. |
 | 25/12, 10:25 PM | Eshopbox | His yes on the Orchestrator page; needed in Eshopbox | 'ok i approve this make it on deevx aws server and start all agents that are waiting for slot once done'. Relayed yes does not create AWS resources. When the server works, release waiting sessions. BSC-code question still open. |
+| 25/12, 10:32 PM | Darzi | Procedure 74 tree ready for his yes | Exam 7/7 before and after, 17 past tickets walked, 0 gaps. No-permission wording fix live since 10:30 PM. 66 in last checks, 75 and 46 running. |
 
 ## Heavy jobs
 
