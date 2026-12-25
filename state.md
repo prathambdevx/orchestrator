@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:40 AM IST.
+Last update: 26/12/2026, 2:43 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 26/12/2026, 2:40 AM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 154 | Risky settings changed from Slack | Base | In the settings-from-Slack mock: how should a risky value (mode, score limit, what needs a click, approvers, the admins list, database and API addresses) be saved when an admin says it? | Ask the same admin for one more yes | Base | Base starting the build | *Same admin says yes once more // A second admin must approve // Save at once |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -864,6 +863,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:54 PM | Which sessions convert procedures | "no wait i didnt mean use any session which are avialble. i mean create relevant sesions, new session if requried or existing darzi tree session if it fan start more agents" | 25/12, said to Darzi. |
 | 25/12, 11:11 PM | Slow tree conversions | "can you slow down and stop some of the conversion because my usage limit isnt left much" | 25/12, said to Darzi. Cut to 5 agents. |
 | 26/12, 12:50 AM | Admin panel redeploys | "no need for my yes u can redeploy panel" | 04/12, said in Base; as quoted by Base (I did not read it). Panel only, after clean review; not client servers or releases. |
+| 26/12, 2:43 AM | Risky settings changed from Slack | "i choose save at once, no second approval needed buuld this" | Settings-from-Slack in base: an admin's change saves at once. As quoted by Base. |
 
 Answers I gave (my reading, not his words):
 
@@ -1447,6 +1447,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:26 AM | Base | Pulse several project ids merged | Panel live 1:29 AM, base main 844405d32 at 2:26 AM; not released. Each client's Pulse projects must be linked in the panel before its server gets the release. |
 | 26/12, 2:36 AM | Base | Change client settings by telling the agent: mock first | Sent to Base 26/12 about 2:36 AM: local Slack HTML mock and variable name; no implementation until Pratham has seen it. |
 | 26/12, 2:40 AM | Base | Settings-from-Slack mock ready, nothing built | Mock: ~/Desktop/HTML View/settings-from-slack-mockup.html. Base: Vinay was on the teachers list; a lesson may not remove a person from a list. Design: new `admins` list, developers' channel only. |
+| 26/12, 2:43 AM | Base | Settings from Slack: build approved | He chose in Base: save at once, no second approval. Now in Plan; about 9:00 AM (estimate). (Withdrawn: question 154.) |
 
 ## Heavy jobs
 
