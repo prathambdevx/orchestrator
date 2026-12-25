@@ -791,9 +791,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T17:30:00+05:30",
-   "state": "review",
-   "note": "Full review, then fixes and a final check"
+   "etaAt": "2026-12-25T18:15:00+05:30",
+   "state": "fixing",
+   "note": "Fixing 7 review findings, then a final check"
   },
   {
    "id": "one-devs-post",
