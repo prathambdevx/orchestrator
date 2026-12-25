@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 5:22 AM IST.
+Last update: 25/12/2026, 5:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1255,6 +1255,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 5:10 AM | Base | Loop page refreshed 5:10 | Via the Refresh button. #612 and #607 final reviews running; Pulse fix in test; skills waits; release prep under way; 10:00. |
 | 25/12, 5:17 AM | Base | #612 6:10, #607 6:30 | Small rare-case fixes after final review; merge without a new full review. Pulse 6:20, skills 7:40, overall 10:00. |
 | 25/12, 5:22 AM | Base | Pulse 6:35 | Final review; one small fix after it for short bot replies with the card title as link. Overall 10:00. |
+| 25/12, 5:38 AM | Base | #607 and #612 merged | Merged, not released. Pulse 6:55 (2 small fixes, short card replies, matching people by account). Skills 7:50. #613 is for later. Overall 10:00. |
 
 ## Heavy jobs
 
