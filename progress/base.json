@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 2:47 AM IST",
+ "updated": "26/12, 2:49 AM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -11,6 +11,395 @@
   "Merged"
  ],
  "loops": [
+  {
+   "id": "601",
+   "name": "Agent aware of tickets, threads and PRs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
+   "issues": [
+    {
+     "n": 601,
+     "t": "Keep the agent aware of tickets, threads and PRs",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "pulse-token-panel",
+   "name": "Pulse token only in the admin panel",
+   "branch": "",
+   "level": "L4",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released. Tokens on the live panel",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Pulse token only in the admin panel",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released. Tokens on the live panel"
+  },
+  {
+   "id": "say-reply-rules",
+   "name": "Replies follow the channel's rules; times; explain her",
+   "branch": "fix/say-reply-rules-and-times",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 616,
+     "t": "Times shown in UTC",
+     "s": "merged"
+    },
+    {
+     "n": 617,
+     "t": "'explain her' was refused",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "one-devs-post",
+   "name": "One developers post per problem",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 618,
+     "t": "One devs post per problem",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "change-sent-once",
+   "name": "An approved change is never sent twice",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 615,
+     "t": "Change sent twice on a dropped connection",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "catalogue-subfolder",
+   "name": "Catalogue fill reads a subfolder backend",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 614,
+     "t": "Backend in a subfolder is not read",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "video-reader-memory",
+   "name": "Video reader cannot take all memory",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released; Linux check before release",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Video reader memory limit",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released; Linux check before release"
+  },
+  {
+   "id": "handover-post",
+   "name": "Hand-over always posts, tags stay",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 620,
+     "t": "Hand-over claimed with no post",
+     "s": "merged"
+    },
+    {
+     "n": 621,
+     "t": "Status change removes tags",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "shared-package-reads",
+   "name": "A saving call is never listed as a free read",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 624,
+     "t": "Saving call listed as free read",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "note": "Merged; not released",
+   "state": "merged"
+  },
+  {
+   "id": "post-closed-too-early",
+   "name": "A developers' post closes only when its problem is over",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; not released",
+   "issues": [
+    {
+     "n": 627,
+     "t": "Post marked Fixed too early",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "state": "merged",
+   "note": "Merged; not released"
+  },
+  {
+   "id": "pulse-projectid-panel",
+   "name": "Pulse project id only in the admin panel",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Panel live 1:29 AM; base merged 2:26 AM (844405d32); next release",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Project id picked in the panel, not in the client repo",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 2: passed"
+   ],
+   "state": "merged",
+   "note": "Panel live 1:29 AM; base merged 2:26 AM (844405d32); next release",
+   "round": "Review round 2: passed"
+  },
+  {
+   "id": "test-order-leaks",
+   "name": "Full test run is clean before release",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Test files only",
+     "s": "merged"
+    }
+   ],
+   "stage": "Merged",
+   "state": "merged",
+   "active": false,
+   "level": "L1",
+   "branch": "",
+   "note": "Merged; test files only",
+   "stageNote": "Merged; test files only",
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "newer-message-fix-mode",
+   "name": "Three fixes from Darzi, score mode on in fix mode",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "stageNote": "Round 3 will check the fixes",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Ported fixes and score mode default",
+     "s": "fixing"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 2: fixing 6 findings; round 3 checks them"
+   ],
+   "state": "fixing",
+   "note": "Round 3 will check the fixes",
+   "etaAt": "2026-12-26T06:00:00+05:30",
+   "round": "Review round 2: fixing 6 findings; round 3 checks them"
+  },
+  {
+   "id": "598",
+   "name": "Agent stops refusing normal asks over fixed numbers",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "stageNote": "Round 3 will check the fixes",
+   "issues": [
+    {
+     "n": 598,
+     "t": "No unneeded limits",
+     "s": "fixing"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 2: sign-off NO, fixing 4 findings"
+   ],
+   "state": "fixing",
+   "note": "Round 3 will check the fixes",
+   "etaAt": "2026-12-26T06:00:00+05:30",
+   "round": "Review round 2: sign-off NO, fixing 4 findings"
+  },
+  {
+   "id": "630",
+   "name": "A developer's 'fixed' under a promise post starts the re-check",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "stageNote": "Round 3 will check the fixes",
+   "issues": [
+    {
+     "n": 630,
+     "t": "Re-check and tell the store",
+     "s": "fixing"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 2: sign-off NO, fixing 2 rare findings"
+   ],
+   "state": "fixing",
+   "note": "Round 3 will check the fixes",
+   "etaAt": "2026-12-26T04:30:00+05:30",
+   "round": "Review round 2: sign-off NO, fixing 2 rare findings"
+  },
+  {
+   "id": "creds-hang-words",
+   "name": "Credentials, hang and wording fixes (#609, #611, part of #625)",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "stageNote": "Fixing 1 finding and the memory limit",
+   "issues": [
+    {
+     "n": 609,
+     "t": "#609",
+     "s": "fixing"
+    },
+    {
+     "n": 611,
+     "t": "#611",
+     "s": "fixing"
+    },
+    {
+     "n": 625,
+     "t": "part of #625",
+     "s": "fixing"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 2 done: fixing 1 harmful + memory limit"
+   ],
+   "state": "fixing",
+   "note": "Fixing 1 finding and the memory limit",
+   "etaAt": "2026-12-26T03:30:00+05:30",
+   "round": "Review round 2 done: fixing 1 harmful + memory limit"
+  },
+  {
+   "id": "settings-from-slack",
+   "name": "Settings changed by a Slack message",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Plan",
+   "stageNote": "Design; every plugin, and steps posted for a missing system",
+   "issues": [
+    {
+     "n": "new",
+     "t": "Admins change client settings by saying it",
+     "s": "planning",
+     "num": "new",
+     "title": "Admins change client settings by saying it",
+     "url": ""
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "planning",
+   "note": "Design; every plugin, and steps posted for a missing system",
+   "etaAt": "2026-12-26T10:30:00+05:30",
+   "round": "No review yet",
+   "title": "Settings changed by a Slack message"
+  }
+ ],
+ "eta": "Current fixes about 6:00 AM; settings-from-Slack about 10:30 AM IST (estimates)",
+ "etaAt": "2026-12-26T10:30:00+05:30",
+ "released": [
   {
    "id": "578",
    "name": "Posting in a channel it is in",
@@ -467,24 +856,6 @@
    "reviews": []
   },
   {
-   "id": "601",
-   "name": "Agent aware of tickets, threads and PRs",
-   "branch": "",
-   "level": "",
-   "active": false,
-   "stage": "Plan",
-   "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
-   "issues": [
-    {
-     "n": 601,
-     "t": "Keep the agent aware of tickets, threads and PRs",
-     "s": "planning"
-    }
-   ],
-   "confidence": [],
-   "reviews": []
-  },
-  {
    "id": "release-small",
    "name": "Small release fixes and reply wording",
    "branch": "fix/release-small",
@@ -748,375 +1119,6 @@
    "confidence": [],
    "reviews": [],
    "etaAt": "2026-12-25T06:30:00+05:30"
-  },
-  {
-   "id": "pulse-token-panel",
-   "name": "Pulse token only in the admin panel",
-   "branch": "",
-   "level": "L4",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released. Tokens on the live panel",
-   "issues": [
-    {
-     "n": 0,
-     "t": "Pulse token only in the admin panel",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released. Tokens on the live panel"
-  },
-  {
-   "id": "say-reply-rules",
-   "name": "Replies follow the channel's rules; times; explain her",
-   "branch": "fix/say-reply-rules-and-times",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 616,
-     "t": "Times shown in UTC",
-     "s": "merged"
-    },
-    {
-     "n": 617,
-     "t": "'explain her' was refused",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "one-devs-post",
-   "name": "One developers post per problem",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 618,
-     "t": "One devs post per problem",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "change-sent-once",
-   "name": "An approved change is never sent twice",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 615,
-     "t": "Change sent twice on a dropped connection",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "catalogue-subfolder",
-   "name": "Catalogue fill reads a subfolder backend",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 614,
-     "t": "Backend in a subfolder is not read",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "video-reader-memory",
-   "name": "Video reader cannot take all memory",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released; Linux check before release",
-   "issues": [
-    {
-     "n": 0,
-     "t": "Video reader memory limit",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released; Linux check before release"
-  },
-  {
-   "id": "handover-post",
-   "name": "Hand-over always posts, tags stay",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 620,
-     "t": "Hand-over claimed with no post",
-     "s": "merged"
-    },
-    {
-     "n": 621,
-     "t": "Status change removes tags",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "shared-package-reads",
-   "name": "A saving call is never listed as a free read",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 624,
-     "t": "Saving call listed as free read",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "note": "Merged; not released",
-   "state": "merged"
-  },
-  {
-   "id": "post-closed-too-early",
-   "name": "A developers' post closes only when its problem is over",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Merged; not released",
-   "issues": [
-    {
-     "n": 627,
-     "t": "Post marked Fixed too early",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [],
-   "state": "merged",
-   "note": "Merged; not released"
-  },
-  {
-   "id": "pulse-projectid-panel",
-   "name": "Pulse project id only in the admin panel",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "Panel live 1:29 AM; base merged 2:26 AM (844405d32); next release",
-   "issues": [
-    {
-     "n": 0,
-     "t": "Project id picked in the panel, not in the client repo",
-     "s": "merged"
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "Review round 2: passed"
-   ],
-   "state": "merged",
-   "note": "Panel live 1:29 AM; base merged 2:26 AM (844405d32); next release",
-   "round": "Review round 2: passed"
-  },
-  {
-   "id": "test-order-leaks",
-   "name": "Full test run is clean before release",
-   "issues": [
-    {
-     "n": 0,
-     "t": "Test files only",
-     "s": "merged"
-    }
-   ],
-   "stage": "Merged",
-   "state": "merged",
-   "active": false,
-   "level": "L1",
-   "branch": "",
-   "note": "Merged; test files only",
-   "stageNote": "Merged; test files only",
-   "confidence": [],
-   "reviews": []
-  },
-  {
-   "id": "newer-message-fix-mode",
-   "name": "Three fixes from Darzi, score mode on in fix mode",
-   "branch": "",
-   "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "Round 3 will check the fixes",
-   "issues": [
-    {
-     "n": 0,
-     "t": "Ported fixes and score mode default",
-     "s": "fixing"
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "Review round 2: fixing 6 findings; round 3 checks them"
-   ],
-   "state": "fixing",
-   "note": "Round 3 will check the fixes",
-   "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 2: fixing 6 findings; round 3 checks them"
-  },
-  {
-   "id": "598",
-   "name": "Agent stops refusing normal asks over fixed numbers",
-   "branch": "",
-   "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "Round 3 will check the fixes",
-   "issues": [
-    {
-     "n": 598,
-     "t": "No unneeded limits",
-     "s": "fixing"
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "Review round 2: sign-off NO, fixing 4 findings"
-   ],
-   "state": "fixing",
-   "note": "Round 3 will check the fixes",
-   "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 2: sign-off NO, fixing 4 findings"
-  },
-  {
-   "id": "630",
-   "name": "A developer's 'fixed' under a promise post starts the re-check",
-   "branch": "",
-   "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "Round 3 will check the fixes",
-   "issues": [
-    {
-     "n": 630,
-     "t": "Re-check and tell the store",
-     "s": "fixing"
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "Review round 2: sign-off NO, fixing 2 rare findings"
-   ],
-   "state": "fixing",
-   "note": "Round 3 will check the fixes",
-   "etaAt": "2026-12-26T04:30:00+05:30",
-   "round": "Review round 2: sign-off NO, fixing 2 rare findings"
-  },
-  {
-   "id": "creds-hang-words",
-   "name": "Credentials, hang and wording fixes (#609, #611, part of #625)",
-   "branch": "",
-   "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "Fixing 1 finding and the memory limit",
-   "issues": [
-    {
-     "n": 609,
-     "t": "#609",
-     "s": "fixing"
-    },
-    {
-     "n": 611,
-     "t": "#611",
-     "s": "fixing"
-    },
-    {
-     "n": 625,
-     "t": "part of #625",
-     "s": "fixing"
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "Review round 2 done: fixing 1 harmful + memory limit"
-   ],
-   "state": "fixing",
-   "note": "Fixing 1 finding and the memory limit",
-   "etaAt": "2026-12-26T03:30:00+05:30",
-   "round": "Review round 2 done: fixing 1 harmful + memory limit"
-  },
-  {
-   "id": "settings-from-slack",
-   "name": "Settings changed by a Slack message",
-   "branch": "",
-   "level": "L3",
-   "active": true,
-   "stage": "Plan",
-   "stageNote": "Design; now also stop, move or re-time regular posts",
-   "issues": [
-    {
-     "n": "new",
-     "t": "Admins change client settings by saying it",
-     "s": "planning",
-     "num": "new",
-     "title": "Admins change client settings by saying it",
-     "url": ""
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "No review yet"
-   ],
-   "state": "planning",
-   "note": "Design; now also stop, move or re-time regular posts",
-   "etaAt": "2026-12-26T10:00:00+05:30",
-   "round": "No review yet",
-   "title": "Settings changed by a Slack message"
   }
- ],
- "eta": "Current fixes about 6:00 AM; settings-from-Slack about 10:00 AM IST (estimates)",
- "etaAt": "2026-12-26T10:00:00+05:30"
+ ]
 }
