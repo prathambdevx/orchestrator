@@ -71,6 +71,16 @@ class Limits(Case):
         self.assertIsNone(self.run_hook(disk=5 * 10**9))
         self.assertIn("disk", self.run_hook(disk=5 * 10**9 - 1))
 
+    def test_run_sent_to_test_server_takes_no_slot(self):
+        base = os.path.expanduser("~/Desktop/Repos/companyOS-base")
+        if not (os.path.isdir(base) and os.path.exists(os.path.expanduser("~/.config/remote-test/config.json"))):
+            self.skipTest("no Base checkout or remote-test config")
+        cmd = "ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test"
+        stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base, "tool_input": {"command": cmd}})
+        self.assertIsNone(self.run_hook(stdin=stdin, jobs=9))  # routed: allowed even with every slot taken
+        stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base, "tool_input": {"command": "bun test src/a.test.ts"}})
+        self.assertIsNotNone(self.run_hook(stdin=stdin, jobs=9))  # stays on the Mac: still limited
+
     def test_jobs(self):
         self.assertIsNone(self.run_hook(jobs=2))
         self.assertIn("3 heavy jobs", self.run_hook(jobs=3))

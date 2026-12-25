@@ -397,6 +397,21 @@ def jobs_problem():
         return "jobs", str(running), f"{running} heavy jobs are already running (limit {MAX_JOBS})"
 
 
+def goes_remote(command, cwd):
+    """True when remote-test's route-heavy hook will send this command to the test server (its config present)."""
+    try:
+        if os.environ.get("MAC_GUARD_NO_REMOTE") or not os.path.exists(os.path.expanduser("~/.config/remote-test/config.json")):
+            return False
+        import importlib.util
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "remote-test", "hooks", "route-heavy.py")
+        spec = importlib.util.spec_from_file_location("route_heavy", path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        return bool(mod.decide(command, cwd))
+    except Exception:
+        return False
+
+
 def log_block(session, limit, number):
     try:
         from datetime import datetime, timedelta, timezone
@@ -421,6 +436,8 @@ def main():
     kind = heavy(command)
     if not kind:
         return
+    if goes_remote(command, data.get("cwd") or os.getcwd()):
+        return  # remote-test's hook sends this run to the test server: it takes no Mac slot
     for check in (disk_problem, load_problem, memory_problem, jobs_problem):
         try:
             problem = check()
