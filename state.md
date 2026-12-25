@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 7:37 AM IST.
+Last update: 25/12/2026, 7:55 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1265,6 +1265,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:01 AM | Base | Pulse merged 7:01 | Merged (049942793), not released. Skills check is the last branch, 8:15. Then full suite and Linux check (ask first). Overall 10:15. |
 | 25/12, 7:11 AM | Base | All loops merged 7:11; full suite running | Skills merged (64440f76d). Full test suite approved by the Orchestrator to run alone, about 20 min. Then comparison, Linux check, event list, /update on client copies, notes. Ready 9:45. Nothing released. |
 | 25/12, 7:37 AM | Base | Full suite slow; 10:15 | Full suite since 7:12, rough end 8:15; no other heavy job. Ready about 10:15. |
+| 25/12, 7:55 AM | Base | Full suite stopped by the Mac memory guard | mem-guard (launchd, mac-cleanup --memory) stopped bun test 23943 at 7:54: 10,240 MB, limit 9 GB. Base reruns in small groups (under about 1.5 GB each). Some tests had failed; results not known yet. |
 
 ## Heavy jobs
 
