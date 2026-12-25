@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:38 PM IST.
+Last update: 25/12/2026, 10:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -856,6 +856,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:33 PM | Test server scope | "for now lets just focus on base , because that is what holding most of tests and full suite right" | 25/12. |
 | 25/12, 10:34 PM | Procedure trees go live | "whicver procedurees are converted and passed and workign as expected make them live dont ask for my oermission" | 25/12, said to Darzi. Scope: converted procedure trees that pass. |
 | 25/12, 10:34 PM | Refund Pending to Initiate Refund | "When a courier returns a parcel to Eshopbox and the item is at Refund Pending, may Darzi move it to Initiate Refund itself? I recommend yes, once Eshopbox shows the parcel is back.. Yes, and if a store asks to move to innitiate refund then it should" | 25/12, said to Darzi. |
+| 25/12, 10:42 PM | Test server on hold | "ok nvm dont put this on devx server for now just keep the setup ready i will decicde later" | 25/12. Keep, don't delete; no hook; sessions test on the Mac. |
 
 Answers I gave (my reading, not his words):
 
@@ -1420,6 +1421,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:34 PM | Darzi | Darzi may move to Initiate Refund itself | Yes once Eshopbox shows the parcel is back; also when a store asks for Initiate Refund. (Withdrawn: question 151.) |
 | 25/12, 10:37 PM | Darzi | Exchange cases must not go to Initiate Refund | His question from the page. Asked Darzi to check and cover it. |
 | 25/12, 10:38 PM | Darzi | Exchange wording gap found | Enigma code already moves an exchange item to Initiate Exchange; Darzi's text did not say it. Adding it with two exam cases, after trees 74 and 66. |
+| 25/12, 10:42 PM | Eshopbox | Test server on hold | His words from the page. Eshopbox: stop trial and instance, keep setup, commit code. Base back to local tests, one heavy run at a time. |
 
 ## Heavy jobs
 

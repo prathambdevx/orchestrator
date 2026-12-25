@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 25/12/2026, 10:32 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 10:42 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** builds a remote-test command and hook so heavy tests run on an EC2 server.
+- **Current work:** stops the test server and keeps the setup ready for later.
 - **Last result:** remote-test works; Base trial and security review running.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
