@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:37 PM IST.
+Last update: 25/12/2026, 10:38 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1419,6 +1419,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:34 PM | Darzi | Converted procedures that pass go live without asking | His words to Darzi from the page. Covers 74, 66 and the rest of the 10. (Withdrawn: question 150.) |
 | 25/12, 10:34 PM | Darzi | Darzi may move to Initiate Refund itself | Yes once Eshopbox shows the parcel is back; also when a store asks for Initiate Refund. (Withdrawn: question 151.) |
 | 25/12, 10:37 PM | Darzi | Exchange cases must not go to Initiate Refund | His question from the page. Asked Darzi to check and cover it. |
+| 25/12, 10:38 PM | Darzi | Exchange wording gap found | Enigma code already moves an exchange item to Initiate Exchange; Darzi's text did not say it. Adding it with two exam cases, after trees 74 and 66. |
 
 ## Heavy jobs
 
