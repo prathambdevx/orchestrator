@@ -1336,6 +1336,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:06 PM | Darzi | 'Passed to developers' but no developer message (FNFM thread) | Pratham from the page: find why, fix, ask Base if it has it too. Sent to Darzi (urgent) and Base about 4:08 PM. |
 | 25/12, 4:09 PM | Base | #620: hand-over claimed with no developer post | Base has a smaller form: some wordings send with no developer post. Darzi's exact sentence is safe in base. Fix starts after #618 merges. Frequency on live clients not checked. |
 | 25/12, 4:09 PM | Darzi | FNFM hand-over: cause found; till needs a sync today | Post went to #pos-darzi-devs at 4:02 PM, not desk-devs; a Darzi bug removed its tags at 4:04. Till's FNFM list (3:36 PM) misses one customer added 3:38. Code ends 11:30 PM today; nightly refresh 3 AM. Why the webhook was missed is unknown. |
+| 25/12, 4:09 PM | Base | Issue for lost developer tags | Pratham: ask base to raise a GitHub issue and give the link. Asked Base (read as the tag-removal bug; #620 already covers the no-post case). |
 
 ## Heavy jobs
 
