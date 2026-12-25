@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:09 PM IST.
+Last update: 25/12/2026, 10:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 25/12/2026, 10:09 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 144 | Ask Oberoi refund method | Darzi | May Darzi ask Oberoi Mall for the refund method (credit note or money back) and reason for IND-469996? Enigma records both and nobody has said them. | Yes, ask the store | Darzi | the refund and restock | *Yes, ask the store // No, I will give the method and reason |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -849,6 +848,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:04 PM | Follow-up mail to Shivani | "ok send this as well" | 25/12, said to Eshopbox. |
 | 25/12, 10:08 PM | Darzi approvals at score 60+ | "no dont change that , let things stay as it is , if somehting is above confidene 60 or more it shoulddn t need my approval" | 25/12, said to Darzi after its report that refunds and STO cancels have no click rule. |
 | 25/12, 10:09 PM | Darzi permission wording and threshold | "so just remove the part where darzi says it doesnt have permission, for this ticket next time make sure darzi doesnt say i dont have permission , if its 60 or mroe it does it on its own, confifence threshold of ours , otherwise it sends for approval, simply logic" | 25/12, said to Darzi. |
+| 25/12, 10:10 PM | Refund method and reason | "Also darzi never has to do this part, the customer get a credit note or money back, and what is the reason? , whether customer getsrefund credit note or not is for the customer suport team eg and for that theres a different channel store credit, so darzi should only work till brining status till initate refund stahts it" | 25/12, said to Darzi. Answers question 144. |
 
 Answers I gave (my reading, not his words):
 
@@ -1396,6 +1396,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:07 PM | Darzi | IND-469996: need refund method and reason; approval gap found | Not all actions stop at a card today: raise refund and cancel STO have no click rule (17 STOs were cancelled with no click). Darzi is adding 'refund or cancel always waits for a click', then removes the permission wording. Restock alone stays without a click unless he says. |
 | 25/12, 10:08 PM | Darzi | No new approval rule for refund or cancel | His words to Darzi: keep things as they are; score 60 or more needs no approval. The planned 'refund or cancel always waits' rule is dropped. (Withdrawn: question 145.) |
 | 25/12, 10:09 PM | Darzi | Rule: 60 or more runs, otherwise approval card | His words to Darzi: remove the no-permission wording; never say it lacks permission; 60+ runs on its own, else it sends for approval. |
+| 25/12, 10:10 PM | Darzi | Darzi stops at Initiate Refund | Credit note or money back is customer support's job (store-credit channel). Darzi only brings the item to Initiate Refund and never asks the store about method or reason. (Withdrawn: question 144.) |
 
 ## Heavy jobs
 
