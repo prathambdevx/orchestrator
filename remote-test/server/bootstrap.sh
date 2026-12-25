@@ -44,6 +44,9 @@ install -d -m 755 /etc/ssh/authorized_keys
 echo '__PUBKEY__' > /etc/ssh/authorized_keys/runner; chmod 644 /etc/ssh/authorized_keys/runner
 printf 'PasswordAuthentication no\nPermitRootLogin no\nAllowUsers runner\nAuthorizedKeysFile /etc/ssh/authorized_keys/%%u\nAllowAgentForwarding no\nAllowTcpForwarding no\nX11Forwarding no\n' > /etc/ssh/sshd_config.d/remote-test.conf
 install -d -m 755 -o runner -g runner /srv/cache
+# Base's shadow harness denies network with `unshare -rn`; Ubuntu 24.04 blocks user namespaces by default.
+echo 'kernel.apparmor_restrict_unprivileged_userns=0' > /etc/sysctl.d/60-remote-test-userns.conf
+sysctl -p /etc/sysctl.d/60-remote-test-userns.conf || true
 # Jobs must not reach the instance metadata service (role credentials).
 iptables -C OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT 2>/dev/null || iptables -A OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT
 

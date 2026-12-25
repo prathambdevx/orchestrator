@@ -3,19 +3,13 @@
 Runs a heavy test command (full suite, Maven build, screenshot run) for the current git repo on an EC2 server instead of the Mac.
 Built 25/12/2026 at Pratham's request ("some general logic we built such that running tests on ec2 instance is easy for us").
 
-## Status: AWS side deleted (25/12/2026, about 11:15 PM IST)
+## Status: live in BSC dev (26/12/2026, 3:30 AM IST)
 
-Pratham: "make sure whatver we acreated gets deleted". Deleted in the DevX account and read back as gone: the server
-`i-0c780e59a655be490` (terminated) with its disk and network card, security group, route table, internet gateway, subnet, VPC,
-IAM role `remote-test` (inline policy `ssm-agent-only`) and instance profile. No snapshots or AWS key pairs were made. Nothing costs money now.
-The code stays here. On the Mac only the SSH key (`~/.config/remote-test/id_ed25519`) and the boto3 venv remain; the config file is removed,
-so `remote-test` answers exit 75 (unavailable) and `--fallback-local` runs on the Mac.
-
-**Create it again (needs Pratham's yes for the AWS account, size and price):**
-1. `aws sso login --profile devx-consultancy-admin`
-2. `~/.local/share/remote-test/venv/bin/python infra/infra.py create` (makes the VPC, security group, role and server, and writes `~/.config/remote-test/config.json`). The DevX organisation policy needs the tags `Environment`, `Department`, `CreatedBy` (already in `infra.py`) and blocks new S3 buckets (not used).
-3. Wait about 8 minutes for the bootstrap (`/var/lib/remote-test/bootstrap-done` on the server), then run any job.
-4. Hook (only with Pratham's yes): add `hooks/route-heavy.py` as a PreToolUse hook on Bash in `~/.claude/settings.json`.
+Pratham chose the BSC dev account (`546820407290`, profile `bsc-dev-admin`, the bsc-platform dev account) and a 50 GB disk.
+Server `i-00b2d013f3fcbb46c` (`c7i.4xlarge`), own VPC `10.77.0.0/16`, no inbound, SSM-only role. USD 0.714/hour while running plus
+USD 4.56/month for the disk. The hook `hooks/route-heavy.py` is on in `~/.claude/settings.json` (Pratham's yes, 26/12): Base full-suite runs go here.
+The DevX setup of 25/12 was deleted. User namespaces are enabled on the server (Base's shadow harness uses `unshare -rn`).
+The BSC login expires every few hours: then runs fall back to the Mac until `aws sso login --profile bsc-dev-admin`.
 
 **Base trial, 25/12 (stopped early on Pratham's word):** about 10 minutes in, 586 results (451 pass, 135 fail) from 30 test files. All 135 failures
 were in `scripts/`: `shadow-waiting` 70, `root-files` 36, `shadow-follow` 18, `setup-sh-bun` 4, `updater-tools` 2, `replay-requests` 2,
