@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:11 PM IST.
+Last update: 25/12/2026, 4:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1341,6 +1341,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:09 PM | Base | Issue for lost developer tags | Pratham: ask base to raise a GitHub issue and give the link. Asked Base (read as the tag-removal bug; #620 already covers the no-post case). |
 | 25/12, 4:10 PM | Darzi | Sync first | Pratham: this needs to be fixed first. Sent to Darzi; the prod sync needs his yes in the Darzi session. |
 | 25/12, 4:11 PM | Darzi | Q134: sync and reply as Darzi | His answer went to Darzi's session from the page. Not yet confirmed done. |
+| 25/12, 4:13 PM | Base | #621 lost developer tags | Base has it too, proven with a fake Slack; fixed with #620 after #618 merges. No times move. |
 
 ## Heavy jobs
 
