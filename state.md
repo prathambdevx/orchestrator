@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:26 AM IST.
+Last update: 26/12/2026, 2:36 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1444,6 +1444,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:50 AM | Base | Pulse project ids in sign-off; panel merge deploys live | Full panel suite passes (1,007, builder's report). Told Base to merge the panel only with his explicit yes. |
 | 26/12, 12:50 AM | Base | Panel deploy covered by his standing yes | Base quotes him, 04/12 5:18 AM in Base: 'no need for my yes u can redeploy panel'. Merge only if sign-off proves older clients keep working and rollback works. (Withdrawn: question 153.) |
 | 26/12, 2:26 AM | Base | Pulse several project ids merged | Panel live 1:29 AM, base main 844405d32 at 2:26 AM; not released. Each client's Pulse projects must be linked in the panel before its server gets the release. |
+| 26/12, 2:36 AM | Base | Change client settings by telling the agent: mock first | Sent to Base 26/12 about 2:36 AM: local Slack HTML mock and variable name; no implementation until Pratham has seen it. |
 
 ## Heavy jobs
 
