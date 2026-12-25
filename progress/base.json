@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:13 AM IST",
+ "updated": "26/12, 5:19 AM IST",
  "release": "v0.3.43 is live. 13 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -269,22 +269,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Two-message requests and waiting cards at update; fixing",
+   "stageNote": "All round-3 findings fixed",
    "issues": [
     {
      "n": 0,
      "t": "Ported fixes and score mode default",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: fixing 3 harmful, 5 minor"
+    "Review round 4: only the fixes"
    ],
-   "state": "fixing",
-   "note": "Two-message requests and waiting cards at update; fixing",
+   "state": "review",
+   "note": "All round-3 findings fixed",
    "etaAt": "2026-12-26T07:30:00+05:30",
-   "round": "Review round 3: fixing 3 harmful, 5 minor"
+   "round": "Review round 4: only the fixes"
   },
   {
    "id": "598",
@@ -400,26 +400,26 @@
    "branch": "feat/teach-without-learn",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Test: right in 16 of 45 cases without \"learn\"; building the fix",
+   "stage": "Review",
+   "stageNote": "Builder: 41 of 41 cases right with real models",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "Review round 1 (review + security)"
    ],
-   "state": "building",
-   "note": "Test: right in 16 of 45 cases without \"learn\"; building the fix",
-   "etaAt": "2026-12-26T10:00:00+05:30",
-   "round": "No review yet",
+   "state": "review",
+   "note": "Builder: 41 of 41 cases right with real models",
+   "etaAt": "2026-12-26T09:00:00+05:30",
+   "round": "Review round 1 (review + security)",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
@@ -456,26 +456,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "2 groups by default, the same way for every developer",
+   "stage": "Review",
+   "stageNote": "Built",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "One command for the full test run (bun run test:full)",
      "title": "One command for the full test run (bun run test:full)",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "Review round 1"
    ],
-   "state": "building",
-   "note": "2 groups by default, the same way for every developer",
+   "state": "review",
+   "note": "Built",
    "etaAt": "2026-12-26T06:30:00+05:30",
-   "round": "No review yet",
+   "round": "Review round 1",
    "title": "One command for the full test run (bun run test:full)"
   },
   {
