@@ -1,797 +1,798 @@
 {
-  "title": "Base loops · progress",
-  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 2:04 PM IST",
-  "release": "v0.3.43 released 25/12 (on TWT, Mokobara, Comet, Eume, Sensory per the admin panel). Next release: Pulse token only in the admin panel (needs your word); no client stores the token until then. Also open: #614 (Sensory catalogue), video reader's memory limit.",
-  "stages": [
-    "Plan",
-    "Build",
-    "Review",
-    "Sign-off",
-    "Merged"
-  ],
-  "loops": [
+ "title": "Base loops · progress",
+ "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
+ "updated": "25/12/2026, 2:04 PM IST",
+ "release": "v0.3.43 released 25/12 (on TWT, Mokobara, Comet, Eume, Sensory per the admin panel). Next release: Pulse token only in the admin panel (needs your word); no client stores the token until then. Also open: #614 (Sensory catalogue), video reader's memory limit.",
+ "stages": [
+  "Plan",
+  "Build",
+  "Review",
+  "Sign-off",
+  "Merged"
+ ],
+ "loops": [
+  {
+   "id": "578",
+   "name": "Posting in a channel it is in",
+   "branch": "fix/578-say-any-shared-channel",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (e768e7197), not released",
+   "issues": [
     {
-      "id": "578",
-      "name": "Posting in a channel it is in",
-      "branch": "fix/578-say-any-shared-channel",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (e768e7197), not released",
-      "issues": [
-        {
-          "n": 578,
-          "t": "The agent refuses to post in a channel it is in",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "581",
-      "name": "A store's ok closes a ticket",
-      "branch": "fix/581-answer-never-closes-unrun-plan",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (95da190b0), not released",
-      "issues": [
-        {
-          "n": 581,
-          "t": "A store's ok closes the ticket although the plan never ran",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "582",
-      "name": "Client catalogues stay current",
-      "branch": "fix/582-catalogue-stays-current",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (864ba8d27)",
-      "issues": [
-        {
-          "n": 582,
-          "t": "Client catalogues never stay up to date",
-          "s": "merged"
-        },
-        {
-          "n": 294,
-          "t": "Fixed together with part 3",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "166",
-      "name": "Real reads counted as writes",
-      "branch": "fix/166-keep-real-reads",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (6c0ba4a51), not released",
-      "issues": [
-        {
-          "n": 166,
-          "t": "The catalogue counts real reads as writes",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [
-        "Round 1: 5 harmful, 4 minor, fixed"
-      ]
-    },
-    {
-      "id": "580",
-      "name": "Video frames in later runs",
-      "branch": "fix/580-video-frames-reopen",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Real videos tested 6:20 PM: model 2 of 2 right, Linux passes; Slack test after release",
-      "issues": [
-        {
-          "n": 580,
-          "t": "Video frames are unreadable to later runs",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "369",
-      "name": "Who-to-tag edits tell nobody",
-      "branch": "fix/369-380-score-and-people-list",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (0c93f97d2), not released",
-      "issues": [
-        {
-          "n": 369,
-          "t": "A refused or failed who-to-tag change tells nobody",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "560",
-      "name": "Secret files in code-fix folders",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main; passed on the Linux server 24/12",
-      "issues": [
-        {
-          "n": 560,
-          "t": "A committed secret file is readable by the fix run",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "574",
-      "name": "Team answers after a failed start",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (9bc1a6c01), not released",
-      "issues": [
-        {
-          "n": 574,
-          "t": "Team answers say a ticket started when the start failed",
-          "s": "merged"
-        },
-        {
-          "n": 124,
-          "t": "Fixed together with #574",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "575",
-      "name": "Sheets that need a script fail on Linux",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main; passed on the Linux server 24/12",
-      "issues": [
-        {
-          "n": 575,
-          "t": "Fix #575",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "576",
-      "name": "After a send-back, the bot says a post shows the new plan when none does",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (720040019), not released",
-      "issues": [
-        {
-          "n": 576,
-          "t": "Fix #576",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "577",
-      "name": "Approve-only gates",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (ce149224e), not released",
-      "issues": [
-        {
-          "n": 577,
-          "t": "Approve-only gates",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "588",
-      "name": "Sheets into a store channel",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (b6a71ca55), not released",
-      "issues": [
-        {
-          "n": 588,
-          "t": "Send a data sheet into a store channel after an approval click",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "422",
-      "name": "Batch of smaller bugs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (b9cc2b22b), not released",
-      "confidence": [],
-      "reviews": [],
-      "issues": [
-        {
-          "n": 422,
-          "t": "A rename passes on the branch but breaks main",
-          "s": "merged"
-        },
-        {
-          "n": 473,
-          "t": "A cancelled reminder comes back",
-          "s": "merged"
-        },
-        {
-          "n": 586,
-          "t": "A tag in a closed thread is missed",
-          "s": "merged"
-        },
-        {
-          "n": 565,
-          "t": "Limits for UAT reads",
-          "s": "merged"
-        },
-        {
-          "n": 551,
-          "t": "False secret alert in a test",
-          "s": "merged"
-        },
-        {
-          "n": 552,
-          "t": "False secret alert in a test",
-          "s": "merged"
-        }
-      ]
-    },
-    {
-      "id": "593",
-      "name": "Sheet and double-send bugs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (2acddec8e), not released",
-      "issues": [
-        {
-          "n": 593,
-          "t": "Sheet to store threads",
-          "s": "merged"
-        },
-        {
-          "n": 587,
-          "t": "An approved sheet goes out later with an unrelated reply",
-          "s": "merged"
-        },
-        {
-          "n": 579,
-          "t": "A reply can be posted twice",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "541",
-      "name": "Code-fix review and staging",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (663dd997d), not released",
-      "issues": [
-        {
-          "n": 541,
-          "t": "The review misses stale test mocks",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "424",
-      "name": "Second batch of smaller bugs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (8e9f85c13), not released",
-      "confidence": [],
-      "reviews": [],
-      "issues": [
-        {
-          "n": 424,
-          "t": "Redirect tests miss the cross-origin case",
-          "s": "merged"
-        },
-        {
-          "n": 371,
-          "t": "Duplicate imports found by lint",
-          "s": "merged"
-        },
-        {
-          "n": 301,
-          "t": "Staging-login SQL accepts any stand-in password",
-          "s": "merged"
-        },
-        {
-          "n": 307,
-          "t": "A Keychain write can add a second item",
-          "s": "merged"
-        }
-      ]
-    },
-    {
-      "id": "596",
-      "name": "Finding client APIs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (ce8f4717b)",
-      "issues": [
-        {
-          "n": 596,
-          "t": "A route that changes data can be listed as a read",
-          "s": "merged"
-        },
-        {
-          "n": 585,
-          "t": "Finding client APIs",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "595",
-      "name": "Code-fix follow-ups",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (25eb69f9e), not released",
-      "issues": [
-        {
-          "n": 595,
-          "t": "A follow-up fix on staging misses the production PR",
-          "s": "merged"
-        },
-        {
-          "n": 266,
-          "t": "Code fixes",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "313",
-      "name": "Issues 313 and 594",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (0756117f7)",
-      "confidence": [],
-      "reviews": [],
-      "issues": [
-        {
-          "n": 313,
-          "t": "Medium bug",
-          "s": "merged"
-        },
-        {
-          "n": 594,
-          "t": "Small leftovers of #560",
-          "s": "merged"
-        }
-      ]
-    },
-    {
-      "id": "600",
-      "name": "Knows what is said in both threads",
-      "branch": "fix/both-threads",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (aaa91f9a4), not released",
-      "issues": [
-        {
-          "n": 600,
-          "t": "Agent knows the discussion in the store and developers' threads",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "say-long",
-      "name": "Long messages (300 character limit)",
-      "branch": "fix/say-long-messages",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (4c36d110b); not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Posts for a person are limited to 300 characters",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "601",
-      "name": "Agent aware of tickets, threads and PRs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Plan",
-      "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
-      "issues": [
-        {
-          "n": 601,
-          "t": "Keep the agent aware of tickets, threads and PRs",
-          "s": "planning"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "release-small",
-      "name": "Small release fixes and reply wording",
-      "branch": "fix/release-small",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (35eead280) since 4:47 PM; not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "linux-check",
-      "name": "Linux test run of the next release",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Done: 1 blocker found and fixed",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Linux checks on the test server",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "linux-start",
-      "name": "Release program does not start on Linux",
-      "branch": "fix/release-program-starts",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "On main (812618a90) since 5:14 PM; not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Program built on the Mac fails on Linux",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "602",
-      "name": "The agent never closes a PR on its own",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (4b697ae4f), not released",
-      "issues": [
-        {
-          "n": 602,
-          "t": "The agent never closes a PR on its own",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "write-delete",
-      "name": "Approved deletes really run in the database",
-      "branch": "fix/write-login-delete",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main, not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "An approved SQL delete is refused by the write login",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "no-repeat",
-      "name": "The bot does not ask the same question twice",
-      "branch": "fix/no-repeat-question",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (a5b1b998c), not released",
-      "issues": [
-        {
-          "n": 603,
-          "t": "The same question is posted a second time",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T02:30:00+05:30"
-    },
-    {
-      "id": "604",
-      "name": "A ticket can end Completed although its plan never ran",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (4f9ecbc78), not released",
-      "issues": [
-        {
-          "n": 604,
-          "t": "A ticket can end Completed although its plan never ran",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T03:30:00+05:30"
-    },
-    {
-      "id": "pulse-plugin",
-      "name": "Pulse plugin (project tickets in the agent)",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (049942793), not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Pulse plugin for client agents",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T07:25:00+05:30"
-    },
-    {
-      "id": "605",
-      "name": "AWS health questions and shared accounts (#605, #606)",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (fac863c6d), not released",
-      "issues": [
-        {
-          "n": 605,
-          "t": "AWS reads that base lacks",
-          "s": "merged"
-        },
-        {
-          "n": 606,
-          "t": "Shared accounts show other clients' infra",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "shopify-one-token",
-      "name": "Shopify: one token",
-      "branch": "feat/shopify-one-token",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (88031de5d), not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "One Shopify token; every write waits for approval",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T05:00:00+05:30"
-    },
-    {
-      "id": "update-writes-shape",
-      "name": "/update writes the new files",
-      "branch": "feat/update-writes-shape",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (72488128c), not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "/update cleans old write settings in client repos",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T04:20:00+05:30"
-    },
-    {
-      "id": "skills-never-stale",
-      "name": "Client skills never go stale",
-      "branch": "feat/skills-never-stale",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (64440f76d), not released",
-      "issues": [
-        {
-          "n": 0,
-          "t": "A check keeps setup and update skills current",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T08:15:00+05:30"
-    },
-    {
-      "id": "612",
-      "name": "A reply on a UAT ticket is never sent on its own",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (5767eba0d), not released",
-      "issues": [
-        {
-          "n": 612,
-          "t": "A reply on a UAT ticket is written but never sent",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T06:10:00+05:30"
-    },
-    {
-      "id": "607",
-      "name": "A UAT database route per client in a shared account",
-      "branch": "",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Merged to main (5a39a5ddd), not released",
-      "issues": [
-        {
-          "n": 607,
-          "t": "UAT database route for each client in a shared account",
-          "s": "merged"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T06:30:00+05:30"
-    },
-    {
-      "id": "pulse-token-panel",
-      "name": "Pulse token only in the admin panel",
-      "branch": "",
-      "level": "L4",
-      "active": true,
-      "stage": "Review",
-      "stageNote": "Panel done; base in review",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Pulse token only in the admin panel",
-          "s": "review"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "etaAt": "2026-12-25T16:00:00+05:30"
-    },
-    {
-      "id": "say-reply-rules",
-      "name": "Replies follow the channel's rules; times; explain her",
-      "branch": "fix/say-reply-rules-and-times",
-      "level": "L3",
-      "active": true,
-      "stage": "Build",
-      "stageNote": "Also: no big paragraph to a person",
-      "issues": [
-        {
-          "n": 616,
-          "t": "Times shown in UTC",
-          "s": "building"
-        },
-        {
-          "n": 617,
-          "t": "'explain her' was refused",
-          "s": "building"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
+     "n": 578,
+     "t": "The agent refuses to post in a channel it is in",
+     "s": "merged"
     }
-  ],
-  "eta": "New items merged about 6:00 PM IST (estimate)",
-  "etaAt": "2026-12-25T18:00:00+05:30"
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "581",
+   "name": "A store's ok closes a ticket",
+   "branch": "fix/581-answer-never-closes-unrun-plan",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (95da190b0), not released",
+   "issues": [
+    {
+     "n": 581,
+     "t": "A store's ok closes the ticket although the plan never ran",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "582",
+   "name": "Client catalogues stay current",
+   "branch": "fix/582-catalogue-stays-current",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (864ba8d27)",
+   "issues": [
+    {
+     "n": 582,
+     "t": "Client catalogues never stay up to date",
+     "s": "merged"
+    },
+    {
+     "n": 294,
+     "t": "Fixed together with part 3",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "166",
+   "name": "Real reads counted as writes",
+   "branch": "fix/166-keep-real-reads",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (6c0ba4a51), not released",
+   "issues": [
+    {
+     "n": 166,
+     "t": "The catalogue counts real reads as writes",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Round 1: 5 harmful, 4 minor, fixed"
+   ]
+  },
+  {
+   "id": "580",
+   "name": "Video frames in later runs",
+   "branch": "fix/580-video-frames-reopen",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Real videos tested 6:20 PM: model 2 of 2 right, Linux passes; Slack test after release",
+   "issues": [
+    {
+     "n": 580,
+     "t": "Video frames are unreadable to later runs",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "369",
+   "name": "Who-to-tag edits tell nobody",
+   "branch": "fix/369-380-score-and-people-list",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (0c93f97d2), not released",
+   "issues": [
+    {
+     "n": 369,
+     "t": "A refused or failed who-to-tag change tells nobody",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "560",
+   "name": "Secret files in code-fix folders",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main; passed on the Linux server 24/12",
+   "issues": [
+    {
+     "n": 560,
+     "t": "A committed secret file is readable by the fix run",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "574",
+   "name": "Team answers after a failed start",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (9bc1a6c01), not released",
+   "issues": [
+    {
+     "n": 574,
+     "t": "Team answers say a ticket started when the start failed",
+     "s": "merged"
+    },
+    {
+     "n": 124,
+     "t": "Fixed together with #574",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "575",
+   "name": "Sheets that need a script fail on Linux",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main; passed on the Linux server 24/12",
+   "issues": [
+    {
+     "n": 575,
+     "t": "Fix #575",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "576",
+   "name": "After a send-back, the bot says a post shows the new plan when none does",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (720040019), not released",
+   "issues": [
+    {
+     "n": 576,
+     "t": "Fix #576",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "577",
+   "name": "Approve-only gates",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (ce149224e), not released",
+   "issues": [
+    {
+     "n": 577,
+     "t": "Approve-only gates",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "588",
+   "name": "Sheets into a store channel",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (b6a71ca55), not released",
+   "issues": [
+    {
+     "n": 588,
+     "t": "Send a data sheet into a store channel after an approval click",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "422",
+   "name": "Batch of smaller bugs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (b9cc2b22b), not released",
+   "confidence": [],
+   "reviews": [],
+   "issues": [
+    {
+     "n": 422,
+     "t": "A rename passes on the branch but breaks main",
+     "s": "merged"
+    },
+    {
+     "n": 473,
+     "t": "A cancelled reminder comes back",
+     "s": "merged"
+    },
+    {
+     "n": 586,
+     "t": "A tag in a closed thread is missed",
+     "s": "merged"
+    },
+    {
+     "n": 565,
+     "t": "Limits for UAT reads",
+     "s": "merged"
+    },
+    {
+     "n": 551,
+     "t": "False secret alert in a test",
+     "s": "merged"
+    },
+    {
+     "n": 552,
+     "t": "False secret alert in a test",
+     "s": "merged"
+    }
+   ]
+  },
+  {
+   "id": "593",
+   "name": "Sheet and double-send bugs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (2acddec8e), not released",
+   "issues": [
+    {
+     "n": 593,
+     "t": "Sheet to store threads",
+     "s": "merged"
+    },
+    {
+     "n": 587,
+     "t": "An approved sheet goes out later with an unrelated reply",
+     "s": "merged"
+    },
+    {
+     "n": 579,
+     "t": "A reply can be posted twice",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "541",
+   "name": "Code-fix review and staging",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (663dd997d), not released",
+   "issues": [
+    {
+     "n": 541,
+     "t": "The review misses stale test mocks",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "424",
+   "name": "Second batch of smaller bugs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (8e9f85c13), not released",
+   "confidence": [],
+   "reviews": [],
+   "issues": [
+    {
+     "n": 424,
+     "t": "Redirect tests miss the cross-origin case",
+     "s": "merged"
+    },
+    {
+     "n": 371,
+     "t": "Duplicate imports found by lint",
+     "s": "merged"
+    },
+    {
+     "n": 301,
+     "t": "Staging-login SQL accepts any stand-in password",
+     "s": "merged"
+    },
+    {
+     "n": 307,
+     "t": "A Keychain write can add a second item",
+     "s": "merged"
+    }
+   ]
+  },
+  {
+   "id": "596",
+   "name": "Finding client APIs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (ce8f4717b)",
+   "issues": [
+    {
+     "n": 596,
+     "t": "A route that changes data can be listed as a read",
+     "s": "merged"
+    },
+    {
+     "n": 585,
+     "t": "Finding client APIs",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "595",
+   "name": "Code-fix follow-ups",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (25eb69f9e), not released",
+   "issues": [
+    {
+     "n": 595,
+     "t": "A follow-up fix on staging misses the production PR",
+     "s": "merged"
+    },
+    {
+     "n": 266,
+     "t": "Code fixes",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "313",
+   "name": "Issues 313 and 594",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (0756117f7)",
+   "confidence": [],
+   "reviews": [],
+   "issues": [
+    {
+     "n": 313,
+     "t": "Medium bug",
+     "s": "merged"
+    },
+    {
+     "n": 594,
+     "t": "Small leftovers of #560",
+     "s": "merged"
+    }
+   ]
+  },
+  {
+   "id": "600",
+   "name": "Knows what is said in both threads",
+   "branch": "fix/both-threads",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (aaa91f9a4), not released",
+   "issues": [
+    {
+     "n": 600,
+     "t": "Agent knows the discussion in the store and developers' threads",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "say-long",
+   "name": "Long messages (300 character limit)",
+   "branch": "fix/say-long-messages",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (4c36d110b); not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Posts for a person are limited to 300 characters",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "601",
+   "name": "Agent aware of tickets, threads and PRs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
+   "issues": [
+    {
+     "n": 601,
+     "t": "Keep the agent aware of tickets, threads and PRs",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "release-small",
+   "name": "Small release fixes and reply wording",
+   "branch": "fix/release-small",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (35eead280) since 4:47 PM; not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Refuse a plan with a wrong call, full Slack details, 'Checking now.'",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "linux-check",
+   "name": "Linux test run of the next release",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Done: 1 blocker found and fixed",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Linux checks on the test server",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "linux-start",
+   "name": "Release program does not start on Linux",
+   "branch": "fix/release-program-starts",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "On main (812618a90) since 5:14 PM; not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Program built on the Mac fails on Linux",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "602",
+   "name": "The agent never closes a PR on its own",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (4b697ae4f), not released",
+   "issues": [
+    {
+     "n": 602,
+     "t": "The agent never closes a PR on its own",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "write-delete",
+   "name": "Approved deletes really run in the database",
+   "branch": "fix/write-login-delete",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main, not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "An approved SQL delete is refused by the write login",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "no-repeat",
+   "name": "The bot does not ask the same question twice",
+   "branch": "fix/no-repeat-question",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (a5b1b998c), not released",
+   "issues": [
+    {
+     "n": 603,
+     "t": "The same question is posted a second time",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T02:30:00+05:30"
+  },
+  {
+   "id": "604",
+   "name": "A ticket can end Completed although its plan never ran",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (4f9ecbc78), not released",
+   "issues": [
+    {
+     "n": 604,
+     "t": "A ticket can end Completed although its plan never ran",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T03:30:00+05:30"
+  },
+  {
+   "id": "pulse-plugin",
+   "name": "Pulse plugin (project tickets in the agent)",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (049942793), not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Pulse plugin for client agents",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T07:25:00+05:30"
+  },
+  {
+   "id": "605",
+   "name": "AWS health questions and shared accounts (#605, #606)",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (fac863c6d), not released",
+   "issues": [
+    {
+     "n": 605,
+     "t": "AWS reads that base lacks",
+     "s": "merged"
+    },
+    {
+     "n": 606,
+     "t": "Shared accounts show other clients' infra",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "shopify-one-token",
+   "name": "Shopify: one token",
+   "branch": "feat/shopify-one-token",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (88031de5d), not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "One Shopify token; every write waits for approval",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T05:00:00+05:30"
+  },
+  {
+   "id": "update-writes-shape",
+   "name": "/update writes the new files",
+   "branch": "feat/update-writes-shape",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (72488128c), not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "/update cleans old write settings in client repos",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T04:20:00+05:30"
+  },
+  {
+   "id": "skills-never-stale",
+   "name": "Client skills never go stale",
+   "branch": "feat/skills-never-stale",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (64440f76d), not released",
+   "issues": [
+    {
+     "n": 0,
+     "t": "A check keeps setup and update skills current",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T08:15:00+05:30"
+  },
+  {
+   "id": "612",
+   "name": "A reply on a UAT ticket is never sent on its own",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (5767eba0d), not released",
+   "issues": [
+    {
+     "n": 612,
+     "t": "A reply on a UAT ticket is written but never sent",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T06:10:00+05:30"
+  },
+  {
+   "id": "607",
+   "name": "A UAT database route per client in a shared account",
+   "branch": "",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main (5a39a5ddd), not released",
+   "issues": [
+    {
+     "n": 607,
+     "t": "UAT database route for each client in a shared account",
+     "s": "merged"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T06:30:00+05:30"
+  },
+  {
+   "id": "pulse-token-panel",
+   "name": "Pulse token only in the admin panel",
+   "branch": "",
+   "level": "L4",
+   "active": true,
+   "stage": "Review",
+   "stageNote": "Panel done; base in review",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Pulse token only in the admin panel",
+     "s": "review"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T16:00:00+05:30"
+  },
+  {
+   "id": "say-reply-rules",
+   "name": "Replies follow the channel's rules; times; explain her",
+   "branch": "fix/say-reply-rules-and-times",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Also: no big paragraph to a person",
+   "issues": [
+    {
+     "n": 616,
+     "t": "Times shown in UTC",
+     "s": "building"
+    },
+    {
+     "n": 617,
+     "t": "'explain her' was refused",
+     "s": "building"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-25T18:00:00+05:30"
+  }
+ ],
+ "eta": "New items merged about 6:00 PM IST (estimate)",
+ "etaAt": "2026-12-25T18:00:00+05:30"
 }
