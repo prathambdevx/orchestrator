@@ -882,7 +882,7 @@
    "name": "Hand-over always posts, tags stay",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "stageNote": "Starts after #618 merges",
    "issues": [
@@ -898,14 +898,17 @@
     }
    ],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "state": "building",
+   "note": "On top of #618; merges after it",
+   "etaAt": "2026-12-25T21:45:00+05:30"
   },
   {
    "id": "shared-package-reads",
    "name": "A saving call is never listed as a free read",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "stageNote": "Starts after #614",
    "issues": [
@@ -917,10 +920,11 @@
    ],
    "confidence": [],
    "reviews": [],
-   "note": "Starts after #614; also covers older saved lists",
-   "etaAt": "2026-12-25T21:30:00+05:30"
+   "note": "On top of #614",
+   "etaAt": "2026-12-25T21:00:00+05:30",
+   "state": "building"
   }
  ],
- "eta": "All current items about 10:15 PM IST (estimate)",
- "etaAt": "2026-12-25T22:15:00+05:30"
+ "eta": "All current items about 9:45 PM IST (estimate)",
+ "etaAt": "2026-12-25T21:45:00+05:30"
 }
