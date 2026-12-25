@@ -1013,23 +1013,23 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "9 findings fixed in code; long simulated run",
+   "stage": "Sign-off",
+   "stageNote": "All 9 round-1 findings fixed; simulated run goes on",
    "issues": [
     {
      "n": 598,
      "t": "No unneeded limits",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1: fixing 9 findings; round 2 next"
+    "Review round 2 (final sign-off): reviewing"
    ],
-   "state": "fixing",
-   "note": "9 findings fixed in code; long simulated run",
-   "etaAt": "2026-12-26T06:30:00+05:30",
-   "round": "Review round 1: fixing 9 findings; round 2 next"
+   "state": "signoff",
+   "note": "All 9 round-1 findings fixed; simulated run goes on",
+   "etaAt": "2026-12-26T05:00:00+05:30",
+   "round": "Review round 2 (final sign-off): reviewing"
   },
   {
    "id": "630",
@@ -1090,6 +1090,6 @@
    "round": "Review round 2 done: fixing 1 harmful + memory limit"
   }
  ],
- "eta": "All current items about 6:30 AM IST (estimate)",
- "etaAt": "2026-12-26T06:30:00+05:30"
+ "eta": "All current items about 6:00 AM IST (estimate)",
+ "etaAt": "2026-12-26T06:00:00+05:30"
 }
