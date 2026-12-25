@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 25/12/2026, 10:44 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 10:46 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** none on the test server; setup paused.
+- **Current work:** deletes the test server resources in the DevX account and reads back that they are gone.
 - **Last result:** server stopped and kept; README has 5 restart steps.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
