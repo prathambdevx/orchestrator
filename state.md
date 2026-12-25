@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:21 AM IST.
+Last update: 26/12/2026, 3:30 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -865,6 +865,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 11:11 PM | Slow tree conversions | "can you slow down and stop some of the conversion because my usage limit isnt left much" | 25/12, said to Darzi. Cut to 5 agents. |
 | 26/12, 12:50 AM | Admin panel redeploys | "no need for my yes u can redeploy panel" | 04/12, said in Base; as quoted by Base (I did not read it). Panel only, after clean review; not client servers or releases. |
 | 26/12, 2:43 AM | Risky settings changed from Slack | "i choose save at once, no second approval needed buuld this" | Settings-from-Slack in base: an admin's change saves at once. As quoted by Base. |
+| 26/12, 3:30 AM | Test server for Base full suite | "use that to run tests of our base so our work doesnt wait for slots" | BSC dev account; only companyOS-base full-suite runs go there. As quoted by Eshopbox. |
 
 Answers I gave (my reading, not his words):
 
@@ -1451,6 +1452,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:43 AM | Base | Settings from Slack: build approved | He chose in Base: save at once, no second approval. Now in Plan; about 9:00 AM (estimate). (Withdrawn: question 154.) |
 | 26/12, 2:55 AM | Base | Settings from Slack: plan ready, one access question | Building part 1 of 6. Parts 1-3 about 12:00 PM, all about 6:00 PM (estimates). Waits for his yes on writing to protected main. |
 | 26/12, 3:21 AM | Eshopbox | Test server again, in BSC AWS | Sent to Eshopbox 26/12 about 2:44 AM. It shows account, size and price, then needs his login and yes there. Nothing created. |
+| 26/12, 3:30 AM | Eshopbox | Test server live in BSC dev; Base full runs routed to it | His yes in Eshopbox (BSC dev, 50 GB, hook). i-00b2d013f3fcbb46c, USD 0.714/hour while running plus USD 4.56/month disk. Login ends about 11:22 AM, then runs fall back to the Mac. First full run time pending. |
 
 ## Heavy jobs
 
