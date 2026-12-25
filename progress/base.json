@@ -800,7 +800,7 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
+   "stage": "Sign-off",
    "stageNote": "Also: say 'would post in devs' once",
    "issues": [
     {
@@ -811,9 +811,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T20:45:00+05:30",
-   "state": "fixing",
-   "note": "8 fixes written; full simulated run on"
+   "etaAt": "2026-12-25T19:30:00+05:30",
+   "state": "signoff",
+   "note": "8 points fixed, simulated run clean; last reads and tests"
   },
   {
    "id": "change-sent-once",
@@ -900,7 +900,7 @@
    "reviews": [],
    "state": "building",
    "note": "On top of #618; merges after it",
-   "etaAt": "2026-12-25T21:45:00+05:30"
+   "etaAt": "2026-12-25T21:00:00+05:30"
   },
   {
    "id": "shared-package-reads",
@@ -924,6 +924,6 @@
    "state": "building"
   }
  ],
- "eta": "All current items about 9:45 PM IST (estimate)",
- "etaAt": "2026-12-25T21:45:00+05:30"
+ "eta": "All current items about 9:00 PM IST (estimate)",
+ "etaAt": "2026-12-25T21:00:00+05:30"
 }
