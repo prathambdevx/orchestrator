@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:59 PM IST.
+Last update: 25/12/2026, 4:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1330,6 +1330,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:58 PM | Base | Check Eume board catalogue; tests resume | Eume /catalogue check passed to Agents - Client (read-only). Base may run tests again, one at a time (about 4:01 PM). |
 | 25/12, 3:59 PM | Base | Eume board login refused | 2 tries refused (password shared without an email); stopped to avoid a 15-minute lock. Catalogue per 12:58 post: 57 reads, 91 writes, 7 deletes, 15 left out. Needs the exact email, or he signs in in the work Chrome profile. |
 | 25/12, 3:59 PM | Base | Catalogue note sent to Rachit | Posted 3:59 PM in #mokobara-devs on his own yes. Waiting on him in Agents - Client: /update messages to Rachit and Kaushal, merge of TWT PR #2, 11 TWT data checks that are off, Eume board email. |
+| 25/12, 4:00 PM | Base | Eume board email given | He gave Rachit's email (likely devxlabs.ai; he typed devslabs). Passed to Agents - Client to retry once. |
 
 ## Heavy jobs
 
