@@ -67,7 +67,6 @@ Last update: 25/12/2026, 10:34 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 151 | Refund Pending to Initiate Refund | Darzi | When the courier returns a parcel to Eshopbox and the item is at Refund Pending, may Darzi move it to Initiate Refund itself once Eshopbox shows the parcel is back? | Yes, once Eshopbox shows it is back | Darzi | that one step | *Yes, once Eshopbox shows the parcel is back // No, keep asking me each time |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -856,6 +855,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:25 PM | Release held sessions | "start all agents tht are waiting for slot once done" | 25/12: once the test server works, tell held sessions to go on. |
 | 25/12, 10:33 PM | Test server scope | "for now lets just focus on base , because that is what holding most of tests and full suite right" | 25/12. |
 | 25/12, 10:34 PM | Procedure trees go live | "whicver procedurees are converted and passed and workign as expected make them live dont ask for my oermission" | 25/12, said to Darzi. Scope: converted procedure trees that pass. |
+| 25/12, 10:34 PM | Refund Pending to Initiate Refund | "When a courier returns a parcel to Eshopbox and the item is at Refund Pending, may Darzi move it to Initiate Refund itself? I recommend yes, once Eshopbox shows the parcel is back.. Yes, and if a store asks to move to innitiate refund then it should" | 25/12, said to Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1417,6 +1417,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:33 PM | Eshopbox | Test server: Base only for now | His words from the page. Eshopbox scoped to Base; Darzi and Inventory told to keep running tests as before. |
 | 25/12, 10:33 PM | Darzi | Trees 74 and 66 ready; a refund-step question | Converting 75, 46, 53, 79, 67; then 76, 18, 22. Nothing on the test server. (Withdrawn: question 149.) |
 | 25/12, 10:34 PM | Darzi | Converted procedures that pass go live without asking | His words to Darzi from the page. Covers 74, 66 and the rest of the 10. (Withdrawn: question 150.) |
+| 25/12, 10:34 PM | Darzi | Darzi may move to Initiate Refund itself | Yes once Eshopbox shows the parcel is back; also when a store asks for Initiate Refund. (Withdrawn: question 151.) |
 
 ## Heavy jobs
 
