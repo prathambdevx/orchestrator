@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:29 PM IST.
+Last update: 25/12/2026, 5:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1352,6 +1352,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:25 PM | Darzi | Fix in Darzi now or port from base? | Asked Darzi from the page. Per its 4:19 report: tag fix on a branch in review, no-post fix being built, both need his yes to merge. |
 | 25/12, 4:26 PM | Darzi | Darzi tag fix ready to merge | Tested and reviewed; only developer messages change. Live about 2 minutes after merge. No-post fix still building. |
 | 25/12, 4:29 PM | Darzi | Merge both Darzi fixes together | His words to Darzi from the page. Covers the tag fix and the no-post fix, merged and live together once done. (Withdrawn: question 136.) |
+| 25/12, 5:20 PM | Base | Reviews found faults in #618, #614; new #624 (high) | #618 8 points (a yes could build the wrong change), 8:45 PM; #614 2 points, 7:15; #615 5:45. #624: on main a saving call can be listed as a free read (shared package); not checked on live clients. #620/#621 about 10:15 PM. |
 
 ## Heavy jobs
 
