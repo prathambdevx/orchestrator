@@ -33,6 +33,27 @@ class Shard(unittest.TestCase):
         self.assertIn("(fail) bad", p.stdout)
 
 
+@unittest.skipUnless(shutil.which("bun"), "bun not installed")
+class Builds(unittest.TestCase):
+    def test_build_files_get_a_disk_temp_base_on_the_server(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("shard", SHARD); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        d, disk = tempfile.mkdtemp(), tempfile.mkdtemp(); old = os.getcwd(); os.chdir(d)
+        try:
+            os.makedirs("scripts")
+            open("scripts/build.test.ts", "w").write('import { test, expect } from "bun:test"; test("b", () => expect(process.env.TD_TMP_BASE).toContain("tdbase-"));')
+            open("other.test.ts", "w").write('import { test, expect } from "bun:test"; test("o", () => expect(process.env.TD_TMP_BASE).toBeUndefined());')
+            script = (f"import importlib.util,sys; s=importlib.util.spec_from_file_location('shard',{SHARD!r}); m=importlib.util.module_from_spec(s); "
+                      f"s.loader.exec_module(m); m.DISK_TMP={disk!r}; m.LOCK={os.path.join(disk, 'lock')!r}; sys.exit(m.main(['-j','2','--','bun test']))")
+            env = {k: v for k, v in os.environ.items() if k != "TD_TMP_BASE"}
+            p = subprocess.run([sys.executable, "-c", script], env=dict(env, REMOTE_TEST_JOB="x"), capture_output=True, text=True, timeout=120)
+            self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
+            self.assertIn(" 2 pass", p.stdout)
+            self.assertEqual([n for n in os.listdir(disk) if n != "lock"], [])
+        finally:
+            os.chdir(old)
+
+
 class Split(unittest.TestCase):
     def test_timing_files_alone_and_port_pair_together(self):
         import importlib.util

@@ -17,6 +17,10 @@ import time
 # Base, 26/12: files that share port 4387 run in one group; timing-sensitive and fixed-path files run alone at the end.
 TOGETHER = [("src/core/required-secrets.test.ts", "src/plugins/github/sandbox-probes.test.ts")]
 SERIAL_NAMES = ("scripts/shadow-waiting.test.ts", "scripts/shadow-follow.test.ts", "src/brain/brain-home.test.ts")
+# Tests that build a program: Bun 1.3.6 writes a zero-filled one on tmpfs, so on the server their temp base is on disk (26/12).
+BUILD_NAMES = ("scripts/build.test.ts",)  # checked 26/12: the only one that differs (sim, local-sim, assets, tla, env-inline pass either way)
+DISK_TMP = "/srv/cache"
+LOCK = "/srv/cache/full-suite.lock"
 TIMED = re.compile(rb"(Date\.now\(\)|performance\.now\(\)|took|ms)[^;]{0,60}toBeLessThan\([0-9_]{2,5}\)")
 TEST = re.compile(r"(\.test|_test|\.spec|_spec)\.(ts|tsx|js|jsx|mjs|cjs|mts|cts)$")
 SKIP_DIRS = {"node_modules", ".git", "dist"}
@@ -114,21 +118,28 @@ def main(argv):
           file=sys.stderr, flush=True)
     if os.environ.get("REMOTE_TEST_JOB"):  # on the server: one full suite at a time (fixed ports, fixed paths), Base 26/12
         import fcntl
-        lock = open("/srv/cache/full-suite.lock", "w")
+        lock = open(LOCK, "w")
         try:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except OSError:
             print("[shard] another full suite runs on the server: waiting for it", file=sys.stderr, flush=True)
             fcntl.flock(lock, fcntl.LOCK_EX)
     t0, lock_out, results = time.time(), threading.Lock(), {}
-    total = len(groups) + (1 if tail_group else 0)
+    builds = []
+    if os.environ.get("REMOTE_TEST_JOB"):
+        builds = sorted(f for f in files if f.lstrip("./") in BUILD_NAMES)
+        groups = [g for g in ([f for f in g if f not in builds] for g in groups) if g]
+        tail_group = [f for f in tail_group if f not in builds]
+    total = len(groups) + bool(tail_group) + bool(builds)
 
-    def run(k, group):
+    def run(k, group, disk=False):
         tmp = tempfile.mkdtemp(prefix=f"shard{k}-")
         env = dict(os.environ, **env_add, TMPDIR=tmp)
         if os.environ.get("REMOTE_TEST_JOB"):  # server: each group also gets its own HOME (Base 26/12); the Mac keeps the real one
             os.makedirs(os.path.join(tmp, "home"), exist_ok=True)
             env["HOME"] = os.path.join(tmp, "home")
+        if disk:
+            env["TD_TMP_BASE"] = tempfile.mkdtemp(prefix="tdbase-", dir=DISK_TMP)
         p = subprocess.run(["bun", "test", *opts, *group], env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         out = p.stdout.decode("utf-8", "replace")
         ran = re.findall(r"Ran \d+ tests? across (\d+) files?", out)
@@ -142,7 +153,7 @@ def main(argv):
             sys.stdout.write(f"\n===== group {k + 1}/{total}: {len(group)} files, exit {code}{note}, {time.time() - t0:.0f}s =====\n")
             sys.stdout.write(out)
             sys.stdout.flush()
-        subprocess.run(["rm", "-rf", tmp])
+        subprocess.run(["rm", "-rf", tmp, *([env["TD_TMP_BASE"]] if disk else [])])
 
     threads = [threading.Thread(target=run, args=(k, g)) for k, g in enumerate(groups)]
     for t in threads:
@@ -151,6 +162,8 @@ def main(argv):
         t.join()
     if tail_group:
         run(len(groups), tail_group)  # alone, after the parallel groups
+    if builds:
+        run(total - 1, builds, disk=True)
     passed = failed = 0
     fails = []
     for code, out in results.values():

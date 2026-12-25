@@ -40,6 +40,9 @@ systemctl enable --now remote-test-idle.timer
 id runner || useradd -m -s /bin/bash runner
 chown runner:runner /srv/jobs /var/lib/remote-test; chmod 755 /srv/jobs
 chown runner:runner /var/lib/remote-test/last-activity
+# /tmp lives in RAM: the disk's fsync (about 4 ms) made tests time out. Job folders stay on disk: Bun 1.3.6 compiles a zero-filled program on tmpfs.
+grep -q remote-test-tmp /etc/fstab || echo 'remote-test-tmp /tmp tmpfs size=4G,mode=1777,nosuid,nodev 0 0' >> /etc/fstab
+systemctl daemon-reload; mount /tmp
 install -d -m 755 /etc/ssh/authorized_keys
 echo '__PUBKEY__' > /etc/ssh/authorized_keys/runner; chmod 644 /etc/ssh/authorized_keys/runner
 printf 'PasswordAuthentication no\nPermitRootLogin no\nAllowUsers runner\nAuthorizedKeysFile /etc/ssh/authorized_keys/%%u\nAllowAgentForwarding no\nAllowTcpForwarding no\nX11Forwarding no\n' > /etc/ssh/sshd_config.d/remote-test.conf
