@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 5:20 PM IST",
- "release": "v0.3.43 is live. Merged but not released: Pulse token in the panel, #615, #616, #617. A release needs your word.",
+ "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614, #615, #616, #617. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -813,7 +813,7 @@
    "reviews": [],
    "etaAt": "2026-12-25T20:45:00+05:30",
    "state": "fixing",
-   "note": "8 fixes written, tests running"
+   "note": "8 fixes written; full simulated run on"
   },
   {
    "id": "change-sent-once",
@@ -840,21 +840,20 @@
    "name": "Catalogue fill reads a subfolder backend",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
+   "active": false,
+   "stage": "Merged",
    "stageNote": "",
    "issues": [
     {
      "n": 614,
      "t": "Backend in a subfolder is not read",
-     "s": "building"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T18:30:00+05:30",
-   "state": "signoff",
-   "note": "Fixes checked; one last test, then merge"
+   "state": "merged",
+   "note": "Merged; not released"
   },
   {
    "id": "video-reader-memory",
