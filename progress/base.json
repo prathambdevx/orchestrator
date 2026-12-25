@@ -873,9 +873,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:45:00+05:30",
-   "state": "review",
-   "note": "In review"
+   "etaAt": "2026-12-25T20:00:00+05:30",
+   "state": "fixing",
+   "note": "Fixing 1 rare and 3 small points; then a fresh check"
   },
   {
    "id": "handover-post",
