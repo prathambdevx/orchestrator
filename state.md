@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 11:42 AM IST.
+Last update: 25/12/2026, 12:18 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -819,6 +819,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:14 AM | Mokobara: load balancer and firewall names (question 112) | "I choose: Yes, ask Rachit tell this to rachit in mokobara devs to add whatever is required, and also inform him that after our next release these are the things he can add in mokobara aws to give it access to all this. things , write in short concise simple enlgish" | His answer on the page, sent to Agents - Client |
 | 25/12, 4:14 AM | OK to start #607 (question 126) | "I choose: OK, start" | His answer on the page, sent to Base |
 | 25/12, 4:15 AM | #606 in the next release (question 111) | "isnt 606 done already?" | His answer on the page, sent to Base |
+| 25/12, 12:18 PM | v0.3.43 release | "ok now release" | Said in Base about 12:09 PM; roll-out to clients needs a separate yes. |
 
 Answers I gave (my reading, not his words):
 
@@ -1277,6 +1278,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:50 AM | Base | Chrome tab closed; suite resumed | A Chrome tab had grown to 13 GB and the suite was paused about 10:32-10:50. Resumed. Linux check running. About 11:55. |
 | 25/12, 10:50 AM | Base | Linux check nearly done; noon | No new failure vs v0.3.42 (2 sandbox checks and 3 tests fail on both). Full suite 1 of 77 groups, ends about 11:50. Release notes after. Ready about 12:00. |
 | 25/12, 11:42 AM | Base | v0.3.43 ready, waits for his word | 11:45 AM: all preparation done (per Base). Release needs his word in Base and npm approval. |
+| 25/12, 12:18 PM | Base | v0.3.43 releasing | Pratham said 'ok now release' in Base about 12:09 PM. Upload running; npm publish next (he approves in browser). Client roll-out not approved. |
 
 ## Heavy jobs
 
