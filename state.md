@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:21 PM IST.
+Last update: 25/12/2026, 1:32 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -65,6 +65,7 @@ Last update: 25/12/2026, 1:21 PM IST.
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
+| 130 | Fix double send (#615) | Base | In a rare case one approved change (for example a refund) can reach the system twice, because Bun resends it when a reused connection drops. It is in every released version, and TWT already runs v0.3.43. May Base fix it now? A release still needs your word. | Yes, fix it now | Base | nothing; the risk stays until a release | *Yes, fix it now // Later |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1294,6 +1295,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:09 PM | Base | Pulse token panel in build | Panel and base built in parallel with the design check running; merged about 5:30 PM (estimate). Next release needs his word. |
 | 25/12, 1:13 PM | Base | Design check done; 6:00 PM | Build after changes: 5 gaps, all in the plan. Panel must check more itself (linked cards, files, repeated calls). |
 | 25/12, 1:21 PM | Base | Panel part in review; 5:00 PM | Panel part built (949 tests pass), review and security review running; base part still building. |
+| 25/12, 1:32 PM | Base | #615: an approved change can be sent twice | High. Bun repeats a POST or DELETE when a reused connection drops; on all released versions, so a refund or message could be made twice. Rare. Fix: a new connection per change. Base asked if it may fix now. |
 
 ## Heavy jobs
 
