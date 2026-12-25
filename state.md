@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:45 PM IST.
+Last update: 25/12/2026, 3:46 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1321,6 +1321,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:44 PM | Base | Start whatever work fits in memory | Pratham to Base from the page. |
 | 25/12, 3:45 PM | Base | Pulse tokens go on the panel: yes | His answer to question 133, sent to Base from the page. |
 | 25/12, 3:45 PM | Base | Three new loops: #615, #614, video memory | Started on his 'start whatever work u can'. Build only; release needs his word. #615 6:45 PM, #614 6:15, video 7:00, #618 6:30, reply rules 6:15. Next: #598, three Darzi ports, #601. (Withdrawn: question 130.) |
+| 25/12, 3:46 PM | Base | Is the Pulse plugin done, reviewed, merged? | Asked to Base from the page. From Base 3:20 PM: merged after review and sign-off (base 9100d2cb0, panel 71d46de); panel live; not released. |
 
 ## Heavy jobs
 
