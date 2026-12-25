@@ -137,6 +137,14 @@ def make_tar(root, files, with_shard=False):
     return buf.getvalue()
 
 
+def local_bun_version():
+    try:
+        v = subprocess.run(["bun", "--version"], capture_output=True, text=True, timeout=10).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return v if re.fullmatch(r"\d+\.\d+\.\d+", v) else None
+
+
 def mac_limits():
     """mac-guard's disk, load, memory and job checks, for a run that falls back to the Mac (mac-guard let it pass because
     it was meant for the server). Returns mac-guard's refusal text, or None. A guard that cannot be read never blocks."""
@@ -221,6 +229,11 @@ def run(argv=None):
         cmd_str = f"python3 .remote-test/shard_test.py -j {a.shard} -- {shlex.quote(cmd_str)}"
     if a.setup:
         cmd_str = f"{a.setup}; {cmd_str}"
+    bunv = local_bun_version()
+    if bunv:  # the same Bun as this Mac (Base 26/12): installed once per version on the server, kept in /srv/cache
+        cmd_str = (f"B=/srv/cache/bun-versions/{bunv}; (flock 9; [ -x $B/bin/bun ] || curl -fsSL https://bun.sh/install | "
+                   f"BUN_INSTALL=$B bash -s bun-v{bunv} >/dev/null 2>&1) 9>/srv/cache/bun-install.lock; "
+                   f"export PATH=$B/bin:$PATH; echo \"[remote-test] bun $(bun --version) (Mac: {bunv})\" >&2; {cmd_str}")
 
     def unavailable(why):
         log(f"unavailable: {why}")
