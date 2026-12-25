@@ -1,9 +1,9 @@
 # Eshopbox
 
-Updated 25/12/2026, 10:42 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 10:44 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** stops the test server and keeps the setup ready for later.
-- **Last result:** remote-test works; Base trial and security review running.
+- **Current work:** none on the test server; setup paused.
+- **Last result:** server stopped and kept; README has 5 restart steps.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
 - **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)

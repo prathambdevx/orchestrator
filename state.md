@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:42 PM IST.
+Last update: 25/12/2026, 10:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1422,6 +1422,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:37 PM | Darzi | Exchange cases must not go to Initiate Refund | His question from the page. Asked Darzi to check and cover it. |
 | 25/12, 10:38 PM | Darzi | Exchange wording gap found | Enigma code already moves an exchange item to Initiate Exchange; Darzi's text did not say it. Adding it with two exam cases, after trees 74 and 66. |
 | 25/12, 10:42 PM | Eshopbox | Test server on hold | His words from the page. Eshopbox: stop trial and instance, keep setup, commit code. Base back to local tests, one heavy run at a time. |
+| 25/12, 10:44 PM | Eshopbox | Test server stopped | Stopped 10:44 PM, not deleted; about USD 9.12/month for the disk. Code at orchestrator 2d4a237. Trial stopped early; Base job cut off, reruns locally. |
 
 ## Heavy jobs
 
