@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:53 AM IST",
- "release": "v0.3.43 is live. 12 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
+ "updated": "26/12, 5:13 AM IST",
+ "release": "v0.3.43 is live. 13 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
   "Build",
@@ -338,33 +338,32 @@
    "name": "Credentials, hang and wording fixes (#609, #611, part of #625)",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Review passed; merge checks, merge about 5:10 AM",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main dff559317; waits for the release",
    "issues": [
     {
      "n": 609,
      "t": "#609",
-     "s": "signoff"
+     "s": "merged"
     },
     {
      "n": 611,
      "t": "#611",
-     "s": "signoff"
+     "s": "merged"
     },
     {
      "n": 625,
      "t": "part of #625",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [
     "Review round 4: passed, 3 minor"
    ],
-   "state": "signoff",
-   "note": "Review passed; merge checks, merge about 5:10 AM",
-   "etaAt": "2026-12-26T05:10:00+05:30",
+   "state": "merged",
+   "note": "Merged to main dff559317; waits for the release",
    "round": "Review round 4: passed, 3 minor"
   },
   {
