@@ -1,8 +1,8 @@
 # Darzi
 
-Updated 25/12/2026, 6:31 AM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 4:06 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** 118 and 119 live; watching the first real store video.
+- **Current work:** why a hand-over to the developers did not arrive (store waiting on an FNFM code).
 - **Last result:** 9:12 PM: no repeated questions and a start on a store's reply are live.
 - **Waits for Pratham:** the video port, Mridul's login, the view-only password, question 13, and the MSG91 mobile check.
 - **`#bsc-devs` post that tags Mridul:** dropped. The website was not at fault, and nothing was posted.
