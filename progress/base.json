@@ -1,8 +1,8 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 5:38 AM IST",
-  "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:00 AM IST (estimate). Release after this: the video reader's memory limit.",
+  "updated": "25/12/2026, 6:14 AM IST",
+  "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:15 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
     "Build",
@@ -619,7 +619,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "2 small fixes; short replies; 'my cards'",
+      "stageNote": "Clash with the UAT rule; one fix",
       "issues": [
         {
           "n": 0,
@@ -629,7 +629,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T06:55:00+05:30"
+      "etaAt": "2026-12-25T07:25:00+05:30"
     },
     {
       "id": "605",
@@ -709,7 +709,7 @@
       ],
       "confidence": [],
       "reviews": [],
-      "etaAt": "2026-12-25T07:50:00+05:30"
+      "etaAt": "2026-12-25T08:15:00+05:30"
     },
     {
       "id": "612",
@@ -750,6 +750,6 @@
       "etaAt": "2026-12-25T06:30:00+05:30"
     }
   ],
-  "eta": "All ready for your word about 10:00 AM IST (estimate)",
-  "etaAt": "2026-12-25T10:00:00+05:30"
+  "eta": "All ready for your word about 10:15 AM IST (estimate)",
+  "etaAt": "2026-12-25T10:15:00+05:30"
 }
