@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:32 PM IST.
+Last update: 25/12/2026, 10:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -854,6 +854,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:22 PM | Where the test server lives | "create it on bsc-enigma aws server not devx consultany" | 25/12. BSC pays; non-BSC code would run there (said to him once). |
 | 25/12, 10:24 PM | Where the test server lives (changed) | "ok nvm actaully create in devx consultancy aws server itself" | 25/12, replaces 'create it on bsc-enigma aws server'. |
 | 25/12, 10:25 PM | Release held sessions | "start all agents tht are waiting for slot once done" | 25/12: once the test server works, tell held sessions to go on. |
+| 25/12, 10:33 PM | Test server scope | "for now lets just focus on base , because that is what holding most of tests and full suite right" | 25/12. |
 
 Answers I gave (my reading, not his words):
 
@@ -1412,6 +1413,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:25 PM | Eshopbox | His yes on the Orchestrator page; needed in Eshopbox | 'ok i approve this make it on deevx aws server and start all agents that are waiting for slot once done'. Relayed yes does not create AWS resources. When the server works, release waiting sessions. BSC-code question still open. |
 | 25/12, 10:32 PM | Darzi | Procedure 74 tree ready for his yes | Exam 7/7 before and after, 17 past tickets walked, 0 gaps. No-permission wording fix live since 10:30 PM. 66 in last checks, 75 and 46 running. |
 | 25/12, 10:32 PM | Eshopbox | Test server works; held sessions released | i-0c780e59a655be490 in DevX Mumbai, up to 3 jobs. Base trial and security review running; hook needs his separate yes. Base, Darzi, Inventory told to go on. BSC code allowed (his yes in Eshopbox). (Withdrawn: question 147.) (Withdrawn: question 148.) |
+| 25/12, 10:33 PM | Eshopbox | Test server: Base only for now | His words from the page. Eshopbox scoped to Base; Darzi and Inventory told to keep running tests as before. |
 
 ## Heavy jobs
 
