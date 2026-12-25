@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:50 PM IST.
+Last update: 25/12/2026, 10:53 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1431,6 +1431,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:46 PM | Eshopbox | Delete list ready; waits for his yes in Eshopbox | Nothing deleted yet. |
 | 25/12, 10:47 PM | Darzi | No per-procedure explainer pages | His words to Darzi: only convert to tree; he follows the one progress page. |
 | 25/12, 10:50 PM | Darzi | Convert all procedures; new session Darzi Trees | Opened 78f6b3a5 (bsc-enigma-68) with 22 procedures, up to 5 agents; Darzi keeps 23 plus the 10. No questions to him. |
+| 25/12, 10:53 PM | Darzi | 17 conversion agents | Allowed 4 more in Inventory and Eshopbox (2 each) on top of 13. Mac ok at check: load 8, 52% free. |
 
 ## Heavy jobs
 
