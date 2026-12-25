@@ -1275,6 +1275,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:25 AM | Base | AWS login done 10:25; Linux check starts | He said 'continue whatever is left'; the Orchestrator reopened the approval page, he approved. Base told to run the Linux check. Ready about 11:40. (Withdrawn: question 128.) |
 | 25/12, 10:27 AM | Base | Full suite restarted on the final commit | 8:55 run was on 64440f76d, before 46112bc60 and 57fc15bef. Rerun on 57fc15bef since about 10:29, expected 11:15; Linux check running; all done about 11:40. He releases after; release needs his word in Base. |
 | 25/12, 10:50 AM | Base | Chrome tab closed; suite resumed | A Chrome tab had grown to 13 GB and the suite was paused about 10:32-10:50. Resumed. Linux check running. About 11:55. |
+| 25/12, 10:50 AM | Base | Linux check nearly done; noon | No new failure vs v0.3.42 (2 sandbox checks and 3 tests fail on both). Full suite 1 of 77 groups, ends about 11:50. Release notes after. Ready about 12:00. |
 
 ## Heavy jobs
 
