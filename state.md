@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 11:01 PM IST.
+Last update: 25/12/2026, 11:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1436,6 +1436,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:59 PM | Darzi | Usage limit hit 10:56 PM; sessions told to resume | Darzi, Darzi Trees and Base stopped (message said reset 11:40 PM; he says the limit is back now). Told all three to resume their agents. |
 | 25/12, 11:01 PM | Darzi | Opened Darzi Trees 2 | 6 Opus agents; 22 tree agents in total (8 Darzi, 8 Trees, 6 Trees 2). Mac 69% free at start. |
 | 25/12, 11:01 PM | Eshopbox | Test server resources deleted | His yes in Eshopbox; read back gone (server terminated). Nothing costs money now. Code kept, commit 41495c2. (Withdrawn: question 152.) |
+| 25/12, 11:08 PM | Darzi | No work lost if usage limit hits | His words to Darzi. Told both Trees sessions and Base to keep progress on disk and resume the same agents. |
 
 ## Heavy jobs
 
