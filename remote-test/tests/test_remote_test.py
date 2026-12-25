@@ -68,7 +68,55 @@ class Misc(unittest.TestCase):
         d = tempfile.mkdtemp()
         sh(d, "git", "init", "-q")
         self.assertEqual(rt.run(["--repo", d, "--", "true"]), rt.EX_UNAVAILABLE)
-        self.assertEqual(rt.run(["--repo", d, "--fallback-local", "--", "exit 3"]), 3)
+        ps = os.path.join(d, "ps")
+        open(ps, "w").write("")
+        os.environ.update(MAC_GUARD_LOAD="0.5", MAC_GUARD_PS_FILE=ps)  # a free Mac, whatever the real load
+        try:
+            self.assertEqual(rt.run(["--repo", d, "--fallback-local", "--", "exit 3"]), 3)
+        finally:
+            os.environ.pop("MAC_GUARD_LOAD", None)
+            os.environ.pop("MAC_GUARD_PS_FILE", None)
+
+
+class FallbackRespectsMacLimits(unittest.TestCase):
+    """Expired AWS login: the run falls back to the Mac only when mac-guard's limits allow it."""
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        sh(self.d, "git", "init", "-q")
+        cfg = os.path.join(self.d, "cfg.json")
+        open(cfg, "w").write('{"profile": "x", "region": "ap-south-1", "instance_id": "i-0", "key": "k", "allow_bsc": true}')
+        self.old = (rt.CONFIG, rt.Remote)
+        rt.CONFIG = cfg
+
+        class ExpiredLogin:
+            def __init__(self, cfg):
+                pass
+
+            def login_ok(self):
+                return False
+        rt.Remote = ExpiredLogin
+        self.marker = os.path.join(self.d, "ran")
+
+    def tearDown(self):
+        rt.CONFIG, rt.Remote = self.old
+        for k in ("MAC_GUARD_LOAD", "MAC_GUARD_PS_FILE"):
+            os.environ.pop(k, None)
+
+    def test_mac_full_refuses(self):
+        os.environ["MAC_GUARD_LOAD"] = "99"  # mac-guard's own test override
+        code = rt.run(["--repo", self.d, "--fallback-local", "--", f"touch {self.marker}"])
+        self.assertEqual(code, rt.EX_UNAVAILABLE)
+        self.assertFalse(os.path.exists(self.marker))
+
+    def test_mac_free_runs_locally(self):
+        os.environ["MAC_GUARD_LOAD"] = "0.5"
+        ps = os.path.join(self.d, "ps")
+        open(ps, "w").write("")
+        os.environ["MAC_GUARD_PS_FILE"] = ps
+        code = rt.run(["--repo", self.d, "--fallback-local", "--", f"touch {self.marker}"])
+        self.assertEqual(code, 0)
+        self.assertTrue(os.path.exists(self.marker))
 
 
 if __name__ == "__main__":

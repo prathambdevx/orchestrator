@@ -131,6 +131,25 @@ def make_tar(root, files):
     return buf.getvalue()
 
 
+def mac_limits():
+    """mac-guard's disk, load, memory and job checks, for a run that falls back to the Mac (mac-guard let it pass because
+    it was meant for the server). Returns mac-guard's refusal text, or None. A guard that cannot be read never blocks."""
+    try:
+        import importlib.util
+        path = os.environ.get("REMOTE_TEST_MAC_GUARD") or os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "hooks", "mac-guard.py")
+        spec = importlib.util.spec_from_file_location("mac_guard", path)
+        g = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(g)
+        for check in (g.disk_problem, g.load_problem, g.memory_problem, g.jobs_problem):
+            problem = check()
+            if problem:
+                return (f"mac-guard: not starting this run on the Mac now, because {problem[2]} (the test server is unavailable). "
+                        "Do other work first, or wait about 110 s and try again. Do not work around this check.")
+    except Exception:
+        return None
+    return None
+
+
 class Remote:
     def __init__(self, cfg):
         import boto3  # from the remote-test venv
@@ -191,6 +210,10 @@ def run(argv=None):
     def unavailable(why):
         log(f"unavailable: {why}")
         if a.fallback_local:
+            refused = mac_limits()
+            if refused:
+                print(refused, file=sys.stderr)  # the Mac is full too: same rule as mac-guard, nothing runs
+                return EX_UNAVAILABLE
             log("running on this Mac instead")
             return subprocess.call(["bash", "-lc", cmd_str], cwd=a.repo)
         return EX_UNAVAILABLE
