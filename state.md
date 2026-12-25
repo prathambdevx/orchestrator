@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 8:19 PM IST.
+Last update: 25/12/2026, 9:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1368,6 +1368,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:23 PM | Darzi | Nagendra ticket Darzi cannot do | Pratham from the page: before anything, check logs whether the store tried it itself and hit an error. Sent to Darzi, read-only. |
 | 25/12, 7:29 PM | Darzi | IND-469996: store never submitted the refund | Refund screen opened 5:03, 5:15, 5:28 PM, never submitted; no server error. Darzi's instruction cannot be followed: for Eshopbox-shipped items the screen offers only the Eshopbox warehouse. Nothing changed or sent. |
 | 25/12, 8:19 PM | Base | New loop #627: post closed too early | Developers' post was marked Fixed on an unrelated reply. Build, about 11:30 PM; #624 goes first. |
+| 25/12, 9:50 PM | Eshopbox | Shivani replied on STO/PO | Pratham from the page: read the reply, continue work and testing, update the HTML with what is solved. Passed to Eshopbox. |
 
 ## Heavy jobs
 
