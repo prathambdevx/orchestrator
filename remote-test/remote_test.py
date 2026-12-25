@@ -21,6 +21,7 @@ import uuid
 
 EX_UNAVAILABLE = 75  # EX_TEMPFAIL: server or AWS login not usable; nothing ran remotely
 EX_REFUSED = 64
+SHARD = os.path.join(os.path.dirname(os.path.realpath(__file__)), "shard_test.py")
 CONFIG = os.path.expanduser(os.environ.get("REMOTE_TEST_CONFIG", "~/.config/remote-test/config.json"))
 MAX_FILE = 50 * 1024 * 1024
 MAX_TOTAL = 1024 * 1024 * 1024
@@ -123,11 +124,13 @@ def pick_files(root):
     return keep, skipped
 
 
-def make_tar(root, files):
+def make_tar(root, files, with_shard=False):
     buf = io.BytesIO()
     with tarfile.open(fileobj=buf, mode="w:gz", compresslevel=5) as tar:
         for rel in files:
             tar.add(os.path.join(root, rel), arcname=rel, recursive=False)
+        if with_shard:
+            tar.add(SHARD, arcname=".remote-test/shard_test.py", recursive=False)
     return buf.getvalue()
 
 
@@ -200,12 +203,20 @@ def run(argv=None):
     ap.add_argument("--timeout", type=int, default=7200, help="seconds before the remote command is stopped (default 7200, max 14400)")
     ap.add_argument("--fallback-local", action="store_true", help="run the command on this Mac when the server is unavailable")
     ap.add_argument("--dry-run", action="store_true", help="list what would be copied; touch nothing remote")
+    ap.add_argument("--shard", type=int, default=0, help="run the `bun test` command as N parallel groups (Mac fallback: at most 4)")
+    ap.add_argument("--setup", default="", help="shell step run before the command, on the server only (e.g. bun install)")
     ap.add_argument("command", nargs=argparse.REMAINDER, help="-- <command ...> (run with bash -lc in the repo copy)")
     a = ap.parse_args(argv)
     cmd = a.command[1:] if a.command[:1] == ["--"] else a.command
     if not cmd:
         ap.error("give the command after --")
     cmd_str = cmd[0] if len(cmd) == 1 else " ".join(_q(c) for c in cmd)
+    local_cmd = cmd_str
+    if a.shard:
+        local_cmd = f"python3 {shlex.quote(SHARD)} -j {min(4, a.shard)} -- {shlex.quote(cmd_str)}"
+        cmd_str = f"python3 .remote-test/shard_test.py -j {a.shard} -- {shlex.quote(cmd_str)}"
+    if a.setup:
+        cmd_str = f"{a.setup}; {cmd_str}"
 
     def unavailable(why):
         log(f"unavailable: {why}")
@@ -215,7 +226,7 @@ def run(argv=None):
                 print(refused, file=sys.stderr)  # the Mac is full too: same rule as mac-guard, nothing runs
                 return EX_UNAVAILABLE
             log("running on this Mac instead")
-            return subprocess.call(["bash", "-lc", cmd_str], cwd=a.repo)
+            return subprocess.call(["bash", "-lc", local_cmd], cwd=a.repo)
         return EX_UNAVAILABLE
 
     root = repo_root(a.repo)
@@ -246,7 +257,7 @@ def run(argv=None):
 
     job = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:8]
     t0 = time.time()
-    blob = make_tar(root, files)
+    blob = make_tar(root, files, with_shard=bool(a.shard))
     b64 = lambda x: base64.b64encode(x.encode()).decode()
     remote = [shlex.quote(x) for x in ("/opt/remote-test/job.sh", job, b64("" if rel_cwd == "." else rel_cwd), b64(cmd_str), str(a.timeout))]
     log(f"job {job}: {len(files)} files, {len(blob) >> 10} KB")

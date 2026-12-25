@@ -16,6 +16,17 @@ were in `scripts/`: `shadow-waiting` 70, `root-files` 36, `shadow-follow` 18, `s
 `setup-sh-rootfiles`, `route-check`, `release` 1 each. Causes seen: the shadow harness exits 1 on Linux, and `root-files.sh` refuses `/tmp` folders not
 owned by root. Unverified whether all are Linux-only or partly caused by the copy (no `.git` folder). Mac baseline: 15,946 tests in 3,365 s.
 
+## Switch: server or Mac (Pratham, 26/12: "it should be like one switch for me")
+
+```bash
+test-where server   # Base heavy runs go to the test server (default)
+test-where mac      # everything on the Mac; the server gets no jobs and stops itself after 20 minutes
+test-where status
+```
+Server mode: the full suite runs in 8 parallel groups (`shard_test.py`), `bun test` with a folder or 3+ files goes too; 1-2 files,
+lint, typecheck and Base's repo-wide checks stay on the Mac. Mac mode: the full suite runs in 4 groups on the Mac; the rest as typed.
+A server run that falls back to the Mac also uses 4 groups and obeys mac-guard's limits.
+
 ## Use
 
 ```bash

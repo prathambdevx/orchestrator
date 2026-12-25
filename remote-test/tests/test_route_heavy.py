@@ -21,6 +21,27 @@ class Decide(unittest.TestCase):
         self.assertTrue(new.startswith(f"cd {BASE} && "))
         self.assertTrue(new.endswith(" > /tmp/full.log 2>&1"))
 
+    def test_full_suite_is_sharded_on_server(self):
+        new = rh.decide("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test", BASE)
+        self.assertIn("--shard 8 ", new)
+        self.assertIn("--setup ", new)
+
+    def test_mac_mode(self):
+        import tempfile
+        f = tempfile.NamedTemporaryFile("w", delete=False)
+        f.write("mac\n"); f.close()
+        old, rh.MODE_FILE = rh.MODE_FILE, f.name
+        try:
+            new = rh.decide("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test 2>&1 | tail -5", BASE)
+            self.assertIn("shard_test.py' -j 4 -- ", new.replace('shard_test.py -j', "shard_test.py' -j"))
+            self.assertNotIn(".local/bin/remote-test", new)
+            self.assertTrue(new.endswith(" 2>&1 | tail -5"))
+            self.assertIsNone(rh.decide("bun test src/core", BASE))  # groups run as typed in Mac mode
+            self.assertFalse(rh.goes_to_server("ALLOW_FULL_SUITE=1 bun test", BASE))
+        finally:
+            rh.MODE_FILE = old
+            os.unlink(f.name)
+
     def test_more_heavy_runs(self):
         for cmd in ("BUNDLE_DIR=bundles/test bun test src/core/a.test.ts src/core/b.test.ts src/slack/c.test.ts",
                     "bun test src/core 2>&1 | tail -20"):

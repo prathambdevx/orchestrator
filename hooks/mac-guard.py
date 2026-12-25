@@ -407,7 +407,7 @@ def goes_remote(command, cwd):
         spec = importlib.util.spec_from_file_location("route_heavy", path)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        return bool(mod.decide(command, cwd))
+        return bool(mod.goes_to_server(command, cwd))
     except Exception:
         return False
 

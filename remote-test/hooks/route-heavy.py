@@ -13,10 +13,20 @@ import shlex
 import sys
 
 RT = os.path.expanduser("~/.local/bin/remote-test")
+SHARD = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "shard_test.py")
+MODE_FILE = os.path.expanduser("~/.config/remote-test/mode")  # "server" (default) or "mac": set with `test-where`
+SERVER_GROUPS, MAC_GROUPS = 8, 4
+
+
+def mode():
+    try:
+        return "mac" if open(MODE_FILE).read().strip() == "mac" else "server"
+    except OSError:
+        return "server"
 CONFIG = os.path.expanduser("~/.config/remote-test/config.json")
 REPO_RE = re.compile(r"/companyOS-base[^/]*(/|$)")
 LEAD_CD = re.compile(r"^\s*cd\s+(\"[^\"]+\"|'[^']+'|\S+)\s*&&\s*(.+)$", re.S)
-INSTALL = "if [ -n \"${REMOTE_TEST_JOB:-}\" ]; then (bun install --frozen-lockfile >/dev/null 2>&1 || bun install >/dev/null 2>&1); fi; "  # server only
+INSTALL = "(bun install --frozen-lockfile >/dev/null 2>&1 || bun install >/dev/null 2>&1)"  # server only (--setup)
 
 
 def decide(cmd, cwd):
@@ -36,9 +46,21 @@ def decide(cmd, cwd):
     safe_tail = r"(\s+(2>&1|>>?\s*[\w./~-]+|\|\s*(tail|head|grep)(\s+-?[\w.-]+)*))*\s*"
     if not re.fullmatch(safe_tail, tail):
         return None  # anything else (chains, &, $(), quotes): too risky to rewrite
-    if not heavy(core, where):
+    kind = heavy(core, where)
+    if not kind:
         return None
-    return f"cd {shlex.quote(where)} && {RT} --fallback-local --timeout 5400 -- {shlex.quote(INSTALL + core.strip())}{tail}"
+    q, core = shlex.quote(where), core.strip()
+    if mode() == "mac":
+        if kind != "full":
+            return None  # Mac mode: only the full suite changes (4 groups); everything else runs as typed
+        return f"cd {q} && python3 {shlex.quote(os.path.normpath(SHARD))} -j {MAC_GROUPS} -- {shlex.quote(core)}{tail}"
+    shard = f"--shard {SERVER_GROUPS} " if kind == "full" else ""
+    return f"cd {q} && {RT} --fallback-local --timeout 5400 {shard}--setup {shlex.quote(INSTALL)} -- {shlex.quote(core)}{tail}"
+
+
+def goes_to_server(cmd, cwd):
+    """For mac-guard: True only when this command will run on the test server (not in Mac mode)."""
+    return mode() == "server" and bool(decide(cmd, cwd))
 
 
 ENV = re.compile(r"^[A-Z_][A-Z0-9_]*=\S*$")
@@ -47,13 +69,13 @@ MAC_ONLY = re.compile(r"scripts/gates|no-company-data|mentions\.test|boot\.test|
 
 
 def heavy(core, where):
-    """True for the runs worth the ~15 s copy: full suite, and bun test over a folder or 3+ paths (not the repo-wide checks)."""
+    """"full" (full suite), "group" (bun test over a folder or 3+ paths, not the repo-wide checks), or False."""
     words, full = core.split(), False
     while words and ENV.match(words[0]):
         full = full or words[0] == "ALLOW_FULL_SUITE=1"
         words = words[1:]
     if full and words[:2] == ["bun", "test"]:
-        return True
+        return "full"
     if words[:2] == ["bun", "test"] and not full and MAC_ONLY.search(core):
         return False
     if words[:2] == ["bun", "test"]:
@@ -70,7 +92,7 @@ def heavy(core, where):
             paths.append(w)
         if not paths:
             return False  # plain `bun test` without ALLOW_FULL_SUITE: Base's own guard decides
-        return len(paths) >= 3 or any(os.path.isdir(os.path.join(where, x)) for x in paths)
+        return "group" if (len(paths) >= 3 or any(os.path.isdir(os.path.join(where, x)) for x in paths)) else False
     return False
 
 
