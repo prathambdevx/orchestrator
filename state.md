@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:05 PM IST.
+Last update: 25/12/2026, 1:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -65,6 +65,7 @@ Last update: 25/12/2026, 1:05 PM IST.
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
+| 129 | Keep Pulse token in panel | Base | The one Pulse token opens every DevX project, and today each Pulse client's server would store it. Move it to the DevX admin panel, which adds it and allows only that client's project? Cost: work in the panel and base, and Pulse stops for all clients while the panel is down. This changes your answer to question 107. | Yes, keep it in the panel | Base | turning Pulse on for a client | *Yes, move it to the panel // No, keep it on each client server |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1287,6 +1288,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:03 PM | Base | Shopify needs no client repo change | Per Base (from v0.3.43 code, not run live): reads as before; writes now possible with the same token after approval, if the token has write scope; TWT has Shopify off. Q121 closed: the fix is on the client servers with v0.3.43. (Withdrawn: question 121.) |
 | 25/12, 1:03 PM | Base | Catalogue state per client | 1:03 PM (Agents - Client): Eume and TWT filled; Mokobara and Comet built, not loaded (wait for updater restart); Sensory 0 added (backend in apps/backend; Base asked to open an issue). |
 | 25/12, 1:05 PM | Base | Issue #614 for Sensory catalogue | Open, not built: reader looks for Medusa/Strapi backend only at repo top. Bot keeps standard Medusa calls, not Sensory's own. 0 reads unexplained. Building needs his word in Base. |
+| 25/12, 1:06 PM | Base | Where the Pulse token lives | Today: project id in the client repo; the token in each Pulse client's server secrets, and it opens every DevX project. Base suggests keeping it only in the admin panel. Until then store it on no client. #614 now explains the 0 reads. |
 
 ## Heavy jobs
 
