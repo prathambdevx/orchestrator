@@ -233,7 +233,7 @@ def run(argv=None):
     if bunv:  # the same Bun as this Mac (Base 26/12): installed once per version on the server, kept in /srv/cache
         cmd_str = (f"B=/srv/cache/bun-versions/{bunv}; (flock 9; [ -x $B/bin/bun ] || curl -fsSL https://bun.sh/install | "
                    f"BUN_INSTALL=$B bash -s bun-v{bunv} >/dev/null 2>&1) 9>/srv/cache/bun-install.lock; "
-                   f"export PATH=$B/bin:$PATH; echo \"[remote-test] bun $(bun --version) (Mac: {bunv})\" >&2; {cmd_str}")
+                   f"export PATH=$B/bin:$PATH BUN_INSTALL_CACHE_DIR=/srv/cache/bun-cache-{bunv}; echo \"[remote-test] bun $(bun --version) (Mac: {bunv})\" >&2; {cmd_str}")
 
     def unavailable(why):
         log(f"unavailable: {why}")
