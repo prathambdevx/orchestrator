@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:20 PM IST.
+Last update: 25/12/2026, 4:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1344,6 +1344,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:11 PM | Darzi | Q134: sync and reply as Darzi | His answer went to Darzi's session from the page. Not yet confirmed done. |
 | 25/12, 4:13 PM | Base | #621 lost developer tags | Base has it too, proven with a fake Slack; fixed with #620 after #618 merges. No times move. |
 | 25/12, 4:20 PM | Darzi | FNFM fixed at the till 4:18 PM | Only FNFM refreshed (full sync failed with Shopify internal error); customer on list; store told 4:19 PM, not yet confirmed. 3:38 webhook never reached the till; cause unknown. His POS Super Admin user created. Tag and no-post fixes on branches, need his yes to merge. |
+| 25/12, 4:21 PM | Base | Are the Darzi-found issues being fixed? | Asked Base from the page. Per its 4:14 PM report: #620 and #621 start after #618 merges. |
 
 ## Heavy jobs
 
