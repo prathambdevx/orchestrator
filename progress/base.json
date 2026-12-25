@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 1:08 PM IST",
+  "updated": "25/12/2026, 1:09 PM IST",
   "release": "v0.3.43 released 25/12 (on TWT, Mokobara, Comet, Eume, Sensory per the admin panel). Next release: Pulse token only in the admin panel (needs your word); no client stores the token until then. Also open: #614 (Sensory catalogue), video reader's memory limit.",
   "stages": [
     "Plan",
@@ -755,19 +755,20 @@
       "branch": "",
       "level": "L4",
       "active": true,
-      "stage": "Plan",
-      "stageNote": "Architect check of the plan",
+      "stage": "Build",
+      "stageNote": "Both parts building; design check running",
       "issues": [
         {
           "n": 0,
           "t": "Pulse token only in the admin panel",
-          "s": "planning"
+          "s": "building"
         }
       ],
       "confidence": [],
-      "reviews": []
+      "reviews": [],
+      "etaAt": "2026-12-25T17:30:00+05:30"
     }
   ],
-  "eta": "New work: Pulse token in the panel; finish time after the plan check",
-  "etaAt": ""
+  "eta": "Pulse token change merged about 5:30 PM IST (estimate)",
+  "etaAt": "2026-12-25T17:30:00+05:30"
 }
