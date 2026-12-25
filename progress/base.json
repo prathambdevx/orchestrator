@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 1:19 AM IST",
+ "updated": "26/12, 1:29 AM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -946,7 +946,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Sign-off passed; 1 rare finding being fixed before merge",
+   "stageNote": "Panel part merged 1:28 AM, deploying; base part fixing 1 rare finding",
    "issues": [
     {
      "n": 0,
@@ -959,7 +959,7 @@
     "Review round 2: sign-off YES"
    ],
    "state": "signoff",
-   "note": "Sign-off passed; 1 rare finding being fixed before merge",
+   "note": "Panel part merged 1:28 AM, deploying; base part fixing 1 rare finding",
    "etaAt": "2026-12-26T03:00:00+05:30",
    "round": "Review round 2: sign-off YES"
   },
@@ -990,7 +990,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixes committed; simulated run, then fresh sign-off",
+   "stageNote": "Fixes committed; being tested",
    "issues": [
     {
      "n": 0,
@@ -1003,7 +1003,7 @@
     "Review round 1: fixing 6 findings; round 2 next"
    ],
    "state": "fixing",
-   "note": "Fixes committed; simulated run, then fresh sign-off",
+   "note": "Fixes committed; being tested",
    "etaAt": "2026-12-26T05:00:00+05:30",
    "round": "Review round 1: fixing 6 findings; round 2 next"
   },
@@ -1061,33 +1061,33 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "All 3 round-1 findings fixed",
+   "stage": "Review",
+   "stageNote": "Round 3 will check only these fixes",
    "issues": [
     {
      "n": 609,
      "t": "#609",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 611,
      "t": "#611",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 625,
      "t": "part of #625",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: reviewing"
+    "Review round 2 done: fixing 1 harmful + memory limit"
    ],
-   "state": "signoff",
-   "note": "All 3 round-1 findings fixed",
-   "etaAt": "2026-12-26T02:00:00+05:30",
-   "round": "Review round 2: reviewing"
+   "state": "fixing",
+   "note": "Round 3 will check only these fixes",
+   "etaAt": "2026-12-26T03:30:00+05:30",
+   "round": "Review round 2 done: fixing 1 harmful + memory limit"
   }
  ],
  "eta": "All current items about 6:30 AM IST (estimate)",
