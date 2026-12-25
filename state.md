@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:00 PM IST.
+Last update: 25/12/2026, 1:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -64,7 +64,6 @@ Last update: 25/12/2026, 1:00 PM IST.
 | 116 | Base: fetch 24-hour Shopify tokens | Base | Should base learn to fetch Shopify's 24-hour token itself? New Shopify apps give only a client ID and secret, and base accepts only a fixed token, so a new client cannot be set up with a new app. Old apps keep working. | Yes, right after the big release, sooner if a new Shopify client starts first | Base | nothing today | *Yes, after the big release // Yes, in the big release // Not now |
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
-| 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -1285,6 +1284,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:48 PM | Base | Retest video in TWT test channel | Pratham from the page: new version is live on TWT; ask the bot whether it can see the video already there. Passed to Agents - Client, which checks TWT's running version first. |
 | 25/12, 12:53 PM | Base | TWT video test passed; five clients on v0.3.43 | TWT read the video in 95 s as 11 frames; main content right, small misses. Per admin panel heartbeats: TWT, Mokobara, Comet, Eume, Sensory on v0.3.43; BSC reports no version. |
 | 25/12, 1:00 PM | Base | Check catalogue auto-fill on client agents | Pratham from the page: Eume's agent posted in its devs channel; what about the others. Passed to Agents - Client (read-only). |
+| 25/12, 1:03 PM | Base | Shopify needs no client repo change | Per Base (from v0.3.43 code, not run live): reads as before; writes now possible with the same token after approval, if the token has write scope; TWT has Shopify off. Q121 closed: the fix is on the client servers with v0.3.43. (Withdrawn: question 121.) |
 
 ## Heavy jobs
 
