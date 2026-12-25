@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 5:20 PM IST",
- "release": "v0.3.43 released 25/12 (on TWT, Mokobara, Comet, Eume, Sensory per the admin panel). Next release: Pulse token only in the admin panel (needs your word); no client stores the token until then. Also open: #614 (Sensory catalogue), video reader's memory limit.",
+ "release": "v0.3.43 is live. Merged but not released: Pulse token in the panel, #615, #616, #617. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -767,7 +767,7 @@
    "confidence": [],
    "reviews": [],
    "state": "merged",
-   "note": "Merged; panel live 3:14 PM; base goes with next release"
+   "note": "Merged; not released. Tokens on the live panel"
   },
   {
    "id": "say-reply-rules",
@@ -813,7 +813,7 @@
    "reviews": [],
    "etaAt": "2026-12-25T20:45:00+05:30",
    "state": "fixing",
-   "note": "Fixing 8 review points"
+   "note": "8 fixes written, tests running"
   },
   {
    "id": "change-sent-once",
@@ -841,7 +841,7 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
+   "stage": "Sign-off",
    "stageNote": "",
    "issues": [
     {
@@ -852,9 +852,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:15:00+05:30",
-   "state": "fixing",
-   "note": "Fixing 2 review points"
+   "etaAt": "2026-12-25T18:30:00+05:30",
+   "state": "signoff",
+   "note": "Fixes checked; one last test, then merge"
   },
   {
    "id": "video-reader-memory",
@@ -875,7 +875,7 @@
    "reviews": [],
    "etaAt": "2026-12-25T20:00:00+05:30",
    "state": "fixing",
-   "note": "Fixing 1 rare and 3 small points; then a fresh check"
+   "note": "Fixes in test; then a fresh check"
   },
   {
    "id": "handover-post",
@@ -916,9 +916,11 @@
     }
    ],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "note": "Starts after #614; also covers older saved lists",
+   "etaAt": "2026-12-25T21:30:00+05:30"
   }
  ],
- "eta": "All, with #620, #621 and #624, after about 10:15 PM IST (rough estimate)",
+ "eta": "All current items about 10:15 PM IST (estimate)",
  "etaAt": "2026-12-25T22:15:00+05:30"
 }
