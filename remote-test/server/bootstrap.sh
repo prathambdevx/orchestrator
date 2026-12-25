@@ -53,7 +53,7 @@ iptables -C OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT 2>/d
 systemctl restart ssh || true
 apt-get update
 apt-get install -y git curl unzip zip jq build-essential python3 python3-venv python3-pip \
-  openjdk-11-jdk-headless openjdk-17-jdk-headless maven ca-certificates iptables-persistent
+  openjdk-11-jdk-headless openjdk-17-jdk-headless maven ca-certificates iptables-persistent bubblewrap
 netfilter-persistent save
 update-alternatives --set java /usr/lib/jvm/java-11-openjdk-amd64/bin/java || true
 curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
