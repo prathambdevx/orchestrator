@@ -148,7 +148,7 @@ function draw() {
       `<div class="rows"${done && !showDone ? " hidden" : ""}>` +
       list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
 
-  part("Mac health", () => drawMac(D.mac, team));
+  part("Mac health", () => drawMac(D.mac, team, D.usage));
 
   part("builds", () => put("builds", card("build", "Darzi builds", "Updated after each report", `${D.builds.filter((b) => b.issues.every((i) => /signed|merged/.test(i.s))).length} of ${D.builds.length} signed off`,
     `<div class="rows">${D.builds.map((b) => { const [t, c] = STAGE[b.issues[0]?.s] || ["Unknown", ""]; return row("b:" + b.id, b.id, b.name, t, c, b.active ? "Running" : ""); }).join("")}</div>`)));
@@ -162,7 +162,7 @@ function draw() {
 // Colour rule: green = fine, amber = getting close, red = over the limit in CLAUDE.md (disk: under 10 GB free).
 const WORD = ["Fine", "Getting close", "Over the limit"], TONE = ["g", "a", "r"];
 const level = (bad, warn) => (bad ? 2 : warn ? 1 : 0);
-function drawMac(m, team) {
+function drawMac(m, team, usage) {
   if (!m) return put("mac", card("mac", "Mac health", "The check failed", "Unknown", `<p class="rs r">No numbers right now. Do not read this as fine.</p>`));
   const used = m.memTotal - m.mem, tiles = [
     ["CPU load", m.load.toFixed(1), `of 20 allowed`, m.load / 20, level(m.load > 20, m.load > 14)],
@@ -172,8 +172,18 @@ function drawMac(m, team) {
   ];
   const worst = Math.max(...tiles.map((t) => t[4])), top = team.filter((s) => s.live).sort((a, b) => b.cpu / 100 + b.gb - a.cpu / 100 - a.gb)[0];
   put("mac", `<header class="chd"><span class="badge">${ICON.mac}</span><div><h2 class="cct">Mac health</h2><p class="ccs">${["Everything is under control", "Close to a limit", "Over a limit now"][worst]}</p></div><span class="lp ${["green", "amber", "red"][worst]} end">${WORD[worst]}</span></header>
-    <div class="tiles">${tiles.map(([n, v, sub, f, l]) => `<div class="tile"><p class="rs">${n}</p><p class="big">${v}</p><p class="rs">${sub}</p><div class="bar ${TONE[l]}"><i style="width:${Math.round(Math.min(1, Math.max(.02, f)) * 100)}%"></i></div><div class="foot"><p class="rs ${TONE[l]}">${WORD[l]}</p>${n === "Disk used" ? `<button class="btn sm" data-open="c:disk">${C.running ? (C.dry ? "Checking…" : "Cleaning…") : "Clean up"}</button>` : ""}</div></div>`).join("")}</div>` +
+    <div class="tiles">${tiles.map(([n, v, sub, f, l]) => `<div class="tile"><p class="rs">${n}</p><p class="big">${v}</p><p class="rs">${sub}</p><div class="bar ${TONE[l]}"><i style="width:${Math.round(Math.min(1, Math.max(.02, f)) * 100)}%"></i></div><div class="foot"><p class="rs ${TONE[l]}">${WORD[l]}</p>${n === "Disk used" ? `<button class="btn sm" data-open="c:disk">${C.running ? (C.dry ? "Checking…" : "Cleaning…") : "Clean up"}</button>` : ""}</div></div>`).join("")}</div>` + usageRow(usage) +
     (top ? `<footer class="ccf"><span>Heaviest session</span><button class="btn sm" data-open="s:${esc(top.name)}">${esc(top.name)} · ${top.cpu}% CPU · ${top.gb} GB</button></footer>` : ""));
+}
+
+function usageRow(u) {
+  if (!u) return `<p class="rs a">Claude usage: no reading right now.</p>`;
+  const when = (s) => new Date(s * 1000).toLocaleString("en-IN", { timeZone: "Asia/Kolkata", weekday: "short", hour: "numeric", minute: "2-digit", hour12: true });
+  const old = Math.round((Date.now() / 1000 - u.at) / 60);
+  return `<div class="tiles">${[["Claude 5-hour limit", u.five_hour], ["Claude weekly limit", u.seven_day]].map(([n, x]) => {
+    const past = x.resets * 1000 < Date.now(), used = past ? 0 : x.used, l = level(used >= 80, used >= 50);
+    return `<div class="tile"><p class="rs">${n}</p><p class="big">${used}%</p><p class="rs">${past ? "Reset since the last reading" : `Resets ${when(x.resets)}`}</p><div class="bar ${TONE[l]}"><i style="width:${Math.max(2, Math.min(100, used))}%"></i></div><p class="rs">${old > 5 ? `Read ${old} min ago` : "Read just now"}</p></div>`;
+  }).join("")}</div>`;
 }
 
 function wires(team) {
@@ -348,7 +358,7 @@ let C = { running: false, started: 0 };
 async function pollClean() {
   const was = C.running;
   try { const r = await fetch("/clean"); if (r.ok) C = await r.json(); } catch (e) {}
-  if (D) { drawMac(D.mac, D.sessions.filter((s) => s.name !== "Orchestrator")); if (openKey === "c:disk") panel(openKey, true); }
+  if (D) { drawMac(D.mac, D.sessions.filter((s) => s.name !== "Orchestrator"), D.usage); if (openKey === "c:disk") panel(openKey, true); }
   if (was && !C.running && C.started) { toast(C.error || (C.dry ? `Preview done: at least ${C.gb.toFixed(1)} GB can go` : `Cleanup done: ${(C.real || 0).toFixed(1)} GB freed`)); load(); }
   if (C.running) setTimeout(pollClean, 1000);
 }

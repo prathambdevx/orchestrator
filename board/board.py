@@ -142,6 +142,17 @@ def mac():
             "level": level, "disk": round(disk.free / 1e9, 1), "diskTotal": round(disk.total / 1e9)}
 
 
+def usage_limits(path="~/.claude/statusline-last.json"):
+    """Plan usage as the status line last saw it: percent used and reset time for the 5-hour and weekly limits."""
+    path = os.path.expanduser(path)
+    with open(path) as f:
+        limits = json.load(f)["rate_limits"]
+    out = {"at": os.path.getmtime(path)}
+    for key in ("five_hour", "seven_day"):
+        out[key] = {"used": round(limits[key]["used_percentage"]), "resets": limits[key]["resets_at"]}
+    return out
+
+
 def collect():
     data, errors = {"at": time.time(), "v": os.path.getmtime(os.path.join(HERE, "template.html"))}, []
 
@@ -155,6 +166,7 @@ def collect():
     part("sessions", sessions, [])
     part("mac", mac, None)
     part("outside", outside, [])
+    part("usage", usage_limits, None)
     try:
         state = read("state.md")
     except OSError:
