@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:24 PM IST.
+Last update: 25/12/2026, 10:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,6 +67,8 @@ Last update: 25/12/2026, 10:24 PM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
+| 147 | Create test server in DevX | Eshopbox | Create the test server in DevX's AWS account (Mumbai): c7i.4xlarge at USD 0.714 an hour plus about USD 9 a month, stops when idle, in its own new network? The account also runs live DevX services; the server is kept apart. | Yes, create it | Eshopbox | the remote test setup | *Yes, create it // No |
+| 148 | BSC code on the server | Eshopbox | May BSC code (Enigma repos, bsc-pos) be copied to DevX's AWS account to run tests there? If no, the command refuses BSC repos; the Base trial happens either way. | No, BSC tests stay on the Mac for now | Eshopbox | BSC tests on the server | *No, keep BSC on the Mac // Yes, allow BSC code |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1406,6 +1408,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:22 PM | Eshopbox | Test server goes in the BSC Enigma AWS account | His words from the page, passed to Eshopbox. |
 | 25/12, 10:23 PM | Eshopbox | Test server: waits for two confirmations in Eshopbox | Account 714158626291 (holds prod), Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month disk, own new VPC, no inbound, SSM-only role. Finish 3-4 h after yes. Hook later, separate yes. |
 | 25/12, 10:24 PM | Eshopbox | Test server moves to devx-consultancy | His words from the page, passed to Eshopbox. BSC prod plan dropped; nothing was created. (Withdrawn: question 146.) |
+| 25/12, 10:25 PM | Eshopbox | Test server in DevX: waits for his yes | Account 735902244362, Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month. Own network, no inbound, SSM only. The account also runs Vaultwarden, companyOS-admin, wazuh, rms-prod-db. Nothing created. |
 
 ## Heavy jobs
 
