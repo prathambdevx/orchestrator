@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 5:38 AM IST.
+Last update: 25/12/2026, 5:50 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -65,6 +65,7 @@ Last update: 25/12/2026, 5:38 AM IST.
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
+| 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1256,6 +1257,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 5:17 AM | Base | #612 6:10, #607 6:30 | Small rare-case fixes after final review; merge without a new full review. Pulse 6:20, skills 7:40, overall 10:00. |
 | 25/12, 5:22 AM | Base | Pulse 6:35 | Final review; one small fix after it for short bot replies with the card title as link. Overall 10:00. |
 | 25/12, 5:38 AM | Base | #607 and #612 merged | Merged, not released. Pulse 6:55 (2 small fixes, short card replies, matching people by account). Skills 7:50. #613 is for later. Overall 10:00. |
+| 25/12, 5:50 AM | Darzi | Darzi asks: block a plan from running twice | A plan that changes the database then fails its Enigma action can run again by itself (score mode on). Shown in a test with fakes; server log: 37 tickets with 2+ good DB runs, 35 checked with no repeated SQL, 2 cannot be checked. Nothing blocked. |
 
 ## Heavy jobs
 
