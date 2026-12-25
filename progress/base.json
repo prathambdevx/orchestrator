@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 7:01 AM IST",
- "release": "Next big release (live: v0.3.42). All loops merged 7:11 AM. Release preparation now: full test suite, old-against-new run, Linux check, admin panel event list, /update on copies of the four client repos, final notes. Ready for your word about 10:15 AM IST (estimate). Release after this: the video reader's memory limit.",
+ "release": "Next big release (live: v0.3.42). All loops merged 7:11 AM. Release preparation now: full test suite, old-against-new run, Linux check, admin panel event list, /update on copies of the four client repos, final notes. Ready for your word about 10:45 AM IST (estimate). Release after this: the video reader's memory limit.",
  "stages": [
   "Plan",
   "Build",
@@ -750,6 +750,6 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "eta": "All ready for your word about 10:15 AM IST (estimate)",
- "etaAt": "2026-12-25T10:15:00+05:30"
+ "eta": "All ready for your word about 10:45 AM IST (estimate)",
+ "etaAt": "2026-12-25T10:45:00+05:30"
 }
