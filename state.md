@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:08 PM IST.
+Last update: 25/12/2026, 10:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -848,6 +848,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:04 PM | Darzi permission blocks | "ok go ahead and do this and reply as darzi once done, and next time make sure darzi does this on its own and all the proceudres and our rules which blocks darzi from doing this where it says it doesnt have permission remove that logic eveyrwhere because anyway every delete /cancel would need my approval in approval channel right" | 25/12, said to Darzi. My reading: remove blocks only where an approval click still gates the action. |
 | 25/12, 10:04 PM | Follow-up mail to Shivani | "ok send this as well" | 25/12, said to Eshopbox. |
 | 25/12, 10:08 PM | Darzi approvals at score 60+ | "no dont change that , let things stay as it is , if somehting is above confidene 60 or more it shoulddn t need my approval" | 25/12, said to Darzi after its report that refunds and STO cancels have no click rule. |
+| 25/12, 10:09 PM | Darzi permission wording and threshold | "so just remove the part where darzi says it doesnt have permission, for this ticket next time make sure darzi doesnt say i dont have permission , if its 60 or mroe it does it on its own, confifence threshold of ours , otherwise it sends for approval, simply logic" | 25/12, said to Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1394,6 +1395,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:04 PM | Eshopbox | Send the follow-up too | 'ok send this as well', said to Eshopbox about the follow-up mail. Not confirmed sent. |
 | 25/12, 10:07 PM | Darzi | IND-469996: need refund method and reason; approval gap found | Not all actions stop at a card today: raise refund and cancel STO have no click rule (17 STOs were cancelled with no click). Darzi is adding 'refund or cancel always waits for a click', then removes the permission wording. Restock alone stays without a click unless he says. |
 | 25/12, 10:08 PM | Darzi | No new approval rule for refund or cancel | His words to Darzi: keep things as they are; score 60 or more needs no approval. The planned 'refund or cancel always waits' rule is dropped. (Withdrawn: question 145.) |
+| 25/12, 10:09 PM | Darzi | Rule: 60 or more runs, otherwise approval card | His words to Darzi: remove the no-permission wording; never say it lacks permission; 60+ runs on its own, else it sends for approval. |
 
 ## Heavy jobs
 
