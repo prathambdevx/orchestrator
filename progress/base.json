@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:05 AM IST",
- "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
+ "updated": "26/12, 4:07 AM IST",
+ "release": "v0.3.43 is live. 12 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
   "Build",
@@ -291,24 +291,23 @@
    "name": "Agent stops refusing normal asks over fixed numbers",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Review passed; last check, then merge about 4:20 AM",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged to main 4f2494434; waits for the release. Small points in #632",
    "issues": [
     {
      "n": 598,
      "t": "No unneeded limits",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: passed, 0 blocking"
+    "Review round 3: passed"
    ],
-   "state": "signoff",
-   "note": "Review passed; last check, then merge about 4:20 AM",
-   "etaAt": "2026-12-26T04:20:00+05:30",
-   "round": "Review round 3: passed, 0 blocking"
+   "state": "merged",
+   "note": "Merged to main 4f2494434; waits for the release. Small points in #632",
+   "round": "Review round 3: passed"
   },
   {
    "id": "630",
