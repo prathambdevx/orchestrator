@@ -854,6 +854,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:20 PM | Run heavy tests on EC2 | "ok then do this quickly so we can start working fast" | 25/12, after my suggestion. Yes to build; creating the server still needs his yes with the price. |
 | 25/12, 10:22 PM | Where the test server lives | "create it on bsc-enigma aws server not devx consultany" | 25/12. BSC pays; non-BSC code would run there (said to him once). |
 | 25/12, 10:24 PM | Where the test server lives (changed) | "ok nvm actaully create in devx consultancy aws server itself" | 25/12, replaces 'create it on bsc-enigma aws server'. |
+| 25/12, 10:25 PM | Release held sessions | "start all agents tht are waiting for slot once done" | 25/12: once the test server works, tell held sessions to go on. |
 
 Answers I gave (my reading, not his words):
 
@@ -1409,6 +1410,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:23 PM | Eshopbox | Test server: waits for two confirmations in Eshopbox | Account 714158626291 (holds prod), Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month disk, own new VPC, no inbound, SSM-only role. Finish 3-4 h after yes. Hook later, separate yes. |
 | 25/12, 10:24 PM | Eshopbox | Test server moves to devx-consultancy | His words from the page, passed to Eshopbox. BSC prod plan dropped; nothing was created. (Withdrawn: question 146.) |
 | 25/12, 10:25 PM | Eshopbox | Test server in DevX: waits for his yes | Account 735902244362, Mumbai, c7i.4xlarge USD 0.714/h + about USD 9/month. Own network, no inbound, SSM only. The account also runs Vaultwarden, companyOS-admin, wazuh, rms-prod-db. Nothing created. |
+| 25/12, 10:25 PM | Eshopbox | His yes on the Orchestrator page; needed in Eshopbox | 'ok i approve this make it on deevx aws server and start all agents that are waiting for slot once done'. Relayed yes does not create AWS resources. When the server works, release waiting sessions. BSC-code question still open. |
 
 ## Heavy jobs
 
