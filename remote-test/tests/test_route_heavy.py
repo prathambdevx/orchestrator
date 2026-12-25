@@ -1,0 +1,40 @@
+import importlib.util
+import os
+import unittest
+
+spec = importlib.util.spec_from_file_location("rh", os.path.join(os.path.dirname(__file__), "..", "hooks", "route-heavy.py"))
+rh = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(rh)
+BASE = os.path.expanduser("~/Desktop/Repos/companyOS-base")
+
+
+@unittest.skipUnless(os.path.isdir(BASE), "Base checkout not on this machine")
+class Decide(unittest.TestCase):
+    def test_full_suite_in_base(self):
+        new = rh.decide("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test 2>&1 | tail -40", BASE)
+        self.assertTrue(new.startswith(f"cd {BASE} && {rh.RT} --fallback-local"))
+        self.assertTrue(new.endswith(" 2>&1 | tail -40"))
+        self.assertIn("ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test'", new)
+
+    def test_leading_cd_and_local_redirect(self):
+        new = rh.decide(f"cd {BASE} && ALLOW_FULL_SUITE=1 bun test > /tmp/full.log 2>&1", "/")
+        self.assertTrue(new.startswith(f"cd {BASE} && "))
+        self.assertTrue(new.endswith(" > /tmp/full.log 2>&1"))
+
+    def test_left_alone(self):
+        for cmd, cwd in [
+            ("bun test src/a.test.ts", BASE),                               # not the full suite
+            ("ALLOW_FULL_SUITE=1 bun test", "/tmp"),                        # not Base
+            ("ALLOW_FULL_SUITE=1 bun test; rm -rf x", BASE),                # chained
+            ("ALLOW_FULL_SUITE=1 bun test && git push", BASE),              # chained
+            ("REMOTE_TEST=0 ALLOW_FULL_SUITE=1 bun test", BASE),            # opt out
+            ("ALLOW_FULL_SUITE=1 $(echo bun) test", BASE),                  # no plain bun test
+            ("ALLOW_FULL_SUITE=1 bun test 2>&1 | tail -5 & rm -rf ~/x", BASE),  # background + second command
+            ("ALLOW_FULL_SUITE=1 bun test | sh", BASE),                     # pipe into a shell
+            ('ALLOW_FULL_SUITE=1 bun test -t "a | b"', BASE),               # quotes: not rewritten
+        ]:
+            self.assertIsNone(rh.decide(cmd, cwd), cmd)
+
+
+if __name__ == "__main__":
+    unittest.main()

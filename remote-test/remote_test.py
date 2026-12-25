@@ -1,0 +1,248 @@
+#!/usr/bin/env python3
+"""remote-test: run one test command for the current git repo on the remote test server (EC2, reached by SSM).
+
+Flow: pick files (tracked + untracked-not-ignored, minus secrets) -> tar -> SSH inside an SSM session (no open port) ->
+job.sh unpacks it in its own folder, runs the command, streams the output -> exit with the command's exit code.
+Exit 75 = remote unavailable (the caller may run locally); --fallback-local does that itself.
+"""
+import argparse
+import base64
+import fnmatch
+import io
+import json
+import os
+import re
+import shlex
+import subprocess
+import sys
+import tarfile
+import time
+import uuid
+
+EX_UNAVAILABLE = 75  # EX_TEMPFAIL: server or AWS login not usable; nothing ran remotely
+EX_REFUSED = 64
+CONFIG = os.path.expanduser(os.environ.get("REMOTE_TEST_CONFIG", "~/.config/remote-test/config.json"))
+MAX_FILE = 50 * 1024 * 1024
+MAX_TOTAL = 1024 * 1024 * 1024
+
+# Never copied, wherever they sit in the tree (matched on the file name and on the full path).
+DENY = [
+    ".env", ".env.*", "*.env", ".envrc", "*.pem", "*.key", "*.p12", "*.pfx", "*.jks", "*.keystore", "id_rsa*", "id_ed25519*",
+    "*.kdbx", "credentials", "credentials.*", "*credentials*.json", "service-account*.json", ".npmrc", ".pypirc", ".netrc",
+    "settings.local.json", ".git-credentials", "*.tfstate", "*.tfvars", "secrets.*", "*.secret", "*.secrets",
+    ".pgpass", "*.sql", "*.dump", "*.csv", "*.xlsx",
+]
+DENY_DIRS = {".git", "node_modules", ".aws", ".ssh", "secrets", ".secrets", "target", ".gradle", ".venv", "venv",
+             "__pycache__", ".next", "dist", "coverage", ".turbo"}
+KEY_RE = re.compile(rb"-----BEGIN [A-Z ]*PRIVATE KEY-----|(AKIA|ASIA)[0-9A-Z]{16}|xox[abprce]-[0-9A-Za-z-]{10,}|gh[pousr]_[0-9A-Za-z]{30,}"
+                    rb"|github_pat_[0-9A-Za-z_]{30,}|shp(at|ss|ca)_[0-9a-fA-F]{20,}|ATATT[0-9A-Za-z_\-=]{20,}|sk-ant-[0-9A-Za-z_\-]{20,}")
+BSC_RE = re.compile(r"bitbucket\.org[:/]bsctech/|github\.com[:/]devx-commerce/(BSC|bsc)[-_]", re.I)
+
+
+def log(msg):
+    print(f"[remote-test] {msg}", file=sys.stderr, flush=True)
+
+
+def load_config():
+    try:
+        with open(CONFIG) as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def git(root, *args):
+    return subprocess.run(["git", "-C", root, *args], capture_output=True, check=True).stdout
+
+
+def repo_root(start):
+    try:
+        return git(start, "rev-parse", "--show-toplevel").decode().strip()
+    except subprocess.CalledProcessError:
+        return None
+
+
+def is_bsc(root):
+    try:
+        remotes = git(root, "remote", "-v").decode()
+    except subprocess.CalledProcessError:
+        return False
+    return bool(BSC_RE.search(remotes))
+
+
+def denied(rel):
+    parts = rel.split("/")
+    if any(p in DENY_DIRS for p in parts[:-1]):
+        return True
+    name = parts[-1]
+    return any(fnmatch.fnmatch(name, pat) or fnmatch.fnmatch(rel, pat) for pat in DENY)
+
+
+def _has_head(root):
+    return subprocess.run(["git", "-C", root, "rev-parse", "--verify", "-q", "HEAD"], capture_output=True).returncode == 0
+
+
+def pick_files(root):
+    """Tracked files (already on the git host) plus untracked files that git does not ignore. Untracked files with a
+    denied name or a key-looking body are left out; tracked ones are kept (tests often have fake-secret fixtures)."""
+    tracked = {x for x in git(root, "ls-files", "-z").split(b"\0") if x}
+    # Tracked files changed locally are checked like untracked ones (a password added to a tracked config).
+    changed = {x for x in git(root, "diff", "--name-only", "-z", "HEAD").split(b"\0") if x} if _has_head(root) else set()
+    tracked -= changed
+    out = git(root, "ls-files", "-co", "--exclude-standard", "-z").split(b"\0")
+    keep, skipped, total = [], [], 0
+    for raw in out:
+        if not raw:
+            continue
+        rel = raw.decode("utf-8", "surrogateescape")
+        full = os.path.join(root, rel)
+        is_tracked = raw in tracked
+        if denied(rel) and not (is_tracked and rel.split("/")[-1] != "settings.local.json"):
+            skipped.append(rel)
+            continue
+        if os.path.islink(full):
+            target = os.path.realpath(full)
+            if not target.startswith(os.path.realpath(root) + os.sep):
+                skipped.append(rel)
+                continue
+        if not os.path.isfile(full):
+            continue
+        size = os.path.getsize(full)
+        if size > MAX_FILE:
+            skipped.append(rel)
+            continue
+        if not is_tracked:
+            with open(full, "rb") as f:
+                if KEY_RE.search(f.read(8 * 1024 * 1024)):
+                    skipped.append(rel)
+                    continue
+        total += size
+        keep.append(rel)
+    if total > MAX_TOTAL:
+        raise SystemExit(f"[remote-test] repo is {total >> 20} MB after filtering; limit is {MAX_TOTAL >> 20} MB")
+    return keep, skipped
+
+
+def make_tar(root, files):
+    buf = io.BytesIO()
+    with tarfile.open(fileobj=buf, mode="w:gz", compresslevel=5) as tar:
+        for rel in files:
+            tar.add(os.path.join(root, rel), arcname=rel, recursive=False)
+    return buf.getvalue()
+
+
+class Remote:
+    def __init__(self, cfg):
+        import boto3  # from the remote-test venv
+        s = boto3.Session(profile_name=cfg["profile"], region_name=cfg["region"])
+        self.cfg, self.ec2, self.ssm, self.sts = cfg, s.client("ec2"), s.client("ssm"), s.client("sts")
+
+    def login_ok(self):
+        try:
+            self.sts.get_caller_identity()
+            return True
+        except Exception as e:  # expired SSO, no network
+            log(f"AWS login not usable: {str(e)[:160]}")
+            return False
+
+    def ensure_running(self, wait=420):
+        iid = self.cfg["instance_id"]
+        t0 = time.time()
+        while time.time() - t0 < wait:
+            st = self.ec2.describe_instances(InstanceIds=[iid])["Reservations"][0]["Instances"][0]["State"]["Name"]
+            if st == "stopped":
+                log("server is stopped: starting it (about 1-2 minutes)")
+                self.ec2.start_instances(InstanceIds=[iid])
+            elif st == "running":
+                info = self.ssm.describe_instance_information(Filters=[{"Key": "InstanceIds", "Values": [iid]}])
+                lst = info.get("InstanceInformationList", [])
+                if lst and lst[0].get("PingStatus") == "Online":
+                    return True
+            elif st in ("terminated", "shutting-down"):
+                log(f"server is {st}")
+                return False
+            time.sleep(6)
+        log("server did not come online in time")
+        return False
+
+    def ssh_cmd(self, remote_args):
+        c = self.cfg
+        proxy = (f"aws ssm start-session --target %h --document-name AWS-StartSSHSession --parameters portNumber=%p "
+                 f"--profile {c['profile']} --region {c['region']}")
+        kh = os.path.join(os.path.dirname(CONFIG), "known_hosts")
+        return ["ssh", "-q", "-i", c["key"], "-o", "IdentitiesOnly=yes", "-o", "BatchMode=yes", "-o", "ForwardAgent=no", "-o", "ClearAllForwardings=yes", "-o", "StrictHostKeyChecking=accept-new",
+                "-o", f"UserKnownHostsFile={kh}", "-o", "ServerAliveInterval=30", "-o", "ServerAliveCountMax=6",
+                "-o", "ConnectTimeout=60", "-o", f"ProxyCommand={proxy}", f"runner@{c['instance_id']}", *remote_args]
+
+
+def run(argv=None):
+    ap = argparse.ArgumentParser(prog="remote-test", description="Run a test command for this git repo on the remote server.")
+    ap.add_argument("--repo", default=os.getcwd(), help="any folder inside the git repo (default: current folder)")
+    ap.add_argument("--timeout", type=int, default=7200, help="seconds before the remote command is stopped (default 7200, max 14400)")
+    ap.add_argument("--fallback-local", action="store_true", help="run the command on this Mac when the server is unavailable")
+    ap.add_argument("--dry-run", action="store_true", help="list what would be copied; touch nothing remote")
+    ap.add_argument("command", nargs=argparse.REMAINDER, help="-- <command ...> (run with bash -lc in the repo copy)")
+    a = ap.parse_args(argv)
+    cmd = a.command[1:] if a.command[:1] == ["--"] else a.command
+    if not cmd:
+        ap.error("give the command after --")
+    cmd_str = cmd[0] if len(cmd) == 1 else " ".join(_q(c) for c in cmd)
+
+    def unavailable(why):
+        log(f"unavailable: {why}")
+        if a.fallback_local:
+            log("running on this Mac instead")
+            return subprocess.call(["bash", "-lc", cmd_str], cwd=a.repo)
+        return EX_UNAVAILABLE
+
+    root = repo_root(a.repo)
+    if not root:
+        log("not inside a git repo")
+        return EX_REFUSED
+    cfg = load_config()
+    if not cfg:
+        return unavailable(f"no config at {CONFIG}")
+    if is_bsc(root) and not cfg.get("allow_bsc"):
+        log("BSC repos are not allowed on this server (config allow_bsc=false)")
+        return unavailable("BSC repo") if a.fallback_local else EX_REFUSED
+    rel_cwd = os.path.relpath(os.path.realpath(a.repo), os.path.realpath(root))
+    files, skipped = pick_files(root)
+    if skipped:
+        log(f"left out {len(skipped)} file(s) (secrets, big or outside the repo): {', '.join(skipped[:8])}{' ...' if len(skipped) > 8 else ''}")
+    if a.dry_run:
+        print("\n".join(files))
+        return 0
+    try:
+        r = Remote(cfg)
+    except Exception as e:
+        return unavailable(f"boto3 not ready: {e}")
+    if not r.login_ok():
+        return unavailable("AWS login")
+    if not r.ensure_running():
+        return unavailable("server not online")
+
+    job = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:8]
+    t0 = time.time()
+    blob = make_tar(root, files)
+    b64 = lambda x: base64.b64encode(x.encode()).decode()
+    remote = [shlex.quote(x) for x in ("/opt/remote-test/job.sh", job, b64("" if rel_cwd == "." else rel_cwd), b64(cmd_str), str(a.timeout))]
+    log(f"job {job}: {len(files)} files, {len(blob) >> 10} KB")
+    p = subprocess.Popen(r.ssh_cmd(remote), stdin=subprocess.PIPE)
+    try:
+        p.stdin.write(blob)
+        p.stdin.close()
+    except BrokenPipeError:
+        pass
+    code = p.wait()
+    if code == 255 and time.time() - t0 < 90:
+        return unavailable("SSH over SSM failed (exit 255)")  # never started; after 90 s it may have run, so no rerun
+    log(f"done: exit {code} in {time.time() - t0:.0f}s")
+    return code
+
+
+def _q(s):
+    return s if re.fullmatch(r"[A-Za-z0-9_@%+=:,./-]+", s) else "'" + s.replace("'", "'\"'\"'") + "'"
+
+
+if __name__ == "__main__":
+    sys.exit(run())

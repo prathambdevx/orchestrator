@@ -53,3 +53,5 @@ EOF
 | `withdraw` | Takes questions off the page without an answer; `item` and `status` say why |
 | `decision` | [topic, his exact words, how it is used] |
 | `message` | The commit title |
+
+`remote-test/` (not a check): runs a heavy test command on an EC2 server over SSM; paused since 25/12/2026, how to start it again is in `remote-test/README.md`.

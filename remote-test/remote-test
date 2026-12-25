@@ -1,0 +1,6 @@
+#!/bin/bash
+# remote-test: run a test command for the current git repo on the remote test server. Help: remote-test -h
+HERE="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+PY="$HOME/.local/share/remote-test/venv/bin/python"
+if [ ! -x "$PY" ]; then python3 -m venv "$HOME/.local/share/remote-test/venv" && "$PY" -m pip install -q boto3 >&2 || exit 75; fi
+exec "$PY" -I "$HERE/remote_test.py" "$@"
