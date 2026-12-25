@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:23 PM IST.
+Last update: 25/12/2026, 4:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1348,6 +1348,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:21 PM | Base | Are the Darzi-found issues being fixed? | Asked Base from the page. Per its 4:14 PM report: #620 and #621 start after #618 merges. |
 | 25/12, 4:23 PM | Darzi | POS tags: leave as is | His answer to question 135, sent to Darzi. |
 | 25/12, 4:23 PM | Base | #615 in review; #620/#621 next | #615 review, 7:15 PM; video 7:30; #620+#621 about 9:00 PM (rough). |
+| 25/12, 4:25 PM | Darzi | Fix in Darzi now or port from base? | Asked Darzi from the page. Per its 4:19 report: tag fix on a branch in review, no-post fix being built, both need his yes to merge. |
 
 ## Heavy jobs
 
