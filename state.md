@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 11:08 PM IST.
+Last update: 25/12/2026, 11:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -861,6 +861,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:47 PM | Procedure conversion output | "wait i do not want html per procedure topic epxlaied all this stuff, i just want u to convert them into treei will see progress" | 25/12, said to Darzi. |
 | 25/12, 10:50 PM | Convert all procedures to trees | "actually do one thing convert all the procedures into trees, ask orchestarot to create new session fork darzi context do whatever u want but dispatch as many paralle agents as u many to convert all the procedures into tree \| and non of them should ask me any questiosn if any procedure has any doubt or any proceudre gets blocked by our darzi gate then u have to figure oit out on our own" | 25/12, said to Darzi. My reading: figure out blocks, never weaken a safety gate. |
 | 25/12, 10:54 PM | Which sessions convert procedures | "no wait i didnt mean use any session which are avialble. i mean create relevant sesions, new session if requried or existing darzi tree session if it fan start more agents" | 25/12, said to Darzi. |
+| 25/12, 11:11 PM | Slow tree conversions | "can you slow down and stop some of the conversion because my usage limit isnt left much" | 25/12, said to Darzi. Cut to 5 agents. |
 
 Answers I gave (my reading, not his words):
 
@@ -1437,6 +1438,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 11:01 PM | Darzi | Opened Darzi Trees 2 | 6 Opus agents; 22 tree agents in total (8 Darzi, 8 Trees, 6 Trees 2). Mac 69% free at start. |
 | 25/12, 11:01 PM | Eshopbox | Test server resources deleted | His yes in Eshopbox; read back gone (server terminated). Nothing costs money now. Code kept, commit 41495c2. (Withdrawn: question 152.) |
 | 25/12, 11:08 PM | Darzi | No work lost if usage limit hits | His words to Darzi. Told both Trees sessions and Base to keep progress on disk and resume the same agents. |
+| 25/12, 11:11 PM | Darzi | Slow the conversions to save usage | His words to Darzi. Trees 2 stops all 6, Trees keeps 3, Darzi asked to keep 2: 5 instead of 22. Files kept. |
 
 ## Heavy jobs
 
