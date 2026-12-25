@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:12 AM IST.
+Last update: 26/12/2026, 5:13 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1465,6 +1465,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 4:34 AM | Darzi | Send the finished trees to the server now | Go sent to Darzi 26/12 about 4:33 AM for sending only. New conversions still wait for the second go. |
 | 26/12, 4:36 AM | Eshopbox | Test-server work moved to a new session | 'Test Server' (a18cb0bd, live repos-3a, ~/Desktop/Repos) started 4:36 AM with the handoff, Base's disk request and the deck. Eshopbox stops test-server work. |
 | 26/12, 5:12 AM | Eshopbox | Tests-and-timers deck ready; server disk fix done | Test Server: deck at ~/Desktop/HTML View/tests-cores-memory-deck/tests-cores-memory.html. /tmp in RAM; 7 of 50 files now pass, 43 still fail (Base is looking). |
+| 26/12, 5:13 AM | Base | TWT AWS access: set up like Mokobara, then test in the TWT channel | Sent to Agents - Client 26/12 about 5:12 AM. It lists the changes, then needs his login and yes there. |
 
 ## Heavy jobs
 
