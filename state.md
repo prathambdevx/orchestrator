@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:30 AM IST.
+Last update: 26/12/2026, 3:48 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 26/12/2026, 3:30 AM IST.
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
-| 155 | May the bot write settings to protected main | Base | May the bot's GitHub App write settings straight to the protected main branch of client repos? 2 of 5 live client repos refuse it today. The 'settings files only' limit would be in our code, not in GitHub. | Yes, limited to the client's settings files | Base | saving settings on 2 of the 5 client repos | *Yes, only the settings files // No, open a pull request on protected repos |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -866,6 +865,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 12:50 AM | Admin panel redeploys | "no need for my yes u can redeploy panel" | 04/12, said in Base; as quoted by Base (I did not read it). Panel only, after clean review; not client servers or releases. |
 | 26/12, 2:43 AM | Risky settings changed from Slack | "i choose save at once, no second approval needed buuld this" | Settings-from-Slack in base: an admin's change saves at once. As quoted by Base. |
 | 26/12, 3:30 AM | Test server for Base full suite | "use that to run tests of our base so our work doesnt wait for slots" | BSC dev account; only companyOS-base full-suite runs go there. As quoted by Eshopbox. |
+| 26/12, 3:48 AM | Bot writes settings to protected main | "yes (saving straight to main in the client repos)" | As reported by Base, 26/12; his words not quoted. |
 
 Answers I gave (my reading, not his words):
 
@@ -1453,6 +1453,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:55 AM | Base | Settings from Slack: plan ready, one access question | Building part 1 of 6. Parts 1-3 about 12:00 PM, all about 6:00 PM (estimates). Waits for his yes on writing to protected main. |
 | 26/12, 3:21 AM | Eshopbox | Test server again, in BSC AWS | Sent to Eshopbox 26/12 about 2:44 AM. It shows account, size and price, then needs his login and yes there. Nothing created. |
 | 26/12, 3:30 AM | Eshopbox | Test server live in BSC dev; Base full runs routed to it | His yes in Eshopbox (BSC dev, 50 GB, hook). i-00b2d013f3fcbb46c, USD 0.714/hour while running plus USD 4.56/month disk. Login ends about 11:22 AM, then runs fall back to the Mac. First full run time pending. |
+| 26/12, 3:48 AM | Base | Protected main: yes given | He said yes in Base: the bot may save settings straight to main in client repos. Developers-channel first message approved. (Withdrawn: question 155.) |
 
 ## Heavy jobs
 
