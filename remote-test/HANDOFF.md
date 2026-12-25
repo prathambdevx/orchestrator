@@ -45,3 +45,11 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 2. SSM Run Command is flaky ("Instances not in a valid state" now and then, while SSH-over-SSM jobs work). `infra/infra.py update-scripts` has not pushed the 4-slot `job.sh` yet (server still 3 slots). Retry; root cause not found.
 3. Server-only failures to separate for Base: missing `.git` (gates, setup-sh-rootfiles), Linux /tmp ownership (root-files), Bun version (fixed: Mac's Bun now), shared HOME (fixed per group).
 4. The 25/12 DevX setup is deleted and verified; do not use profile devx-consultancy-admin for this.
+
+## Test Server session, 26/12 about 4:40-5:10 AM IST
+
+- `/tmp` on the server is now RAM (tmpfs, 4 GB, fstab and bootstrap.sh). Job folders stay on disk: Bun 1.3.6 compiles a zero-filled program when the repo or output is on tmpfs.
+- `shard_test.py` runs `scripts/build.test.ts` as its own group with `TD_TMP_BASE` on disk (5da54cb). Base agreed; full run waits for Base's "final main is ready".
+- 50-file rerun: 7 pass, 43 fail (`rt/base-perfile3.txt`, logs `rt/perfile3-logs/`). shadow-follow and shadow-waiting must run alone.
+- `strace` installed on the server. An orphan full-suite job (SSH gone, job still running) was stopped at 4:37 AM: job.sh does not notice a dropped client. Not fixed.
+- Deck: `~/Desktop/HTML View/tests-cores-memory-deck/tests-cores-memory.html`.
