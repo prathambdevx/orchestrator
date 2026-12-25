@@ -957,7 +957,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Harmful points fixed; panel security points, then sign-off",
+   "note": "Points committed; last checks, fresh sign-off, merge",
    "etaAt": "2026-12-26T02:30:00+05:30"
   },
   {
@@ -998,7 +998,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Review: 6 harmful; back to the builder",
+   "note": "6 review points; then a simulated run and fresh sign-off",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
@@ -1040,7 +1040,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Review: 4 harmful; fixing",
+   "note": "4 review points; first fixes committed",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
@@ -1071,7 +1071,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Security review: 3 harmful; fixing in the same branch",
+   "note": "3 review points; tests running",
    "etaAt": "2026-12-26T02:00:00+05:30"
   }
  ],
