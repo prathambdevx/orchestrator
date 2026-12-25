@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:09 PM IST.
+Last update: 25/12/2026, 4:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -827,6 +827,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 3:45 PM | Add Pulse tokens to panel (question 133) | "I choose: Yes, add prod and UAT" | His answer on the page, sent to Base |
 | 25/12, 3:45 PM | Storing Malay's Pulse tokens in the DevX admin panel | "I choose: Yes, add prod and UAT" | Q133, 25/12. Said to Base. |
 | 25/12, 3:57 PM | Catalogue message to Rachit | "ok send this draft" | 25/12, after seeing the full draft. |
+| 25/12, 4:10 PM | Priority of the FNFM till sync | "and first this darzi needs to bfixed sync or whatever is needed" | 25/12. Priority only; the prod write still needs his yes in Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1337,6 +1338,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:09 PM | Base | #620: hand-over claimed with no developer post | Base has a smaller form: some wordings send with no developer post. Darzi's exact sentence is safe in base. Fix starts after #618 merges. Frequency on live clients not checked. |
 | 25/12, 4:09 PM | Darzi | FNFM hand-over: cause found; till needs a sync today | Post went to #pos-darzi-devs at 4:02 PM, not desk-devs; a Darzi bug removed its tags at 4:04. Till's FNFM list (3:36 PM) misses one customer added 3:38. Code ends 11:30 PM today; nightly refresh 3 AM. Why the webhook was missed is unknown. |
 | 25/12, 4:09 PM | Base | Issue for lost developer tags | Pratham: ask base to raise a GitHub issue and give the link. Asked Base (read as the tag-removal bug; #620 already covers the no-post case). |
+| 25/12, 4:10 PM | Darzi | Sync first | Pratham: this needs to be fixed first. Sent to Darzi; the prod sync needs his yes in the Darzi session. |
 
 ## Heavy jobs
 
