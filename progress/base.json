@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 5:20 PM IST",
- "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614, #615, #616, #617. A release needs your word.",
+ "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614, #615, #616, #617, video reader. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -860,21 +860,20 @@
    "name": "Video reader cannot take all memory",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
+   "active": false,
+   "stage": "Merged",
    "stageNote": "",
    "issues": [
     {
      "n": 0,
      "t": "Video reader memory limit",
-     "s": "building"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:15:00+05:30",
-   "state": "signoff",
-   "note": "Review fixes pass; final check"
+   "state": "merged",
+   "note": "Merged; not released; Linux check before release"
   },
   {
    "id": "handover-post",
