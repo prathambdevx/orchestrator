@@ -1369,6 +1369,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:29 PM | Darzi | IND-469996: store never submitted the refund | Refund screen opened 5:03, 5:15, 5:28 PM, never submitted; no server error. Darzi's instruction cannot be followed: for Eshopbox-shipped items the screen offers only the Eshopbox warehouse. Nothing changed or sent. |
 | 25/12, 8:19 PM | Base | New loop #627: post closed too early | Developers' post was marked Fixed on an unrelated reply. Build, about 11:30 PM; #624 goes first. |
 | 25/12, 9:50 PM | Eshopbox | Shivani replied on STO/PO | Pratham from the page: read the reply, continue work and testing, update the HTML with what is solved. Passed to Eshopbox. |
+| 25/12, 9:50 PM | Base | Should the Pulse project id live in the admin panel? | Pratham asked Base from the page for its suggestion. |
 
 ## Heavy jobs
 
