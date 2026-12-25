@@ -957,8 +957,8 @@
    "confidence": [],
    "reviews": [],
    "state": "signoff",
-   "note": "Final sign-off next to last checks; panel merge deploys live",
-   "etaAt": "2026-12-26T02:30:00+05:30"
+   "note": "Sign-off; two test lists run again (script fault, not code)",
+   "etaAt": "2026-12-26T03:00:00+05:30"
   },
   {
    "id": "test-order-leaks",
@@ -998,7 +998,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "6 review points; then a simulated run and fresh sign-off",
+   "note": "Fixes committed; simulated run, then fresh sign-off",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
@@ -1019,7 +1019,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Review: 9 harmful; fixing, then a simulated run",
+   "note": "Repeated developer post fixed and committed",
    "etaAt": "2026-12-26T06:30:00+05:30"
   },
   {
@@ -1040,7 +1040,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "4 review points; first fixes committed",
+   "note": "Main review point committed",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
@@ -1071,7 +1071,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "3 review points; tests running",
+   "note": "Review fixes committed; last checks",
    "etaAt": "2026-12-26T02:00:00+05:30"
   }
  ],
