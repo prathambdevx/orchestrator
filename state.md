@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:32 PM IST.
+Last update: 25/12/2026, 1:59 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1296,6 +1296,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:13 PM | Base | Design check done; 6:00 PM | Build after changes: 5 gaps, all in the plan. Panel must check more itself (linked cards, files, repeated calls). |
 | 25/12, 1:21 PM | Base | Panel part in review; 5:00 PM | Panel part built (949 tests pass), review and security review running; base part still building. |
 | 25/12, 1:32 PM | Base | #615: an approved change can be sent twice | High. Bun repeats a POST or DELETE when a reused connection drops; on all released versions, so a refund or message could be made twice. Rare. Fix: a new connection per change. Base asked if it may fix now. |
+| 25/12, 1:59 PM | Base | Pulse: base part in review; 4:00 PM | Panel part reviewed (989 pass, not merged or deployed); base part built (2,262 related tests pass), in review. Then check on Pulse test site, final check, merge. |
 
 ## Heavy jobs
 
