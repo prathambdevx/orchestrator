@@ -861,7 +861,7 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
+   "stage": "Sign-off",
    "stageNote": "",
    "issues": [
     {
@@ -872,9 +872,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T20:00:00+05:30",
-   "state": "fixing",
-   "note": "Fixes in test; then a fresh check"
+   "etaAt": "2026-12-25T19:15:00+05:30",
+   "state": "signoff",
+   "note": "Review fixes pass; final check"
   },
   {
    "id": "handover-post",
