@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 3:57 AM IST",
+ "updated": "26/12, 4:02 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -269,22 +269,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "129/129 repo checks pass; 16 intended differences in 319 scenarios",
+   "stageNote": "Two-message requests and waiting cards at update; fixing",
    "issues": [
     {
      "n": 0,
      "t": "Ported fixes and score mode default",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: checking the round-2 fixes"
+    "Review round 3: fixing 3 harmful, 5 minor"
    ],
-   "state": "review",
-   "note": "129/129 repo checks pass; 16 intended differences in 319 scenarios",
-   "etaAt": "2026-12-26T06:00:00+05:30",
-   "round": "Review round 3: checking the round-2 fixes"
+   "state": "fixing",
+   "note": "Two-message requests and waiting cards at update; fixing",
+   "etaAt": "2026-12-26T07:30:00+05:30",
+   "round": "Review round 3: fixing 3 harmful, 5 minor"
   },
   {
    "id": "598",
@@ -292,23 +292,23 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Merge checks run at the same time",
+   "stage": "Sign-off",
+   "stageNote": "Review passed; last check, then merge about 4:20 AM",
    "issues": [
     {
      "n": 598,
      "t": "No unneeded limits",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: re-check of 3 fixes"
+    "Review round 3: passed, 0 blocking"
    ],
-   "state": "review",
-   "note": "Merge checks run at the same time",
-   "etaAt": "2026-12-26T05:00:00+05:30",
-   "round": "Review round 3: re-check of 3 fixes"
+   "state": "signoff",
+   "note": "Review passed; last check, then merge about 4:20 AM",
+   "etaAt": "2026-12-26T04:20:00+05:30",
+   "round": "Review round 3: passed, 0 blocking"
   },
   {
    "id": "630",
