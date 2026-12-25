@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:47 PM IST.
+Last update: 25/12/2026, 3:53 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1323,6 +1323,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:45 PM | Base | Three new loops: #615, #614, video memory | Started on his 'start whatever work u can'. Build only; release needs his word. #615 6:45 PM, #614 6:15, video 7:00, #618 6:30, reply rules 6:15. Next: #598, three Darzi ports, #601. (Withdrawn: question 130.) |
 | 25/12, 3:46 PM | Base | Is the Pulse plugin done, reviewed, merged? | Asked to Base from the page. From Base 3:20 PM: merged after review and sign-off (base 9100d2cb0, panel 71d46de); panel live; not released. |
 | 25/12, 3:47 PM | Base | Pulse tokens on the panel | 3:47 PM: prod and UAT tokens stored on his yes; panel healthy; Pulse accepts both (357 and 216 projects). Base holds: tests one at a time, no new builds. |
+| 25/12, 3:53 PM | Base | Catalogue in client repos? (TWT, Sensory, Mokobara) | Pratham from the page. Passed to Agents - Client (read-only). |
 
 ## Heavy jobs
 
