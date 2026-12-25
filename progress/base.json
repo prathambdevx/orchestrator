@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:58 PM IST",
+ "updated": "26/12, 12:20 AM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -957,7 +957,7 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Review: 2 harmful, 9 minor; security review running",
+   "note": "Security review: 0 harmful, 5 minor; fixing, then sign-off",
    "etaAt": "2026-12-26T02:30:00+05:30"
   },
   {
@@ -986,7 +986,7 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
+   "stage": "Review",
    "stageNote": "Asked Base to build; time to come",
    "issues": [
     {
@@ -997,8 +997,8 @@
    ],
    "confidence": [],
    "reviews": [],
-   "state": "building",
-   "note": "Proof runs",
+   "state": "review",
+   "note": "Review running next to the last proofs",
    "etaAt": "2026-12-26T04:30:00+05:30"
   },
   {
@@ -1040,7 +1040,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Code and tests being written",
+   "note": "Code committed; proofs running",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
