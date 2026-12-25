@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 2:49 AM IST",
+ "updated": "26/12, 2:52 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -375,7 +375,7 @@
    "level": "L3",
    "active": true,
    "stage": "Plan",
-   "stageNote": "Design; every plugin, and steps posted for a missing system",
+   "stageNote": "Design; project admins lead, the setup person has no special right",
    "issues": [
     {
      "n": "new",
@@ -391,10 +391,38 @@
     "No review yet"
    ],
    "state": "planning",
-   "note": "Design; every plugin, and steps posted for a missing system",
+   "note": "Design; project admins lead, the setup person has no special right",
    "etaAt": "2026-12-26T10:30:00+05:30",
    "round": "No review yet",
    "title": "Settings changed by a Slack message"
+  },
+  {
+   "id": "teach-without-learn",
+   "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Testing with the real model; result about 3:50 AM",
+   "issues": [
+    {
+     "n": "new",
+     "num": "new",
+     "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
+     "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
+     "s": "building",
+     "url": ""
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "Testing with the real model; result about 3:50 AM",
+   "etaAt": "2026-12-26T03:50:00+05:30",
+   "round": "No review yet",
+   "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   }
  ],
  "eta": "Current fixes about 6:00 AM; settings-from-Slack about 10:30 AM IST (estimates)",
