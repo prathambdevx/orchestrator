@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "25/12, 11:21 PM IST",
+ "updated": "25/12, 11:27 PM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -957,7 +957,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Code committed in base and panel; last checks, then review with a security check",
+   "note": "Built, committed; panel suite passes (1002 tests). Next: review and security check",
    "etaAt": "2026-12-26T03:00:00+05:30"
   },
   {
@@ -998,7 +998,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Builder reproduces each of the three Darzi faults first",
+   "note": "All four parts and scenarios committed; proof runs next",
    "etaAt": "2026-12-26T04:30:00+05:30"
   },
   {
@@ -1019,7 +1019,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Builder lists every limit with its reason",
+   "note": "Limits out of the code; tests and docs next",
    "etaAt": "2026-12-26T06:00:00+05:30"
   },
   {
@@ -1040,7 +1040,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Just started",
+   "note": "Code and tests being written",
    "etaAt": "2026-12-26T05:00:00+05:30"
   },
   {
@@ -1071,7 +1071,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Just started",
+   "note": "Started; nothing committed yet",
    "etaAt": "2026-12-26T05:00:00+05:30"
   }
  ],
