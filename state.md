@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:53 PM IST.
+Last update: 25/12/2026, 3:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1324,6 +1324,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:46 PM | Base | Is the Pulse plugin done, reviewed, merged? | Asked to Base from the page. From Base 3:20 PM: merged after review and sign-off (base 9100d2cb0, panel 71d46de); panel live; not released. |
 | 25/12, 3:47 PM | Base | Pulse tokens on the panel | 3:47 PM: prod and UAT tokens stored on his yes; panel healthy; Pulse accepts both (357 and 216 projects). Base holds: tests one at a time, no new builds. |
 | 25/12, 3:53 PM | Base | Catalogue in client repos? (TWT, Sensory, Mokobara) | Pratham from the page. Passed to Agents - Client (read-only). |
+| 25/12, 3:54 PM | Base | Catalogue in client repos | TWT: in repo and server. Mokobara: repo almost empty (2 reads), server 91 reads/150 writes/14 deletes per its post. Sensory: neither (#614). Server fill stays on server by design. TWT PR #2 open; Mokobara main already on v0.3.43. |
 
 ## Heavy jobs
 
