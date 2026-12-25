@@ -21,9 +21,18 @@ class Decide(unittest.TestCase):
         self.assertTrue(new.startswith(f"cd {BASE} && "))
         self.assertTrue(new.endswith(" > /tmp/full.log 2>&1"))
 
+    def test_more_heavy_runs(self):
+        for cmd in ("BUNDLE_DIR=bundles/test bun test src/core/a.test.ts src/core/b.test.ts src/slack/c.test.ts",
+                    "bun test src/core 2>&1 | tail -20", "npm run typecheck", "bun run lint 2>&1 | tail -5"):
+            self.assertIsNotNone(rh.decide(cmd, BASE), cmd)
+
     def test_left_alone(self):
         for cmd, cwd in [
-            ("bun test src/a.test.ts", BASE),                               # not the full suite
+            ("bun test src/a.test.ts", BASE),                               # one file: faster on the Mac
+            ("bun test src/a.test.ts src/b.test.ts", BASE),                 # two files
+            ("bun test", BASE),                                             # plain: Base's own guard
+            ("bun scripts/shadow-waiting.ts all --root . --out x.json", BASE),  # output needed on the Mac
+            ("bun build server.ts --outdir dist", BASE),                    # output needed on the Mac
             ("ALLOW_FULL_SUITE=1 bun test", "/tmp"),                        # not Base
             ("ALLOW_FULL_SUITE=1 bun test; rm -rf x", BASE),                # chained
             ("ALLOW_FULL_SUITE=1 bun test && git push", BASE),              # chained

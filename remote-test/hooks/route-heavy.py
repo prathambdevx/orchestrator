@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""PreToolUse hook (Bash): send Base full-suite runs to remote-test. Never blocks: on any doubt it leaves the command as is,
-and remote-test --fallback-local runs it on the Mac when the server or the AWS login is unavailable.
+"""PreToolUse hook (Bash): send Base's heavy runs to remote-test, so they do not take Mac slots. Never blocks: on any doubt it
+leaves the command as is, and remote-test --fallback-local runs it on the Mac when the server or the AWS login is unavailable.
 
-Matches only: a git repo whose folder name starts with companyOS-base, and a command with ALLOW_FULL_SUITE=1 and `bun test`.
-Opt out per command with REMOTE_TEST=0 in the command.
+Matches only in a folder whose name starts with companyOS-base: the full suite (ALLOW_FULL_SUITE=1 bun test), `bun test` with a
+folder or 3+ paths, and `npm|bun run typecheck|lint`. Not routed: 1-2 test files (faster on the Mac), and runs whose output files
+are needed on the Mac (shadow --out, bun build --outdir). Opt out per command with REMOTE_TEST=0 (Pratham, 26/12/2026: "route more").
 """
 import json
 import os
@@ -20,7 +21,7 @@ INSTALL = "if [ -n \"${REMOTE_TEST_JOB:-}\" ]; then (bun install --frozen-lockfi
 
 def decide(cmd, cwd):
     """Return the new command, or None to leave it."""
-    if "remote-test" in cmd or "REMOTE_TEST=0" in cmd or "ALLOW_FULL_SUITE=1" not in cmd or not re.search(r"\bbun test\b", cmd):
+    if "remote-test" in cmd or "REMOTE_TEST=0" in cmd:
         return None
     m = LEAD_CD.match(cmd)
     where, rest = (os.path.expanduser(m.group(1).strip("'\"")), m.group(2)) if m else (cwd, cmd)
@@ -35,7 +36,40 @@ def decide(cmd, cwd):
     safe_tail = r"(\s+(2>&1|>>?\s*[\w./~-]+|\|\s*(tail|head|grep)(\s+-?[\w.-]+)*))*\s*"
     if not re.fullmatch(safe_tail, tail):
         return None  # anything else (chains, &, $(), quotes): too risky to rewrite
+    if not heavy(core, where):
+        return None
     return f"cd {shlex.quote(where)} && {RT} --fallback-local --timeout 5400 -- {shlex.quote(INSTALL + core.strip())}{tail}"
+
+
+ENV = re.compile(r"^[A-Z_][A-Z0-9_]*=\S*$")
+
+
+def heavy(core, where):
+    """True for the runs worth the ~15 s copy: full suite, bun test over a folder or 3+ paths, typecheck, lint."""
+    words, full = core.split(), False
+    while words and ENV.match(words[0]):
+        full = full or words[0] == "ALLOW_FULL_SUITE=1"
+        words = words[1:]
+    if full and words[:2] == ["bun", "test"]:
+        return True
+    if words[:2] in (["npm", "run"], ["bun", "run"]) and len(words) == 3 and words[2] in ("typecheck", "lint"):
+        return True
+    if words[:2] == ["bun", "test"]:
+        paths, skip = [], False
+        for w in words[2:]:
+            if skip:
+                skip = False
+                continue
+            if w in ("-t", "--test-name-pattern", "--timeout", "--preload", "--bail", "--rerun-each", "--reporter", "--coverage-dir"):
+                skip = w not in ("--bail",)
+                continue
+            if w.startswith("-"):
+                continue
+            paths.append(w)
+        if not paths:
+            return False  # plain `bun test` without ALLOW_FULL_SUITE: Base's own guard decides
+        return len(paths) >= 3 or any(os.path.isdir(os.path.join(where, x)) for x in paths)
+    return False
 
 
 def main():
