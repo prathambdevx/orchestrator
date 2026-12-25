@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:20 PM IST.
+Last update: 25/12/2026, 10:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1400,6 +1400,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:10 PM | Darzi | Darzi stops at Initiate Refund | Credit note or money back is customer support's job (store-credit channel). Darzi only brings the item to Initiate Refund and never asks the store about method or reason. (Withdrawn: question 144.) |
 | 25/12, 10:12 PM | Darzi | Convert 10 procedures to tree format + progress page | Pratham from the page. Sent to Darzi. Sending conversions to the brain needs his yes there. |
 | 25/12, 10:20 PM | Eshopbox | Build the EC2 test server setup | Pratham from the page. Given to Eshopbox as the free session (my choice). Needs his yes there on account, size and price before anything is created. |
+| 25/12, 10:21 PM | Darzi | IND-469996 done; 10 tree conversions started | Refund raised and shirt restocked (scores 89, 92), item at Initiate Refund, store told. Trees 54 of 109; converting 74,75,66,46,79,53,76,67,18,22; about two 5-hour usage windows. |
 
 ## Heavy jobs
 
