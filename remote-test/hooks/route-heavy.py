@@ -3,8 +3,8 @@
 leaves the command as is, and remote-test --fallback-local runs it on the Mac when the server or the AWS login is unavailable.
 
 Matches only in a folder whose name starts with companyOS-base: the full suite (ALLOW_FULL_SUITE=1 bun test), `bun test` with a
-folder or 3+ paths, and `npm|bun run typecheck|lint`. Not routed: 1-2 test files (faster on the Mac), and runs whose output files
-are needed on the Mac (shadow --out, bun build --outdir). Opt out per command with REMOTE_TEST=0 (Pratham, 26/12/2026: "route more").
+folder or 3+ paths. Not routed: 1-2 test files (faster on the Mac), lint, typecheck and the repo-wide checks (they need git
+history or the git-ignored deny list), and runs whose output files are needed on the Mac (shadow --out, bun build). Opt out per command with REMOTE_TEST=0 (Pratham, 26/12/2026: "route more").
 """
 import json
 import os
@@ -42,18 +42,20 @@ def decide(cmd, cwd):
 
 
 ENV = re.compile(r"^[A-Z_][A-Z0-9_]*=\S*$")
+# Need git history or the git-ignored private deny list, which the copy does not have: always on the Mac (Base, 26/12).
+MAC_ONLY = re.compile(r"scripts/gates|no-company-data|mentions\.test|boot\.test|event-names\.test|sync\.test")
 
 
 def heavy(core, where):
-    """True for the runs worth the ~15 s copy: full suite, bun test over a folder or 3+ paths, typecheck, lint."""
+    """True for the runs worth the ~15 s copy: full suite, and bun test over a folder or 3+ paths (not the repo-wide checks)."""
     words, full = core.split(), False
     while words and ENV.match(words[0]):
         full = full or words[0] == "ALLOW_FULL_SUITE=1"
         words = words[1:]
     if full and words[:2] == ["bun", "test"]:
         return True
-    if words[:2] in (["npm", "run"], ["bun", "run"]) and len(words) == 3 and words[2] in ("typecheck", "lint"):
-        return True
+    if words[:2] == ["bun", "test"] and not full and MAC_ONLY.search(core):
+        return False
     if words[:2] == ["bun", "test"]:
         paths, skip = [], False
         for w in words[2:]:

@@ -23,7 +23,7 @@ class Decide(unittest.TestCase):
 
     def test_more_heavy_runs(self):
         for cmd in ("BUNDLE_DIR=bundles/test bun test src/core/a.test.ts src/core/b.test.ts src/slack/c.test.ts",
-                    "bun test src/core 2>&1 | tail -20", "npm run typecheck", "bun run lint 2>&1 | tail -5"):
+                    "bun test src/core 2>&1 | tail -20"):
             self.assertIsNotNone(rh.decide(cmd, BASE), cmd)
 
     def test_left_alone(self):
@@ -33,6 +33,9 @@ class Decide(unittest.TestCase):
             ("bun test", BASE),                                             # plain: Base's own guard
             ("bun scripts/shadow-waiting.ts all --root . --out x.json", BASE),  # output needed on the Mac
             ("bun build server.ts --outdir dist", BASE),                    # output needed on the Mac
+            ("npm run lint", BASE), ("npm run typecheck", BASE),             # need git history
+            ("BUNDLE_DIR=bundles/test bun test src/x.test.ts src/core/no-company-data.test.ts src/slack/mentions.test.ts src/plugins/boot.test.ts", BASE),
+            ("bun test scripts/gates", BASE),                               # repo-wide checks stay on the Mac
             ("ALLOW_FULL_SUITE=1 bun test", "/tmp"),                        # not Base
             ("ALLOW_FULL_SUITE=1 bun test; rm -rf x", BASE),                # chained
             ("ALLOW_FULL_SUITE=1 bun test && git push", BASE),              # chained
