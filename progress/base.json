@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 1:54 AM IST",
+ "updated": "26/12, 2:05 AM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626-#628, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -946,7 +946,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Panel live; base part: rare finding fixed, last checks",
+   "stageNote": "Panel live; base part: last tests",
    "issues": [
     {
      "n": 0,
@@ -959,7 +959,7 @@
     "Review round 2: passed"
    ],
    "state": "signoff",
-   "note": "Panel live; base part: rare finding fixed, last checks",
+   "note": "Panel live; base part: last tests",
    "etaAt": "2026-12-26T03:00:00+05:30",
    "round": "Review round 2: passed"
   },
@@ -990,7 +990,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "All 6 round-1 findings fixed",
+   "stageNote": "314 simulated scenarios, no unintended difference",
    "issues": [
     {
      "n": 0,
@@ -1003,8 +1003,8 @@
     "Review round 2 (final sign-off): reviewing"
    ],
    "state": "signoff",
-   "note": "All 6 round-1 findings fixed",
-   "etaAt": "2026-12-26T05:00:00+05:30",
+   "note": "314 simulated scenarios, no unintended difference",
+   "etaAt": "2026-12-26T04:00:00+05:30",
    "round": "Review round 2 (final sign-off): reviewing"
   },
   {
@@ -1037,23 +1037,23 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "All 4 findings committed; simulated run",
+   "stage": "Sign-off",
+   "stageNote": "Simulated run alongside",
    "issues": [
     {
      "n": 630,
      "t": "Re-check and tell the store",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1 fixed; round 2 waits for an agent slot"
+    "Review round 2 (final sign-off): reviewing"
    ],
-   "state": "fixing",
-   "note": "All 4 findings committed; simulated run",
+   "state": "signoff",
+   "note": "Simulated run alongside",
    "etaAt": "2026-12-26T05:00:00+05:30",
-   "round": "Review round 1 fixed; round 2 waits for an agent slot"
+   "round": "Review round 2 (final sign-off): reviewing"
   },
   {
    "id": "creds-hang-words",
