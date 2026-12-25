@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 8:35 AM IST.
+Last update: 25/12/2026, 8:55 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1269,6 +1269,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:55 AM | Base | Full suite stopped by the Mac memory guard | mem-guard (launchd, mac-cleanup --memory) stopped bun test 23943 at 7:54: 10,240 MB, limit 9 GB. Base reruns in small groups (under about 1.5 GB each). Some tests had failed; results not known yet. |
 | 25/12, 7:59 AM | Base | Full suite in 77 groups; 10:45 | Failures checked so far are outdated tests, not product bugs; fixes on a branch, go to main after the run. One slow script test to repeat. 10 GB cause not looked at yet. |
 | 25/12, 8:35 AM | Base | AWS login needed for the Linux check | Profile devx-consultancy-admin expired; Base opened the approval page. Login by about 9:30 keeps 10:45. 45 of 77 test groups done, no product bug; admin panel event list merged and live (per Base). |
+| 25/12, 8:55 AM | Base | Full suite done 8:55 | 1,528 files; 18,349 passed, 27 failed; checked failures are outdated tests (fixed on main 46112bc60) or tests disturbing each other; 2 being checked. Old-vs-new comparison running. Linux check waits for the AWS login. |
 
 ## Heavy jobs
 
