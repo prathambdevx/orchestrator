@@ -67,6 +67,18 @@ def serial(path):
         return False
 
 
+def load_timings():
+    """Per-file run time in ms from an earlier full run (.remote-test/timings.json in a server job, or REMOTE_TEST_TIMINGS)."""
+    import json
+    for path in (os.environ.get("REMOTE_TEST_TIMINGS"), ".remote-test/timings.json"):
+        try:
+            if path:
+                return json.load(open(path))
+        except (OSError, ValueError):
+            pass
+    return {}
+
+
 def split(files, n):
     """Parallel groups (greedy by file size, TOGETHER pairs kept in one group) plus one serial group run alone at the end."""
     tail = [f for f in files if serial(f)]
@@ -78,7 +90,9 @@ def split(files, n):
             units.append(members)
             used.update(members)
     units += [[f] for f in rest if f not in used]
-    size = lambda u: sum(os.path.getsize(f) + 2000 for f in u)  # a file also has a fixed start-up cost
+    times = load_timings()
+    # Measured time when known (ms), else a size guess; every file also has a fixed start-up cost.
+    size = lambda u: sum(times.get(f, os.path.getsize(f) // 10) + 300 for f in u)
     groups, load = [[] for _ in range(n)], [0] * n
     for u in sorted(units, key=lambda u: -size(u)):
         k = load.index(min(load))

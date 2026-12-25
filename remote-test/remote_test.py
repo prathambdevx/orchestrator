@@ -131,6 +131,9 @@ def make_tar(root, files, with_shard=False):
             tar.add(os.path.join(root, rel), arcname=rel, recursive=False)
         if with_shard:
             tar.add(SHARD, arcname=".remote-test/shard_test.py", recursive=False)
+            timings = os.path.join(os.path.dirname(SHARD), "timings", os.path.basename(root) + ".json")
+            if os.path.exists(timings):
+                tar.add(timings, arcname=".remote-test/timings.json", recursive=False)
     return buf.getvalue()
 
 
@@ -213,7 +216,8 @@ def run(argv=None):
     cmd_str = cmd[0] if len(cmd) == 1 else " ".join(_q(c) for c in cmd)
     local_cmd = cmd_str
     if a.shard:
-        local_cmd = f"python3 {shlex.quote(SHARD)} -j {min(2, a.shard)} -- {shlex.quote(cmd_str)}"
+        tm = os.path.join(os.path.dirname(SHARD), "timings", os.path.basename(repo_root(a.repo) or "none") + ".json")
+        local_cmd = f"REMOTE_TEST_TIMINGS={shlex.quote(tm)} python3 {shlex.quote(SHARD)} -j {min(2, a.shard)} -- {shlex.quote(cmd_str)}"
         cmd_str = f"python3 .remote-test/shard_test.py -j {a.shard} -- {shlex.quote(cmd_str)}"
     if a.setup:
         cmd_str = f"{a.setup}; {cmd_str}"
