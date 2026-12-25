@@ -3,18 +3,19 @@
 Runs a heavy test command (full suite, Maven build, screenshot run) for the current git repo on an EC2 server instead of the Mac.
 Built 25/12/2026 at Pratham's request ("some general logic we built such that running tests on ec2 instance is easy for us").
 
-## Status: paused (25/12/2026, 10:44 PM IST)
+## Status: AWS side deleted (25/12/2026, about 11:15 PM IST)
 
-Pratham: "dont put this on devx server for now just keep the setup ready i will decicde later". The server `i-0c780e59a655be490`
-is **stopped** (not terminated), the Mac config is moved aside (`~/.config/remote-test/config.paused.json`), so `remote-test` answers
-exit 75 and `--fallback-local` runs on the Mac. No global hook is installed. While stopped it costs about USD 9.12 per month (100 GB gp3).
+Pratham: "make sure whatver we acreated gets deleted". Deleted in the DevX account and read back as gone: the server
+`i-0c780e59a655be490` (terminated) with its disk and network card, security group, route table, internet gateway, subnet, VPC,
+IAM role `remote-test` (inline policy `ssm-agent-only`) and instance profile. No snapshots or AWS key pairs were made. Nothing costs money now.
+The code stays here. On the Mac only the SSH key (`~/.config/remote-test/id_ed25519`) and the boto3 venv remain; the config file is removed,
+so `remote-test` answers exit 75 (unavailable) and `--fallback-local` runs on the Mac.
 
-**Start it again:**
-1. `mv ~/.config/remote-test/config.paused.json ~/.config/remote-test/config.json`
-2. `aws sso login --profile devx-consultancy-admin` if the login has expired.
-3. Run any job, for example `cd ~/Desktop/Repos/companyOS-base && ~/.local/bin/remote-test -- true`. It starts the server itself (1-2 minutes).
-4. `~/.local/share/remote-test/venv/bin/python infra/infra.py update-scripts` (pushes the latest `job.sh` and `idle-stop.sh`; the copy on the server predates the 25/12 review fixes).
-5. Hook (only with Pratham's yes): add `hooks/route-heavy.py` as a PreToolUse hook on Bash in `~/.claude/settings.json`.
+**Create it again (needs Pratham's yes for the AWS account, size and price):**
+1. `aws sso login --profile devx-consultancy-admin`
+2. `~/.local/share/remote-test/venv/bin/python infra/infra.py create` (makes the VPC, security group, role and server, and writes `~/.config/remote-test/config.json`). The DevX organisation policy needs the tags `Environment`, `Department`, `CreatedBy` (already in `infra.py`) and blocks new S3 buckets (not used).
+3. Wait about 8 minutes for the bootstrap (`/var/lib/remote-test/bootstrap-done` on the server), then run any job.
+4. Hook (only with Pratham's yes): add `hooks/route-heavy.py` as a PreToolUse hook on Bash in `~/.claude/settings.json`.
 
 **Base trial, 25/12 (stopped early on Pratham's word):** about 10 minutes in, 586 results (451 pass, 135 fail) from 30 test files. All 135 failures
 were in `scripts/`: `shadow-waiting` 70, `root-files` 36, `shadow-follow` 18, `setup-sh-bun` 4, `updater-tools` 2, `replay-requests` 2,

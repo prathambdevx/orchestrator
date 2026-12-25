@@ -54,4 +54,4 @@ EOF
 | `decision` | [topic, his exact words, how it is used] |
 | `message` | The commit title |
 
-`remote-test/` (not a check): runs a heavy test command on an EC2 server over SSM; paused since 25/12/2026, how to start it again is in `remote-test/README.md`.
+`remote-test/` (not a check): runs a heavy test command on an EC2 server over SSM; its AWS side was deleted on 25/12/2026; how to create it again is in `remote-test/README.md`.
