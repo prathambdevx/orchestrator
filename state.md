@@ -66,7 +66,6 @@ Last update: 25/12/2026, 10:01 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
-| 138 | Send Comet AWS message | Base | Send the new AWS message to Kaushal in #comet-devs, then delete yesterday's? Comet shares its AWS account and one database server with other clients: including the database shows that server's status, CPU and storage to Comet's bot. | Yes, send as drafted | Agents - Client | testing Comet's AWS access | *Yes, send as drafted // Yes, but leave out the database |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -843,6 +842,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 9:56 PM | Mail to Shivani | "ok send her this" | 25/12, said to Eshopbox about its draft in the STO/PO thread. |
 | 25/12, 10:01 PM | Handle IND-469996 (question 139) | "I choose: Darzi does all three steps the reply to store in that htread, but first tell me if store tried this themselves even once?" | His answer on the page, sent to Darzi |
 | 25/12, 10:01 PM | IND-469996 handling | "I choose: Darzi does all three steps; the reply to store in that thread, but first tell me if store tried this themselves even once" | Q139, 25/12, said to Darzi (message cut off in my copy). |
+| 25/12, 10:01 PM | Send Comet AWS message (question 138) | "I choose: Yes, send as drafted" | His answer on the page, sent to Agents - Client |
+| 25/12, 10:01 PM | Comet AWS message | "I choose: Yes, send as drafted" | Q138, 25/12, said to Agents - Client: send to Kaushal in #comet-devs, then delete the old one; database included. |
 
 Answers I gave (my reading, not his words):
 
@@ -1383,6 +1384,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:55 PM | Base | Sensory uses Retail OS Setup; allow several projects per client | His words to Base from the page. Panel should let an admin add multiple Pulse project ids per client. (Withdrawn: question 141.) |
 | 25/12, 9:56 PM | Eshopbox | He said send the reply to Shivani | 'ok send her this', said to Eshopbox from the page. Not confirmed sent yet. |
 | 25/12, 10:01 PM | Darzi | IND-469996: Darzi does all three steps | His answer to question 139, sent to Darzi. First tell him whether the store tried even once. Per 7:28 PM check: opened the screen 5:03 and 5:15, never submitted. |
+| 25/12, 10:01 PM | Base | Comet AWS message: send as drafted | His answer to question 138, sent to Agents - Client. Not confirmed sent yet. |
 
 ## Heavy jobs
 
