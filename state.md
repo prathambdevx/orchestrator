@@ -1285,6 +1285,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 12:53 PM | Base | TWT video test passed; five clients on v0.3.43 | TWT read the video in 95 s as 11 frames; main content right, small misses. Per admin panel heartbeats: TWT, Mokobara, Comet, Eume, Sensory on v0.3.43; BSC reports no version. |
 | 25/12, 1:00 PM | Base | Check catalogue auto-fill on client agents | Pratham from the page: Eume's agent posted in its devs channel; what about the others. Passed to Agents - Client (read-only). |
 | 25/12, 1:03 PM | Base | Shopify needs no client repo change | Per Base (from v0.3.43 code, not run live): reads as before; writes now possible with the same token after approval, if the token has write scope; TWT has Shopify off. Q121 closed: the fix is on the client servers with v0.3.43. (Withdrawn: question 121.) |
+| 25/12, 1:03 PM | Base | Catalogue state per client | 1:03 PM (Agents - Client): Eume and TWT filled; Mokobara and Comet built, not loaded (wait for updater restart); Sensory 0 added (backend in apps/backend; Base asked to open an issue). |
 
 ## Heavy jobs
 
