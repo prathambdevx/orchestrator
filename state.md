@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:17 PM IST.
+Last update: 25/12/2026, 2:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,6 +66,7 @@ Last update: 25/12/2026, 2:17 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 130 | Fix double send (#615) | Base | In a rare case one approved change (for example a refund) can reach the system twice, because Bun resends it when a reused connection drops. It is in every released version, and TWT already runs v0.3.43. May Base fix it now? A release still needs your word. | Yes, fix it now | Base | nothing; the risk stays until a release | *Yes, fix it now // Later |
+| 131 | Run /update in client repos | Base | May Agents - Client run /update to v0.3.43 in the client repos (one pull request each, nothing merged without you)? TWT is ready. Mokobara, Eume and Sensory need an AWS sign-in or Rachit; Comet needs a sign-in or Kaushal. This is needed before the old releases are deleted. | TWT now; ask Rachit and Kaushal for the rest | Agents - Client | deleting the old releases | *TWT now, ask Rachit and Kaushal for the rest // All five, I will sign in to AWS // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1302,6 +1303,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:12 PM | Base | Delete old releases, keep latest 3 | Pratham from the page. Passed to Base: list what goes and who still uses it, then delete only after his yes there (cannot be undone). |
 | 25/12, 2:14 PM | Base | Old releases: 22 to delete, awaiting his yes | v0.3.19-v0.3.40 to go; v0.3.41-43 stay; git tags and npm stay. First: /update in 5 client repos (VERSION files name old versions) and fix the removal script's login. No server runs a listed version. |
 | 25/12, 2:17 PM | Base | Mokobara AWS 14/14; catalogue filled | 2:15 PM: Mokobara bot's AWS checks all answered (not compared with AWS console); catalogue filled at Mokobara (2:10) and TWT; Comet not posted as of 2:13. |
+| 25/12, 2:24 PM | Base | /update in the five client repos: who and when | Needed before old releases are deleted. Servers already run v0.3.43; repos name older versions. TWT dry run clean. The other four need an AWS sign-in per account, or Rachit and Kaushal run it. Pull requests only. |
 
 ## Heavy jobs
 
