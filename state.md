@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:59 PM IST.
+Last update: 25/12/2026, 11:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1435,6 +1435,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:53 PM | Darzi | 17 conversion agents | Allowed 4 more in Inventory and Eshopbox (2 each) on top of 13. Mac ok at check: load 8, 52% free. |
 | 25/12, 10:54 PM | Darzi | Only dedicated sessions for tree conversion | His words to Darzi: don't use other sessions; new ones or Darzi Trees. Asked Darzi to move Inventory and Eshopbox work to Darzi Trees (up to 9 agents). |
 | 25/12, 10:59 PM | Darzi | Usage limit hit 10:56 PM; sessions told to resume | Darzi, Darzi Trees and Base stopped (message said reset 11:40 PM; he says the limit is back now). Told all three to resume their agents. |
+| 25/12, 11:01 PM | Darzi | Opened Darzi Trees 2 | 6 Opus agents; 22 tree agents in total (8 Darzi, 8 Trees, 6 Trees 2). Mac 69% free at start. |
 
 ## Heavy jobs
 
