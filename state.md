@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 12:32 PM IST.
+Last update: 25/12/2026, 12:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1280,6 +1280,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 11:42 AM | Base | v0.3.43 ready, waits for his word | 11:45 AM: all preparation done (per Base). Release needs his word in Base and npm approval. |
 | 25/12, 12:18 PM | Base | v0.3.43 releasing | Pratham said 'ok now release' in Base about 12:09 PM. Upload running; npm publish next (he approves in browser). Client roll-out not approved. |
 | 25/12, 12:32 PM | Base | v0.3.43 RELEASED | 12:33 PM: npm, GitHub (6 files, checksums match), admin panel list. No client rolled out; needs his yes in Base. Test server deleted. |
+| 25/12, 12:37 PM | Base | Send client test file to Rachit | Pratham from the page: send the test md file to Rachit in Mokobara devs with short bullets (AWS, screenshots, ...). Passed to Agents - Client; secret check before attaching. |
 
 ## Heavy jobs
 
