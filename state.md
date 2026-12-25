@@ -1347,6 +1347,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:20 PM | Darzi | FNFM fixed at the till 4:18 PM | Only FNFM refreshed (full sync failed with Shopify internal error); customer on list; store told 4:19 PM, not yet confirmed. 3:38 webhook never reached the till; cause unknown. His POS Super Admin user created. Tag and no-post fixes on branches, need his yes to merge. |
 | 25/12, 4:21 PM | Base | Are the Darzi-found issues being fixed? | Asked Base from the page. Per its 4:14 PM report: #620 and #621 start after #618 merges. |
 | 25/12, 4:23 PM | Darzi | POS tags: leave as is | His answer to question 135, sent to Darzi. |
+| 25/12, 4:23 PM | Base | #615 in review; #620/#621 next | #615 review, 7:15 PM; video 7:30; #620+#621 about 9:00 PM (rough). |
 
 ## Heavy jobs
 
