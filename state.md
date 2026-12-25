@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 4:21 PM IST.
+Last update: 25/12/2026, 4:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,7 +66,6 @@ Last update: 25/12/2026, 4:21 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
-| 135 | POS hand-over tags | Darzi | Should Darzi also tag you on POS problems (today it tags only Jinang and Kartik), and should Kartik be added to #pos-darzi-devs, where he is not a member? | Yes, both | Darzi | you hearing about POS hand-overs | *Yes, tag me and add Kartik // Tag me only // Leave as it is |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -830,6 +829,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 4:10 PM | Priority of the FNFM till sync | "and first this darzi needs to bfixed sync or whatever is needed" | 25/12. Priority only; the prod write still needs his yes in Darzi. |
 | 25/12, 4:11 PM | Sync FNFM on the till (question 134) | "is it possible for you to sync? do. u have access if yes then do so and reply in that thread as darzi" | His answer on the page, sent to Darzi |
 | 25/12, 4:11 PM | FNFM sync and reply | "is it possible for you to sync? do. u have access if yes then do so and reply in that thread as darzi" | Q134, 25/12, said to Darzi: sync if it has access, and reply in that one thread as Darzi. |
+| 25/12, 4:23 PM | POS hand-over tags (question 135) | "I choose: Leave as it is" | His answer on the page, sent to Darzi |
+| 25/12, 4:23 PM | POS hand-over tags | "I choose: Leave as it is" | Q135, 25/12: POS problems tag Jinang and Kartik only; do not add Kartik to #pos-darzi-devs. |
 
 Answers I gave (my reading, not his words):
 
@@ -1345,6 +1346,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:13 PM | Base | #621 lost developer tags | Base has it too, proven with a fake Slack; fixed with #620 after #618 merges. No times move. |
 | 25/12, 4:20 PM | Darzi | FNFM fixed at the till 4:18 PM | Only FNFM refreshed (full sync failed with Shopify internal error); customer on list; store told 4:19 PM, not yet confirmed. 3:38 webhook never reached the till; cause unknown. His POS Super Admin user created. Tag and no-post fixes on branches, need his yes to merge. |
 | 25/12, 4:21 PM | Base | Are the Darzi-found issues being fixed? | Asked Base from the page. Per its 4:14 PM report: #620 and #621 start after #618 merges. |
+| 25/12, 4:23 PM | Darzi | POS tags: leave as is | His answer to question 135, sent to Darzi. |
 
 ## Heavy jobs
 
