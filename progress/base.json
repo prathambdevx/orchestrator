@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "25/12, 10:08 PM IST",
+ "updated": "25/12, 10:45 PM IST",
  "release": "v0.3.43 is live. Merged, not released: Pulse token in the panel, #614-#618, #620, #621, #624, #626, video reader. A release needs your word.",
  "stages": [
   "Plan",
@@ -938,7 +938,7 @@
    "reviews": [],
    "etaAt": "2026-12-26T00:45:00+05:30",
    "state": "fixing",
-   "note": "Last fix round: 2 rare cases"
+   "note": "All fixes in; last comparison with main, then merge"
   },
   {
    "id": "pulse-projectid-panel",
