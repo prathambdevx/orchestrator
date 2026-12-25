@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 5:29 PM IST.
+Last update: 25/12/2026, 6:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1355,6 +1355,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:29 PM | Darzi | Merge both Darzi fixes together | His words to Darzi from the page. Covers the tag fix and the no-post fix, merged and live together once done. (Withdrawn: question 136.) |
 | 25/12, 5:20 PM | Base | Reviews found faults in #618, #614; new #624 (high) | #618 8 points (a yes could build the wrong change), 8:45 PM; #614 2 points, 7:15; #615 5:45. #624: on main a saving call can be listed as a free read (shared package); not checked on live clients. #620/#621 about 10:15 PM. |
 | 25/12, 5:29 PM | Base | #624 check: TWT has 2 free reads that can change a number | TWT: GET loyalty-points/{id} and loyalty-transactions/{id} can reset a customer's stored points total with no approval (old saved list). Mokobara, Eume, Comet: none. Servers' own lists not read. #615, #616, #617 merged, not released. |
+| 25/12, 6:00 PM | Darzi | Both Darzi hand-over fixes live | Live 5:57 PM (58b9f213), merged on his yes; 576 tests pass, server active. No real case seen yet. Store has not replied since 4:19; code ends 11:30 PM. |
 
 ## Heavy jobs
 
