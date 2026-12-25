@@ -65,7 +65,8 @@ def goes_to_server(cmd, cwd):
 
 ENV = re.compile(r"^[A-Z_][A-Z0-9_]*=\S*$")
 # Need git history or the git-ignored private deny list, which the copy does not have: always on the Mac (Base, 26/12).
-MAC_ONLY = re.compile(r"scripts/gates|no-company-data|mentions\.test|boot\.test|event-names\.test|sync\.test")
+MAC_ONLY = re.compile(r"scripts/gates|no-company-data|mentions\.test|boot\.test|event-names\.test|sync\.test"
+                      r"|root-files|setup-sh-|updater-tools|route-check")  # last line: root-only release checks (Base 26/12)
 
 
 def heavy(core, where):

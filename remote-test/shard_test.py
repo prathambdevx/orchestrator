@@ -126,6 +126,9 @@ def main(argv):
     def run(k, group):
         tmp = tempfile.mkdtemp(prefix=f"shard{k}-")
         env = dict(os.environ, **env_add, TMPDIR=tmp)
+        if os.environ.get("REMOTE_TEST_JOB"):  # server: each group also gets its own HOME (Base 26/12); the Mac keeps the real one
+            os.makedirs(os.path.join(tmp, "home"), exist_ok=True)
+            env["HOME"] = os.path.join(tmp, "home")
         p = subprocess.run(["bun", "test", *opts, *group], env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
         out = p.stdout.decode("utf-8", "replace")
         ran = re.findall(r"Ran \d+ tests? across (\d+) files?", out)
