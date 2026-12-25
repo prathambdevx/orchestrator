@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 3:57 PM IST.
+Last update: 25/12/2026, 3:58 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1327,6 +1327,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:53 PM | Base | Catalogue in client repos? (TWT, Sensory, Mokobara) | Pratham from the page. Passed to Agents - Client (read-only). |
 | 25/12, 3:54 PM | Base | Catalogue in client repos | TWT: in repo and server. Mokobara: repo almost empty (2 reads), server 91 reads/150 writes/14 deletes per its post. Sensory: neither (#614). Server fill stays on server by design. TWT PR #2 open; Mokobara main already on v0.3.43. |
 | 25/12, 3:57 PM | Base | Catalogue note to Rachit: send | He saw the draft and wrote 'ok send this draft'. Passed to Agents - Client to post in Mokobara devs; not confirmed sent yet. |
+| 25/12, 3:58 PM | Base | Check Eume board catalogue; tests resume | Eume /catalogue check passed to Agents - Client (read-only). Base may run tests again, one at a time (about 4:01 PM). |
 
 ## Heavy jobs
 
