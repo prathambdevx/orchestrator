@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "25/12/2026, 7:01 AM IST",
- "release": "Releasing v0.3.43 (your word in Base about 12:09 PM). Built, signed, tried on the test box, tag pushed (5ed054976). Now: upload to GitHub, then npm publish (you approve in the browser), then the panel's version list. Client roll-out: not approved, needs your separate yes. Release after this: the video reader's memory limit.",
+ "release": "v0.3.43 is released 25/12 about 12:33 PM IST (npm, GitHub, admin panel version list). Not rolled out to any client yet: needs your yes in Base (suggested first: Mokobara, Eume, Comet). Release after this: the video reader's memory limit.",
  "stages": [
   "Plan",
   "Build",
@@ -750,6 +750,6 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "eta": "Releasing v0.3.43 now",
+ "eta": "Released v0.3.43. Time left: 0",
  "etaAt": ""
 }
