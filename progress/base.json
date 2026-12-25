@@ -1,7 +1,7 @@
 {
   "title": "Base loops · progress",
   "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
-  "updated": "25/12/2026, 6:14 AM IST",
+  "updated": "25/12/2026, 6:34 AM IST",
   "release": "Next big release (live: v0.3.42). Release prep done: notes draft, instruction length measured (TWT 17% shorter, others 2 to 4% longer), live speed fix in main. Left: read all client skills, check the merged result, admin panel event list, full test suite, Linux check, final notes. Ready for your word about 10:15 AM IST (estimate). Release after this: the video reader's memory limit.",
   "stages": [
     "Plan",
@@ -619,7 +619,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "Clash with the UAT rule; one fix",
+      "stageNote": "3 rare cases; works on test site",
       "issues": [
         {
           "n": 0,

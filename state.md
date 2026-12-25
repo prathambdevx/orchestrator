@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 6:31 AM IST.
+Last update: 25/12/2026, 6:34 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1261,6 +1261,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 6:11 AM | Darzi | 118 live on Darzi | Live 6:10 AM 25/12 (1331262f), per Darzi: a plan that has not run no longer ends Completed after an answer that changes nothing; service active, 0 restarts. 119 (video) in final check, not live. Q117, 120, 127 wait. |
 | 25/12, 6:14 AM | Base | Overall 10:15 | Pulse 7:25: from a test-site thread, 'create a Pulse card' would be refused after merging with the UAT rule; one fix then merge. Skills 8:15 (19 of 25 checked). |
 | 25/12, 6:31 AM | Darzi | 119 live on Darzi | Video reading live 6:30 AM 25/12 (68d2147d), per Darzi; not yet proven on a real store video, Darzi checks the first one. Q117, 120, 127 wait. |
+| 25/12, 6:34 AM | Base | Pulse: 3 rare fixes, 7:25 | UAT clash fixed; works on the Pulse test site. Fixing 3 rare cases, then merge. Skills 8:15, overall 10:15. |
 
 ## Heavy jobs
 
