@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 1:03 PM IST.
+Last update: 25/12/2026, 1:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1286,6 +1286,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 1:00 PM | Base | Check catalogue auto-fill on client agents | Pratham from the page: Eume's agent posted in its devs channel; what about the others. Passed to Agents - Client (read-only). |
 | 25/12, 1:03 PM | Base | Shopify needs no client repo change | Per Base (from v0.3.43 code, not run live): reads as before; writes now possible with the same token after approval, if the token has write scope; TWT has Shopify off. Q121 closed: the fix is on the client servers with v0.3.43. (Withdrawn: question 121.) |
 | 25/12, 1:03 PM | Base | Catalogue state per client | 1:03 PM (Agents - Client): Eume and TWT filled; Mokobara and Comet built, not loaded (wait for updater restart); Sensory 0 added (backend in apps/backend; Base asked to open an issue). |
+| 25/12, 1:05 PM | Base | Issue #614 for Sensory catalogue | Open, not built: reader looks for Medusa/Strapi backend only at repo top. Bot keeps standard Medusa calls, not Sensory's own. 0 reads unexplained. Building needs his word in Base. |
 
 ## Heavy jobs
 
