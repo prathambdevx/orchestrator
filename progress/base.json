@@ -317,22 +317,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 3 checks the fixes",
+   "stageNote": "One common rule for all cases being built",
    "issues": [
     {
      "n": 630,
      "t": "Re-check and tell the store",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: checking the round-2 fixes"
+    "Review round 3: fixing 3 harmful, 3 minor (all rare)"
    ],
-   "state": "review",
-   "note": "Round 3 checks the fixes",
-   "etaAt": "2026-12-26T04:30:00+05:30",
-   "round": "Review round 3: checking the round-2 fixes"
+   "state": "fixing",
+   "note": "One common rule for all cases being built",
+   "etaAt": "2026-12-26T06:30:00+05:30",
+   "round": "Review round 3: fixing 3 harmful, 3 minor (all rare)"
   },
   {
    "id": "creds-hang-words",
