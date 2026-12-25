@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 9:37 AM IST.
+Last update: 25/12/2026, 10:25 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,7 +66,6 @@ Last update: 25/12/2026, 9:37 AM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
-| 128 | Approve AWS login | Base | Approve the AWS login in the browser tab (devx-consultancy-admin). Base needs it for the release's Linux check. If the page timed out, run: aws sso login --profile devx-consultancy-admin. This is a login only, not a release approval. By about 9:30 keeps the 10:45 estimate. | Approve it | Base | Linux check of the release | *Done // I cannot now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1273,6 +1272,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 8:56 AM | Base | Last whole-release check running | One Opus reviewer over everything merged since 3:31 PM yesterday (up to 60 min), plus old-vs-new comparison. 10:45 holds if clean and AWS login by about 9:30. |
 | 25/12, 9:17 AM | Base | Only the Linux check left | All merged and signed off; full tests no product bug; old-vs-new intended. Waits for his AWS login; 10:45 if by about 9:30. Release needs his word and npm approval. |
 | 25/12, 9:37 AM | Base | AWS login not done by 9:30 | Linux check still waits; finish time now moves with the login. |
+| 25/12, 10:25 AM | Base | AWS login done 10:25; Linux check starts | He said 'continue whatever is left'; the Orchestrator reopened the approval page, he approved. Base told to run the Linux check. Ready about 11:40. (Withdrawn: question 128.) |
 
 ## Heavy jobs
 
