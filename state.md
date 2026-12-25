@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 7:59 AM IST.
+Last update: 25/12/2026, 8:35 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,6 +66,7 @@ Last update: 25/12/2026, 7:59 AM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 121 | Lower the live Shopify risk now | Base | The live version on Mokobara, Eume and Comet can let a specially written query change Shopify without approval, if the token has write scopes. Until the release reaches them, should their Shopify apps be checked and set to read scopes only? And roll the release out to these three first. | Yes: check the scopes now, roll out to these three first | Base | the live risk stays until the release | *Yes, check scopes and roll out to them first // Only roll out to them first // Leave it until the release |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
+| 128 | Approve AWS login | Base | Approve the AWS login in the browser tab (devx-consultancy-admin). Base needs it for the release's Linux check. If the page timed out, run: aws sso login --profile devx-consultancy-admin. This is a login only, not a release approval. By about 9:30 keeps the 10:45 estimate. | Approve it | Base | Linux check of the release | *Done // I cannot now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1267,6 +1268,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 7:37 AM | Base | Full suite slow; 10:15 | Full suite since 7:12, rough end 8:15; no other heavy job. Ready about 10:15. |
 | 25/12, 7:55 AM | Base | Full suite stopped by the Mac memory guard | mem-guard (launchd, mac-cleanup --memory) stopped bun test 23943 at 7:54: 10,240 MB, limit 9 GB. Base reruns in small groups (under about 1.5 GB each). Some tests had failed; results not known yet. |
 | 25/12, 7:59 AM | Base | Full suite in 77 groups; 10:45 | Failures checked so far are outdated tests, not product bugs; fixes on a branch, go to main after the run. One slow script test to repeat. 10 GB cause not looked at yet. |
+| 25/12, 8:35 AM | Base | AWS login needed for the Linux check | Profile devx-consultancy-admin expired; Base opened the approval page. Login by about 9:30 keeps 10:45. 45 of 77 test groups done, no product bug; admin panel event list merged and live (per Base). |
 
 ## Heavy jobs
 
