@@ -845,6 +845,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:01 PM | Send Comet AWS message (question 138) | "I choose: Yes, send as drafted" | His answer on the page, sent to Agents - Client |
 | 25/12, 10:01 PM | Comet AWS message | "I choose: Yes, send as drafted" | Q138, 25/12, said to Agents - Client: send to Kaushal in #comet-devs, then delete the old one; database included. |
 | 25/12, 10:04 PM | Darzi permission blocks | "ok go ahead and do this and reply as darzi once done, and next time make sure darzi does this on its own and all the proceudres and our rules which blocks darzi from doing this where it says it doesnt have permission remove that logic eveyrwhere because anyway every delete /cancel would need my approval in approval channel right" | 25/12, said to Darzi. My reading: remove blocks only where an approval click still gates the action. |
+| 25/12, 10:04 PM | Follow-up mail to Shivani | "ok send this as well" | 25/12, said to Eshopbox. |
 
 Answers I gave (my reading, not his words):
 
@@ -1388,6 +1389,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:01 PM | Base | Comet AWS message: send as drafted | His answer to question 138, sent to Agents - Client. Not confirmed sent yet. |
 | 25/12, 10:02 PM | Base | Comet AWS message sent | Posted 10:02 PM in #comet-devs, old one deleted. Next: 14 AWS checks when Kaushal says done. |
 | 25/12, 10:04 PM | Darzi | Do IND-469996 and remove permission blocks | His words to Darzi: do it, reply as Darzi; make Darzi do this itself next time and remove the no-permission logic, since delete/cancel need approval. Asked Darzi to verify every unblocked action really waits for his click. |
+| 25/12, 10:04 PM | Eshopbox | Send the follow-up too | 'ok send this as well', said to Eshopbox about the follow-up mail. Not confirmed sent. |
 
 ## Heavy jobs
 
