@@ -66,6 +66,7 @@ Last update: 25/12/2026, 4:09 PM IST.
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
+| 134 | Sync FNFM on the till | Darzi | A store cannot apply the FNFM code: the till's list misses a customer added at 3:38 PM, and the code ends at 11:30 PM today. Sync it now? Either press sync in POS admin, Coupons, or have Uzma save FNFM once more in Shopify. | Press sync in POS admin, Coupons | Darzi | the store's discount today | *I will press sync // Ask Uzma to save FNFM again // Let Darzi do it |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1334,6 +1335,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 4:00 PM | Base | Eume board login still refused | Three email spellings refused with the shared password; stopped. Needs his sign-in in the work Chrome profile, or a new login from Rachit (draft ready, not sent). |
 | 25/12, 4:06 PM | Darzi | 'Passed to developers' but no developer message (FNFM thread) | Pratham from the page: find why, fix, ask Base if it has it too. Sent to Darzi (urgent) and Base about 4:08 PM. |
 | 25/12, 4:09 PM | Base | #620: hand-over claimed with no developer post | Base has a smaller form: some wordings send with no developer post. Darzi's exact sentence is safe in base. Fix starts after #618 merges. Frequency on live clients not checked. |
+| 25/12, 4:09 PM | Darzi | FNFM hand-over: cause found; till needs a sync today | Post went to #pos-darzi-devs at 4:02 PM, not desk-devs; a Darzi bug removed its tags at 4:04. Till's FNFM list (3:36 PM) misses one customer added 3:38. Code ends 11:30 PM today; nightly refresh 3 AM. Why the webhook was missed is unknown. |
 
 ## Heavy jobs
 
