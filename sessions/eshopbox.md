@@ -1,8 +1,8 @@
 # Eshopbox
 
-Updated 25/12/2026, 9:50 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 25/12/2026, 10:20 PM IST, from the session's report. Questions: see `state.md` by number.
 
-- **Current work:** reads Shivani's reply on STO/PO, continues build and testing, updates the page.
+- **Current work:** builds a remote-test command and hook so heavy tests run on an EC2 server.
 - **Last result:** 7:37 PM: the retry fix for stuck Eshopbox items is live.
 - **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
 - **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
