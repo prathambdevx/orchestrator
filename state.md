@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:01 PM IST.
+Last update: 25/12/2026, 10:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1385,6 +1385,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 9:56 PM | Eshopbox | He said send the reply to Shivani | 'ok send her this', said to Eshopbox from the page. Not confirmed sent yet. |
 | 25/12, 10:01 PM | Darzi | IND-469996: Darzi does all three steps | His answer to question 139, sent to Darzi. First tell him whether the store tried even once. Per 7:28 PM check: opened the screen 5:03 and 5:15, never submitted. |
 | 25/12, 10:01 PM | Base | Comet AWS message: send as drafted | His answer to question 138, sent to Agents - Client. Not confirmed sent yet. |
+| 25/12, 10:02 PM | Base | Comet AWS message sent | Posted 10:02 PM in #comet-devs, old one deleted. Next: 14 AWS checks when Kaushal says done. |
 
 ## Heavy jobs
 
