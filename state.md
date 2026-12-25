@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:21 PM IST.
+Last update: 25/12/2026, 10:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -850,6 +850,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:09 PM | Darzi permission wording and threshold | "so just remove the part where darzi says it doesnt have permission, for this ticket next time make sure darzi doesnt say i dont have permission , if its 60 or mroe it does it on its own, confifence threshold of ours , otherwise it sends for approval, simply logic" | 25/12, said to Darzi. |
 | 25/12, 10:10 PM | Refund method and reason | "Also darzi never has to do this part, the customer get a credit note or money back, and what is the reason? , whether customer getsrefund credit note or not is for the customer suport team eg and for that theres a different channel store credit, so darzi should only work till brining status till initate refund stahts it" | 25/12, said to Darzi. Answers question 144. |
 | 25/12, 10:20 PM | Run heavy tests on EC2 | "ok then do this quickly so we can start working fast" | 25/12, after my suggestion. Yes to build; creating the server still needs his yes with the price. |
+| 25/12, 10:22 PM | Where the test server lives | "create it on bsc-enigma aws server not devx consultany" | 25/12. BSC pays; non-BSC code would run there (said to him once). |
 
 Answers I gave (my reading, not his words):
 
@@ -1401,6 +1402,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:12 PM | Darzi | Convert 10 procedures to tree format + progress page | Pratham from the page. Sent to Darzi. Sending conversions to the brain needs his yes there. |
 | 25/12, 10:20 PM | Eshopbox | Build the EC2 test server setup | Pratham from the page. Given to Eshopbox as the free session (my choice). Needs his yes there on account, size and price before anything is created. |
 | 25/12, 10:21 PM | Darzi | IND-469996 done; 10 tree conversions started | Refund raised and shirt restocked (scores 89, 92), item at Initiate Refund, store told. Trees 54 of 109; converting 74,75,66,46,79,53,76,67,18,22; about two 5-hour usage windows. |
+| 25/12, 10:22 PM | Eshopbox | Test server goes in the BSC Enigma AWS account | His words from the page, passed to Eshopbox. |
 
 ## Heavy jobs
 
