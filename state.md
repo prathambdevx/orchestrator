@@ -1329,6 +1329,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:57 PM | Base | Catalogue note to Rachit: send | He saw the draft and wrote 'ok send this draft'. Passed to Agents - Client to post in Mokobara devs; not confirmed sent yet. |
 | 25/12, 3:58 PM | Base | Check Eume board catalogue; tests resume | Eume /catalogue check passed to Agents - Client (read-only). Base may run tests again, one at a time (about 4:01 PM). |
 | 25/12, 3:59 PM | Base | Eume board login refused | 2 tries refused (password shared without an email); stopped to avoid a 15-minute lock. Catalogue per 12:58 post: 57 reads, 91 writes, 7 deletes, 15 left out. Needs the exact email, or he signs in in the work Chrome profile. |
+| 25/12, 3:59 PM | Base | Catalogue note sent to Rachit | Posted 3:59 PM in #mokobara-devs on his own yes. Waiting on him in Agents - Client: /update messages to Rachit and Kaushal, merge of TWT PR #2, 11 TWT data checks that are off, Eume board email. |
 
 ## Heavy jobs
 
