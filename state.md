@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:02 PM IST.
+Last update: 25/12/2026, 10:04 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -844,6 +844,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 25/12, 10:01 PM | IND-469996 handling | "I choose: Darzi does all three steps; the reply to store in that thread, but first tell me if store tried this themselves even once" | Q139, 25/12, said to Darzi (message cut off in my copy). |
 | 25/12, 10:01 PM | Send Comet AWS message (question 138) | "I choose: Yes, send as drafted" | His answer on the page, sent to Agents - Client |
 | 25/12, 10:01 PM | Comet AWS message | "I choose: Yes, send as drafted" | Q138, 25/12, said to Agents - Client: send to Kaushal in #comet-devs, then delete the old one; database included. |
+| 25/12, 10:04 PM | Darzi permission blocks | "ok go ahead and do this and reply as darzi once done, and next time make sure darzi does this on its own and all the proceudres and our rules which blocks darzi from doing this where it says it doesnt have permission remove that logic eveyrwhere because anyway every delete /cancel would need my approval in approval channel right" | 25/12, said to Darzi. My reading: remove blocks only where an approval click still gates the action. |
 
 Answers I gave (my reading, not his words):
 
@@ -1386,6 +1387,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:01 PM | Darzi | IND-469996: Darzi does all three steps | His answer to question 139, sent to Darzi. First tell him whether the store tried even once. Per 7:28 PM check: opened the screen 5:03 and 5:15, never submitted. |
 | 25/12, 10:01 PM | Base | Comet AWS message: send as drafted | His answer to question 138, sent to Agents - Client. Not confirmed sent yet. |
 | 25/12, 10:02 PM | Base | Comet AWS message sent | Posted 10:02 PM in #comet-devs, old one deleted. Next: 14 AWS checks when Kaushal says done. |
+| 25/12, 10:04 PM | Darzi | Do IND-469996 and remove permission blocks | His words to Darzi: do it, reply as Darzi; make Darzi do this itself next time and remove the no-permission logic, since delete/cancel need approval. Asked Darzi to verify every unblocked action really waits for his click. |
 
 ## Heavy jobs
 
