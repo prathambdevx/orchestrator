@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:32 PM IST.
+Last update: 25/12/2026, 3:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1308,6 +1308,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:29 PM | Base | Test-channel thread: repeated 'would post in devs' and one devs post per issue | Pratham to Base from the page, with a screenshot: say what would be posted in devs only on the first message; one devs post per issue per thread, a new one only for a different issue. If it does not work so, raise a GitHub issue and fix. |
 | 25/12, 2:31 PM | Base | New loop #618: one devs post per problem | Fix in build, about 7:00 PM. Pulse finish 4:30 PM. Release cleanup: he chose to keep only v0.3.43 (24 to delete), nothing deleted; Base waits on now or after /update. |
 | 25/12, 2:32 PM | Base | Delete old releases: now or after /update | He chose to keep only v0.3.43 (24 to delete). Base asked when; no answer yet. |
+| 25/12, 3:01 PM | Base | Example of a new test conversation after the fixes | Pratham to Base from the page: show how a new test-channel conversation would look when something is for the developers (code change etc.). |
 
 ## Heavy jobs
 
