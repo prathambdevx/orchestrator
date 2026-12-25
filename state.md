@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:34 PM IST.
+Last update: 25/12/2026, 10:37 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1418,6 +1418,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:33 PM | Darzi | Trees 74 and 66 ready; a refund-step question | Converting 75, 46, 53, 79, 67; then 76, 18, 22. Nothing on the test server. (Withdrawn: question 149.) |
 | 25/12, 10:34 PM | Darzi | Converted procedures that pass go live without asking | His words to Darzi from the page. Covers 74, 66 and the rest of the 10. (Withdrawn: question 150.) |
 | 25/12, 10:34 PM | Darzi | Darzi may move to Initiate Refund itself | Yes once Eshopbox shows the parcel is back; also when a store asks for Initiate Refund. (Withdrawn: question 151.) |
+| 25/12, 10:37 PM | Darzi | Exchange cases must not go to Initiate Refund | His question from the page. Asked Darzi to check and cover it. |
 
 ## Heavy jobs
 
