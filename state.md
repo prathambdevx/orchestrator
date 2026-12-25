@@ -1331,6 +1331,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 3:59 PM | Base | Eume board login refused | 2 tries refused (password shared without an email); stopped to avoid a 15-minute lock. Catalogue per 12:58 post: 57 reads, 91 writes, 7 deletes, 15 left out. Needs the exact email, or he signs in in the work Chrome profile. |
 | 25/12, 3:59 PM | Base | Catalogue note sent to Rachit | Posted 3:59 PM in #mokobara-devs on his own yes. Waiting on him in Agents - Client: /update messages to Rachit and Kaushal, merge of TWT PR #2, 11 TWT data checks that are off, Eume board email. |
 | 25/12, 4:00 PM | Base | Eume board email given | He gave Rachit's email (likely devxlabs.ai; he typed devslabs). Passed to Agents - Client to retry once. |
+| 25/12, 4:00 PM | Base | Eume board login still refused | Three email spellings refused with the shared password; stopped. Needs his sign-in in the work Chrome profile, or a new login from Rachit (draft ready, not sent). |
 
 ## Heavy jobs
 
