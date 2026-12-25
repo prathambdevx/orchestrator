@@ -801,7 +801,7 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
+   "stage": "Review",
    "stageNote": "Also: say 'would post in devs' once",
    "issues": [
     {
@@ -813,8 +813,8 @@
    "confidence": [],
    "reviews": [],
    "etaAt": "2026-12-25T19:30:00+05:30",
-   "state": "building",
-   "note": "Code written, tests running; then review and final check"
+   "state": "review",
+   "note": "Simulated run clean; checking one slow test"
   },
   {
    "id": "change-sent-once",
