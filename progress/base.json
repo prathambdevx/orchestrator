@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 3:09 AM IST",
+ "updated": "26/12, 3:10 AM IST",
  "release": "v0.3.43 is live. 11 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -341,32 +341,32 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing 1 finding and the memory limit",
+   "stageNote": "No open finding now",
    "issues": [
     {
      "n": 609,
      "t": "#609",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 611,
      "t": "#611",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 625,
      "t": "part of #625",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2 done: fixing 1 harmful + memory limit"
+    "Review round 3: checking the round-2 fixes"
    ],
-   "state": "fixing",
-   "note": "Fixing 1 finding and the memory limit",
-   "etaAt": "2026-12-26T03:30:00+05:30",
-   "round": "Review round 2 done: fixing 1 harmful + memory limit"
+   "state": "review",
+   "note": "No open finding now",
+   "etaAt": "2026-12-26T04:00:00+05:30",
+   "round": "Review round 3: checking the round-2 fixes"
   },
   {
    "id": "settings-from-slack",
