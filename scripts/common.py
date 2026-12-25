@@ -212,8 +212,21 @@ def running_agents(session_id, window):
                     continue
         except (OSError, ValueError, AttributeError):
             pass
+        if stopped(f):
+            continue
         out.append(f)
     return out
+
+
+def stopped(path):
+    """True when the transcript's last entry is a stop by hand, which never sets `finished`."""
+    try:
+        with open(path, "rb") as fh:
+            fh.seek(max(0, os.path.getsize(path) - 4096))
+            lines = fh.read().splitlines()
+    except OSError:
+        return False
+    return bool(lines) and b"[Request interrupted by user" in lines[-1]
 
 
 def vm_free_gb(text):
