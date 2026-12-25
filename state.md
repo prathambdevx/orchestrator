@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 10:50 AM IST.
+Last update: 25/12/2026, 11:42 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1276,6 +1276,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 10:27 AM | Base | Full suite restarted on the final commit | 8:55 run was on 64440f76d, before 46112bc60 and 57fc15bef. Rerun on 57fc15bef since about 10:29, expected 11:15; Linux check running; all done about 11:40. He releases after; release needs his word in Base. |
 | 25/12, 10:50 AM | Base | Chrome tab closed; suite resumed | A Chrome tab had grown to 13 GB and the suite was paused about 10:32-10:50. Resumed. Linux check running. About 11:55. |
 | 25/12, 10:50 AM | Base | Linux check nearly done; noon | No new failure vs v0.3.42 (2 sandbox checks and 3 tests fail on both). Full suite 1 of 77 groups, ends about 11:50. Release notes after. Ready about 12:00. |
+| 25/12, 11:42 AM | Base | v0.3.43 ready, waits for his word | 11:45 AM: all preparation done (per Base). Release needs his word in Base and npm approval. |
 
 ## Heavy jobs
 
