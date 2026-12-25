@@ -755,7 +755,7 @@
    "branch": "",
    "level": "L4",
    "active": true,
-   "stage": "Review",
+   "stage": "Sign-off",
    "stageNote": "Panel done; base in review",
    "issues": [
     {
@@ -766,7 +766,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T16:30:00+05:30"
+   "etaAt": "2026-12-25T15:45:00+05:30",
+   "state": "signoff",
+   "note": "Sign-off passed; 3 small points and one large-call answer being fixed, then merge"
   },
   {
    "id": "say-reply-rules",
@@ -790,7 +792,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T18:00:00+05:30"
+   "etaAt": "2026-12-25T18:00:00+05:30",
+   "state": "building",
+   "note": "Simulated runs; then one review and a final check"
   },
   {
    "id": "one-devs-post",
@@ -809,7 +813,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-25T19:00:00+05:30"
+   "etaAt": "2026-12-25T19:00:00+05:30",
+   "state": "building",
+   "note": "Code written, tests running; then review and final check"
   }
  ],
  "eta": "All current items merged about 7:00 PM IST (estimate)",
