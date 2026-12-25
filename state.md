@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 9:17 AM IST.
+Last update: 25/12/2026, 9:37 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1272,6 +1272,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 8:55 AM | Base | Full suite done 8:55 | 1,528 files; 18,349 passed, 27 failed; checked failures are outdated tests (fixed on main 46112bc60) or tests disturbing each other; 2 being checked. Old-vs-new comparison running. Linux check waits for the AWS login. |
 | 25/12, 8:56 AM | Base | Last whole-release check running | One Opus reviewer over everything merged since 3:31 PM yesterday (up to 60 min), plus old-vs-new comparison. 10:45 holds if clean and AWS login by about 9:30. |
 | 25/12, 9:17 AM | Base | Only the Linux check left | All merged and signed off; full tests no product bug; old-vs-new intended. Waits for his AWS login; 10:45 if by about 9:30. Release needs his word and npm approval. |
+| 25/12, 9:37 AM | Base | AWS login not done by 9:30 | Linux check still waits; finish time now moves with the login. |
 
 ## Heavy jobs
 
