@@ -792,8 +792,8 @@
    "confidence": [],
    "reviews": [],
    "etaAt": "2026-12-25T19:30:00+05:30",
-   "state": "fixing",
-   "note": "One blocking point from the final check"
+   "state": "signoff",
+   "note": "Signed off; waits for its simulated run, then merge"
   },
   {
    "id": "one-devs-post",
@@ -835,7 +835,7 @@
    "reviews": [],
    "etaAt": "2026-12-25T19:30:00+05:30",
    "state": "signoff",
-   "note": "Review clean; simulated run and final check left"
+   "note": "Signed off; waits for its simulated run, then merge"
   },
   {
    "id": "catalogue-subfolder",
