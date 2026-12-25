@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 25/12/2026, 2:12 PM IST.
+Last update: 25/12/2026, 2:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1300,6 +1300,7 @@ Answers I gave (my reading, not his words):
 | 25/12, 2:02 PM | Base | Fix Rachit's issues 616, 617 and the long reply | Pratham to Base from the page, with a screenshot: fix #616 and #617; also the bot sent Rachit a long paragraph, not following that channel's reply rules. |
 | 25/12, 2:04 PM | Base | New loop: reply rules, #616, #617 | Building (fix/say-reply-rules-and-times), about 6:00 PM. Pulse parts passed together on Pulse's test site 2:00 PM. Next release needs his word. |
 | 25/12, 2:12 PM | Base | Delete old releases, keep latest 3 | Pratham from the page. Passed to Base: list what goes and who still uses it, then delete only after his yes there (cannot be undone). |
+| 25/12, 2:14 PM | Base | Old releases: 22 to delete, awaiting his yes | v0.3.19-v0.3.40 to go; v0.3.41-43 stay; git tags and npm stay. First: /update in 5 client repos (VERSION files name old versions) and fix the removal script's login. No server runs a listed version. |
 
 ## Heavy jobs
 
