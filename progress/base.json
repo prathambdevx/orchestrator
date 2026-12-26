@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Both points are fixed; checking the new tests fail on the old code",
+   "stageNote": "Re-running the checks on the new commit",
    "issues": [
     {
      "n": "-",
@@ -685,11 +685,11 @@
     "Round 4"
    ],
    "state": "fixing",
-   "note": "Both points are fixed; checking the new tests fail on the old code",
+   "note": "Re-running the checks on the new commit",
    "round": "Round 4",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T22:45:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "fixing"
   },
   {
