@@ -55,3 +55,5 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - Deck: `~/Desktop/HTML View/tests-cores-memory-deck/tests-cores-memory.html`.
 - **Final run (Base's rule, 26/12):** from the companyOS-base checkout, `~/Desktop/Repos/orchestrator/remote-test/final-run <out folder>`. It runs `test:full` with 8 groups, then each failed or unrun file alone; `FINAL-FAILED` lines are the findings. Accepted: autocat.e2e, shadow-follow, shadow-waiting, codefix/shadow (and whatever new list Base sends); bundle-shapes counts from the Mac.
 - 26/12 about 12:12 PM: worktrees get git history (repo name from the common git dir), merge-base works; job.sh has 6 slots (deployed). Flow page: ~/Desktop/HTML View/mac-to-test-server.html
+- Routing alarm: `python3 -I route_check.py` (exit 1 + one line: hook not set up, or a session's latest heavy run of the last hour ran on the Mac). Run by the Orchestrator's Mac guard.
+- TLA jar for Base's updater model check: `/srv/cache/tla/tla2tools-1.8.0.jar` (sha256 28db9aef..., copied 26/12; copy again after a rebuild of the server).
