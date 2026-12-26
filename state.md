@@ -382,6 +382,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:52 PM | Base | #651 raised | All five agents healthy. #651 (lookups wait for Approve on one live client) waits for his go. |
 | 26/12, 1:55 PM | Base | #651 corrected; one question for three issues | #651 is not urgent (a person can list the read by hand). Teaching without learn is finished, in its last full check. (Withdrawn: question 181.) (Withdrawn: question 182.) |
 | 26/12, 2:03 PM | Darzi | Tree-only rule ready | Passed final review, not live. Joggers (IND-473112) not sent yet: the resend step is being fixed, then one plan for him to approve. |
+| 26/12, 2:03 PM | Base | Project Creds/Docs canvas | Sent to Agents - Client: Word template plus canvas in devx os internal, clients Ugaao, Knya, Asaya, Moxie. No channel message; no real secrets. |
 
 ## Heavy jobs
 
