@@ -1118,6 +1118,23 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T05:45:00+05:30"
+  },
+  {
+   "id": "keep-answers",
+   "badge": "675",
+   "name": "Sheets and answers from operations are kept (#675)",
+   "title": "Sheets and answers from operations are kept (#675)",
+   "branch": "keep-answers",
+   "level": "L3",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "Waiting for a free agent. Sheets about 6:30 AM, questions and procedures about 9:30 AM",
+   "stageNote": "Waiting for a free agent. Sheets about 6:30 AM, questions and procedures about 9:30 AM",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-27T09:30:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
