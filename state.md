@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:42 AM IST.
+Last update: 27/12/2026, 2:46 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -303,6 +303,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:35 AM | #674 folder cleanup | "'i agree with this ... it only rmeoves after ticket is done or theres no acitvity for 24hours' (page f162cb39, 27/12)" | Keep folders between runs; remove only when the ticket is done or after 24 hours with no activity. |
 | 27/12, 2:36 AM | Learning gap issue | "'ask base to start this fix, and i want that issue raised ... about learning gap, whether script gets saved or not' (page 7363fd61, 27/12)" | #674 is built now; the learning gap gets its own issue, not built yet. |
 | 27/12, 2:41 AM | Start #675 | "'ok starrt 675 as well ... ask base if it has any idea for ops channel' (page caf4adb8, 27/12)" | Build #675; Base proposes how operations threads use and grow procedures without becoming tickets. |
+| 27/12, 2:46 AM | Procedures decided by the agent | "'it shouldnt as kprocedure whether to make somehtin procedure or not, our agent should be smart enough to do that on its own' (page c8dab264, 27/12)" | No yes to create or amend a learned procedure, no fixed second-ask rule. Running a data change still needs Approve (my reading). |
 
 Answers I gave (my reading, not his words):
 
@@ -469,6 +470,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:38 AM | Base | #674 and #675 | #674 building, in main about 5:45 AM. #675 (learning gap) raised, not being built. |
 | 27/12, 2:41 AM | Base | #675 learning gap | Told Base to start it; asked for its design for operations-channel procedures. |
 | 27/12, 2:42 AM | Base | #675 design from Base | Sheets part starts with the next free agent (about 6:30 AM); questions and procedures about 9:30 AM, in 0.3.45. Design sent to him. |
+| 27/12, 2:46 AM | Base | #675 no asking | Told Base: the agent decides on its own what becomes a procedure. |
 
 ## Heavy jobs
 
