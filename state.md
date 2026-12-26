@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:26 AM IST.
+Last update: 26/12/2026, 11:28 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -73,7 +73,6 @@ Last update: 26/12/2026, 11:26 AM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 167 | Two rights for the new alerts | Base | May Smart alerts read AWS numbers and running services, and check the shop address once a minute? | Yes, both | Base | parts of #636 | *Yes, both // Only one (write which) // No |
-| 168 | Fix the refusal check in base | Darzi | Base has the same fault: it reads only the first result in a list, so a later refusal is missed. Should Base fix it? | Yes | Base | nothing now | *Yes, fix in base // Raise an issue only // No |
 | 169 | Merge the Darzi refusal fix | Darzi | After tests, Opus review and fresh sign-off, may Darzi merge the fix? It deploys by itself in about 2 minutes. | Yes | Darzi | the fix going live | *Yes, merge // No |
 | 170 | Finish IND-476660 on prod | Darzi | May Darzi move 3 navy and 1 black sock to the store's sellable bin, hold them for the 4 items, clear the old deducted mark, sync Shopify and tell the store? Mittal approved the put-back and hold, not the bin move. | Yes, after the fix is live | Darzi | the 4 socks being shipped | *Yes, after the fix is live // No |
 
@@ -888,6 +887,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 6:17 AM | Mute and Pause in the new alerts design | "if removing its code if its effort and unncesary dont remove it just dont keep it in sights for humans or mention anything about it" | His page message, 26/12. Also wants the first channel message simple. |
 | 26/12, 6:19 AM | Wording for outages in alerts | "The website is down", "Checkout is down" or "The server is down", yes such wordings should be used this is more accurate" | His page message to Base Alerts, 26/12. Not 'shop down'. |
 | 26/12, 6:20 AM | 'Alerts are on' message for #636 | "ok this looks good i approve it" | His page message, 26/12, on the draft with the 'I look after' bullets; AWS line filled from what the client runs. |
+| 26/12, 11:28 AM | Base send-back faults | "'check everythuing in base ... if its issue raise issue and start fixing'" | Base checks, raises issues and builds the fix; release still needs his word. |
 
 Answers I gave (my reading, not his words):
 
@@ -1513,6 +1513,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:22 AM | Darzi | Failed Enigma actions, IND-476660 | DO NOT press 'Run the remaining Enigma actions' on this ticket. Cause: the socks are in a non-sellable bin, Enigma refused the hold, Darzi did not notice. 4 items show ORDERED with nothing held; store has no done reply. Code fix building; finishing the ticket needs his yes for a prod stock write. |
 | 26/12, 11:23 AM | Darzi | IND-476660: cause and base check | Cause: refusal inside a list read as OK; and no send-back to diagnosis exists for Enigma actions. Darzi adds send-back for a clear refusal. Base has half: src/primitives/http/guard.ts:35 reads only the first list item; run.ts:147-149 counts any 200 as done without a refusal rule. |
 | 26/12, 11:26 AM | Darzi | IND-476660: two yeses needed | Fix building. Base also sends no refused API action back to diagnosis (src/tickets/tickets.ts:1722-1745). Until finished, the 4 socks cannot be shipped or marked delivered (from code, not tried). |
+| 26/12, 11:28 AM | Base | Base: refused action send-back | 11:30 AM: handed to Base: check all send-back paths (API and SQL), raise issues, fix. No release without his word. (Withdrawn: question 168.) |
 
 ## Heavy jobs
 
