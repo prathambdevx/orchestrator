@@ -956,19 +956,19 @@
    "branch": "small-runs",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "All fixes are in; final runs on the joined code, then the security check again",
-   "stageNote": "All fixes are in; final runs on the joined code, then the security check again",
+   "stage": "Review",
+   "state": "review",
+   "note": "Fixes are in; the security check starts in the next free agent place",
+   "stageNote": "Fixes are in; the security check starts in the next free agent place",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "security check 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T23:30:00+05:30",
    "step": 5,
    "stepState": "building",
-   "round": "Round 1"
+   "round": "security check 2"
   },
   {
    "id": "steps-only",
