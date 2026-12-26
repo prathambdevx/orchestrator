@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Panel part, code, round 2: the fix is read, now the same cases run again.",
-   "stageNote": "Panel part, code, round 2: the fix is read, now the same cases run again.",
+   "note": "Panel part, security, round 2: the attacks and 150 tests ran on the fixed version.",
+   "stageNote": "Panel part, security, round 2: the attacks and 150 tests ran on the fixed version.",
    "issues": [],
    "reviews": [
     "Panel part, round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "review",
    "round": "Panel part, round 2"
   },
