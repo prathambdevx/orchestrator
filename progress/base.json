@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "0 of 10 parts in main, 4 being worked on, 6 waiting",
-   "stageNote": "0 of 10 parts in main, 4 being worked on, 6 waiting",
+   "note": "0 of 10 parts in main, 5 being worked on, 5 waiting",
+   "stageNote": "0 of 10 parts in main, 5 being worked on, 5 waiting",
    "issues": [
     {
      "n": "new",
@@ -415,8 +415,8 @@
     },
     "7c Corrections": {
      "id": "settings-7c",
-     "s": "waiting",
-     "note": "Waits for: a free agent place. Not started: takes the second free agent place, code is ready",
+     "s": "building",
+     "note": "The builder has started",
      "etaAt": "2026-12-27T06:00:00+05:30"
     },
     "4b Stop or move a post": {
