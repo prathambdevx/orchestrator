@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 9:25 PM IST",
+ "updated": "26/12, 9:40 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1018,11 +1018,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Sent to Base; for 0.3.45",
-   "stageNote": "Sent to Base; for 0.3.45",
+   "note": "Base code, not the client's files; removing it from the requester's thread. For 0.3.45",
+   "stageNote": "Base code, not the client's files; removing it from the requester's thread. For 0.3.45",
    "issues": [],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 3,
+   "stepState": "building",
+   "etaAt": "2026-12-26T23:00:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
