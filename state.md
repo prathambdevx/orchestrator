@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:54 PM IST.
+Last update: 26/12/2026, 6:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -423,6 +423,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:52 PM | Base | Base state 5:55 PM; alerts first part not good enough | Flags window merged early. Catalogue 10:30 PM; steps-only 8:30; refused actions and small runs 9:30; settings later than 8 PM (3 security points). (Withdrawn: question 193.) |
 | 26/12, 5:53 PM | Darzi | Second opinion crash question; first answer live | First-answer fix live 5:28 PM. Learning about 6:30 PM. |
 | 26/12, 5:54 PM | Darzi | 198 widened to base | Base has the same gap (#660); one answer counts for both. (Withdrawn: question 198.) |
+| 26/12, 6:11 PM | Darzi | Darzi work all live | First answer 5:28, learning 5:55, new facts restart second opinion 6:06, batch status 6:10 PM. 195, 196, 199 open; nothing blocked. No real thread learned from yet. |
 
 ## Heavy jobs
 
