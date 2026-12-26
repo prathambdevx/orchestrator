@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:26 PM IST",
+ "updated": "26/12, 11:27 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -410,7 +410,7 @@
     "3b Connect steps": {
      "id": "settings-3b",
      "s": "review",
-     "note": "Built, earlier than planned; the code review is running",
+     "note": "The code review and the security check are running side by side",
      "etaAt": "2026-12-27T03:30:00+05:30"
     },
     "7c Corrections": {
