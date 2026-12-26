@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:06 PM IST.
+Last update: 26/12/2026, 3:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -38,7 +38,6 @@ Last update: 26/12/2026, 3:06 PM IST.
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
-| 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
@@ -282,6 +281,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 2:52 PM | Base ports the learning design | "'yes base should start' (to Darzi, 26/12); my reading: covers question 188" | Base starts after Darzi's review; no release. |
 | 26/12, 3:05 PM | Approve the joggers resend (question 185) | "I choose: Yes, approve" | His answer on the page, sent to Darzi |
 | 26/12, 3:06 PM | May a teacher take back another person's rule (question 156) | "I choose: Yes, with the name and one line in the developers' channel" | His answer on the page, sent to Base |
+| 26/12, 3:07 PM | Hello message: 'every minute' (question 164) | "I choose: Yes, change the line" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -397,6 +397,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:02 PM | Base | #653 explained; catalogue fix queued | #653 updated with line, timing, cost and re-runs. #651 catalogue fix waits for an agent place, about 10 PM. |
 | 26/12, 3:05 PM | Darzi | Joggers approved | His yes to 185 reached Darzi; it presses Approve. |
 | 26/12, 3:06 PM | Base | 156 answered | Teachers may take back another person's rule, naming them, with one line in the developers' channel; delivered to Base. |
+| 26/12, 3:07 PM | Base | 164 answered | Welcome line changes to 'I watch your logs every minute, and I check your data regularly.'; delivered to Base. |
 
 ## Heavy jobs
 
