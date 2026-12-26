@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:08 PM IST.
+Last update: 26/12/2026, 3:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -21,7 +21,6 @@ Last update: 26/12/2026, 3:08 PM IST.
 | 6 | GitHub seat for personal account | Eshopbox | GitHub seat for `prathambhatia` (134 of 134 used): (a) buy one, or (b) remove an inactive member | (b), from the 8 outside collaborators with no PR or issue activity. List: `~/Desktop/Repos/bsc-enigma/.claude/loops/github-seat-candidates-2412.md`. Reply with the login to remove. | Eshopbox | the invite, read access to companyOS-base | (a) Buy one more seat // *(b) Remove an inactive member (type the login below) |
 | 13 | Three unfinished Darzi branches | Darzi | What to do later with `silent-wait` (7 commits), `sync-wh` (4 commits) and `agent-a91b3929baafcf6d1` (`fix/nightly-exam`, 4 uncommitted files) | Keep all three (kept for now) | Darzi | nothing |  |
 | 42 | Replace an exposed access token | Inventory | Send draft 10 to Kartik as a Slack DM from you? An access token for Bitbucket is written in plain text in the product-module code (staging copy and old history). Anyone who can read that code can use it, at least to push code. Kartik already took it out of the master copy, but nobody told us that the token itself was replaced. | Yes: Kartik knows this file, and only the token's owner can replace it | Inventory | nothing | *Yes, send it as it is // Change it first // No, I will handle it myself |
-| 48 | Fix answers that are never sent | Base | The TWT bot finished an answer for Prerna at 12:16 PM but never sent it. The base does not post a first answer that has the label "no change", and it shows no error. Shall Base fix this in the next big release? You said no new bugs, so Base asks first. | Yes: it can happen at every client and nobody sees it, and the fix looks small | Base | nothing | *Yes, in the next release // Later |
 | 63 | Short reply to Shivani's call summary | Eshopbox | Send draft 28 as a reply to all on Shivani's 2:07 PM mail ("Unfulfilled Orders")? Shivani already wrote down the cause and the channel ID, so this short reply replaces the longer correction. Shivani also wrote that you will review the POS request. | Yes | Eshopbox | the NAVY-40 case with Eshopbox | *Yes, send it // Change it first // No, do not send |
 | 67 | Correction to Mittal, FOS | Eshopbox | Send draft 32 to Mittal as a reply to all on your 11:58 AM mail ("Daily FOS RCA - Dec 2026", the same 25 people in Cc)? Only the last line changed: the fix now moves to Enigma, so it no longer says that Jinang fixes the new POS. | Yes | Eshopbox | the FOS answer that is now wrong | *Yes, send it // Change it first // No, do not send |
 | 70 | Test that a secret file is refused on TWT | Base | May Base ask the live TWT bot to open a secret file, to prove that it is refused? If the block fails, a real secret shows in the answer in the test channel. Base already saw all 5 secret-named files on the block list. | No: the block list was read, and a failed test would show a real secret | Base | nothing | *No, the list is enough // Yes, test it |
@@ -283,6 +282,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 3:07 PM | Hello message: 'every minute' (question 164) | "I choose: Yes, change the line" | His answer on the page, sent to Base |
 | 26/12, 3:08 PM | Step length limit (question 189) | "I choose: No limit, only report long ones no limit , and no need to rpeort anything either" | His answer on the page, sent to Base |
 | 26/12, 3:08 PM | Procedure step length | "'no limit, and no need to report anything either' (answer 189, 26/12)" | No limit and no report, in Darzi and base. |
+| 26/12, 3:09 PM | Fix answers that are never sent (question 48) | "in this relaese itself if this fix isnt done or nothing is working on it" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -400,6 +400,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:06 PM | Base | 156 answered | Teachers may take back another person's rule, naming them, with one line in the developers' channel; delivered to Base. |
 | 26/12, 3:07 PM | Base | 164 answered | Welcome line changes to 'I watch your logs every minute, and I check your data regularly.'; delivered to Base. |
 | 26/12, 3:08 PM | Base | 189 answered | No step length limit and no report; told Darzi too. |
+| 26/12, 3:09 PM | Base | 48 answered | Unsent 'no change' first answer: fix in this release if not already fixed or being worked on; delivered to Base. |
 
 ## Heavy jobs
 
