@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 7:46 PM IST.
+Last update: 26/12/2026, 8:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,9 +45,8 @@ Last update: 26/12/2026, 7:46 PM IST.
 | 196 | Learning: plain facts wait for a yes too | Darzi | You decided that a rule letting the agent do more waits for a developer's yes. The first version is stricter: plain facts (how something works, who handles what) also wait for a yes. OK for the first version? | Yes, for the first version | Darzi | the learning release | *Yes, for the first version // No, learn plain facts without a yes |
 | 197 | 0.3.45: wait for smart alerts? | Base | A 30-day replay shows 93% fewer posts, but the first alerts part alone is not good enough: most titles only say 'New errors in <service>', and some order and payment problems get no post. It can ship only with the part that finds effect and cause, expected about 10 AM on 27/12. Wait for both, or release without smart alerts when the rest is ready? | Wait: other parts also run into the morning | Base | the release time | *Wait for the two alert parts // Release without smart alerts |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
-| 201 | Issue for duplicate sizing rows | Darzi | 24 other customer profiles have the same exact duplicate and 3 have two different answers, so their next order can fail too. May Darzi open an issue for a small fix in sizing-module? | Yes | Darzi | nothing | *Yes, open the issue // No |
-| 202 | URGENT: delete one duplicate sizing row (2 tickets blocked) | Darzi | BSC Juhu: the duplicate shirt size blocks the paid order IND-477035 and 'Add Size' at the till for the same customer. May Darzi delete only customer_sizing_fit_smart id 9805656 while its identical row 9805655 exists, with a backup first? Ignore rows 9805768 and 9805772 in Darzi's Slack post: they are not duplicates. | Yes | Darzi | a paid order and the till | *Yes, delete only 9805656 // No |
 | 204 | URGENT (1 minute): press Allow for AWS | Base | The test server's AWS login is still expired (since 7:36 PM), so no tests can run. A new AWS sign-in page is open in your browser: press 'Allow'. My earlier message that it was working was wrong. | Press Allow | Base | all test runs and the release | *Done, I pressed Allow // I need the page again |
+| 205 | URGENT: merge sizing-module PR #829 | Darzi | May sizing-module PR #829 be merged to master? It fixes the paid BSC Juhu order that cannot sync (IND-477035) and 'Add Size' at the till: a size saved twice no longer fails, and no rows are deleted. Merging releases to prod by itself. Master build passed; Darzi's own review OK with 4 minor findings; the order-sync path has a unit test only. https://bitbucket.org/bsctech/sizing-module/pull-requests/829 | Yes | Darzi | a paid order and the till | *Yes, merge // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -433,6 +432,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 7:38 PM | Base | Test server AWS login expired | Expired about 7:30 PM. All test runs wait. Sign-in page is open on the Mac. |
 | 26/12, 7:46 PM | Base | AWS login renewed | Test server login works again; Base and Base Runs told. (Withdrawn: question 203.) |
 | 26/12, 7:46 PM | Base | AWS login still expired | My aws check used cached credentials; the test runner's SSO login expired 7:36 PM. 203 reopened. |
+| 26/12, 8:02 PM | Darzi | Sizing row delete replaced by PR #829 | No data delete needed. Darzi built a code fix in sizing-module; merge to master deploys to prod and waits for him. (Withdrawn: question 202.) (Withdrawn: question 201.) |
 
 ## Heavy jobs
 
