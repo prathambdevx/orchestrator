@@ -699,7 +699,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "One new fault: a change that worked was called 'not known' because of a side note. Small fix; the security check runs",
+   "stageNote": "The new point and three small ones of the code check are written and committed; the tests wait for the test server's sign-in.",
    "issues": [
     {
      "n": 640,
@@ -739,13 +739,13 @@
     "Round 2"
    ],
    "state": "fixing",
-   "note": "One new fault: a change that worked was called 'not known' because of a side note. Small fix; the security check runs",
+   "note": "The new point and three small ones of the code check are written and committed; the tests wait for the test server's sign-in.",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T21:30:00+05:30",
    "badge": "640",
-   "step": 1,
-   "stepState": "signoff"
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "procedure-tree",
