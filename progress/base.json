@@ -952,8 +952,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The reviewer read the fixes and is now testing them",
-   "stageNote": "The reviewer read the fixes and is now testing them",
+   "note": "Reviewer checks the fixes; then a fresh sign-off; time holds if neither finds a blocking fault",
+   "stageNote": "Reviewer checks the fixes; then a fresh sign-off; time holds if neither finds a blocking fault",
    "issues": [],
    "reviews": [
     "Round 2"
@@ -962,7 +962,8 @@
    "step": 1,
    "stepState": "review",
    "round": "Round 2",
-   "eta": "No time yet: asked Base Runs"
+   "eta": "No time yet: asked Base Runs",
+   "etaAt": "2026-12-26T22:00:00+05:30"
   },
   {
    "id": "settings-teams",
