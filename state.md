@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:18 PM IST.
+Last update: 26/12/2026, 12:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -266,6 +266,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 12:03 PM | Slice size | "'no bigger slices are fine, logic is to keep all reltared things in one slice'" | Do not ask sessions to split slices for review speed. |
 | 26/12, 12:06 PM | Where tests run | "'goal is to shorten the queue on mac, or maybe not having to queeu anything at all in mac since we have server'" | Run tests on the server wherever possible; Mac only for what cannot run there. |
 | 26/12, 12:18 PM | Work efficiency | "'i agree with all this do this all things u mentioned'" | Queue instead of refuse; tests on server; L3 only for real risk; re-plan after 3 failed rounds; archive state; sessions update own cards. |
+| 26/12, 12:20 PM | build-loop-v2 copies | "'make sure our skill build loop v2 and in that repo are in sync always'" | A rule change goes into both copies; skill-sync.py checks it. |
 
 Answers I gave (my reading, not his words):
 
@@ -341,6 +342,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:06 PM | Base | Tests move to the server | 12:07 PM: asked Base to send all test runs it can to the test server, so nothing queues on the Mac. |
 | 26/12, 12:18 PM | Base | Efficiency changes approved | Done: state archive, loop rules (global skill), stage.py for own cards. Asked: tests to server (Base), routing alarm (Test Server). Building: waiting queue for heavy jobs. |
 | 26/12, 12:18 PM | Base | Risky path rule | Sandbox, start-up, updater and deploys kept on it (reviewer finding). Open: whether wording-only message changes get one review. |
+| 26/12, 12:20 PM | Base | build-loop-v2 copies | Base pushed branch docs/loop-rules-2612 (c4dd0a1e6); merges to main after 0.3.44. scripts/skill-sync.py checks both copies. Teaching loop cut scope after 3 failed rounds; 4:00 PM. |
 
 ## Heavy jobs
 
