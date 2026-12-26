@@ -867,8 +867,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Learns facts and corrections by itself; server tests run now, then the reviews",
-   "stageNote": "Learns facts and corrections by itself; server tests run now, then the reviews",
+   "note": "Darzi's part live since 5:55 PM; this card is the port into base",
+   "stageNote": "Darzi's part live since 5:55 PM; this card is the port into base",
    "issues": [],
    "reviews": [
     "Build"
