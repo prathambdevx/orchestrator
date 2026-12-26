@@ -689,7 +689,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "One build for 4 faults; next release",
+   "stageNote": "Refused calls go back to the diagnosis once; all four issues in one build",
    "issues": [
     {
      "n": 640,
@@ -729,7 +729,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "One build for 4 faults; next release",
+   "note": "Refused calls go back to the diagnosis once; all four issues in one build",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T18:00:00+05:30",
