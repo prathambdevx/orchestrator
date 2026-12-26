@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:28 AM IST.
+Last update: 26/12/2026, 11:30 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -888,6 +888,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 6:19 AM | Wording for outages in alerts | "The website is down", "Checkout is down" or "The server is down", yes such wordings should be used this is more accurate" | His page message to Base Alerts, 26/12. Not 'shop down'. |
 | 26/12, 6:20 AM | 'Alerts are on' message for #636 | "ok this looks good i approve it" | His page message, 26/12, on the draft with the 'I look after' bullets; AWS line filled from what the client runs. |
 | 26/12, 11:28 AM | Base send-back faults | "'check everythuing in base ... if its issue raise issue and start fixing'" | Base checks, raises issues and builds the fix; release still needs his word. |
+| 26/12, 11:30 AM | Tree conversions and usage limits | "'do not worry about usage limits ... convert the remaining'" | No 85% stop for tree conversions; other limits (agents, gate) stay. |
 
 Answers I gave (my reading, not his words):
 
@@ -1514,6 +1515,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:23 AM | Darzi | IND-476660: cause and base check | Cause: refusal inside a list read as OK; and no send-back to diagnosis exists for Enigma actions. Darzi adds send-back for a clear refusal. Base has half: src/primitives/http/guard.ts:35 reads only the first list item; run.ts:147-149 counts any 200 as done without a refusal rule. |
 | 26/12, 11:26 AM | Darzi | IND-476660: two yeses needed | Fix building. Base also sends no refused API action back to diagnosis (src/tickets/tickets.ts:1722-1745). Until finished, the 4 socks cannot be shipped or marked delivered (from code, not tried). |
 | 26/12, 11:28 AM | Base | Base: refused action send-back | 11:30 AM: handed to Base: check all send-back paths (API and SQL), raise issues, fix. No release without his word. (Withdrawn: question 168.) |
+| 26/12, 11:30 AM | Darzi | Trees: usage cap lifted | 11:31 AM: convert the remaining 11 now. |
 
 ## Heavy jobs
 
