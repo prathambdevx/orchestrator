@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:39 PM IST.
+Last update: 26/12/2026, 9:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,6 @@ Last update: 26/12/2026, 9:39 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 209 | Settings parts: include them all now? | Base | The release now waits for all smart alerts (about 6 PM on 27/12). The remaining 'settings from Slack' parts need about 10 hours, so they fit before that: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson. Build them into this release? | Yes, include them | Base | nothing yet | *Yes, include them all // No, next release |
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
-| 212 | Darzi: post the three parcel questions from its server? | Darzi | You said yes to asking Khan Market, Viman Nagar and Vegas Dwarka. They have no thread yet, so Darzi must post from its server. Text for each, in #technology-questions: 'Did the parcel for STO-… reach you? It has N pieces and was sent on Nov 13/16, but it is not received in Enigma yet. If you have it, pls receive it there. If not, pls tell me here.' (The last two were sent 16 Nov, not 13.) | Yes, and also next time you have said yes for a store with no thread | Darzi | the three parcels | Yes, this once // *Yes, and also next time I have said yes for a store with no thread // No, do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -297,6 +296,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 9:35 PM | Delete old releases when (question 132) | "is it deleted if yes remove this ques" | His answer on the page, sent to Base |
 | 26/12, 9:38 PM | Darzi: ask three stores about unbooked transfers (question 211) | "I choose: Yes, ask them" | His answer on the page, sent to Darzi |
 | 26/12, 9:39 PM | Approver in store replies | "'stores do not need to know who approved it and when ... unless stores explicitly ask' (page, 26/12)" | Approver stays in the approvals and developers' channels only; base, and Darzi if it does the same. |
+| 26/12, 9:42 PM | Darzi posting from its server | "'2' (to Darzi, 26/12): option 2 of question 212" | Darzi may post from its server when he has said yes to a question for a store with no thread. |
 
 Answers I gave (my reading, not his words):
 
@@ -450,6 +450,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 9:38 PM | Darzi | 211 answered | Darzi asks the three stores about the unbooked transfers; delivered to Darzi. |
 | 26/12, 9:39 PM | Base | No approver line to stores | Sent to Base: store replies must not say who approved or when, unless asked. Card added. |
 | 26/12, 9:39 PM | Darzi | How to send the three parcel questions | His yes to 211 reached Darzi; the stores have no thread, so posting from Darzi's server needs his word. Last two parcels were sent 16 Nov, not 13. |
+| 26/12, 9:42 PM | Darzi | 212 answered by message | He sent '2' to Darzi directly (page, landed in main): post from the server, now and next time he has said yes for a store with no thread. (Withdrawn: question 212.) |
 
 ## Heavy jobs
 
