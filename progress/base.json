@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "New approach: compare everybody's rights before and after a change",
+   "stageNote": "New approach is written: it compares everybody's rights before and after; tests run",
    "issues": [
     {
      "n": "new",
@@ -387,10 +387,10 @@
     "Round 3"
    ],
    "state": "fixing",
-   "note": "New approach: compare everybody's rights before and after a change",
+   "note": "New approach is written: it compares everybody's rights before and after; tests run",
    "round": "Round 3",
    "title": "Settings changed by a Slack message",
-   "etaAt": "2026-12-26T23:45:00+05:30",
+   "etaAt": "2026-12-27T00:15:00+05:30",
    "step": 3,
    "stepState": "building"
   },
