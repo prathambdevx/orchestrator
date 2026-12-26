@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:09 PM IST.
+Last update: 26/12/2026, 3:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -401,6 +401,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:07 PM | Base | 164 answered | Welcome line changes to 'I watch your logs every minute, and I check your data regularly.'; delivered to Base. |
 | 26/12, 3:08 PM | Base | 189 answered | No step length limit and no report; told Darzi too. |
 | 26/12, 3:09 PM | Base | 48 answered | Unsent 'no change' first answer: fix in this release if not already fixed or being worked on; delivered to Base. |
+| 26/12, 3:20 PM | Base | 0.3.44 waits for #656 | Unsent first answer being fixed, about 5 PM; then only his 'release'. #657 security point raised for 0.3.45, no known use. |
 
 ## Heavy jobs
 
