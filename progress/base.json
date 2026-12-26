@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 12:43 PM IST",
+ "updated": "26/12, 12:44 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -427,7 +427,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Natural orders like 'can you build this?' must count; then the final sign-off",
+   "stageNote": "Order wording fixed; real model: clear orders built 98 of 99, one joke still builds, retuning it.",
    "issues": [
     {
      "n": "new",
@@ -443,10 +443,12 @@
     "After round 2"
    ],
    "state": "fixing",
-   "note": "Natural orders like 'can you build this?' must count; then the final sign-off",
+   "note": "Order wording fixed; real model: clear orders built 98 of 99, one joke still builds, retuning it.",
    "etaAt": "2026-12-26T14:30:00+05:30",
    "round": "After round 2",
-   "title": "\"Build this\" in a thread"
+   "title": "\"Build this\" in a thread",
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "test-full-command",
