@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Early warnings slice: plan written",
+   "stageNote": "Six parts being built side by side; test server works again. S8 and S9 wait for S3 and S6",
    "issues": [
     {
      "n": 636,
@@ -526,57 +526,61 @@
    ],
    "confidence": [],
    "reviews": [
-    "slices in parallel"
+    "7 parts running"
    ],
    "state": "building",
-   "note": "Early warnings slice: plan written",
-   "round": "slices in parallel",
+   "note": "Six parts being built side by side; test server works again. S8 and S9 wait for S3 and S6",
+   "round": "7 parts running",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-26T23:59:00+05:30",
+   "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
-     "s": "waiting",
-     "note": "Built; review starts when test runs are allowed again"
+     "s": "building",
+     "note": "Joined into slice 1; final changes and server checks running"
     },
     "S2+S4 One post per problem, quiet channel": {
      "s": "building",
-     "note": "Posts match; part B building; signed off about 6:00 PM"
-    },
-    "S3 Effect and cause": {
-     "s": "notstarted",
-     "note": "About 27/12 1:00 AM"
-    },
-    "S5 Never blind in silence": {
-     "s": "notstarted",
-     "note": ""
-    },
-    "S6 Own checks without approval": {
-     "s": "review",
-     "note": "Guard code in security review"
-    },
-    "S7 Early warnings and deploys": {
-     "s": "notstarted",
-     "note": ""
-    },
-    "S8 Routes, shared accounts, other bots": {
-     "s": "notstarted",
-     "note": ""
-    },
-    "S9 It corrects itself": {
-     "s": "notstarted",
-     "note": ""
+     "note": "Last two post rules being written; then review and sign-off"
     },
     "Board list": {
      "s": "building",
-     "note": "Last known 6:55 AM: built, fixing scan hits"
+     "note": "Joined into slice 1; reviewed with it"
+    },
+    "S3 Effect and cause": {
+     "s": "building",
+     "note": "Review fixes written; being tested now, then re-checked"
+    },
+    "S5 Never blind in silence": {
+     "s": "building",
+     "note": "Started 8:50 PM"
+    },
+    "S6 Own checks without approval": {
+     "s": "building",
+     "note": "Guard code reviewed; now being wired in"
+    },
+    "S7 Early warnings and deploys": {
+     "s": "building",
+     "note": "Started 8:50 PM"
+    },
+    "Maintenance from Slack": {
+     "s": "building",
+     "note": "Started 8:55 PM"
+    },
+    "S8 Routes, shared accounts, other bots": {
+     "s": "waiting",
+     "note": "waits for: S3 to be built (same files and posts)"
+    },
+    "S9 It corrects itself": {
+     "s": "waiting",
+     "note": "waits for: S3 and S6 to be built"
     },
     "Line-count fix": {
      "s": "signed",
-     "note": "Merges after 0.3.44 is out"
+     "note": "In main since this afternoon"
     }
    },
-   "step": 1,
+   "step": 3,
    "stepState": "building"
   },
   {
