@@ -402,9 +402,9 @@
     },
     "Ask a new team": {
      "id": "settings-teams",
-     "s": "signoff",
-     "note": "All eight points are fixed; the sign-off checks only the fix",
-     "etaAt": "2026-12-27T04:45:00+05:30"
+     "s": "fixing",
+     "note": "Last point: a question must stay open until somebody is named",
+     "etaAt": "2026-12-27T05:00:00+05:30"
     },
     "3b Connect steps": {
      "id": "settings-3b",
