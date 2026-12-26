@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 6:17 AM IST.
+Last update: 26/12/2026, 6:19 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -879,6 +879,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 6:07 AM | Merge TWT's 11 checks (PR #3) (question 161) | "I choose: Yes, merge" | His answer on the page, sent to Agents - Client |
 | 26/12, 6:08 AM | Merge TWT's 11 checks (PR #3) | "I choose: Yes, merge" | His page answer, 26/12, sent to Agents - Client. |
 | 26/12, 6:17 AM | Mute and Pause in the new alerts design | "if removing its code if its effort and unncesary dont remove it just dont keep it in sights for humans or mention anything about it" | His page message, 26/12. Also wants the first channel message simple. |
+| 26/12, 6:19 AM | Wording for outages in alerts | "The website is down", "Checkout is down" or "The server is down", yes such wordings should be used this is more accurate" | His page message to Base Alerts, 26/12. Not 'shop down'. |
 
 Answers I gave (my reading, not his words):
 
@@ -1492,6 +1493,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 6:01 AM | Base | Session windows button on the page | 26/12: closed idle windows of Eshopbox Inventory, Darzi Trees, Darzi Trees 2 at his request. Reopen with the page button or scripts/windows.py open before sending to them. |
 | 26/12, 6:08 AM | Base | TWT 11 checks: he said merge | Page answer to Q161 typed into Agents - Client; merge is theirs to do and report. |
 | 26/12, 6:17 AM | Base | #636: hide Mute and Pause; new first message | Sent to Base. Draft first message shown to him, waits for his ok. |
+| 26/12, 6:19 AM | Base | #636 wording: no 'shop down' | He told Base Alerts from the page. |
 
 ## Heavy jobs
 
