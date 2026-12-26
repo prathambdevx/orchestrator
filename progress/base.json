@@ -409,9 +409,9 @@
     },
     "3b Connect steps": {
      "id": "settings-3b",
-     "s": "review",
-     "note": "The security check found three faults; the fixes start when the code review is done",
-     "etaAt": "2026-12-27T04:00:00+05:30"
+     "s": "fixing",
+     "note": "Both reviews are done; twelve faults go back to the builder",
+     "etaAt": "2026-12-27T05:00:00+05:30"
     },
     "7c Corrections": {
      "id": "settings-7c",
