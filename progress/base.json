@@ -980,8 +980,8 @@
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "In main; the agent reads only the steps, the history stays for people",
-   "stageNote": "In main; the agent reads only the steps, the history stays for people",
+   "note": "In main (adea68c8c), reviewed and signed off",
+   "stageNote": "In main (adea68c8c), reviewed and signed off",
    "issues": [],
    "reviews": [
     "sign-off"
