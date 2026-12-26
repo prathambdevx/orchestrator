@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:42 AM IST",
- "release": "v0.3.43 is live. main is final for this release (eca0eec0a, 8:29 AM); the full test run on the server ends about 9:00 AM. The release needs your word.",
+ "updated": "26/12, 8:57 AM IST",
+ "release": "v0.3.43 is live. 0.3.44: full test run passed (18,658 tests); last check ends about 9:30 AM. The release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -399,25 +399,25 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security re-check passed; 5 small points; next release",
+   "stageNote": "First of two documents could be lost; being fixed. Next release",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "review",
+     "s": "fixing",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Code review round 2"
+    "Code review round 2: fixing 1"
    ],
-   "state": "review",
-   "note": "Security re-check passed; 5 small points; next release",
-   "etaAt": "2026-12-26T11:00:00+05:30",
-   "round": "Code review round 2",
+   "state": "fixing",
+   "note": "First of two documents could be lost; being fixed. Next release",
+   "etaAt": "2026-12-26T12:00:00+05:30",
+   "round": "Code review round 2: fixing 1",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
