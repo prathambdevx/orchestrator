@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 8:48 PM IST.
+Last update: 26/12/2026, 8:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,10 +42,10 @@ Last update: 26/12/2026, 8:48 PM IST.
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 194 | Release with the main settings parts only | Base | 'Settings from Slack' has parts not started yet: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson (this includes your answer on teachers taking back rules). They need about 10 more hours, which moves the release to about 27/12 morning. Release with saving, reading, connect states and teams, and put the rest in the release after? | Yes, rest in the release after | Base | the release time | *Yes, release the main parts // No, wait for all parts |
 | 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
-| 196 | Learning: plain facts wait for a yes too | Darzi | You decided that a rule letting the agent do more waits for a developer's yes. The first version is stricter: plain facts (how something works, who handles what) also wait for a yes. OK for the first version? | Yes, for the first version | Darzi | the learning release | *Yes, for the first version // No, learn plain facts without a yes |
 | 197 | 0.3.45: wait for smart alerts? | Base | A 30-day replay shows 93% fewer posts, but the first alerts part alone is not good enough: most titles only say 'New errors in <service>', and some order and payment problems get no post. It can ship only with the part that finds effect and cause, expected about 10 AM on 27/12. Wait for both, or release without smart alerts when the rest is ready? | Wait: other parts also run into the morning | Base | the release time | *Wait for the two alert parts // Release without smart alerts |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 205 | URGENT: merge sizing-module PR #829 | Darzi | May sizing-module PR #829 be merged to master? It fixes the paid BSC Juhu order that cannot sync (IND-477035) and 'Add Size' at the till: a size saved twice no longer fails, and no rows are deleted. Merging releases to prod by itself. Master build passed; Darzi's own review OK with 4 minor findings; the order-sync path has a unit test only. https://bitbucket.org/bsctech/sizing-module/pull-requests/829 | Yes | Darzi | a paid order and the till | *Yes, merge // No |
+| 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -434,6 +434,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:02 PM | Darzi | Sizing row delete replaced by PR #829 | No data delete needed. Darzi built a code fix in sizing-module; merge to master deploys to prod and waits for him. (Withdrawn: question 202.) (Withdrawn: question 201.) |
 | 26/12, 8:06 PM | Base | AWS sign-in expired again | Second page expired 8:06 PM unused. No more tabs until he is back. (Withdrawn: question 204.) |
 | 26/12, 8:48 PM | Base | Test server back | He approved AWS; a real remote-test run passed at 8:48 PM. Base and Base Runs told. (Withdrawn: question 206.) |
+| 26/12, 8:50 PM | Base | 0.3.45 estimate ~4 AM without alerts | With smart alerts not before ~10 AM. 196 closed by Base and Darzi: 191 already says plain facts are learned alone. #660 is question 199. (Withdrawn: question 196.) |
 
 ## Heavy jobs
 
