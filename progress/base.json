@@ -457,9 +457,9 @@
    "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
    "branch": "feat/teach-without-learn",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "In main (ca3617ac4), part of the next release",
+   "active": true,
+   "stage": "Sign-off",
+   "stageNote": "The fresh sign-off has read the whole change.",
    "issues": [
     {
      "n": "new",
@@ -474,11 +474,11 @@
    "reviews": [
     "Passed"
    ],
-   "state": "merged",
-   "note": "In main (ca3617ac4), part of the next release",
+   "state": "signoff",
+   "note": "The fresh sign-off has read the whole change.",
    "round": "Passed",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-   "step": 3,
+   "step": 1,
    "stepState": "signoff"
   },
   {
