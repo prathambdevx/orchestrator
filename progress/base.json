@@ -671,14 +671,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 2: all earlier points but one are fixed; two tests must be corrected first.",
+   "stageNote": "Read round two of both reviews.",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: how each system gets connected",
      "title": "Settings from Slack: how each system gets connected",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -686,13 +686,13 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "review",
-   "note": "Code, round 2: all earlier points but one are fixed; two tests must be corrected first.",
+   "state": "fixing",
+   "note": "Read round two of both reviews.",
    "round": "Round 2",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T16:30:00+05:30",
-   "step": 3,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "send-back",
