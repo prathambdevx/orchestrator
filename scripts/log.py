@@ -66,7 +66,8 @@ def questions(state, u, session):
         need(board.draft_of(q, {})[0] == before, f"edit {n}: the first draft number in the question must stay the same")
         check_question(q)
         state = re.sub(rf"(?m)^\| {re.escape(str(n))} \| .*$", lambda m: line(q), state, count=1)
-    used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title)) + re.findall(r"(?i)\bquestion (\d+)\b", state) + (u.get("withdraw") or [])]
+    old = board.read("history.md") if os.path.exists(os.path.join(board.ROOT, "history.md")) else ""  # numbers are never reused
+    used = [int(x) for x in re.findall(r"(?m)^\| (\d+) \| ", board.section(state, title) + "\n" + old) + re.findall(r"(?i)\bquestion (\d+)\b", state + old) + (u.get("withdraw") or [])]
     added = []
     for a in u.get("ask") or []:
         a = dict(a)
@@ -74,7 +75,7 @@ def questions(state, u, session):
         only(a, ASK, "ask")
         if text:
             need("{draft}" in a.get("question", ""), "ask: with a draft, the question must hold {draft}")
-            d = max(map(int, board.drafts(state)), default=0) + 1
+            d = max(map(int, [*board.drafts(state), *board.drafts(old)]), default=0) + 1
             a["question"] = a["question"].replace("{draft}", f"draft {d}")
             body = "\n".join(("> " + l).rstrip() for l in text.strip().split("\n"))
             need(state.count("\n## Decisions log") == 1, "state.md: no decisions log")
