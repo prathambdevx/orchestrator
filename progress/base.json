@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:17 AM IST",
+ "updated": "26/12, 6:19 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -429,25 +429,25 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code and security review; builder closing one gap",
+   "stageNote": "Security finding: a non-developer could fake a developer line; not in main",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "\"Build this\" in a thread",
      "title": "\"Build this\" in a thread",
-     "s": "review",
+     "s": "fixing",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Review round 1: fixing; code review still running"
    ],
-   "state": "review",
-   "note": "Code and security review; builder closing one gap",
-   "etaAt": "2026-12-26T09:30:00+05:30",
-   "round": "Review round 1",
+   "state": "fixing",
+   "note": "Security finding: a non-developer could fake a developer line; not in main",
+   "etaAt": "2026-12-26T09:45:00+05:30",
+   "round": "Review round 1: fixing; code review still running",
    "title": "\"Build this\" in a thread"
   },
   {
