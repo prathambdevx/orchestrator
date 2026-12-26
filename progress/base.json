@@ -398,7 +398,7 @@
     "Connect states": {
      "id": "slack-connect",
      "s": "review",
-     "note": "Its reviewer is checking the last fixes",
+     "note": "Code, round 6: read, probes and take-outs start now",
      "etaAt": "2026-12-27T02:15:00+05:30"
     },
     "Ask a new team": {
