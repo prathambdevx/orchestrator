@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:21 AM IST",
+ "updated": "26/12, 11:33 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -659,16 +659,68 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "The exact AWS place and key name for every plugin; next release",
+   "stage": "Review",
+   "stageNote": "Built; review starting",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: how each system gets connected",
      "title": "Settings from Slack: how each system gets connected",
-     "s": "building",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "state": "review",
+   "note": "Built; review starting",
+   "round": "Review round 1",
+   "title": "Settings from Slack: how each system gets connected",
+   "etaAt": "2026-12-26T14:00:00+05:30"
+  },
+  {
+   "id": "send-back",
+   "name": "Refused and failed actions go back to diagnosis (#640-#643)",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "One build for 4 faults; next release",
+   "issues": [
+    {
+     "n": 640,
+     "num": 640,
+     "t": "A refused API call does not go back to diagnosis",
+     "title": "A refused API call does not go back to diagnosis",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/640"
+    },
+    {
+     "n": 641,
+     "num": 641,
+     "t": "A 200 answer that says no counts as done",
+     "title": "A 200 answer that says no counts as done",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/641"
+    },
+    {
+     "n": 642,
+     "num": 642,
+     "t": "Records not moved after an approved run go unnoticed",
+     "title": "Records not moved after an approved run go unnoticed",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/642"
+    },
+    {
+     "n": 643,
+     "num": 643,
+     "t": "Database errors sent to the wrong place",
+     "title": "Database errors sent to the wrong place",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/643"
     }
    ],
    "confidence": [],
@@ -676,10 +728,11 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "The exact AWS place and key name for every plugin; next release",
+   "note": "One build for 4 faults; next release",
    "round": "No review yet",
-   "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T13:30:00+05:30"
+   "title": "Refused and failed actions go back to diagnosis (#640-#643)",
+   "etaAt": "2026-12-26T18:00:00+05:30",
+   "badge": "640"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
