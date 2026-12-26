@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:59 AM IST.
+Last update: 27/12/2026, 3:01 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 27/12/2026, 2:59 AM IST.
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 216 | Older scripted sheets | Base | #675 saves only sheets sent after the change. Also add scripted sheets sent before, such as your finance report? | Yes: add them from the scripts kept on the tickets, so they show in One-time reports and can be rerun. | Base | Only the older sheets; #675 is being built | *Yes, add the older ones // No, only new ones |
 | 217 | Channels shared with another company | Base | Should the agent learn in channels shared with another company? Outsiders there could teach it something false. | Yes, but only from your colleagues' words and the agent's own checks, never from outsiders. Adds about 30 minutes. | Base | Nothing; they stay out until you answer | *Yes, colleagues and own checks only // No, keep these channels out |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -311,6 +310,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:54 AM | Build #676 | "'ok buil 676 as well' (page 42de737e, 27/12)" | Base Keep builds #676 after #675's store and #653. |
 | 27/12, 2:57 AM | Learning goal | "'any channel (of course, private DMs are not a part of it) ... decide whether that entire conversation has something that could be made into a procedure ... used in any channel' (page 0327941f, 27/12)" | One judge over every non-private channel; learned procedures reused everywhere. Release date does not move without his answer. |
 | 27/12, 2:58 AM | Learning includes private channels | "'private channels should not be skipped either ... DMs are not a part of it because right now we have not enabled DMs ... redesign, plan, and review the plan, and update the 676. Then start working on it' (page 24a93acf, 27/12)" | Learn from every channel the agent is in. Safeguard (mine): from a private channel keep steps only, no words, names, data or link. |
+| 27/12, 3:01 AM | Older scripted sheets (question 216) | "I choose: Yes, add the older ones" | His answer on the page, sent to Base |
+| 27/12, 3:01 AM | 216 older sheets | "'I choose: Yes, add the older ones' (page answer 562143d8, 27/12)" | #675 also keeps scripted sheets sent before the change. |
 
 Answers I gave (my reading, not his words):
 
@@ -487,6 +488,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:58 AM | Base | #676 redesign | Base to redesign, plan, get the plan reviewed, update #676, then build. Private channels now included. |
 | 27/12, 2:59 AM | Base | #676 rewritten | About 12 PM, release date holds (Base's estimate). Sent back: private channels still left out. |
 | 27/12, 2:59 AM | Base | #676 planned | Private channels in (enforced by code), plan reviewed, about 1 PM; 0.3.45 holds. |
+| 27/12, 3:01 AM | Base | #675 older sheets | Page answer: add the older ones. Sent to Base Keep. |
 
 ## Heavy jobs
 
