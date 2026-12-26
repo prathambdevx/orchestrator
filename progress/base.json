@@ -889,16 +889,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Last fixes are in; two reviewers check them",
-   "stageNote": "Last fixes are in; two reviewers check them",
+   "state": "fixing",
+   "note": "One gap left: a password that is a normal word",
+   "stageNote": "One gap left: a password that is a normal word",
    "issues": [],
    "reviews": [
-    "check of the last fixes"
+    "after the check"
    ],
    "confidence": [],
-   "round": "check of the last fixes",
-   "etaAt": "2026-12-27T04:45:00+05:30",
+   "round": "after the check",
+   "etaAt": "2026-12-27T05:15:00+05:30",
    "step": 3,
    "stepState": "signoff"
   },
