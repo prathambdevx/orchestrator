@@ -980,15 +980,15 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Last independent check is running; one rare fault was fixed",
-   "stageNote": "Last independent check is running; one rare fault was fixed",
+   "note": "The change, the history file and the last commit are read",
+   "stageNote": "The change, the history file and the last commit are read",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
    "step": 1,
-   "stepState": "fixing",
+   "stepState": "signoff",
    "round": "Round 2",
    "etaAt": "2026-12-26T23:00:00+05:30"
   },
