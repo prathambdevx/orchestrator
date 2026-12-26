@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 9:20 PM IST",
+ "updated": "26/12, 9:24 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -370,13 +370,13 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "New approach is written: it compares everybody's rights before and after; tests run",
+   "stage": "Build",
+   "stageNote": "Connect steps: code read, matrix being written",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "building",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,12 +386,12 @@
    "reviews": [
     "Round 3"
    ],
-   "state": "fixing",
-   "note": "New approach is written: it compares everybody's rights before and after; tests run",
+   "state": "building",
+   "note": "Connect steps: code read, matrix being written",
    "round": "Round 3",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-27T00:15:00+05:30",
-   "step": 3,
+   "step": 1,
    "stepState": "building"
   },
   {
