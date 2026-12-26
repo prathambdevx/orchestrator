@@ -65,6 +65,15 @@
         "companyOS-base"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Base Runs",
+      "sessionId": "a7c5339a-f613-46e6-b65f-4711a42e143e",
+      "owns": "helper for Base: panel runs (#644, agent side) and steps-only reading (#653); reports to Base, only Base merges",
+      "repos": [
+        "companyOS-base"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
