@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slices 1, 2, 4, 6, 7 and maintenance signed off; finishing S3, S5, S8; S9 building",
+   "stageNote": "S8 per-route rule cut; finishing S3, S5, S8; S9 building",
    "issues": [
     {
      "n": 636,
@@ -584,11 +584,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "5 agents running"
+    "4 agents running"
    ],
    "state": "fixing",
-   "note": "Slices 1, 2, 4, 6, 7 and maintenance signed off; finishing S3, S5, S8; S9 building",
-   "round": "5 agents running",
+   "note": "S8 per-route rule cut; finishing S3, S5, S8; S9 building",
+   "round": "4 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -626,8 +626,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "review",
-     "note": "Simplified; last check running. About 27/12 3 AM"
+     "s": "fixing",
+     "note": "Per-route rule cut; removing it. About 27/12 3 AM"
     },
     "S9 It corrects itself": {
      "s": "building",
