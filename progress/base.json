@@ -810,8 +810,8 @@
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "In main, all five clients load with it",
-   "stageNote": "In main, all five clients load with it",
+   "note": "In base main 11:56 PM (b0dcbb6df); all five client setups load",
+   "stageNote": "In base main 11:56 PM (b0dcbb6df); all five client setups load",
    "issues": [],
    "reviews": [
     "Round 4"
