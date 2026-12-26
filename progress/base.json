@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "#640 to #643 are committed and their tests pass. Also #648 and the 14 cases of the other codebase: I now build the record of what ran, so that no finished ca...",
+   "stageNote": "#640 to #643 are committed. Also #648: all checks before the first write, and a step that ran is never repeated by itself, are coded and tested; the old agai...",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "#640 to #643 are committed and their tests pass. Also #648 and the 14 cases of the other codebase: I now build the record of what ran, so that no finished ca...",
+   "note": "#640 to #643 are committed. Also #648: all checks before the first write, and a step that ran is never repeated by itself, are coded and tested; the old agai...",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T19:30:00+05:30",
