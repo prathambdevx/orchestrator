@@ -803,13 +803,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Old and new runs compared; a flagged plan now runs only after the tick",
-   "stageNote": "Old and new runs compared; a flagged plan now runs only after the tick",
+   "note": "Committed, ready for review; one word-check result left for the lead",
+   "stageNote": "Committed, ready for review; one word-check result left for the lead",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 4,
+   "step": 5,
    "stepState": "building"
   },
   {
