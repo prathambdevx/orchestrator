@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:36 AM IST.
+Last update: 26/12/2026, 11:48 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -75,6 +75,7 @@ Last update: 26/12/2026, 11:36 AM IST.
 | 167 | Two rights for the new alerts | Base | May Smart alerts read AWS numbers and running services, and check the shop address once a minute? | Yes, both | Base | parts of #636 | *Yes, both // Only one (write which) // No |
 | 169 | Merge the Darzi refusal fix | Darzi | After tests, Opus review and fresh sign-off, may Darzi merge the fix? It deploys by itself in about 2 minutes. | Yes | Darzi | the fix going live | *Yes, merge // No |
 | 170 | Finish IND-476660 on prod | Darzi | May Darzi move 3 navy and 1 black sock to the store's sellable bin, hold them for the 4 items, clear the old deducted mark, sync Shopify and tell the store? Mittal approved the put-back and hold, not the bin move. | Yes, after the fix is live | Darzi | the 4 socks being shipped | *Yes, after the fix is live // No |
+| 171 | Build the tree view on the board | Darzi | Darzi's mock-up draws a procedure as a tree, with Tree / Text switch. Build it on the board's procedures page? | Yes, Tree by default | Darzi | nothing now | *Yes, Tree by default // Yes, Text by default // Changes first (write which) // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1522,6 +1523,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:33 AM | Darzi | Tree format only: not yet | Answer NO: the code check accepts new prose procedures, prose added to a tree, and pushes, hand edits and undo are unchecked. Fix designed, starts when an agent is free; merge needs his yes. Both Trees sessions stay listed. Darzi runs 3 agents; 4 tree agents paused for memory. |
 | 26/12, 11:33 AM | Base | Send-back faults: #640-#643 | Building one fix, about 6:00 PM, next release. None is new in 0.3.44. |
 | 26/12, 11:36 AM | Darzi | Passing work to a closed session | Rule added to team.py: a session opens the window with scripts/windows.py open, then sends. Trees sessions are open (bsc-enigma-39, bsc-enigma-96). |
+| 26/12, 11:48 AM | Darzi | Tree shape mock-up ready | ~/Desktop/HTML View/procedure-tree-shape-mockup.html (Procedure 72, before and after). Not built on the board. |
 
 ## Heavy jobs
 
