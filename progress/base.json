@@ -777,9 +777,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Outage test written and last job steps read and fixed; waiting for the test server to prove it",
-   "stageNote": "Outage test written and last job steps read and fixed; waiting for the test server to prove it",
+   "state": "review",
+   "note": "Reviewer reads the fixes; the server runs follow when the login is back",
+   "stageNote": "Reviewer reads the fixes; the server runs follow when the login is back",
    "issues": [],
    "reviews": [
     "Round 3"
