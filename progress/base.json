@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S7 in review; S8 built; S9 next",
+   "stageNote": "Fixing: slice 1, S3, S6, maintenance; S7, S8 in review; S5 passed re-check; S9 next",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S7 in review; S8 built; S9 next",
+   "note": "Fixing: slice 1, S3, S6, maintenance; S7, S8 in review; S5 passed re-check; S9 next",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -610,8 +610,8 @@
      "note": "Fixing 3 security and 4 code faults. About 27/12 2 AM"
     },
     "S5 Never blind in silence": {
-     "s": "review",
-     "note": "4 faults fixed; being re-checked, then sign-off. About 27/12 2 AM"
+     "s": "waiting",
+     "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
      "s": "fixing",
@@ -626,8 +626,8 @@
      "note": "Fixing 6 review faults. About 27/12 2 AM"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "waiting",
-     "note": "waits for: a free reviewer (built). About 27/12 7 AM"
+     "s": "review",
+     "note": "In review. About 27/12 6 AM"
     },
     "S9 It corrects itself": {
      "s": "waiting",
