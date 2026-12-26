@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:33 PM IST",
+ "updated": "26/12, 10:38 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Slice 1 in fresh sign-off; S3 fixes tested; S5, S6, S7, maintenance being built",
+   "stageNote": "Slice 1 in sign-off, maintenance in review; S3 fixes tested; S5, S6, S7 being built",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "slice 1 sign-off"
    ],
    "state": "signoff",
-   "note": "Slice 1 in fresh sign-off; S3 fixes tested; S5, S6, S7, maintenance being built",
+   "note": "Slice 1 in sign-off, maintenance in review; S3 fixes tested; S5, S6, S7 being built",
    "round": "slice 1 sign-off",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -622,8 +622,8 @@
      "note": "Being built. Signed off about 27/12 6 AM"
     },
     "Maintenance from Slack": {
-     "s": "building",
-     "note": "Being built. Signed off about 27/12 3 AM"
+     "s": "review",
+     "note": "Built; in review. Signed off about 27/12 1 AM"
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "waiting",
