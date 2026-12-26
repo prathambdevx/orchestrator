@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 8:06 PM IST.
+Last update: 26/12/2026, 8:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -46,7 +46,6 @@ Last update: 26/12/2026, 8:06 PM IST.
 | 197 | 0.3.45: wait for smart alerts? | Base | A 30-day replay shows 93% fewer posts, but the first alerts part alone is not good enough: most titles only say 'New errors in <service>', and some order and payment problems get no post. It can ship only with the part that finds effect and cause, expected about 10 AM on 27/12. Wait for both, or release without smart alerts when the rest is ready? | Wait: other parts also run into the morning | Base | the release time | *Wait for the two alert parts // Release without smart alerts |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 205 | URGENT: merge sizing-module PR #829 | Darzi | May sizing-module PR #829 be merged to master? It fixes the paid BSC Juhu order that cannot sync (IND-477035) and 'Add Size' at the till: a size saved twice no longer fails, and no rows are deleted. Merging releases to prod by itself. Master build passed; Darzi's own review OK with 4 minor findings; the order-sync path has a unit test only. https://bitbucket.org/bsctech/sizing-module/pull-requests/829 | Yes | Darzi | a paid order and the till | *Yes, merge // No |
-| 206 | URGENT: AWS sign-in needed for all tests | Base | The test server's AWS login expired at 7:36 PM and two sign-in pages timed out. All remaining Base parts wait. When you are at the Mac, answer 'Open the page' (or type ! aws sso login --profile bsc-dev-admin in any session), then sign in and press Allow. | Open the page when you are at the Mac | Base | all test runs and the release | *I am here, open the page // I ran the command myself |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -434,6 +433,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 7:46 PM | Base | AWS login still expired | My aws check used cached credentials; the test runner's SSO login expired 7:36 PM. 203 reopened. |
 | 26/12, 8:02 PM | Darzi | Sizing row delete replaced by PR #829 | No data delete needed. Darzi built a code fix in sizing-module; merge to master deploys to prod and waits for him. (Withdrawn: question 202.) (Withdrawn: question 201.) |
 | 26/12, 8:06 PM | Base | AWS sign-in expired again | Second page expired 8:06 PM unused. No more tabs until he is back. (Withdrawn: question 204.) |
+| 26/12, 8:48 PM | Base | Test server back | He approved AWS; a real remote-test run passed at 8:48 PM. Base and Base Runs told. (Withdrawn: question 206.) |
 
 ## Heavy jobs
 
