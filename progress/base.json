@@ -1064,6 +1064,23 @@
    "issues": [],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "slack-refused",
+   "badge": "667",
+   "name": "A message Slack refuses is never lost (#667)",
+   "title": "A message Slack refuses is never lost (#667)",
+   "branch": "slack-refused",
+   "level": "L3",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "waits for: a free agent (about 1:45 AM); Darzi's reviewed fix; for 0.3.45",
+   "stageNote": "waits for: a free agent (about 1:45 AM); Darzi's reviewed fix; for 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-27T06:30:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
