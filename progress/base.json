@@ -947,16 +947,16 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Read the changes and the sandbox rules",
-   "stageNote": "Read the changes and the sandbox rules",
+   "note": "Fault fixed. The security review runs; server tests wait for the login",
+   "stageNote": "Fault fixed. The security review runs; server tests wait for the login",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "Round 2"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "review",
-   "round": "Round 1"
+   "round": "Round 2"
   },
   {
    "id": "settings-teams",
