@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 4: all runs are done, two ways to lose a login are proven",
+   "stageNote": "Code, round 4: NO, two ways to lose a saved login are left",
    "issues": [
     {
      "n": "-",
@@ -685,11 +685,11 @@
     "Round 4"
    ],
    "state": "review",
-   "note": "Code, round 4: all runs are done, two ways to lose a login are proven",
+   "note": "Code, round 4: NO, two ways to lose a saved login are left",
    "round": "Round 4",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T22:30:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review"
   },
   {
