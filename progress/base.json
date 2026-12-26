@@ -846,15 +846,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Read the whole change, the rules and every place that writes or reports a lesson",
-   "stageNote": "Read the whole change, the rules and every place that writes or reports a lesson",
+   "note": "Ran the tests, the old against new runs, 70 text forms and a replay of the client brains",
+   "stageNote": "Ran the tests, the old against new runs, 70 text forms and a replay of the client brains",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "review",
    "round": "Round 1"
   },
