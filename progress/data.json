@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:28 AM IST",
+ "updated": "27/12, 12:31 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -19,8 +19,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Hold works; one untrue line on the approval card",
-   "stageNote": "Hold works; one untrue line on the approval card",
+   "note": "Hold works; closing side paths and untrue lines",
+   "stageNote": "Hold works; closing side paths and untrue lines",
    "issues": [
     {
      "n": 660,
@@ -31,7 +31,7 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T01:10:00+05:30"
+   "etaAt": "2026-12-27T01:35:00+05:30"
   },
   {
    "id": "exam-size",
