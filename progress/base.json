@@ -391,9 +391,9 @@
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "review",
-     "note": "The new way of adding a list is read; the fourth check now runs.",
-     "etaAt": "2026-12-27T03:00:00+05:30"
+     "s": "signoff",
+     "note": "Signed off; last checks run, then it is merged",
+     "etaAt": "2026-12-27T03:20:00+05:30"
     },
     "Connect states": {
      "id": "slack-connect",
