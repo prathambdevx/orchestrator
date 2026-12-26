@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:06 PM IST",
+ "updated": "26/12, 8:08 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -370,13 +370,13 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Code check: yes. The last security fix is written; its tests wait for the test server login",
+   "stage": "Build",
+   "stageNote": "Reading: fixes are committed; tests wait for the test server login.",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "building",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,13 +386,13 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "fixing",
-   "note": "Code check: yes. The last security fix is written; its tests wait for the test server login",
+   "state": "building",
+   "note": "Reading: fixes are committed; tests wait for the test server login.",
    "round": "Round 2",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T22:15:00+05:30",
    "step": 3,
-   "stepState": "review"
+   "stepState": "building"
   },
   {
    "id": "teach-without-learn",
