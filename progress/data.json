@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:26 AM IST",
+ "updated": "27/12, 12:28 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -39,21 +39,21 @@
    "branch": "fix/exam-prompt-size",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Built; checking it with the real exam",
-   "stageNote": "Built; checking it with the real exam",
+   "state": "review",
+   "stage": "Review",
+   "note": "Real test: 68 of 96 right, was 71; prompts 5 times smaller",
+   "stageNote": "Real test: 68 of 96 right, was 71; prompts 5 times smaller",
    "issues": [
     {
      "n": 1,
      "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
-     "s": "building",
+     "s": "review",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T01:45:00+05:30"
+   "etaAt": "2026-12-27T01:35:00+05:30"
   },
   {
    "id": "coupon-refresh",
