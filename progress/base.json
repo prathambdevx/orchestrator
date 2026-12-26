@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:08 AM IST",
+ "updated": "26/12, 6:14 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -401,7 +401,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing; code review still running",
+   "stageNote": "Fixing while review runs",
    "issues": [
     {
      "n": "new",
@@ -414,12 +414,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1: security found 3 harmful"
+    "Review round 1"
    ],
    "state": "fixing",
-   "note": "Fixing; code review still running",
-   "etaAt": "2026-12-26T10:00:00+05:30",
-   "round": "Review round 1: security found 3 harmful",
+   "note": "Fixing while review runs",
+   "etaAt": "2026-12-26T09:30:00+05:30",
+   "round": "Review round 1",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
@@ -428,26 +428,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "A developer writes it where a change was discussed; small piece of settings from Slack",
+   "stage": "Review",
+   "stageNote": "Code and security review; builder closing one gap",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "\"Build this\" in a thread",
      "title": "\"Build this\" in a thread",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "Review round 1"
    ],
-   "state": "building",
-   "note": "A developer writes it where a change was discussed; small piece of settings from Slack",
-   "etaAt": "2026-12-26T08:30:00+05:30",
-   "round": "No review yet",
+   "state": "review",
+   "note": "Code and security review; builder closing one gap",
+   "etaAt": "2026-12-26T09:30:00+05:30",
+   "round": "Review round 1",
    "title": "\"Build this\" in a thread"
   },
   {
