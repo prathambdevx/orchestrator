@@ -1101,6 +1101,23 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T06:30:00+05:30"
+  },
+  {
+   "id": "keep-folders",
+   "badge": "674",
+   "name": "Sheet scripts are kept between runs (#674)",
+   "title": "Sheet scripts are kept between runs (#674)",
+   "branch": "keep-folders",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Folders stay with the conversation; the prompt names the script languages. For 0.3.45",
+   "stageNote": "Folders stay with the conversation; the prompt names the script languages. For 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-27T05:45:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
