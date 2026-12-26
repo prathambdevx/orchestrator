@@ -1099,15 +1099,16 @@
    "title": "Settings from Slack: taking back a lesson",
    "branch": "settings-7d2",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: 7c (same files)",
-   "stageNote": "waits for: 7c (same files)",
+   "note": "Not started: waits for the code of 'corrections' (same files)",
+   "stageNote": "Not started: waits for the code of 'corrections' (same files)",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "eta": "No time yet: not started"
+   "eta": "No time yet: not started",
+   "etaAt": "2026-12-27T08:00:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
