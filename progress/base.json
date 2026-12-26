@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:37 AM IST",
+ "updated": "26/12, 7:49 AM IST",
  "release": "v0.3.43 is live. 17 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -533,19 +533,19 @@
   },
   {
    "id": "linux-check-two",
-   "name": "Two possible faults on client servers",
+   "name": "Full test failures on Linux",
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Resumed",
+   "stage": "Sign-off",
+   "stageNote": "No fault in what clients run; final checks",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Two possible faults on client servers",
      "title": "Two possible faults on client servers",
-     "s": "building",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -553,11 +553,11 @@
    "reviews": [
     "No review yet"
    ],
-   "state": "building",
-   "note": "Resumed",
-   "etaAt": "2026-12-26T09:00:00+05:30",
+   "state": "signoff",
+   "note": "No fault in what clients run; final checks",
+   "etaAt": "2026-12-26T08:10:00+05:30",
    "round": "No review yet",
-   "title": "Two possible faults on client servers"
+   "title": "Full test failures on Linux"
   },
   {
    "id": "slack-stop-switch",
@@ -593,26 +593,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Only for clients that name admins; waits if not clean by 10:00",
+   "stage": "Review",
+   "stageNote": "Only for clients that name admins",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "A removed person can still answer an old question",
      "title": "A removed person can still answer an old question",
-     "s": "building",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "Review round 1"
    ],
-   "state": "building",
-   "note": "Only for clients that name admins; waits if not clean by 10:00",
-   "etaAt": "2026-12-26T08:45:00+05:30",
-   "round": "No review yet",
+   "state": "review",
+   "note": "Only for clients that name admins",
+   "etaAt": "2026-12-26T08:05:00+05:30",
+   "round": "Review round 1",
    "title": "A removed person can still answer an old question"
   }
  ],
