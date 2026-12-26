@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The final check found one part that can start the wrong build; that part is cut out now",
+   "stageNote": "Last small cut: read the tried change and writing tests.",
    "issues": [
     {
      "n": "new",
@@ -447,12 +447,12 @@
     "Round 3, last cut"
    ],
    "state": "fixing",
-   "note": "The final check found one part that can start the wrong build; that part is cut out now",
+   "note": "Last small cut: read the tried change and writing tests.",
    "etaAt": "2026-12-26T15:15:00+05:30",
    "round": "Round 3, last cut",
    "title": "\"Build this\" in a thread",
-   "step": 3,
-   "stepState": "signoff"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "test-full-command",
