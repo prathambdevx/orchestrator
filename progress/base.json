@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:40 PM IST",
+ "updated": "26/12, 10:41 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Slice 1 in sign-off, maintenance in review; S3 fixes tested; S5, S6, S7 being built",
+   "stageNote": "Slice 1 in sign-off, maintenance in review; S6 built; S8 started; S5, S7 being built",
    "issues": [
     {
      "n": 636,
@@ -584,11 +584,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "slice 1 sign-off"
+    "6 agents running"
    ],
    "state": "signoff",
-   "note": "Slice 1 in sign-off, maintenance in review; S3 fixes tested; S5, S6, S7 being built",
-   "round": "slice 1 sign-off",
+   "note": "Slice 1 in sign-off, maintenance in review; S6 built; S8 started; S5, S7 being built",
+   "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -614,8 +614,8 @@
      "note": "Being built. Signed off about 27/12 6 AM"
     },
     "S6 Own checks without approval": {
-     "s": "building",
-     "note": "Being wired in. Signed off about 27/12 7 AM"
+     "s": "waiting",
+     "note": "waits for: a free reviewer (built). Signed off about 27/12 7 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "building",
@@ -626,12 +626,12 @@
      "note": "Built; in review. Signed off about 27/12 1 AM"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "waiting",
-     "note": "waits for: a free builder, about 10 PM. Signed off about 27/12 11 AM"
+     "s": "building",
+     "note": "Started 10:45 PM. Signed off about 27/12 11 AM"
     },
     "S9 It corrects itself": {
      "s": "waiting",
-     "note": "waits for: S6 to be built, about midnight. Signed off about 27/12 12 noon"
+     "note": "waits for: a free builder (S3 and S6 are built). Signed off about 27/12 12 noon"
     },
     "Line-count fix": {
      "s": "signed",
