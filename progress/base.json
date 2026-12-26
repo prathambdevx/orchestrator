@@ -410,7 +410,7 @@
     "3b Connect steps": {
      "id": "settings-3b",
      "s": "building",
-     "note": "Started: an admin connects a system by talking to the agent",
+     "note": "The steps work in code; simulated run and full checks next",
      "etaAt": "2026-12-27T05:00:00+05:30"
     },
     "7c Corrections": {
