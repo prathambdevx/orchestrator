@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 3:12 AM IST",
+ "updated": "27/12, 3:14 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,24 +570,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slices 1-7 and maintenance signed off; S9 in review; rebuilding S8 route rule; joining S3",
+   "stageNote": "Slices 1-7 and maintenance signed off; fixing S9; S8 route rule in review; joining S3",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "4 agents running"
+    "3 agents running"
    ],
-   "state": "review",
-   "note": "Slices 1-7 and maintenance signed off; S9 in review; rebuilding S8 route rule; joining S3",
-   "round": "4 agents running",
+   "state": "fixing",
+   "note": "Slices 1-7 and maintenance signed off; fixing S9; S8 route rule in review; joining S3",
+   "round": "3 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -629,8 +629,8 @@
      "note": "Smaller route rule built; in review. About 27/12 4 AM"
     },
     "S9 It corrects itself": {
-     "s": "review",
-     "note": "Built; in review. About 27/12 5 AM"
+     "s": "fixing",
+     "note": "Review found 4 faults; fixing. About 27/12 5:30 AM"
     },
     "Line-count fix": {
      "s": "signed",
