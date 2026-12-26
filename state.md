@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:02 AM IST.
+Last update: 27/12/2026, 3:03 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -313,6 +313,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:01 AM | 216 older sheets | "'I choose: Yes, add the older ones' (page answer 562143d8, 27/12)" | #675 also keeps scripted sheets sent before the change. |
 | 27/12, 3:01 AM | 217 shared channels | "'yes it should beacuse channel might be shared' (page 5bea145d, 27/12), after my recommendation" | #676 learns in shared channels from colleagues' words and the agent's own checks, never from outsiders. |
 | 27/12, 3:02 AM | One method for procedures | "'after that, the technique is the same. We read the entire conversation and other things around it ... (logs, database code), and then only we make a procedure' (page 77d0510c, 27/12)" | Every procedure write or edit, from any trigger, reads the whole conversation and needed evidence first, then records exact APIs and queries. |
+| 27/12, 3:03 AM | Save every export | "'whenever an Excel sheet is exported, that SQL query (...whatever the script is) should be saved' (page 6c781858, 27/12)" | No excluded kinds; store the query or script, never data; private names and links stay hidden (my safeguard). |
 
 Answers I gave (my reading, not his words):
 
@@ -493,6 +494,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:01 AM | Base | #676 shared channels | In, from colleagues' words and own checks only. Sent to Base. (Withdrawn: question 217.) |
 | 27/12, 3:02 AM | Base | #676 and #675 ETAs | #676 1:30 PM with shared channels; #675 7:00 AM with older sheets. 0.3.45 holds (estimates). |
 | 27/12, 3:02 AM | Base | #676 one method | Sent to Base: the same research-then-write method for every new or edited procedure. |
+| 27/12, 3:03 AM | Base | #675 every export | Sent to Base Keep: save the query or script of every exported sheet. |
 
 ## Heavy jobs
 
