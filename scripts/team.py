@@ -26,7 +26,7 @@ RULES = """Rules:
 - If a talk hands over work or changes your plan, send the Orchestrator one line.
 - To give work to a session that is NOT RUNNING, open its window yourself: `python3 ~/Desktop/Repos/orchestrator/scripts/windows.py open "<manager name>"`. Then run this list again for its live name, send, and tell the Orchestrator one line. Do not open one while the Orchestrator holds new work for memory.
 - Update your loop card yourself at each step: `python3 ~/Desktop/Repos/orchestrator/scripts/stage.py --list`, then `stage.py <id> <building|review|fixing|signoff|merged> "<note>" [--eta HH:MM]`. Message the Orchestrator only for a finish, a problem or a question.
-- Build loop (26/12): the full risky path only for money, secrets, access, data writes and what people are told. Three failed review rounds: stop and re-plan."""
+- Build loop (26/12): the full risky path only for money, secrets, access, data writes, sandbox, start-up, updater, deploys and what people are told. Three failed review rounds: stop and re-plan."""
 _s = importlib.util.spec_from_file_location("resolve_session", os.path.join(HERE, "resolve-session.py"))
 resolver = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(resolver)
