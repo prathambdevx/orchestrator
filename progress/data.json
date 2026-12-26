@@ -39,15 +39,15 @@
    "branch": "fix/exam-prompt-size",
    "level": "L3",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All points fixed; last recheck",
-   "stageNote": "All points fixed; last recheck",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Recheck passed but for two rare untrue lines",
+   "stageNote": "Recheck passed but for two rare untrue lines",
    "issues": [
     {
      "n": 1,
      "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
-     "s": "signoff",
+     "s": "fixing",
      "url": "#"
     }
    ],
