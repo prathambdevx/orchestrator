@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:10 PM IST",
+ "updated": "26/12, 10:13 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -977,11 +977,11 @@
    "title": "The agent reads only the steps of a procedure, not its history (part of #653)",
    "branch": "steps-only",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Signed off; last checks on the joined code are running",
-   "stageNote": "Signed off; last checks on the joined code are running",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main; the agent reads only the steps, the history stays for people",
+   "stageNote": "In main; the agent reads only the steps, the history stays for people",
    "issues": [],
    "reviews": [
     "sign-off"
@@ -989,8 +989,7 @@
    "confidence": [],
    "step": 3,
    "stepState": "signoff",
-   "round": "sign-off",
-   "etaAt": "2026-12-26T23:00:00+05:30"
+   "round": "sign-off"
   },
   {
    "id": "already-told",
