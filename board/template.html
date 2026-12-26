@@ -21,6 +21,9 @@
 .node .rn,.node .rs{white-space:normal;overflow:visible;text-overflow:clip;overflow-wrap:anywhere}
 .usage{display:flex;gap:12px;font-size:12.5px;color:var(--muted);white-space:nowrap}.usage b{font-weight:500}.usage b.g{color:var(--green)}.usage b.a{color:var(--amber)}.usage b.r{color:var(--red)}
 .node:hover{border-color:var(--text2)}
+.hub{overflow-x:auto;overflow-y:hidden}
+.nodes{align-items:stretch}.nodes .node{flex-direction:column;justify-content:flex-start;text-align:center;gap:10px;padding:16px 8px;border-radius:18px}
+.nodes .node .rt{width:100%}.nodes .node .rn,.nodes .node .rs{overflow-wrap:break-word;hyphens:manual;line-height:1.3}.nodes .node .rn{font-size:14.5px}.nodes .node .rs{font-size:12.5px;margin-top:3px}
 .wires{display:block;width:100%;height:76px}
 .wires path{fill:none;stroke:var(--border);stroke-width:1.5}
 .wires path.on{stroke:color-mix(in srgb,var(--accent) 45%,var(--border))}
@@ -96,7 +99,7 @@ const ICON = {
   hub: icon('<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M11 7.4L6.2 16.7M13 7.4l4.8 9.3"/>'),
   x: icon('<path d="M6 6l12 12M18 6L6 18"/>'),
 };
-const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA", "Enigma Migration": "EM" };
+const SHORT = { "Eshopbox": "ES", "Eshopbox Inventory": "IN", "Darzi": "DZ", "Base": "BA", "Enigma Migration": "EM", "Agents - Client": "AC", "Darzi Trees": "T1", "Darzi Trees 2": "T2", "Test Server": "TS" };
 const SESSION = { "Inventory": "Eshopbox Inventory" };
 const STAGE = { planning: ["Not started", ""], building: ["Building", "t"], built: ["Built", "t"], review: ["In review", "a"], fixing: ["Fixing review findings", "a"], signoff: ["Final sign-off", "t"], signed: ["Signed off", "g"], merged: ["Merged", "g"], invalid: ["Not valid", ""] };
 let showDone = false; try { showDone = localStorage.getItem("showDone") === "1" } catch (e) {}
@@ -135,6 +138,9 @@ function draw() {
   const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
   put("boss", node(boss || { name: "Orchestrator", live: false, agents: [] }, ICON.hub));
   put("nodes", team.map((s) => node(s, SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase()))).join(""));
+  // Past about ten sessions the row scrolls sideways, so a card never gets too narrow to read.
+  ["boss", "wires", "nodes", "talk"].forEach((id) => { $(id).style.minWidth = innerWidth > 1000 ? `${team.length * 122 - 12}px` : ""; });
+  $("nodes").style.gap = innerWidth > 1000 ? "12px" : "";
   $("nodes").style.gridTemplateColumns = innerWidth > 1000 ? `repeat(${team.length || 1},minmax(0,1fr))` : "";
   wires(team);
   talk(team);
@@ -192,7 +198,7 @@ function drawUsage(u) {
 function wires(team) {
   const w = $("wires").clientWidth, n = team.length;
   if (!w || !n) return;
-  const gap = 20, col = (w - gap * (n - 1)) / n;
+  const gap = 12, col = (w - gap * (n - 1)) / n;
   put("wires", team.map((s, i) => {
     const x = Math.round(col / 2 + i * (col + gap)), d = `M${Math.round(w / 2)} 5C${Math.round(w / 2)} 48 ${x} 28 ${x} 71`, on = s.live && (s.status === "busy" || s.agents.length);
     const dots = on && !still ? [0, 1.2].map((b) => `<circle r="3.5"><animateMotion dur="2.4s" begin="-${b}s" repeatCount="indefinite" path="${d}"/></circle>`).join("") : "";
@@ -203,17 +209,18 @@ function wires(team) {
 
 // The sessions it talked with in the last 24 hours, newest first.
 const talked = (s) => D.sessions.filter((o) => o !== s).map((o) => [Math.max(s.heard?.[o.name] || 0, o.heard?.[s.name] || 0), o.name]).filter(([t]) => t).sort((a, b) => b[0] - a[0]).map(([t, n]) => `${n} ${ago(t)}`).join(", ");
-// Two-way arrows between the sessions. Teal: they talked in the last 24 hours. Moving dots: a message in the last minute.
+// Two-way arrows between sessions that talked in the last 24 hours. Moving dots: a message in the last minute.
 function talk(team) {
   const w = $("talk").clientWidth, n = team.length;
   if (!w || n < 2) return;
-  const gap = 20, col = (w - gap * (n - 1)) / n, step = Math.min(18, col / (2 * n)), now = Date.now() / 1000;
+  const gap = 12, col = (w - gap * (n - 1)) / n, step = Math.min(14, col / (2 * n)), now = Date.now() / 1000;
   const x = (i, j) => Math.round(col / 2 + i * (col + gap) + Math.sign(j - i) * (n - Math.abs(j - i) - .5) * step);
   const head = (id, c) => `<marker id="${id}" class="${c}" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z"/></marker>`;
   const lines = [];
   team.forEach((a, i) => team.forEach((b, j) => {
     if (j <= i) return;
-    const ab = b.heard?.[a.name] || 0, ba = a.heard?.[b.name] || 0, on = Math.max(ab, ba) > 0, y = 22 + (j - i) * 20;
+    const ab = b.heard?.[a.name] || 0, ba = a.heard?.[b.name] || 0, on = Math.max(ab, ba) > 0, y = 22 + ((j - i) * 80) / (n - 1);
+    if (!on) return;
     const p = (from, to) => `M${from} 6C${from} ${y} ${to} ${y} ${to} 6`, d = p(x(i, j), x(j, i)), m = on ? "tipon" : "tip";
     const dots = still ? "" : [[ab, d], [ba, p(x(j, i), x(i, j))]].filter(([t]) => now - t < 60).map(([, q]) => `<circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="${q}"/></circle>`).join("");
     lines.push([on, `<path class="${on ? "on" : ""}" d="${d}" marker-start="url(#${m})" marker-end="url(#${m})"><title>${esc(a.name)} and ${esc(b.name)}</title></path>${dots}`]);
