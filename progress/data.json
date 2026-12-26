@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 1:12 AM IST",
+ "updated": "27/12, 1:18 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -39,21 +39,21 @@
    "branch": "fix/exam-prompt-size",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Both reviews read; untrue reasons on the Brain page",
-   "stageNote": "Both reviews read; untrue reasons on the Brain page",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "All points fixed; last recheck",
+   "stageNote": "All points fixed; last recheck",
    "issues": [
     {
      "n": 1,
      "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
-     "s": "fixing",
+     "s": "signoff",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T02:00:00+05:30"
+   "etaAt": "2026-12-27T01:55:00+05:30"
   },
   {
    "id": "coupon-refresh",
