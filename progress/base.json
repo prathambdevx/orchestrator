@@ -758,18 +758,18 @@
    "level": "L2",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Round 1: nothing harmful found, a few small points for the follow-up list, ready to merge",
-   "stageNote": "Round 1: nothing harmful found, a few small points for the follow-up list, ready to merge",
+   "state": "fixing",
+   "note": "Review passed: nothing harmful. Small points are being finished",
+   "stageNote": "Review passed: nothing harmful. Small points are being finished",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "Round 1 passed"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T15:30:00+05:30",
+   "etaAt": "2026-12-26T14:15:00+05:30",
    "step": 3,
    "stepState": "review",
-   "round": "Round 1"
+   "round": "Round 1 passed"
   },
   {
    "id": "all-runs",
