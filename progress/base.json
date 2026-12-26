@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Security: yes for the merge, with small fixes listed; no leak found.",
-   "stageNote": "Security: yes for the merge, with small fixes listed; no leak found.",
+   "note": "Code: ran the change against the panel's own code in simulated runs",
+   "stageNote": "Code: ran the change against the panel's own code in simulated runs",
    "issues": [],
    "reviews": [
     "Agent part, round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T21:00:00+05:30",
-   "step": 3,
+   "step": 2,
    "stepState": "review",
    "round": "Agent part, round 1"
   },
