@@ -1017,8 +1017,8 @@
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "In main; the name is told only when somebody asks",
-   "stageNote": "In main; the name is told only when somebody asks",
+   "note": "In base main (80085b21d, 10:29 PM); reaches clients with 0.3.45",
+   "stageNote": "In base main (80085b21d, 10:29 PM); reaches clients with 0.3.45",
    "issues": [],
    "reviews": [
     "review 1"
