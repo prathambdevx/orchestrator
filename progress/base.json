@@ -1053,15 +1053,14 @@
    "title": "Steps-only copy, three small faults (#666)",
    "branch": "steps-faults",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Building in Base Runs since 12:05 AM; for 0.3.45",
-   "stageNote": "Building in Base Runs since 12:05 AM; for 0.3.45",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main: c400a46b5",
+   "stageNote": "In main: c400a46b5",
    "issues": [],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2026-12-27T01:15:00+05:30"
+   "confidence": []
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
