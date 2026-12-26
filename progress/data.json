@@ -60,16 +60,16 @@
    "branch": "fix/sql-commit-words",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Last fix: keep the warning after a ticket is closed",
-   "stageNote": "Last fix: keep the warning after a ticket is closed",
-   "etaAt": "2026-12-26T23:50:00+05:30",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Pushed, waiting for the server to pick it up",
+   "stageNote": "Pushed, waiting for the server to pick it up",
+   "etaAt": "2026-12-26T23:55:00+05:30",
    "issues": [
     {
      "n": 1,
      "t": "Never call an unsure database change done or not done, never run it again by itself",
-     "s": "fixing",
+     "s": "signoff",
      "url": "#"
     }
    ],
