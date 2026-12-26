@@ -1,5 +1,5 @@
 """Read-only limit watch. Prints only on a breach lasting 3 checks, on recovery (5 checks), or on error."""
-import collections, os, sys, time
+import collections, os, subprocess, sys, time
 import common
 
 
@@ -32,6 +32,16 @@ def check(swaps):
             bad["rss:" + str(n)] = f"{n} RSS {r:.1f} GB > 6"
     top = ", ".join(f"{n} {c:.0f}% CPU {r:.1f} GB" for n, c, r in sorted(ss, key=lambda s: -s[1] - s[2] * 50)[:3])
     return bad, f"load {load:.1f}, mem {mem:.1f} GB, swap {swap:.1f} GB | top: {top}"
+
+
+def routing():
+    """Test Server's read-only check; "" when fine."""
+    check = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "remote-test", "route_check.py")
+    try:
+        r = subprocess.run([sys.executable, "-I", check], capture_output=True, text=True, timeout=60)
+    except (OSError, subprocess.SubprocessError) as e:
+        return f"test routing: the check did not run ({type(e).__name__})"
+    return "" if r.returncode == 0 else common.redact(r.stdout.strip() or "test routing: the check broke", 200)
 
 
 class Watch:
@@ -74,9 +84,15 @@ def once():
 if __name__ == "__main__":
     if "--once" in sys.argv:
         common.run(once)
-    watch = Watch()
+    watch, minute, said = Watch(), 0, ""
     while True:
         out = watch.step()
         if out:
             print(out, flush=True)
+        if minute % 10 == 0:  # are tests still going to the server?
+            line = routing()
+            if line and line != said:
+                print(line, flush=True)
+            said = line
+        minute += 1
         time.sleep(60)
