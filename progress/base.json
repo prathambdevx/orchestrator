@@ -800,15 +800,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Refusal sentences fixed; running the tests",
-   "stageNote": "Refusal sentences fixed; running the tests",
+   "note": "Refusal sentences fixed, tested and committed",
+   "stageNote": "Refusal sentences fixed, tested and committed",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T19:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "fixing",
    "round": "Round 2"
   },
