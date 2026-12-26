@@ -1139,19 +1139,19 @@
   {
    "id": "keep-answers",
    "badge": "676",
-   "name": "Operations answers become procedures (#676)",
-   "title": "Operations answers become procedures (#676)",
+   "name": "The agent learns from every channel (#676)",
+   "title": "The agent learns from every channel (#676)",
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "On hold: the scope is changing, waits for the new brief",
-   "stageNote": "On hold: the scope is changing, waits for the new brief",
+   "note": "New plan, review first. About 12:00 PM",
+   "stageNote": "New plan, review first. About 12:00 PM",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T09:30:00+05:30"
+   "etaAt": "2026-12-27T12:00:00+05:30"
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
