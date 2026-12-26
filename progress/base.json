@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Completeness check added; writing the last tests while the test server login is renewed",
-   "stageNote": "Completeness check added; writing the last tests while the test server login is renewed",
+   "note": "Fixes, tests and completeness check committed; waiting for the test server login to prove them",
+   "stageNote": "Fixes, tests and completeness check committed; waiting for the test server login to prove them",
    "issues": [],
    "reviews": [
     "Round 3"
