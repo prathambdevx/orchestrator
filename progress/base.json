@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:38 AM IST",
+ "updated": "26/12, 5:45 AM IST",
  "release": "v0.3.43 is live. 13 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -508,46 +508,18 @@
   },
   {
    "id": "alerts-with-cause",
-   "name": "Alerts posted at once, with the cause",
+   "name": "Alerts that decide for themselves (#636)",
    "branch": "",
    "level": "L3",
    "active": false,
    "stage": "Plan",
-   "stageNote": "Waits for a free agent; gap list and plan about 7:30 AM. Not in the morning release",
-   "issues": [
-    {
-     "n": "new",
-     "num": "new",
-     "t": "Alerts posted at once, with the cause",
-     "title": "Alerts posted at once, with the cause",
-     "s": "planning",
-     "url": ""
-    }
-   ],
-   "confidence": [],
-   "reviews": [
-    "No review yet"
-   ],
-   "state": "planning",
-   "note": "Waits for a free agent; gap list and plan about 7:30 AM. Not in the morning release",
-   "etaAt": "2026-12-26T07:30:00+05:30",
-   "round": "No review yet",
-   "title": "Alerts posted at once, with the cause"
-  },
-  {
-   "id": "data-checks-636",
-   "name": "Data checks the bot finds itself (#636)",
-   "branch": "",
-   "level": "L3",
-   "active": false,
-   "stage": "Plan",
-   "stageNote": "Design ready, waits for Pratham's yes. Build 10 to 14 h after it",
+   "stageNote": "Design ready for Pratham; code gap analysis waits for an agent. 15 to 18 h after his yes; not in the morning release",
    "issues": [
     {
      "n": 636,
      "num": 636,
-     "t": "Data checks the bot finds itself (#636)",
-     "title": "Data checks the bot finds itself (#636)",
+     "t": "Alerts that decide for themselves (#636)",
+     "title": "Alerts that decide for themselves (#636)",
      "s": "planning",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
@@ -557,9 +529,9 @@
     "No review yet"
    ],
    "state": "planning",
-   "note": "Design ready, waits for Pratham's yes. Build 10 to 14 h after it",
+   "note": "Design ready for Pratham; code gap analysis waits for an agent. 15 to 18 h after his yes; not in the morning release",
    "round": "No review yet",
-   "title": "Data checks the bot finds itself (#636)"
+   "title": "Alerts that decide for themselves (#636)"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
