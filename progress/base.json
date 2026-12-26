@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:54 AM IST",
+ "updated": "26/12, 6:55 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -399,9 +399,9 @@
    "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
    "branch": "feat/teach-without-learn",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
-   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
+   "stageNote": "Resumed; next release",
    "issues": [
     {
      "n": "new",
@@ -417,8 +417,8 @@
     "Review round 1: failed, fixing"
    ],
    "state": "fixing",
-   "note": "Paused until 9:40 AM to save Claude usage; next release",
-   "etaAt": "2026-12-26T14:30:00+05:30",
+   "note": "Resumed; next release",
+   "etaAt": "2026-12-26T12:00:00+05:30",
    "round": "Review round 1: failed, fixing",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
@@ -427,9 +427,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
-   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
+   "stageNote": "Resumed; next release",
    "issues": [
     {
      "n": "new",
@@ -445,8 +445,8 @@
     "Review round 1: fixing"
    ],
    "state": "fixing",
-   "note": "Paused until 9:40 AM to save Claude usage; next release",
-   "etaAt": "2026-12-26T14:30:00+05:30",
+   "note": "Resumed; next release",
+   "etaAt": "2026-12-26T12:00:00+05:30",
    "round": "Review round 1: fixing",
    "title": "\"Build this\" in a thread"
   },
@@ -509,9 +509,9 @@
    "name": "Smart alerts (#636)",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
-   "stageNote": "Paused until 9:40 AM to save Claude usage for the release. Main part about 28/12 2:00 AM, all parts 28/12 evening (rough)",
+   "stageNote": "Resumed. Part 1 of 9 about 4:30 PM, main part 11:30 PM today, all parts 28/12 about 2:00 PM (rough)",
    "issues": [
     {
      "n": 636,
@@ -527,19 +527,19 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Paused until 9:40 AM to save Claude usage for the release. Main part about 28/12 2:00 AM, all parts 28/12 evening (rough)",
+   "note": "Resumed. Part 1 of 9 about 4:30 PM, main part 11:30 PM today, all parts 28/12 about 2:00 PM (rough)",
    "round": "No review yet",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-28T19:00:00+05:30"
+   "etaAt": "2026-12-28T14:00:00+05:30"
   },
   {
    "id": "linux-check-two",
    "name": "Two possible faults on client servers",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
-   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
+   "stageNote": "Resumed",
    "issues": [
     {
      "n": "-",
@@ -555,8 +555,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Paused until 9:40 AM to save Claude usage; next release",
-   "etaAt": "2026-12-26T11:00:00+05:30",
+   "note": "Resumed",
+   "etaAt": "2026-12-26T08:30:00+05:30",
    "round": "No review yet",
    "title": "Two possible faults on client servers"
   },
@@ -565,9 +565,9 @@
    "name": "Settings from Slack: stop switch for posts",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
-   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
+   "stageNote": "Resumed",
    "issues": [
     {
      "n": "-",
@@ -583,8 +583,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Paused until 9:40 AM to save Claude usage; next release",
-   "etaAt": "2026-12-26T11:00:00+05:30",
+   "note": "Resumed",
+   "etaAt": "2026-12-26T08:30:00+05:30",
    "round": "No review yet",
    "title": "Settings from Slack: stop switch for posts"
   }
