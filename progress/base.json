@@ -779,16 +779,19 @@
    "branch": "all-runs",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Panel part: saved and ready for review",
-   "stageNote": "Panel part: saved and ready for review",
+   "stage": "Review",
+   "state": "review",
+   "note": "Panel part built: every run with its place and result, failing work on top. Two reviews run; the agent part is being built",
+   "stageNote": "Panel part built: every run with its place and result, failing work on top. Two reviews run; the agent part is being built",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "Panel part, round 1"
+   ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
    "step": 5,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "Panel part, round 1"
   },
   {
    "id": "flags-window",
