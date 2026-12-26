@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:48 AM IST.
+Last update: 26/12/2026, 11:49 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -892,6 +892,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:30 AM | Tree conversions and usage limits | "'do not worry about usage limits ... convert the remaining'" | No 85% stop for tree conversions; other limits (agents, gate) stay. |
 | 26/12, 11:31 AM | Darzi Trees sessions | "'once done detach those session from orch list after confirming ... tree format only'" | Remove both Darzi Trees sessions from the team after conversions are done and tree-only is confirmed. |
 | 26/12, 11:36 AM | Closed session windows | "'if a session wants to pass work ... that session should be able to start that window'" | Any team session may open a closed one with windows.py open before sending; not while memory is held. |
+| 26/12, 11:49 AM | Closing things on low memory | "'allow our script to close unnecesary thing if required' ... 'it is allowd to cclose chrome, nbut it should be last resort, and i agree with ur list'" | Leftovers, idle windows, agent test runs, unused apps, Slack and VS Code, Chrome last. |
 
 Answers I gave (my reading, not his words):
 
@@ -1524,6 +1525,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:33 AM | Base | Send-back faults: #640-#643 | Building one fix, about 6:00 PM, next release. None is new in 0.3.44. |
 | 26/12, 11:36 AM | Darzi | Passing work to a closed session | Rule added to team.py: a session opens the window with scripts/windows.py open, then sends. Trees sessions are open (bsc-enigma-39, bsc-enigma-96). |
 | 26/12, 11:48 AM | Darzi | Tree shape mock-up ready | ~/Desktop/HTML View/procedure-tree-shape-mockup.html (Procedure 72, before and after). Not built on the board. |
+| 26/12, 11:49 AM | Base | Mac memory relief switched on | scripts/relief.py runs. Fathom, Slack and Chrome stay until the call check is tested in a real call. |
 
 ## Heavy jobs
 
