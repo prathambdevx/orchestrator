@@ -993,8 +993,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Starting now in Base Runs",
-   "stageNote": "Starting now in Base Runs",
+   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
    "issues": [],
    "reviews": [],
    "confidence": []
@@ -1009,8 +1009,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Starting now in Base Runs",
-   "stageNote": "Starting now in Base Runs",
+   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
    "issues": [],
    "reviews": [],
    "confidence": []
@@ -1025,8 +1025,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Starting now in Base Runs",
-   "stageNote": "Starting now in Base Runs",
+   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
    "issues": [],
    "reviews": [],
    "confidence": []
@@ -1041,8 +1041,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Starting now in Base Runs",
-   "stageNote": "Starting now in Base Runs",
+   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
    "issues": [],
    "reviews": [],
    "confidence": []
