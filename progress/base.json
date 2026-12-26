@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:42 PM IST",
+ "updated": "26/12, 8:43 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -699,14 +699,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The new point and three small ones of the code check are written and committed; the tests wait for the test server's sign-in.",
+   "stageNote": "The fault is fixed in code. The security check runs; tests wait for the test server login",
    "issues": [
     {
      "n": 640,
      "num": 640,
      "t": "A refused API call does not go back to diagnosis",
      "title": "A refused API call does not go back to diagnosis",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/640"
     },
     {
@@ -714,7 +714,7 @@
      "num": 641,
      "t": "A 200 answer that says no counts as done",
      "title": "A 200 answer that says no counts as done",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/641"
     },
     {
@@ -722,7 +722,7 @@
      "num": 642,
      "t": "Records not moved after an approved run go unnoticed",
      "title": "Records not moved after an approved run go unnoticed",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/642"
     },
     {
@@ -730,7 +730,7 @@
      "num": 643,
      "t": "Database errors sent to the wrong place",
      "title": "Database errors sent to the wrong place",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/643"
     }
    ],
@@ -738,8 +738,8 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "fixing",
-   "note": "The new point and three small ones of the code check are written and committed; the tests wait for the test server's sign-in.",
+   "state": "review",
+   "note": "The fault is fixed in code. The security check runs; tests wait for the test server login",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T21:30:00+05:30",
