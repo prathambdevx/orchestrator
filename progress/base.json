@@ -512,15 +512,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "30-day replay found faults, being fixed; slice 1 must ship with S3 (titles)",
+   "stage": "Build",
+   "stageNote": "Old and new behaviour match; now building 'fix this' from an alert thread.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -528,8 +528,8 @@
    "reviews": [
     "fix round 2 + replay"
    ],
-   "state": "fixing",
-   "note": "30-day replay found faults, being fixed; slice 1 must ship with S3 (titles)",
+   "state": "building",
+   "note": "Old and new behaviour match; now building 'fix this' from an alert thread.",
    "round": "fix round 2 + replay",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T22:00:00+05:30",
@@ -576,8 +576,8 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 2,
-   "stepState": "fixing"
+   "step": 4,
+   "stepState": "building"
   },
   {
    "id": "linux-check-two",
