@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 1:17 PM IST",
+ "updated": "26/12, 1:18 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Also #648: check every call before the first write; I start it when #640 to #643 are committed. Those four are coded and tested, and their simulated runs are...",
+   "stageNote": "Refused actions are coded; now also: every call is checked before the first write (#648)",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Also #648: check every call before the first write; I start it when #640 to #643 are committed. Those four are coded and tested, and their simulated runs are...",
+   "note": "Refused actions are coded; now also: every call is checked before the first write (#648)",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T19:30:00+05:30",
