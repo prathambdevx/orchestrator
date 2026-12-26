@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:46 PM IST",
+ "updated": "26/12, 10:48 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,15 +570,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Slice 1 in sign-off; S3, S8 running; S5, S6, S7 built, reviews held for Mac load",
+   "stage": "Review",
+   "stageNote": "Checks re-run; ready for the re-check",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -586,8 +586,8 @@
    "reviews": [
     "held for Mac load"
    ],
-   "state": "signoff",
-   "note": "Slice 1 in sign-off; S3, S8 running; S5, S6, S7 built, reviews held for Mac load",
+   "state": "fixing",
+   "note": "Checks re-run; ready for the re-check",
    "round": "held for Mac load",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -639,7 +639,7 @@
     }
    },
    "step": 3,
-   "stepState": "building"
+   "stepState": "fixing"
   },
   {
    "id": "linux-check-two",
