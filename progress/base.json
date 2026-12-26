@@ -808,10 +808,10 @@
    "branch": "all-runs",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last fix round proven on the joined head, ready for review",
-   "stageNote": "Last fix round proven on the joined head, ready for review",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Proof is clean; the fix check and the fresh sign-off run side by side",
+   "stageNote": "Proof is clean; the fix check and the fresh sign-off run side by side",
    "issues": [],
    "reviews": [
     "Round 4"
