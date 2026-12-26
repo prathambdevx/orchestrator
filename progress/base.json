@@ -801,16 +801,19 @@
    "branch": "flags-window",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Committed, ready for review; one word-check result left for the lead",
-   "stageNote": "Committed, ready for review; one word-check result left for the lead",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built and tested; a code review and a security review run",
+   "stageNote": "Built and tested; a code review and a security review run",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "Round 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-26T20:30:00+05:30",
+   "etaAt": "2026-12-26T20:00:00+05:30",
    "step": 5,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "Round 1"
   },
   {
    "id": "opinion-limit",
