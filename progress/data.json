@@ -63,8 +63,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Security check: show the full call, no self-taught POS calls",
-   "stageNote": "Security check: show the full call, no self-taught POS calls",
+   "note": "Three reviews read; corrections, then a short recheck",
+   "stageNote": "Three reviews read; corrections, then a short recheck",
    "issues": [
     {
      "n": 1,
@@ -75,7 +75,7 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T02:05:00+05:30"
+   "etaAt": "2026-12-27T02:20:00+05:30"
   },
   {
    "id": "already-told",
