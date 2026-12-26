@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 10:13 PM IST.
+Last update: 26/12/2026, 11:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -298,6 +298,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 9:39 PM | Approver in store replies | "'stores do not need to know who approved it and when ... unless stores explicitly ask' (page, 26/12)" | Approver stays in the approvals and developers' channels only; base, and Darzi if it does the same. |
 | 26/12, 9:42 PM | Darzi posting from its server | "'2' (to Darzi, 26/12): option 2 of question 212" | Darzi may post from its server when he has said yes to a question for a store with no thread. |
 | 26/12, 10:10 PM | Darzi: may it pass the routing-failed stop (question 195) | "I choose: Yes, under those conditions" | His answer on the page, sent to Darzi |
+| 26/12, 11:39 PM | Actions a procedure allows, by channel | "'it should be allowed regardless of chnnel if procedure has it mentioned' (to Darzi, 26/12)" | If a procedure names an action, Darzi may do it whichever channel the ticket came from. |
 
 Answers I gave (my reading, not his words):
 
@@ -454,6 +455,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 9:42 PM | Darzi | 212 answered by message | He sent '2' to Darzi directly (page, landed in main): post from the server, now and next time he has said yes for a store with no thread. (Withdrawn: question 212.) |
 | 26/12, 10:10 PM | Darzi | 195 answered | Darzi may pass the routing-FAILED stop under the listed conditions; delivered to Darzi. |
 | 26/12, 10:13 PM | Base | Steps-only reading in main; #667 | adea68c8c merged 10:12 PM. #667: a question Slack does not accept is lost silently. |
+| 26/12, 11:39 PM | Darzi | POS code refresh not tied to channel | He told Darzi directly (page). |
 
 ## Heavy jobs
 
