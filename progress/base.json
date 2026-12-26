@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Save part fixing; the Slack part waits for teaching and moves to the evening",
+   "stageNote": "Saving the settings: fixing the faults of both reviews",
    "issues": [
     {
      "n": "new",
@@ -384,11 +384,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1: fixing"
+    "After round 1"
    ],
    "state": "fixing",
-   "note": "Save part fixing; the Slack part waits for teaching and moves to the evening",
-   "round": "Review round 1: fixing",
+   "note": "Saving the settings: fixing the faults of both reviews",
+   "round": "After round 1",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T15:15:00+05:30"
   },
