@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:03 PM IST.
+Last update: 26/12/2026, 12:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -894,6 +894,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:50 AM | Finish IND-476660 on prod (question 170) | "I choose: Yes, after the fix is live" | His answer on the page, sent to Darzi |
 | 26/12, 11:51 AM | Tree view | "'do this tree thing for both base and darzi, so all our client correctly sees tree not just text'" | Build it in both; Tree first, Text one click away; model reads text. |
 | 26/12, 12:03 PM | Slice size | "'no bigger slices are fine, logic is to keep all reltared things in one slice'" | Do not ask sessions to split slices for review speed. |
+| 26/12, 12:06 PM | Where tests run | "'goal is to shorten the queue on mac, or maybe not having to queeu anything at all in mac since we have server'" | Run tests on the server wherever possible; Mac only for what cannot run there. |
 
 Answers I gave (my reading, not his words):
 
@@ -1531,6 +1532,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:50 AM | Darzi | IND-476660: both yeses given | Merge the fix after sign-off, then finish the ticket on prod. |
 | 26/12, 11:51 AM | Darzi | Tree view on the board, Darzi and base | 11:54 AM: handed to Darzi (build) and Base (check client formats, build). Merge and release still need his yes. (Withdrawn: question 171.) |
 | 26/12, 12:03 PM | Base | Slice size | No change: related things stay in one slice. |
+| 26/12, 12:06 PM | Base | Tests move to the server | 12:07 PM: asked Base to send all test runs it can to the test server, so nothing queues on the Mac. |
 
 ## Heavy jobs
 
