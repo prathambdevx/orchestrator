@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:50 AM IST",
- "release": "v0.3.43 is live. 13 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
+ "updated": "26/12, 5:52 AM IST",
+ "release": "v0.3.43 is live. 14 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -483,16 +483,16 @@
    "name": "Tests that fail only on Linux",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "stageNote": "Cause found; no hole in sandbox, secrets or money. Test fixes not merged; one rare fault open",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Test fixes merged; one rare product fault is #637 (not in this release)",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Tests that fail only on Linux",
      "title": "Tests that fail only on Linux",
-     "s": "building",
+     "s": "merged",
      "url": ""
     }
    ],
@@ -500,9 +500,8 @@
    "reviews": [
     "No review yet"
    ],
-   "state": "building",
-   "note": "Cause found; no hole in sandbox, secrets or money. Test fixes not merged; one rare fault open",
-   "etaAt": "2026-12-26T08:00:00+05:30",
+   "state": "merged",
+   "note": "Test fixes merged; one rare product fault is #637 (not in this release)",
    "round": "No review yet",
    "title": "Tests that fail only on Linux"
   },
@@ -511,9 +510,9 @@
    "name": "Alerts that decide for themselves (#636)",
    "branch": "",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Plan",
-   "stageNote": "Design ready for Pratham; code gap analysis waits for an agent. 15 to 18 h after his yes; not in the morning release",
+   "stageNote": "Plan only, about 7:30 AM; no build before his yes",
    "issues": [
     {
      "n": 636,
@@ -529,9 +528,10 @@
     "No review yet"
    ],
    "state": "planning",
-   "note": "Design ready for Pratham; code gap analysis waits for an agent. 15 to 18 h after his yes; not in the morning release",
+   "note": "Plan only, about 7:30 AM; no build before his yes",
    "round": "No review yet",
-   "title": "Alerts that decide for themselves (#636)"
+   "title": "Alerts that decide for themselves (#636)",
+   "etaAt": "2026-12-26T07:30:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
