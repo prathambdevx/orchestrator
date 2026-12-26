@@ -422,8 +422,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "waiting",
-     "note": "Not started: waits for a free agent place",
-     "etaAt": "2026-12-27T04:30:00+05:30"
+     "note": "Waits for: a free agent; tonight's review findings go first",
+     "etaAt": "2026-12-27T07:00:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
@@ -614,8 +614,8 @@
      "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
-     "s": "fixing",
-     "note": "Fixing 2 review faults. About 27/12 5 AM"
+     "s": "waiting",
+     "note": "waits for: a free reviewer (faults fixed). About 27/12 3 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "fixing",
@@ -630,8 +630,8 @@
      "note": "Review found 8 faults; fixing. About 27/12 9 AM"
     },
     "S9 It corrects itself": {
-     "s": "waiting",
-     "note": "waits for: a free builder (S3 and S6 are built). Signed off about 27/12 12 noon"
+     "s": "building",
+     "note": "Started. Signed off about 27/12 noon"
     },
     "Line-count fix": {
      "s": "signed",
