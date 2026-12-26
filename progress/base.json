@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:52 AM IST",
+ "updated": "26/12, 5:53 AM IST",
  "release": "v0.3.43 is live. 14 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -373,12 +373,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Part 1 of 7 in review. Parts 1-3 about 3:00 PM, all about 2:00 AM on 27/12",
+   "stageNote": "Part 1a fixing; can make the morning release if re-check is clean by 9:45. Parts 1-3 about 3:00 PM, all about 2:00 AM on 27/12",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,12 +386,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1 (part 1: admins lead)"
+    "Review round 1 (part 1a): fixing 6 harmful"
    ],
-   "state": "review",
-   "note": "Part 1 of 7 in review. Parts 1-3 about 3:00 PM, all about 2:00 AM on 27/12",
+   "state": "fixing",
+   "note": "Part 1a fixing; can make the morning release if re-check is clean by 9:45. Parts 1-3 about 3:00 PM, all about 2:00 AM on 27/12",
    "etaAt": "2026-12-27T02:00:00+05:30",
-   "round": "Review round 1 (part 1: admins lead)",
+   "round": "Review round 1 (part 1a): fixing 6 harmful",
    "title": "Settings changed by a Slack message"
   },
   {
