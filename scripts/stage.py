@@ -24,7 +24,10 @@ def apply(data, lid, state, note, rnd=None, eta=None, now=None, step=None):
         loop["round"] = common.redact(rnd, 60)
     if eta:
         h, m = map(int, eta.split(":"))
-        loop["etaAt"] = now.replace(hour=h, minute=m, second=0, microsecond=0).isoformat()
+        at = now.replace(hour=h, minute=m, second=0, microsecond=0)
+        if now - at > datetime.timedelta(hours=12):  # a time after midnight means tomorrow
+            at += datetime.timedelta(days=1)
+        loop["etaAt"] = at.isoformat()
     if state == "merged":
         loop.pop("etaAt", None)
         for i in loop.get("issues", []):
