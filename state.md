@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:39 AM IST.
+Last update: 26/12/2026, 11:19 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1506,6 +1506,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:28 AM | Darzi | Trees: second go sent | 8:30 AM: convert 10 more, then more up to 85% usage, max 3 agents (his words of 26/12). Usage 37% at send. |
 | 26/12, 9:08 AM | Darzi | Trees: 98 of 109 live | 9:08 AM: the 10 plus 34 and 45 are live. 11 left (7 13 16 24 35 47 56 57 59 63 76), start after the 11:50 AM reset. Usage 81% of 5 hours. |
 | 26/12, 9:39 AM | Base | 0.3.44 ready to release | 9:42 AM at eca0eec0a. Waits for his word in Base, then npm approval in the browser. Link Pulse projects first for Pulse clients; then update servers and /update each client repo. |
+| 26/12, 11:19 AM | Darzi | Failed Enigma actions on a BSC ticket | 11:19 AM: handed to Darzi: find the reason, fix, check base. No prod re-run or deploy without his yes in Darzi. |
 
 ## Heavy jobs
 
