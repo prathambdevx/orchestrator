@@ -781,9 +781,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "All hidden failures fixed. Tests and the review run at the same time",
-   "stageNote": "All hidden failures fixed. Tests and the review run at the same time",
+   "state": "fixing",
+   "note": "Last fix round: false failures for a client without mail, and the change is cut down",
+   "stageNote": "Last fix round: false failures for a client without mail, and the change is cut down",
    "issues": [],
    "reviews": [
     "Round 4"
