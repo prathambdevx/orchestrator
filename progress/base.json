@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slice 1, S6, maintenance signed off; small fixes: S3, S5, S7, S8; S9 building",
+   "stageNote": "Slices 1, 2, 4, 6 and maintenance signed off; joining S3; fixing S5, S7, S8; S9 building",
    "issues": [
     {
      "n": 636,
@@ -584,11 +584,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "5 agents running"
+    "6 agents running"
    ],
    "state": "fixing",
-   "note": "Slice 1, S6, maintenance signed off; small fixes: S3, S5, S7, S8; S9 building",
-   "round": "5 agents running",
+   "note": "Slices 1, 2, 4, 6 and maintenance signed off; joining S3; fixing S5, S7, S8; S9 building",
+   "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -598,8 +598,8 @@
      "note": "Signed off and backed up; sent to Base"
     },
     "S2+S4 One post per problem, quiet channel": {
-     "s": "review",
-     "note": "Built; fresh sign-off running. About 11:30 PM"
+     "s": "merged",
+     "note": "Signed off and backed up; sent to Base"
     },
     "Board list": {
      "s": "review",
