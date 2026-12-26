@@ -1,6 +1,6 @@
 """Read-only limit watch. Prints only on a breach lasting 3 checks, on recovery (5 checks), or on error."""
 import collections, os, subprocess, sys, time
-import common
+import common, parallel_check
 
 
 def sessions(names):
@@ -84,7 +84,7 @@ def once():
 if __name__ == "__main__":
     if "--once" in sys.argv:
         common.run(once)
-    watch, minute, said = Watch(), 0, ""
+    watch, minute, said, waits = Watch(), 0, "", ""
     while True:
         out = watch.step()
         if out:
@@ -94,5 +94,12 @@ if __name__ == "__main__":
             if line and line != said:
                 print(line, flush=True)
             said = line
+            try:
+                found = parallel_check.line()
+            except (OSError, ValueError) as e:
+                found = f"parallel check did not run ({type(e).__name__})"
+            if found and found != waits:
+                print(found, flush=True)
+            waits = found
         minute += 1
         time.sleep(60)
