@@ -71,7 +71,6 @@ Last update: 26/12/2026, 5:42 AM IST.
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
 | 160 | Build the self-proposed data checks (#636) | Base | Read ~/Desktop/HTML View/data-checks-plan.html. Base suggests: no check starts without a yes; developers and admins approve; existing clients also get the four starter checks, as a proposal. Build it (about 10 to 14 hours)? | Yes, with all three suggestions | Base | building #636 | *Yes, build with the three suggestions // Yes, but I change something (write it) // Not now |
 | 161 | Merge TWT's 11 checks (PR #3) | Base | You approved the 11 checks. They stay off until https://github.com/devx-commerce/companyOS-twt-brain/pull/3 is merged. Merge it? | Yes | Agents - Client | TWT data alerts | *Yes, merge // Not yet |
-| 162 | TWT discount errors: tell TWT now | Base | On TWT's live store, POST /store/discounts/apply returned 500 on 2,774 of 3,255 calls since 24/12 4:49 PM and no alert was posted. Not yet checked whether customers are blocked. Should Agents - Client look into the cause (read only) and draft a note for TWT's developers? | Yes, look now | Agents - Client | possibly customers using discount codes | *Yes, find the cause and draft a note // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1484,6 +1483,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:38 AM | Base | Design ready: data checks the bot proposes itself (#636) | Page ~/Desktop/HTML View/data-checks-plan.html. TWT's 11 checks were hand made on 15/12; the other four clients have none. Build waits for his yes. |
 | 26/12, 5:41 AM | Darzi | Trees: first send pass done | 5:36 AM: 18 live, 12 refused and fixed, being sent again. 75 of 109 procedures are trees (Darzi's count). |
 | 26/12, 5:42 AM | Base | TWT incident module checked against real errors | Instant posts accurate; missed 3 failed refunds and discount-apply 500s (2,774 of 3,255 calls since 24/12 4:49 PM); several late. 11 checks approved by him; PR companyOS-twt-brain#3 not merged. |
+| 26/12, 5:42 AM | Base | TWT discount 500s: cause being checked | Asked Agents - Client 26/12 for a read-only cause check and a draft note. Nothing sent to TWT. (Withdrawn: question 162.) |
 
 ## Heavy jobs
 
