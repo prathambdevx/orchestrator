@@ -512,15 +512,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Slice 1: reviews found 7 problems to fix before merge",
+   "stage": "Build",
+   "stageNote": "Plan and scenario list written.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -528,8 +528,8 @@
    "reviews": [
     "fix round 1"
    ],
-   "state": "fixing",
-   "note": "Slice 1: reviews found 7 problems to fix before merge",
+   "state": "building",
+   "note": "Plan and scenario list written.",
    "round": "fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T19:30:00+05:30",
@@ -576,8 +576,8 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 3,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "linux-check-two",
