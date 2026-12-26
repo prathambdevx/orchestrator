@@ -12,27 +12,60 @@ import common, importlib.util
 STAGE = {"building": "Build", "review": "Review", "fixing": "Review", "signoff": "Sign-off", "merged": "Merged"}
 
 
+def eta_at(eta, now):
+    h, m = map(int, eta.split(":"))
+    at = now.replace(hour=h, minute=m, second=0, microsecond=0)
+    if now - at > datetime.timedelta(hours=12):  # a time after midnight means tomorrow
+        at += datetime.timedelta(days=1)
+    return at.isoformat()
+
+
+def apply_part(card, part, state, note, eta, now):
+    """One part of a grouped card: update its chip, then the card's summary."""
+    idle = note.lower().startswith(("not started", "waits for"))
+    part.update(s="waiting" if idle and state != "merged" else state, note=common.redact(note, 160))
+    if eta:
+        part["etaAt"] = eta_at(eta, now)
+    if state == "merged":
+        part.pop("etaAt", None)
+    parts = list(card["tasks"].values())
+    merged = sum(p["s"] == "merged" for p in parts)
+    busy = [p["s"] for p in parts if p["s"] not in ("merged", "waiting")]
+    top = next((s for s in ("fixing", "review", "building", "signoff") if s in busy), "merged" if merged == len(parts) else "building")
+    text = f"{merged} of {len(parts)} parts in main, {len(busy)} being worked on, {len(parts) - merged - len(busy)} waiting"
+    card.update(state=top, stage=STAGE[top], note=text, stageNote=text, active=bool(busy))
+    times = [p["etaAt"] for p in parts if p.get("etaAt")]
+    if times and top != "merged":
+        card["etaAt"] = max(times)
+    else:
+        card.pop("etaAt", None)
+    for i in card.get("issues", []):
+        i["s"] = "merged" if top == "merged" else top
+
+
 def apply(data, lid, state, note, rnd=None, eta=None, now=None, step=None):
     loop = next((l for l in data["loops"] if l["id"] == lid), None)
-    if not loop or state not in STAGE:
+    card, part = next(((l, t) for l in data["loops"] for t in (l.get("tasks") or {}).values() if t.get("id") == lid), (None, None))
+    if not (loop or part) or state not in STAGE:
         raise ValueError(f"unknown loop or state: {lid} {state}")
     now = now or datetime.datetime.now(common.IST)
+    stamp = f"{now:%d/%m}, {now.hour % 12 or 12}:{now:%M} {'AM' if now.hour < 12 else 'PM'} IST"
+    if part:
+        apply_part(card, part, state, note, eta, now)
+        data["updated"] = stamp
+        return data
     loop.update(state=state, stage=STAGE[state], note=common.redact(note, 160), active=state != "merged")
     if step is not None:
         loop.update(step=int(step), stepState=state)
     if rnd:
         loop["round"] = common.redact(rnd, 60)
     if eta:
-        h, m = map(int, eta.split(":"))
-        at = now.replace(hour=h, minute=m, second=0, microsecond=0)
-        if now - at > datetime.timedelta(hours=12):  # a time after midnight means tomorrow
-            at += datetime.timedelta(days=1)
-        loop["etaAt"] = at.isoformat()
+        loop["etaAt"] = eta_at(eta, now)
     if state == "merged":
         loop.pop("etaAt", None)
         for i in loop.get("issues", []):
             i["s"] = "merged"
-    data["updated"] = f"{now:%d/%m}, {now.hour % 12 or 12}:{now:%M} {'AM' if now.hour < 12 else 'PM'} IST"
+    data["updated"] = stamp
     return data
 
 
