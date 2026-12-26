@@ -782,8 +782,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Last fix round: false failures for a client without mail, and the change is cut down",
-   "stageNote": "Last fix round: false failures for a client without mail, and the change is cut down",
+   "note": "Earlier faults are fixed; 3 new ones found. Last round, and the change is made smaller",
+   "stageNote": "Earlier faults are fixed; 3 new ones found. Last round, and the change is made smaller",
    "issues": [],
    "reviews": [
     "Round 4"
