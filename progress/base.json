@@ -661,7 +661,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security review: 1 real fault, 5 small; code review running; next release",
+   "stageNote": "Security review done (1 fault, 5 small); code review runs",
    "issues": [
     {
      "n": "-",
@@ -674,11 +674,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Round 1"
    ],
    "state": "review",
-   "note": "Security review: 1 real fault, 5 small; code review running; next release",
-   "round": "Review round 1",
+   "note": "Security review done (1 fault, 5 small); code review runs",
+   "round": "Round 1",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T14:45:00+05:30"
   },
