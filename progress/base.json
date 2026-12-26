@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Panel part, security, round 2: the attacks and 150 tests ran on the fixed version.",
-   "stageNote": "Panel part, security, round 2: the attacks and 150 tests ran on the fixed version.",
+   "note": "Panel part, security, round 2: yes to merge, the blocking problem is gone, one small log leak is left.",
+   "stageNote": "Panel part, security, round 2: yes to merge, the blocking problem is gone, one small log leak is left.",
    "issues": [],
    "reviews": [
     "Panel part, round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Panel part, round 2"
   },
