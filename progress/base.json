@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:23 PM IST",
+ "updated": "26/12, 8:27 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -924,9 +924,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Code check: yes, 12 of 12 decisions the same with the real AI model. The security check still runs",
-   "stageNote": "Code check: yes, 12 of 12 decisions the same with the real AI model. The security check still runs",
+   "state": "fixing",
+   "note": "Security check found a gap: '@/path' in a message attaches a file by itself. Being closed for every run",
+   "stageNote": "Security check found a gap: '@/path' in a message attaches a file by itself. Being closed for every run",
    "issues": [],
    "reviews": [
     "Round 1"
