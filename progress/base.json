@@ -880,16 +880,16 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Review: 6 ways a changing call could become free in special code. The rule is being fixed: anything unclear waits",
-   "stageNote": "Review: 6 ways a changing call could become free in special code. The rule is being fixed: anything unclear waits",
+   "note": "Making every unclear owner, key or SQL text count as unknown, so such a lookup waits for a click",
+   "stageNote": "Making every unclear owner, key or SQL text count as unknown, so such a lookup waits for a click",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:30:00+05:30",
-   "step": 5,
-   "stepState": "building",
+   "step": 1,
+   "stepState": "fixing",
    "round": "Round 1"
   },
   {
