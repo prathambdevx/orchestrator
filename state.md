@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:38 AM IST.
+Last update: 26/12/2026, 5:41 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1480,6 +1480,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:32 AM | Base | TWT 11 checks: he approved from the page | His page answer to 158 went to Agents - Client: 'i approve from here only go on'. Question 159 (look back) still open. |
 | 26/12, 5:35 AM | Base | Design: nightly run proposes data checks | Sent to Base 26/12 about 5:40 AM: GitHub issue and plan, design only, with my six suggestions. |
 | 26/12, 5:38 AM | Base | Design ready: data checks the bot proposes itself (#636) | Page ~/Desktop/HTML View/data-checks-plan.html. TWT's 11 checks were hand made on 15/12; the other four clients have none. Build waits for his yes. |
+| 26/12, 5:41 AM | Darzi | Trees: first send pass done | 5:36 AM: 18 live, 12 refused and fixed, being sent again. 75 of 109 procedures are trees (Darzi's count). |
 
 ## Heavy jobs
 
