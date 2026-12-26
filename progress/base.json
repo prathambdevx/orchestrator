@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Plan is done for all four issues. #641 is committed; #640, #642 and #643 are coded, and their tests are running now.",
+   "stageNote": "Tests and code are written for all four issues (#640 to #643). The new tests pass and fail on the old code; the wide test run is on now, then the simulated run.",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Plan is done for all four issues. #641 is committed; #640, #642 and #643 are coded, and their tests are running now.",
+   "note": "Tests and code are written for all four issues (#640 to #643). The new tests pass and fail on the old code; the wide test run is on now, then the simulated run.",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T18:00:00+05:30",
