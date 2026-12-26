@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "26/12, 11:29 PM IST",
+ "updated": "26/12, 11:31 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -11,6 +11,27 @@
   "Merged"
  ],
  "loops": [
+  {
+   "id": "exam-size",
+   "name": "The nightly exam reads only what it needs",
+   "branch": "fix/exam-prompt-size",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "",
+   "stageNote": "",
+   "issues": [
+    {
+     "n": 1,
+     "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
+     "s": "building",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
   {
    "id": "coupon-refresh",
    "name": "Darzi refreshes a discount code on the till itself",
@@ -81,17 +102,16 @@
    "name": "Say truly what ran when a run stops",
    "branch": "fix/sql-commit-words",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Pushed, waiting for the server to pick it up",
-   "stageNote": "Pushed, waiting for the server to pick it up",
-   "etaAt": "2026-12-26T23:55:00+05:30",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 11:31 PM IST",
+   "stageNote": "Live since 26/12, 11:31 PM IST",
    "issues": [
     {
      "n": 1,
      "t": "Never call an unsure database change done or not done, never run it again by itself",
-     "s": "signoff",
+     "s": "merged",
      "url": "#"
     }
    ],
