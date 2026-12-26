@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:07 PM IST",
+ "updated": "26/12, 7:10 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "All 8 review points fixed. Both reviewers check the fixes at the same time",
+   "stageNote": "Two rare ways to switch off an approval without a clear yes are being closed. The code check still runs",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,11 +386,11 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "review",
-   "note": "All 8 review points fixed. Both reviewers check the fixes at the same time",
+   "state": "fixing",
+   "note": "Two rare ways to switch off an approval without a clear yes are being closed. The code check still runs",
    "round": "Round 2",
    "title": "Settings changed by a Slack message",
-   "etaAt": "2026-12-26T21:30:00+05:30",
+   "etaAt": "2026-12-26T22:15:00+05:30",
    "step": 1,
    "stepState": "review"
   },
