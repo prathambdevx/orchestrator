@@ -847,13 +847,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Compared the source with base and wrote the plan",
-   "stageNote": "Compared the source with base and wrote the plan",
+   "note": "Tests written for every rule",
+   "stageNote": "Tests written for every rule",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "building"
   },
   {
