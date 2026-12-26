@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 2:27 PM IST",
+ "updated": "26/12, 2:28 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -803,8 +803,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Code: read the change, the brief and the approve path",
-   "stageNote": "Code: read the change, the brief and the approve path",
+   "note": "Security: read the change, the old way and every path that can approve a plan.",
+   "stageNote": "Security: read the change, the old way and every path that can approve a plan.",
    "issues": [],
    "reviews": [
     "Round 1"
