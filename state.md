@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:36 AM IST.
+Last update: 27/12/2026, 2:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -465,6 +465,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:29 AM | Base | Export sheets and operations learning | Base reviews and raises ONE issue; folder fix and the language line in 0.3.45. |
 | 27/12, 2:35 AM | Base | #674 script folders between runs | He agrees; Base builds it for 0.3.45. |
 | 27/12, 2:36 AM | Base | #674 build and learning-gap issue | Base told to start #674 and to raise the learning gap as its own issue. |
+| 27/12, 2:38 AM | Base | #674 and #675 | #674 building, in main about 5:45 AM. #675 (learning gap) raised, not being built. |
 
 ## Heavy jobs
 
