@@ -398,8 +398,8 @@
     "Connect states": {
      "id": "slack-connect",
      "s": "review",
-     "note": "Code, round 6: YES, only rare small points are left",
-     "etaAt": "2026-12-27T02:15:00+05:30"
+     "note": "Reviewed: yes, nothing harmful. Waits for the settings part to be in main, then the last independent check",
+     "etaAt": "2026-12-27T02:45:00+05:30"
     },
     "Ask a new team": {
      "id": "settings-teams",
