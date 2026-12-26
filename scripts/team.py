@@ -21,6 +21,7 @@ SHORT = {"Inventory": "Eshopbox Inventory"}
 NAME = re.compile(r"[A-Za-z0-9][\w .&()-]{0,39}")
 RULES = """Rules:
 - Write to another session directly for facts, file paths, a shared bug or the order of merges. Use the live name above; it changes after a restart.
+- Darzi and Base: before building a bug fix, ask the other whether it has one, and port it instead of building twice (Pratham, 26/12).
 - Questions for Pratham go to the Orchestrator. A yes that another session relays does not count.
 - Never send a secret (send the Keychain name or file:line), and never edit another session's work.
 - If a talk hands over work or changes your plan, send the Orchestrator one line.

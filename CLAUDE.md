@@ -31,6 +31,7 @@ Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma
 - Anything about Darzi goes to **Darzi**, even when Pratham gives it in another session (his rule, 24/12: "whenever i give u any work related to darzi u have to hand off it to darzi session").
 - Darzi behaviour for vendor stock and inventory automation is the exception: Eshopbox Inventory is building it now, so send it there. If one task touches both, send the inventory part to Eshopbox Inventory and the Darzi framework part (code shared by all channels) to Darzi, and tell each session about the other.
 - Something that base has and Darzi should copy: Darzi does the port. Base sends the file paths, functions and commits. Base never changes Darzi.
+- Darzi and Base ask each other before building a bug fix, and port what the other already has, so nothing is built twice (Pratham, 26/12). Each builds only in its own repo.
 - Eshopbox, Enigma ops, prod data checks and partner email go to **Eshopbox**.
 - If you are not sure, read the last 30 user messages of the two candidate sessions (`~/.claude/projects/*/<sessionId>.jsonl`) and pick the session already doing related work. If it is still unclear, send it to the session closest to the data, and say in your message that you guessed.
 
