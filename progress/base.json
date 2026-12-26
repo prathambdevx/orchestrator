@@ -882,14 +882,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Shorter rules: a lookup is free only when the proof has no guess in it",
-   "stageNote": "Shorter rules: a lookup is free only when the proof has no guess in it",
+   "note": "The tool now proves less: unclear code waits for approval. First it measures what that costs",
+   "stageNote": "The tool now proves less: unclear code waits for approval. First it measures what that costs",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T22:30:00+05:30",
+   "etaAt": "2026-12-26T00:15:00+05:30",
    "step": 1,
    "stepState": "fixing",
    "round": "Round 2"
