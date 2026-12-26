@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:21 PM IST",
+ "updated": "26/12, 4:22 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -842,9 +842,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Not yet: two things to fix, a lost step reported as learned and a normal reply list that is refused",
-   "stageNote": "Not yet: two things to fix, a lost step reported as learned and a normal reply list that is refused",
+   "state": "fixing",
+   "note": "Review done: 2 points to fix (a lost step was reported as learned; a documented reply list was refused)",
+   "stageNote": "Review done: 2 points to fix (a lost step was reported as learned; a documented reply list was refused)",
    "issues": [],
    "reviews": [
     "Round 1"
