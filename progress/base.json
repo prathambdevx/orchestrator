@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:45 AM IST",
+ "updated": "26/12, 5:50 AM IST",
  "release": "v0.3.43 is live. 13 items are merged and not released (shown below); released items are off this page. A release needs your word. Times are estimates.",
  "stages": [
   "Plan",
@@ -401,25 +401,25 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Builder: 41 of 41 cases right with real models",
+   "stageNote": "Fixing; code review still running",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "review",
+     "s": "fixing",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1 (review + security)"
+    "Review round 1: security found 3 harmful"
    ],
-   "state": "review",
-   "note": "Builder: 41 of 41 cases right with real models",
-   "etaAt": "2026-12-26T09:00:00+05:30",
-   "round": "Review round 1 (review + security)",
+   "state": "fixing",
+   "note": "Fixing; code review still running",
+   "etaAt": "2026-12-26T10:00:00+05:30",
+   "round": "Review round 1: security found 3 harmful",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
@@ -457,25 +457,25 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Built",
+   "stageNote": "Fixing review findings",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "One command for the full test run (bun run test:full)",
      "title": "One command for the full test run (bun run test:full)",
-     "s": "review",
+     "s": "fixing",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Review round 1: fixing 3 harmful"
    ],
-   "state": "review",
-   "note": "Built",
-   "etaAt": "2026-12-26T06:30:00+05:30",
-   "round": "Review round 1",
+   "state": "fixing",
+   "note": "Fixing review findings",
+   "etaAt": "2026-12-26T08:00:00+05:30",
+   "round": "Review round 1: fixing 3 harmful",
    "title": "One command for the full test run (bun run test:full)"
   },
   {
@@ -485,7 +485,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "43 files; two could be real faults at a client",
+   "stageNote": "Cause found; no hole in sandbox, secrets or money. Test fixes not merged; one rare fault open",
    "issues": [
     {
      "n": "new",
@@ -501,8 +501,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "43 files; two could be real faults at a client",
-   "etaAt": "2026-12-26T06:30:00+05:30",
+   "note": "Cause found; no hole in sandbox, secrets or money. Test fixes not merged; one rare fault open",
+   "etaAt": "2026-12-26T08:00:00+05:30",
    "round": "No review yet",
    "title": "Tests that fail only on Linux"
   },
