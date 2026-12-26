@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:25 PM IST",
+ "updated": "26/12, 4:26 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 3: I ran the fixes, and tried shared secrets in a test copy.",
+   "stageNote": "Code, round 3: not yet, a shared secret can still be lost.",
    "issues": [
     {
      "n": "-",
@@ -685,11 +685,11 @@
     "Round 3"
    ],
    "state": "review",
-   "note": "Code, round 3: I ran the fixes, and tried shared secrets in a test copy.",
+   "note": "Code, round 3: not yet, a shared secret can still be lost.",
    "round": "Round 3",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T18:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review"
   },
   {
