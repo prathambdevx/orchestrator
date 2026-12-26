@@ -703,7 +703,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Security: every probe and nine removed protections ran on the test server",
+   "stageNote": "Security: no; one answer shape can still send a done item again by itself",
    "issues": [
     {
      "n": 640,
@@ -743,12 +743,12 @@
     "Round 2"
    ],
    "state": "signoff",
-   "note": "Security: every probe and nine removed protections ran on the test server",
+   "note": "Security: no; one answer shape can still send a done item again by itself",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T23:30:00+05:30",
    "badge": "640",
-   "step": 2,
+   "step": 3,
    "stepState": "signoff"
   },
   {
