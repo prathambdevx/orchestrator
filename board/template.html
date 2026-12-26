@@ -22,6 +22,7 @@
 .usage{display:flex;gap:12px;font-size:12.5px;color:var(--muted);white-space:nowrap}.usage b{font-weight:500}.usage b.g{color:var(--green)}.usage b.a{color:var(--amber)}.usage b.r{color:var(--red)}
 .node:hover{border-color:var(--text2)}
 .hub{overflow-x:auto;overflow-y:hidden}
+.winrow{display:flex;margin:-6px 0 10px}
 .nodes{align-items:stretch}.nodes .node{flex-direction:column;justify-content:flex-start;text-align:center;gap:10px;padding:16px 8px;border-radius:18px}
 .nodes .node .rt{width:100%}.nodes .node .rn,.nodes .node .rs{overflow-wrap:break-word;hyphens:manual;line-height:1.3}.nodes .node .rn{font-size:14.5px}.nodes .node .rs{font-size:12.5px;margin-top:3px}
 .wires{display:block;width:100%;height:76px}
@@ -72,6 +73,7 @@ button.rw:hover .rn{color:var(--accent)}
       <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
   </header>
+  <div class="winrow"><button class="btn sm" data-open="w:all">Session windows</button></div>
   <main>
     <section class="hub" aria-label="Sessions"><div class="hubtop" id="boss"></div><svg class="wires" id="wires" aria-hidden="true"></svg><div class="nodes" id="nodes"></div><svg class="wires talk" id="talk" role="img" aria-label="Which sessions talk to each other"></svg></section>
     <section class="cc" id="mac"></section>
@@ -112,7 +114,7 @@ const title = (q) => q["Short name"] || plain(q["Question"]).slice(0, 60);
 const group = (q) => sent(q) ? "Answered" : urgent(q) ? "Urgent" : /^nothing|^disk/i.test(q["Blocks"]) ? "Not blocking" : "Blocks work";
 const urgent = (q) => /urgent/i.test(q["Question"]) && !/not urgent/i.test(q["Question"]);
 function state(s) {
-  if (!s.live) return ["Not running", "r"];
+  if (!s.live) return ["Window closed", ""];
   if (s.agents.length) return [`Working · ${count(s.agents.length, "agent")}`, "t"];
   return s.status === "busy" ? ["Working", "t"] : ["Idle", ""];
 }
@@ -230,6 +232,25 @@ function talk(team) {
 
 // The team drawer: remove asks twice; add needs one line on what the session owns.
 let sure = "", chosen = "", owns = "", moving = false;
+function winView() {
+  const team = D.sessions.filter((s) => s.name !== "Orchestrator"), idle = team.filter((s) => s.live && s.status === "idle" && !s.agents.length);
+  return { ic: "hub", t: "Session windows", sub: `${team.filter((s) => s.live).length} of ${team.length} windows open`, body:
+    `<p class="txt">Closing a window stops that session until you open it again. It stays in the team and keeps its history. A session that is working cannot be closed.</p>` +
+    team.map((s) => `<div class="rw"><span class="lb">${SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${state(s)[1]}">${esc(state(s)[0])}</div></div><button class="btn sm" data-win="${s.live ? "close" : "open"}" data-name="${esc(s.name)}" ${moving || (s.live && !idle.includes(s)) ? "disabled" : ""}>${s.live ? "Close window" : "Open"}</button></div>`).join(""),
+    foot: `<span class="note">${idle.length} idle now</span><button class="btn pri" data-win="close" data-name="*" ${moving || !idle.length ? "disabled" : ""}>Close all idle</button>` };
+}
+async function changeWindow(what, name) {
+  const names = name === "*" ? D.sessions.filter((s) => s.name !== "Orchestrator" && s.live && s.status === "idle" && !s.agents.length).map((s) => s.name) : [name];
+  moving = true; panel("w:all", true);
+  const said = [];
+  for (const n of names) {
+    try { const r = await fetch("/window", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ do: what, name: n }) }); said.push((await r.json()).message); } catch (e) { said.push(`${n}: not done. Try again.`); }
+  }
+  try { fresh(await (await fetch("/live")).json()); } catch (e) {}
+  moving = false;
+  if (openKey === "w:all") panel("w:all", true);
+  toast(said.join(" · "));
+}
 function teamView() {
   const team = D.sessions.filter((s) => s.name !== "Orchestrator"), free = D.outside || [];
   const bubble = (n) => `<span class="lb">${SHORT[n] || esc(n.slice(0, 2).toUpperCase())}</span>`;
@@ -281,6 +302,7 @@ const files = (s) => { const h = s.html || [], on = more.has(s.name); return h.l
 function content(key) {
   const [k, id] = [key[0], key.slice(2)];
   if (k === "c") return cleanView();
+  if (k === "w") return winView();
   if (k === "t") return teamView();
   if (k === "s") {
     const s = D.sessions.find((x) => x.name === id); if (!s) return null;
@@ -416,9 +438,10 @@ async function sendAnswer(id, text, yes) {
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {
-  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-out],[data-in],[data-new],[data-join],[data-done],[data-close]");
+  const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-win],[data-out],[data-in],[data-new],[data-join],[data-done],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
+  if (t.dataset.win) return changeWindow(t.dataset.win, t.dataset.name);
   if (t.dataset.out) { if (sure === t.dataset.out) return changeTeam("remove", sure); sure = t.dataset.out; panel(openKey, true); return document.querySelector(`[data-out="${CSS.escape(sure)}"]`)?.focus({ preventScroll: true }); }
   if (t.dataset.in) { chosen = chosen === t.dataset.in ? "" : t.dataset.in; owns = ""; sure = ""; panel(openKey, true); return $("owns")?.focus(); }
   if (t.dataset.new) return changeTeam("replace", t.dataset.new);

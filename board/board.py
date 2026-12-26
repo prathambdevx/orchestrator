@@ -8,6 +8,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "scripts"))
 import cleanup
 import common
+import windows  # noqa: E402
 import pages
 import send
 from send import deliver
@@ -336,6 +337,12 @@ def team(body):
     return 200, r.stdout.strip()[:300]
 
 
+def window(body):
+    """Closes or reopens one session window, through scripts/windows.py."""
+    ok, text = windows.act(str(body.get("do")), str(body.get("name") or ""))
+    return (200 if ok else 409), text
+
+
 def outside():
     """Running sessions that are not in the team, for the page."""
     r = subprocess.run([sys.executable, os.path.join(REPO, "scripts", "team.py"), "open"], capture_output=True, text=True, timeout=20)
@@ -456,7 +463,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.host_ok() or self.headers.get("Origin") != "http://" + HOST or not hmac.compare_digest(self.headers.get("X-Key") or "", KEY):
             return self.reply(403, json.dumps({"message": "Reload the page and try again"}))
-        if self.path not in ("/answer", "/message", "/open", "/clean", "/team", "/refresh"):
+        if self.path not in ("/answer", "/message", "/open", "/clean", "/team", "/refresh", "/window"):
             return self.reply(404, "{}")
         try:
             size = int(self.headers.get("Content-Length") or 0)
@@ -470,7 +477,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 code, text = open_page(body)
             else:
                 with LOCK:
-                    code, text = {"/answer": answer, "/message": message, "/team": team, "/refresh": refresh_page}[self.path](body)
+                    code, text = {"/answer": answer, "/message": message, "/team": team, "/refresh": refresh_page, "/window": window}[self.path](body)
                     try:
                         tick()
                     except Exception:
