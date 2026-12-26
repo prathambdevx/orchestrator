@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:16 AM IST",
+ "updated": "26/12, 11:21 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -508,7 +508,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Slice 1 posts match, part B building; S1 review 3:00 PM, slice 1 signed off 6:00 PM; all parts 28/12 about 4 PM (rough)",
+   "stageNote": "First posts match the approved page; all parts 28/12 about 4:00 PM (rough)",
    "issues": [
     {
      "n": 636,
@@ -524,10 +524,53 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Slice 1 posts match, part B building; S1 review 3:00 PM, slice 1 signed off 6:00 PM; all parts 28/12 about 4 PM (rough)",
+   "note": "First posts match the approved page; all parts 28/12 about 4:00 PM (rough)",
    "round": "No review yet",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-28T16:00:00+05:30"
+   "etaAt": "2026-12-28T16:00:00+05:30",
+   "badge": "636",
+   "tasks": {
+    "S1 Shop or server down": {
+     "s": "building",
+     "note": "Finishing its shadow run; review about 3:00 PM"
+    },
+    "S2+S4 One post per problem, quiet channel": {
+     "s": "building",
+     "note": "Posts match; part B building; signed off about 6:00 PM"
+    },
+    "S3 Effect and cause": {
+     "s": "notstarted",
+     "note": "About 27/12 1:00 AM"
+    },
+    "S5 Never blind in silence": {
+     "s": "notstarted",
+     "note": ""
+    },
+    "S6 Own checks without approval": {
+     "s": "building",
+     "note": "Guard code started"
+    },
+    "S7 Early warnings and deploys": {
+     "s": "notstarted",
+     "note": ""
+    },
+    "S8 Routes, shared accounts, other bots": {
+     "s": "notstarted",
+     "note": ""
+    },
+    "S9 It corrects itself": {
+     "s": "notstarted",
+     "note": ""
+    },
+    "Board list": {
+     "s": "building",
+     "note": "Last known 6:55 AM: built, fixing scan hits"
+    },
+    "Line-count fix": {
+     "s": "signed",
+     "note": "Merges after 0.3.44 is out"
+    }
+   }
   },
   {
    "id": "linux-check-two",
