@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The second review has started on the fixes.",
+   "stageNote": "All 8 review points fixed. Both reviewers check the fixes at the same time",
    "issues": [
     {
      "n": "new",
@@ -384,11 +384,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "Round 1"
+    "Round 2"
    ],
    "state": "review",
-   "note": "The second review has started on the fixes.",
-   "round": "Round 1",
+   "note": "All 8 review points fixed. Both reviewers check the fixes at the same time",
+   "round": "Round 2",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T21:30:00+05:30",
    "step": 1,
