@@ -843,15 +843,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Ran the tests, the old against new runs, 70 text forms and a replay of the client brains",
-   "stageNote": "Ran the tests, the old against new runs, 70 text forms and a replay of the client brains",
+   "note": "Not yet: two things to fix, a lost step reported as learned and a normal reply list that is refused",
+   "stageNote": "Not yet: two things to fix, a lost step reported as learned and a normal reply list that is refused",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Round 1"
   },
