@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:01 PM IST",
+ "updated": "26/12, 8:03 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -947,14 +947,14 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The reviewer read the change, the design notes and the original code",
-   "stageNote": "The reviewer read the change, the design notes and the original code",
+   "note": "The test server login had expired, so only small probes were run on the Mac",
+   "stageNote": "The test server login had expired, so only small probes were run on the Mac",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "step": 1,
+   "step": 2,
    "stepState": "review",
    "round": "Round 1"
   },
