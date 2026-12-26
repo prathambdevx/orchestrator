@@ -699,7 +699,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The fault is fixed in code. The security check runs; tests wait for the test server login",
+   "stageNote": "Server tests run now, together with the security check",
    "issues": [
     {
      "n": 640,
@@ -739,10 +739,10 @@
     "Round 2"
    ],
    "state": "review",
-   "note": "The fault is fixed in code. The security check runs; tests wait for the test server login",
+   "note": "Server tests run now, together with the security check",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
-   "etaAt": "2026-12-26T21:30:00+05:30",
+   "etaAt": "2026-12-26T23:00:00+05:30",
    "badge": "640",
    "step": 2,
    "stepState": "fixing"
