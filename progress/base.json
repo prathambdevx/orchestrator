@@ -667,7 +667,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Both reviews are in: 8 faults and some small points. All go into one fix round",
+   "stageNote": "Read both reviews of the connect slice.",
    "issues": [
     {
      "n": "-",
@@ -683,10 +683,12 @@
     "After round 1"
    ],
    "state": "fixing",
-   "note": "Both reviews are in: 8 faults and some small points. All go into one fix round",
+   "note": "Read both reviews of the connect slice.",
    "round": "After round 1",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T16:30:00+05:30"
+   "etaAt": "2026-12-26T16:30:00+05:30",
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "send-back",
