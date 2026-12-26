@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:02 PM IST.
+Last update: 26/12/2026, 3:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,6 @@ Last update: 26/12/2026, 3:02 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 185 | Approve the joggers resend | Darzi | Approve the plan for IND-473112? It makes two new Eshopbox orders (black XL and beige XL, 4,990 each on paper), both to the Kurla store, in two parcels. No SQL. Score 94, second opinion passed. You can press Approve on the ticket, or say yes and Darzi presses it. | Yes | Darzi | the two joggers reaching the store | *Yes, approve // No |
 | 189 | Step length limit | Base | Should a procedure step have a hard length limit? On 23/11 you decided on no limit. The proposal keeps that: refuse history inside a step, and only report a very long step. | No limit | Base | nothing | *No limit, only report long ones // Set a hard limit |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -282,6 +281,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 2:36 PM | Darzi approves tickets itself | "'keep your monitor on and look after tickets that come in approval or in devs channel, approve it yourself if it seems right, do not ask me, this applies to all kinds of tickets' (to Darzi, 26/12)" | Given in the Darzi session. Applies to Darzi only; not to releases, deploys or other sessions. |
 | 26/12, 2:45 PM | Tree-only rule live | "'ok switch it on and confirm with base session that it also works this way' (to Darzi, 26/12)" | Darzi puts it live; asks Base; answers whether diagnosis reads only the tree. |
 | 26/12, 2:52 PM | Base ports the learning design | "'yes base should start' (to Darzi, 26/12); my reading: covers question 188" | Base starts after Darzi's review; no release. |
+| 26/12, 3:05 PM | Approve the joggers resend (question 185) | "I choose: Yes, approve" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -395,6 +395,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:51 PM | Base | One design for learning and procedures | Darzi builds first, Base ports after review. 186 and 187 merged into one question. (Withdrawn: question 186.) (Withdrawn: question 187.) |
 | 26/12, 2:52 PM | Base | Base to start the learning port | His message to Darzi; passed to Base. 189 (step limit) still open. (Withdrawn: question 188.) |
 | 26/12, 3:02 PM | Base | #653 explained; catalogue fix queued | #653 updated with line, timing, cost and re-runs. #651 catalogue fix waits for an agent place, about 10 PM. |
+| 26/12, 3:05 PM | Darzi | Joggers approved | His yes to 185 reached Darzi; it presses Approve. |
 
 ## Heavy jobs
 
