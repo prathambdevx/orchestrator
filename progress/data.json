@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 1:08 AM IST",
+ "updated": "27/12, 1:10 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -104,16 +104,16 @@
    "branch": "fix/held-message",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "One message could still be dropped; last correction",
-   "stageNote": "One message could still be dropped; last correction",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Last two points fixed; being confirmed",
+   "stageNote": "Last two points fixed; being confirmed",
    "etaAt": "2026-12-27T01:35:00+05:30",
    "issues": [
     {
      "n": 1,
      "t": "An answer to a waiting store goes out at once; other held messages are kept and sent once",
-     "s": "fixing",
+     "s": "signoff",
      "url": "#"
     }
    ],
