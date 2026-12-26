@@ -921,12 +921,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Porting the reviewed fix",
-   "stageNote": "Porting the reviewed fix",
+   "note": "Reading the source commits",
+   "stageNote": "Reading the source commits",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-26T21:30:00+05:30"
+   "etaAt": "2026-12-26T21:30:00+05:30",
+   "step": 0,
+   "stepState": "building"
   },
   {
    "id": "steps-only",
