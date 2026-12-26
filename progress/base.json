@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:58 PM IST",
+ "updated": "26/12, 11:59 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -730,15 +730,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Not ready to merge: a second credit can run with no click, and asked Pulse changes now stop for a card",
+   "stage": "Review",
+   "stageNote": "The last check found two faults: a second write could run without a click, and a second Pulse request stopped for a card",
    "issues": [
     {
      "n": 640,
      "num": 640,
      "t": "A refused API call does not go back to diagnosis",
      "title": "A refused API call does not go back to diagnosis",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/640"
     },
     {
@@ -746,7 +746,7 @@
      "num": 641,
      "t": "A 200 answer that says no counts as done",
      "title": "A 200 answer that says no counts as done",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/641"
     },
     {
@@ -754,7 +754,7 @@
      "num": 642,
      "t": "Records not moved after an approved run go unnoticed",
      "title": "Records not moved after an approved run go unnoticed",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/642"
     },
     {
@@ -762,19 +762,19 @@
      "num": 643,
      "t": "Database errors sent to the wrong place",
      "title": "Database errors sent to the wrong place",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/643"
     }
    ],
    "confidence": [],
    "reviews": [
-    "final check"
+    "final fixes"
    ],
-   "state": "signoff",
-   "note": "Not ready to merge: a second credit can run with no click, and asked Pulse changes now stop for a card",
-   "round": "final check",
+   "state": "fixing",
+   "note": "The last check found two faults: a second write could run without a click, and a second Pulse request stopped for a card",
+   "round": "final fixes",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
-   "etaAt": "2026-12-27T01:45:00+05:30",
+   "etaAt": "2026-12-27T02:30:00+05:30",
    "badge": "640",
    "step": 3,
    "stepState": "signoff"
