@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:51 AM IST",
+ "updated": "27/12, 2:52 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -457,9 +457,9 @@
    "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
    "branch": "feat/teach-without-learn",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "The fresh sign-off has read the whole change.",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "In main (ca3617ac4), part of the next release",
    "issues": [
     {
      "n": "new",
@@ -474,12 +474,12 @@
    "reviews": [
     "Passed"
    ],
-   "state": "signoff",
-   "note": "The fresh sign-off has read the whole change.",
+   "state": "merged",
+   "note": "In main (ca3617ac4), part of the next release",
    "round": "Passed",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-   "step": 1,
-   "stepState": "signoff"
+   "step": 3,
+   "stepState": "merged"
   },
   {
    "id": "build-this",
