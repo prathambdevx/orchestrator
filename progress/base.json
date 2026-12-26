@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:38 AM IST",
+ "updated": "27/12, 1:41 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Maintenance signed off; re-checking S3, S8; fixing slice 1, S6; S7 fixed; S9 building",
+   "stageNote": "Maintenance signed off; S3 passed code re-check; re-checking S7, S8; fixing slice 1, S3, S6; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "signoff",
-   "note": "Maintenance signed off; re-checking S3, S8; fixing slice 1, S6; S7 fixed; S9 building",
+   "note": "Maintenance signed off; S3 passed code re-check; re-checking S7, S8; fixing slice 1, S3, S6; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -606,8 +606,8 @@
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
-     "s": "review",
-     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
+     "s": "fixing",
+     "note": "Re-checks passed but for 3 small fixes. About 27/12 3 AM"
     },
     "S5 Never blind in silence": {
      "s": "waiting",
@@ -618,8 +618,8 @@
      "note": "One last case being fixed. About 27/12 2:45 AM"
     },
     "S7 Early warnings and deploys": {
-     "s": "waiting",
-     "note": "waits for: a free reviewer (10 faults fixed). About 27/12 4 AM"
+     "s": "review",
+     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
     },
     "Maintenance from Slack": {
      "s": "merged",
