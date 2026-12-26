@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:43 PM IST",
+ "updated": "26/12, 11:44 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -997,14 +997,17 @@
    "title": "\"Did you tell the store?\" gets a yes with the message (#665)",
    "branch": "already-told",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: Darzi's reviewed commit; for 0.3.45",
-   "stageNote": "waits for: Darzi's reviewed commit; for 0.3.45",
+   "note": "Darzi's fix is live; base is building its own side now",
+   "stageNote": "Darzi's fix is live; base is building its own side now",
    "issues": [],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-27T04:00:00+05:30"
   },
   {
    "id": "no-approver-line",
