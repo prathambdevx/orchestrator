@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:10 AM IST",
+ "updated": "26/12, 11:16 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Save part: security (2 real, 4 small) and code (7 points) both failed; next release",
+   "stageNote": "Save part fixing; the Slack part waits for teaching and moves to the evening",
    "issues": [
     {
      "n": "new",
@@ -387,8 +387,7 @@
     "Review round 1: fixing"
    ],
    "state": "fixing",
-   "note": "Save part: security (2 real, 4 small) and code (7 points) both failed; next release",
-   "etaAt": "2026-12-26T15:00:00+05:30",
+   "note": "Save part fixing; the Slack part waits for teaching and moves to the evening",
    "round": "Review round 1: fixing",
    "title": "Settings changed by a Slack message"
   },
@@ -398,26 +397,26 @@
    "branch": "feat/teach-without-learn",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "All fixes done; final review by a fresh reviewer; next release",
+   "stage": "Review",
+   "stageNote": "Final review failed (7 points); next release",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "signoff",
+     "s": "fixing",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3 (final)"
+    "Review round 3: fixing 7"
    ],
-   "state": "signoff",
-   "note": "All fixes done; final review by a fresh reviewer; next release",
-   "etaAt": "2026-12-26T12:15:00+05:30",
-   "round": "Review round 3 (final)",
+   "state": "fixing",
+   "note": "Final review failed (7 points); next release",
+   "etaAt": "2026-12-26T14:30:00+05:30",
+   "round": "Review round 3: fixing 7",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
