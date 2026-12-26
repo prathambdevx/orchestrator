@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "S8 per-route rule cut; finishing S3, S5, S8; S9 building",
+   "stageNote": "Round 4 fixes done; two data check hits wait for the lead",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "4 agents running"
    ],
    "state": "fixing",
-   "note": "S8 per-route rule cut; finishing S3, S5, S8; S9 building",
+   "note": "Round 4 fixes done; two data check hits wait for the lead",
    "round": "4 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
