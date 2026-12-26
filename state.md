@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:47 PM IST.
+Last update: 26/12/2026, 2:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,6 +45,8 @@ Last update: 26/12/2026, 2:47 PM IST.
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 185 | Approve the joggers resend | Darzi | Approve the plan for IND-473112? It makes two new Eshopbox orders (black XL and beige XL, 4,990 each on paper), both to the Kurla store, in two parcels. No SQL. Score 94, second opinion passed. You can press Approve on the ticket, or say yes and Darzi presses it. | Yes | Darzi | the two joggers reaching the store | *Yes, approve // No |
+| 186 | Base: port the learning fix (#653) | Base | Base has the same learning gap: words said in a finished ticket's thread can be lost silently, and a clash with an older rule goes to a person. May Base port Darzi's fix, after Darzi's fix passes review? | Yes | Base | nothing | *Yes, port it // Not now |
+| 187 | Base: tree-only refusal | Base | Base refuses a tree turned back into prose, but a new prose procedure or a prose paragraph beside a tree is only forbidden in the prompt. Darzi adds a code refusal today. May Base port that too? | Yes | Base | nothing | *Yes, port it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -389,6 +391,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:36 PM | Darzi | Standing approval given to Darzi | He told Darzi directly (page, landed in main) to watch tickets and approve the right ones itself. |
 | 26/12, 2:45 PM | Darzi | Tree-only: switch on | He told Darzi directly to switch it on and confirm base works the same way. (Withdrawn: question 184.) |
 | 26/12, 2:47 PM | Base | Sensory: catalogue and Claude token | Sent to Agents - Client on his page message: check the catalogue, and put Vinay's Claude token in Sensory's settings page (never printed or saved elsewhere). |
+| 26/12, 2:50 PM | Base | Base #653 raised; runs page live | Learning gap raised as #653, not started. Admin panel shows every run since 2:27 PM (#644 panel part). |
 
 ## Heavy jobs
 
