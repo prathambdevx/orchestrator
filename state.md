@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:42 AM IST.
+Last update: 26/12/2026, 5:45 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,8 +69,8 @@ Last update: 26/12/2026, 5:42 AM IST.
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
-| 160 | Build the self-proposed data checks (#636) | Base | Read ~/Desktop/HTML View/data-checks-plan.html. Base suggests: no check starts without a yes; developers and admins approve; existing clients also get the four starter checks, as a proposal. Build it (about 10 to 14 hours)? | Yes, with all three suggestions | Base | building #636 | *Yes, build with the three suggestions // Yes, but I change something (write it) // Not now |
 | 161 | Merge TWT's 11 checks (PR #3) | Base | You approved the 11 checks. They stay off until https://github.com/devx-commerce/companyOS-twt-brain/pull/3 is merged. Merge it? | Yes | Agents - Client | TWT data alerts | *Yes, merge // Not yet |
+| 163 | Build alerts that decide for themselves (#636) | Base | The rewritten page (~/Desktop/HTML View/data-checks-plan.html, reload) has your choices: the bot runs its own checks, one post per real problem, notes and summaries only on the board. Build it (about 15 to 18 hours)? | Yes | Base | building #636 | *Yes, build it // I want changes (write them) // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -876,6 +876,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:36 AM | Test server work | "create new session and put all ur context regarding this test and server test setup over there" | His words in Eshopbox, 26/12, read in its transcript. |
 | 26/12, 5:28 AM | Alerts and incidents | "goal is to make our alert and incident module smart 4enough to post any incident,alert server issue immdeitly and iwth our new rules agents have access to alll aws required things so check with base if theres gap in this module if yes fix it" | Base finds and fixes the gaps. |
 | 26/12, 5:32 AM | Approve TWT's 11 data checks again (question 158) | "I choose: I will read and approve there i approve from here only go on" | His answer on the page, sent to Agents - Client |
+| 26/12, 5:45 AM | Bot-decided checks and noise | "no proposals and no approvals for checks, the bot decides itself; noise in the incident channels goes away" | As reported by Base, 26/12; his words not quoted. |
 
 Answers I gave (my reading, not his words):
 
@@ -1484,6 +1485,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:41 AM | Darzi | Trees: first send pass done | 5:36 AM: 18 live, 12 refused and fixed, being sent again. 75 of 109 procedures are trees (Darzi's count). |
 | 26/12, 5:42 AM | Base | TWT incident module checked against real errors | Instant posts accurate; missed 3 failed refunds and discount-apply 500s (2,774 of 3,255 calls since 24/12 4:49 PM); several late. 11 checks approved by him; PR companyOS-twt-brain#3 not merged. |
 | 26/12, 5:42 AM | Base | TWT discount 500s: cause being checked | Asked Agents - Client 26/12 for a read-only cause check and a draft note. Nothing sent to TWT. (Withdrawn: question 162.) |
+| 26/12, 5:45 AM | Base | #636 rewritten: bot decides its own checks, far fewer posts | His decision in Base: no proposals or approvals for checks, remove noise. Base: 1,346 incident-channel posts in 30 days, 23 replied to; aim at most 140. (Withdrawn: question 160.) |
 
 ## Heavy jobs
 
