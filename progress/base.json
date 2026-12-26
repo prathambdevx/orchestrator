@@ -921,13 +921,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The list of cases is written, with facts from a real run",
-   "stageNote": "The list of cases is written, with facts from a real run",
+   "note": "The new tests fail on the old code, 17 of them",
+   "stageNote": "The new tests fail on the old code, 17 of them",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T21:30:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "building"
   },
   {
