@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:20 PM IST.
+Last update: 26/12/2026, 1:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,8 +43,6 @@ Last update: 26/12/2026, 1:20 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
-| 177 | Start base #646 | Base | Base #646 (medium): after 3 second opinions in 2 hours, a new plan is not checked, even when a person gave new facts, and it then waits for a click. Start the small fix (new facts restart the count)? It fits in 0.3.45. | Yes | Base | nothing | *Yes, start // Not now |
-| 178 | Start base #647 | Base | Base #647 (low): after a failed automatic run the ticket page says score mode was switched off, which is not true. Start the text fix? It fits in 0.3.45. | Yes | Base | nothing | *Yes, start // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -275,6 +273,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:14 PM | Darzi faults in base | "'ask the base session as well ... bug which might impact workflow ... base has to start fixing without asking ... other: raise issue and let orch know ... important ones: raise and start fixing'" | Base fixes workflow-breaking and important ones at once; raises and asks for the rest. |
 | 26/12, 1:14 PM | IND-476660 Shopify fix | "'once that socks plan issue is fixed approve it as well' (page message to Darzi, 26/12 1:13 PM)" | Darzi merges the fix after review and runs the socks plan. |
 | 26/12, 1:20 PM | Darzi and Base share fixes | "'darzi and base session has to communicate so they can copy each other fixes and they do not work twice'" | Ask the other session before building a fix; port it. |
+| 26/12, 1:25 PM | Base #646 and #647 | "'ask base to start this #646 and #647' (page message to the Orchestrator, 26/12)" | Base builds both for 0.3.45. |
 
 Answers I gave (my reading, not his words):
 
@@ -365,6 +364,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:14 PM | Darzi | 176 answered by his page message | Darzi got it in its main session: merge the Shopify fix when the review passes, then run the socks plan. (Withdrawn: question 176.) |
 | 26/12, 1:17 PM | Base | Darzi's six faults checked in base | Base has three. #648 (high) started, joins send-back, about 7:30 PM. #646 and #647 wait for his go. |
 | 26/12, 1:20 PM | Base | Darzi and Base share fixes | Told both sessions; added to the team rules. |
+| 26/12, 1:25 PM | Base | #646 and #647 started | Sent to Base on his page message to the Orchestrator. (Withdrawn: question 177.) (Withdrawn: question 178.) |
 
 ## Heavy jobs
 
