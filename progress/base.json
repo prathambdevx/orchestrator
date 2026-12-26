@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "The part that could start the wrong build is cut out; the last full check runs",
+   "stageNote": "Finished: every check passed; it goes into main right after the 0.3.44 release",
    "issues": [
     {
      "n": "new",
@@ -444,14 +444,14 @@
    ],
    "confidence": [],
    "reviews": [
-    "Passed after the cut"
+    "Passed"
    ],
    "state": "signoff",
-   "note": "The part that could start the wrong build is cut out; the last full check runs",
+   "note": "Finished: every check passed; it goes into main right after the 0.3.44 release",
    "etaAt": "2026-12-26T14:30:00+05:30",
-   "round": "Passed after the cut",
+   "round": "Passed",
    "title": "\"Build this\" in a thread",
-   "step": 2,
+   "step": 3,
    "stepState": "signoff"
   },
   {
