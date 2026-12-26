@@ -12,6 +12,28 @@
  ],
  "loops": [
   {
+   "id": "coupon-refresh",
+   "name": "Darzi refreshes a discount code on the till itself",
+   "branch": "fix/coupon-refresh",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Builder started",
+   "stageNote": "Builder started",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Works from any store channel, waits for an Approve click, then checks the till",
+     "s": "building",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-27T01:15:00+05:30"
+  },
+  {
    "id": "already-told",
    "name": "\"Did you tell the store?\" gets a yes with the message",
    "branch": "fix/already-told",
