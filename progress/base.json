@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 3: the tests, the busy and crash probes and the runs without each fix are done",
+   "stageNote": "Code, round 3: yes, nothing harmful is left; four small points for an issue or slice 2",
    "issues": [
     {
      "n": "new",
@@ -387,11 +387,11 @@
     "Saving round 2, reading started"
    ],
    "state": "review",
-   "note": "Code, round 3: the tests, the busy and crash probes and the runs without each fix are done",
+   "note": "Code, round 3: yes, nothing harmful is left; four small points for an issue or slice 2",
    "round": "Saving round 2, reading started",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T19:30:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review"
   },
   {
