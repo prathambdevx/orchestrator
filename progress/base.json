@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 3:37 AM IST",
+ "updated": "27/12, 3:41 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1148,13 +1148,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The results of a run's reads arrive in the server's own sandboxed run; the journal is being built",
-   "stageNote": "The results of a run's reads arrive in the server's own sandboxed run; the journal is being built",
+   "note": "The journal of runs is saved; the queue of conversations and the proof of each read are written and being tested",
+   "stageNote": "The journal of runs is saved; the queue of conversations and the proof of each read are written and being tested",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T16:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "building"
   }
  ],
