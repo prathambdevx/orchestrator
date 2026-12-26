@@ -47,6 +47,7 @@ Last update: 26/12/2026, 7:46 PM IST.
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 201 | Issue for duplicate sizing rows | Darzi | 24 other customer profiles have the same exact duplicate and 3 have two different answers, so their next order can fail too. May Darzi open an issue for a small fix in sizing-module? | Yes | Darzi | nothing | *Yes, open the issue // No |
 | 202 | URGENT: delete one duplicate sizing row (2 tickets blocked) | Darzi | BSC Juhu: the duplicate shirt size blocks the paid order IND-477035 and 'Add Size' at the till for the same customer. May Darzi delete only customer_sizing_fit_smart id 9805656 while its identical row 9805655 exists, with a backup first? Ignore rows 9805768 and 9805772 in Darzi's Slack post: they are not duplicates. | Yes | Darzi | a paid order and the till | *Yes, delete only 9805656 // No |
+| 204 | URGENT (1 minute): press Allow for AWS | Base | The test server's AWS login is still expired (since 7:36 PM), so no tests can run. A new AWS sign-in page is open in your browser: press 'Allow'. My earlier message that it was working was wrong. | Press Allow | Base | all test runs and the release | *Done, I pressed Allow // I need the page again |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -431,6 +432,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 7:28 PM | Darzi | Duplicate sizing row now blocks two tickets | Same row 9805656 also blocks 'Add Size' at the till for that customer. Darzi's #pos-darzi-devs post names two other rows wrongly; correction sent. Darzi did not approve a cancel of 6 Jaipur items (paid bills); asked the store. (Withdrawn: question 200.) |
 | 26/12, 7:38 PM | Base | Test server AWS login expired | Expired about 7:30 PM. All test runs wait. Sign-in page is open on the Mac. |
 | 26/12, 7:46 PM | Base | AWS login renewed | Test server login works again; Base and Base Runs told. (Withdrawn: question 203.) |
+| 26/12, 7:46 PM | Base | AWS login still expired | My aws check used cached credentials; the test runner's SSO login expired 7:36 PM. 203 reopened. |
 
 ## Heavy jobs
 
