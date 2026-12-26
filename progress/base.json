@@ -780,15 +780,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Code: checked the fixes, two of the seven points still fail in part",
-   "stageNote": "Code: checked the fixes, two of the seven points still fail in part",
+   "state": "fixing",
+   "note": "Some failed posts still count as passed; the fix starts at the next free place",
+   "stageNote": "Some failed posts still count as passed; the fix starts at the next free place",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T21:00:00+05:30",
+   "etaAt": "2026-12-26T21:30:00+05:30",
    "step": 3,
    "stepState": "review",
    "round": "Round 2"
