@@ -496,6 +496,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:02 AM | Base | #676 one method | Sent to Base: the same research-then-write method for every new or edited procedure. |
 | 27/12, 3:03 AM | Base | #675 every export | Sent to Base Keep: save the query or script of every exported sheet. |
 | 27/12, 3:03 AM | Base | #676 ETA | One common method added; about 4 PM. 0.3.45 holds only if done before alerts end (about 6 PM). |
+| 27/12, 3:03 AM | Base | #675 ETA | Every sheet saved; about 8:00 AM (estimate, no code yet). |
 
 ## Heavy jobs
 
