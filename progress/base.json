@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Code and tests are written for all four issues; the new simulated scenarios give the right result, and the comparison of the old scenarios is next.",
+   "stageNote": "#640-643 plus #648 (half-done plan); new finish about 7:30 PM",
    "issues": [
     {
      "n": 640,
@@ -741,10 +741,10 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Code and tests are written for all four issues; the new simulated scenarios give the right result, and the comparison of the old scenarios is next.",
+   "note": "#640-643 plus #648 (half-done plan); new finish about 7:30 PM",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
-   "etaAt": "2026-12-26T18:00:00+05:30",
+   "etaAt": "2026-12-26T19:30:00+05:30",
    "badge": "640",
    "step": 3,
    "stepState": "building"
