@@ -68,7 +68,6 @@ Last update: 26/12/2026, 5:32 AM IST.
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
-| 158 | Approve TWT's 11 data checks again | Base | TWT's bot has not warned about 'paid but no order', 'order paid twice', 'orders stalled', 'refund stuck' and 7 other checks since 22/12, 4:40 PM. Approve them again in Agents - Client, where they are listed for one short read. | Yes, approve them | Agents - Client | TWT data alerts | *I will read and approve there // Not now |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
@@ -874,6 +873,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:34 AM | Finished trees | "ok the ones that are converted in mac and tested start snding them to server to make them live, u can start thsi right now only" | Darzi sends the finished trees now. |
 | 26/12, 4:36 AM | Test server work | "create new session and put all ur context regarding this test and server test setup over there" | His words in Eshopbox, 26/12, read in its transcript. |
 | 26/12, 5:28 AM | Alerts and incidents | "goal is to make our alert and incident module smart 4enough to post any incident,alert server issue immdeitly and iwth our new rules agents have access to alll aws required things so check with base if theres gap in this module if yes fix it" | Base finds and fixes the gaps. |
+| 26/12, 5:32 AM | Approve TWT's 11 data checks again (question 158) | "I choose: I will read and approve there i approve from here only go on" | His answer on the page, sent to Agents - Client |
 
 Answers I gave (my reading, not his words):
 
@@ -1476,6 +1476,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:31 AM | Base | TWT: 11 data checks off since 22/12 | Includes paid but no order, order paid twice, orders stalled, refund stuck. Cause (Base): v0.3.39 stricter approval, old approvals expired after one post each. Agents - Client prepares them for re-approval. |
 | 26/12, 5:32 AM | Base | TWT errors against incident posts | Sent to Agents - Client 26/12 about 5:33 AM (read only). Result pending. |
 | 26/12, 5:32 AM | Base | TWT: 11 checks prepared; one-time look back proposed | List at ~/Desktop/Docs/TWT-11-data-checks-to-approve.md. Nothing approved or changed. |
+| 26/12, 5:32 AM | Base | TWT 11 checks: he approved from the page | His page answer to 158 went to Agents - Client: 'i approve from here only go on'. Question 159 (look back) still open. |
 
 ## Heavy jobs
 
