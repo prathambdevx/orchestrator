@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Some failed posts still count as passed; the fix starts at the next free place",
-   "stageNote": "Some failed posts still count as passed; the fix starts at the next free place",
+   "note": "Panel fix written, its full tests pass (1,058); the agent side waits for a free place",
+   "stageNote": "Panel fix written, its full tests pass (1,058); the agent side waits for a free place",
    "issues": [],
    "reviews": [
     "Round 2"
