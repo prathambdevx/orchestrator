@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:06 AM IST",
- "release": "v0.3.43 is live. 14 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
+ "updated": "26/12, 6:08 AM IST",
+ "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -455,16 +455,16 @@
    "name": "One command for the full test run (bun run test:full)",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Review round 2 clean; final checks",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "One command: bun run test:full",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "One command for the full test run (bun run test:full)",
      "title": "One command for the full test run (bun run test:full)",
-     "s": "signoff",
+     "s": "merged",
      "url": ""
     }
    ],
@@ -472,9 +472,8 @@
    "reviews": [
     "Review round 2: clean"
    ],
-   "state": "signoff",
-   "note": "Review round 2 clean; final checks",
-   "etaAt": "2026-12-26T06:30:00+05:30",
+   "state": "merged",
+   "note": "One command: bun run test:full",
    "round": "Review round 2: clean",
    "title": "One command for the full test run (bun run test:full)"
   },
