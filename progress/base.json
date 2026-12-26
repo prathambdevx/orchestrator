@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:51 PM IST",
+ "updated": "26/12, 5:52 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -800,8 +800,8 @@
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "In main (59b5f4a70), 5:51 PM",
-   "stageNote": "In main (59b5f4a70), 5:51 PM",
+   "note": "Merged (59b5f4a70), one hour early",
+   "stageNote": "Merged (59b5f4a70), one hour early",
    "issues": [],
    "reviews": [
     "Last check"
