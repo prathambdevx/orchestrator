@@ -800,8 +800,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Last check: no way around the tick. Two sentences could be false after a run; being fixed",
-   "stageNote": "Last check: no way around the tick. Two sentences could be false after a run; being fixed",
+   "note": "Sign-off fixes committed",
+   "stageNote": "Sign-off fixes committed",
    "issues": [],
    "reviews": [
     "Last check"
