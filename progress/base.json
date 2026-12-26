@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The panel page is live. In the agent's part, some failed jobs were recorded as passed; being fixed",
-   "stageNote": "The panel page is live. In the agent's part, some failed jobs were recorded as passed; being fixed",
+   "note": "Agent part: review fixes in, gates and simulated runs",
+   "stageNote": "Agent part: review fixes in, gates and simulated runs",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T21:00:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "fixing",
    "round": "Round 1"
   },
