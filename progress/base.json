@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:48 PM IST",
+ "updated": "26/12, 10:51 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -606,8 +606,8 @@
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
-     "s": "building",
-     "note": "Fixes written, being tested, then re-checked. Signed off about 27/12 2 AM"
+     "s": "waiting",
+     "note": "waits for: the reviewers, held for Mac load (fixes built and tested). About 27/12 2 AM"
     },
     "S5 Never blind in silence": {
      "s": "waiting",
