@@ -430,26 +430,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "All checks re-run; committed 6d9fd7c04; only the recorded scan hit is left.",
+   "stage": "Sign-off",
+   "stageNote": "Orders are understood 98 of 99 times, and nothing else starts a build. The final check runs",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "\"Build this\" in a thread",
      "title": "\"Build this\" in a thread",
-     "s": "fixing",
+     "s": "signoff",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "After round 2"
+    "Round 3, final check"
    ],
-   "state": "fixing",
-   "note": "All checks re-run; committed 6d9fd7c04; only the recorded scan hit is left.",
-   "etaAt": "2026-12-26T14:30:00+05:30",
-   "round": "After round 2",
+   "state": "signoff",
+   "note": "Orders are understood 98 of 99 times, and nothing else starts a build. The final check runs",
+   "etaAt": "2026-12-26T14:45:00+05:30",
+   "round": "Round 3, final check",
    "title": "\"Build this\" in a thread",
    "step": 3,
    "stepState": "fixing"
