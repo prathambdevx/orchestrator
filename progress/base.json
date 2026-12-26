@@ -399,7 +399,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Final review failed (7 points); next release",
+   "stageNote": "Three rounds failed, so the hardest part is cut: each document gets its own list instead of one joined list",
    "issues": [
     {
      "n": "new",
@@ -412,12 +412,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: fixing"
+    "After round 3, new design"
    ],
    "state": "fixing",
-   "note": "Final review failed (7 points); next release",
-   "etaAt": "2026-12-26T14:45:00+05:30",
-   "round": "Review round 3: fixing",
+   "note": "Three rounds failed, so the hardest part is cut: each document gets its own list instead of one joined list",
+   "etaAt": "2026-12-26T16:00:00+05:30",
+   "round": "After round 3, new design",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
