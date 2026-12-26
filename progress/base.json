@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:50 PM IST",
+ "updated": "26/12, 6:52 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Two reviews: 8 points to fix, each small. Nobody without the right can save, but a copied name could make the wrong person admin, and work in the same messag...",
+   "stageNote": "The second review has started on the fixes.",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "review",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,12 +386,12 @@
    "reviews": [
     "Round 1"
    ],
-   "state": "fixing",
-   "note": "Two reviews: 8 points to fix, each small. Nobody without the right can save, but a copied name could make the wrong person admin, and work in the same messag...",
+   "state": "review",
+   "note": "The second review has started on the fixes.",
    "round": "Round 1",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T21:30:00+05:30",
-   "step": 3,
+   "step": 1,
    "stepState": "review"
   },
   {
