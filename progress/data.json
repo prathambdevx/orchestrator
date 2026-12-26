@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 2:32 AM IST",
+ "updated": "27/12, 2:59 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -60,21 +60,21 @@
    "branch": "fix/coupon-refresh",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Last findings being fixed, then a short recheck",
-   "stageNote": "Last findings being fixed, then a short recheck",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "All findings fixed; last short recheck",
+   "stageNote": "All findings fixed; last short recheck",
    "issues": [
     {
      "n": 1,
      "t": "Works from any store channel, waits for an Approve click, then checks the till",
-     "s": "fixing",
+     "s": "signoff",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T03:20:00+05:30"
+   "etaAt": "2026-12-27T03:30:00+05:30"
   },
   {
    "id": "already-told",
