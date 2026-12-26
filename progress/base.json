@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:42 PM IST",
+ "updated": "26/12, 7:44 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Two small fixes against losing a saved login are written, tests run. Goes into main after settings",
+   "stageNote": "Fixes are done; the test server login expired before one last comparison",
    "issues": [
     {
      "n": "-",
@@ -685,7 +685,7 @@
     "Round 4"
    ],
    "state": "fixing",
-   "note": "Two small fixes against losing a saved login are written, tests run. Goes into main after settings",
+   "note": "Fixes are done; the test server login expired before one last comparison",
    "round": "Round 4",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T23:15:00+05:30",
