@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Last small cut: read the tried change and writing tests.",
+   "stageNote": "Last small cut: cut made, one fix and five gap tests pass; running probes.",
    "issues": [
     {
      "n": "new",
@@ -447,11 +447,11 @@
     "Round 3, last cut"
    ],
    "state": "fixing",
-   "note": "Last small cut: read the tried change and writing tests.",
+   "note": "Last small cut: cut made, one fix and five gap tests pass; running probes.",
    "etaAt": "2026-12-26T15:15:00+05:30",
    "round": "Round 3, last cut",
    "title": "\"Build this\" in a thread",
-   "step": 1,
+   "step": 2,
    "stepState": "fixing"
   },
   {
