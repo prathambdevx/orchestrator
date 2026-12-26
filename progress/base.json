@@ -882,13 +882,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Reading the code and the evidence",
-   "stageNote": "Reading the code and the evidence",
+   "note": "Plan done: 11 causes found and grouped for every waiting read",
+   "stageNote": "Plan done: 11 causes found and grouped for every waiting read",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 0,
+   "step": 1,
    "stepState": "building"
   },
   {
