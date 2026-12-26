@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:01 AM IST.
+Last update: 27/12/2026, 3:02 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -490,6 +490,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:59 AM | Base | #676 planned | Private channels in (enforced by code), plan reviewed, about 1 PM; 0.3.45 holds. |
 | 27/12, 3:01 AM | Base | #675 older sheets | Page answer: add the older ones. Sent to Base Keep. |
 | 27/12, 3:01 AM | Base | #676 shared channels | In, from colleagues' words and own checks only. Sent to Base. (Withdrawn: question 217.) |
+| 27/12, 3:02 AM | Base | #676 and #675 ETAs | #676 1:30 PM with shared channels; #675 7:00 AM with older sheets. 0.3.45 holds (estimates). |
 
 ## Heavy jobs
 
