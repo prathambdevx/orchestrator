@@ -1125,15 +1125,17 @@
    "title": "Sent sheets are kept (#675)",
    "branch": "keep-sheets",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Waiting for a free agent",
-   "stageNote": "Waiting for a free agent",
+   "note": "Builder started: every sent sheet is kept with its script",
+   "stageNote": "Builder started: every sent sheet is kept with its script",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T06:30:00+05:30"
+   "etaAt": "2026-12-27T06:30:00+05:30",
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "keep-answers",
