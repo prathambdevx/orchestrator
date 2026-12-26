@@ -937,14 +937,16 @@
    "title": "The agent reads only the steps of a procedure, not its history (part of #653)",
    "branch": "steps-only",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Waiting for a free agent place; port of Darzi's work",
-   "stageNote": "Waiting for a free agent place; port of Darzi's work",
+   "note": "Plan and scenario matrix written",
+   "stageNote": "Plan and scenario matrix written",
    "issues": [],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "settings-teams",
