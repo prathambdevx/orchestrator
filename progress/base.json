@@ -863,8 +863,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Darzi's reviewed code is out; base builds its part now",
-   "stageNote": "Darzi's reviewed code is out; base builds its part now",
+   "note": "First version works, but too much waited for a yes. Now it learns facts and corrections by itself, as decided",
+   "stageNote": "First version works, but too much waited for a yes. Now it learns facts and corrections by itself, as decided",
    "issues": [],
    "reviews": [
     "Build"
