@@ -399,7 +399,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Three rounds failed, so the hardest part is cut: each document gets its own list instead of one joined list",
+   "stageNote": "One list per document is built; the related tests are running again.",
    "issues": [
     {
      "n": "new",
@@ -415,10 +415,12 @@
     "After round 3, new design"
    ],
    "state": "fixing",
-   "note": "Three rounds failed, so the hardest part is cut: each document gets its own list instead of one joined list",
+   "note": "One list per document is built; the related tests are running again.",
    "etaAt": "2026-12-26T16:00:00+05:30",
    "round": "After round 3, new design",
-   "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
+   "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "build-this",
