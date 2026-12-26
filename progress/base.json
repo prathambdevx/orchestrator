@@ -610,8 +610,8 @@
      "note": "Re-checks passed but for 3 small fixes. About 27/12 3 AM"
     },
     "S5 Never blind in silence": {
-     "s": "waiting",
-     "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
+     "s": "fixing",
+     "note": "Small leftover being fixed, then sign-off. About 27/12 4 AM"
     },
     "S6 Own checks without approval": {
      "s": "merged",
@@ -910,17 +910,16 @@
    "title": "The catalogue tool finds every API and tells the truth about each (#651)",
    "branch": "catalogue-reads",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Last fixes read; final checks on the newest main run now",
-   "stageNote": "Last fixes read; final checks on the newest main run now",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main: 1e0d19d8c",
+   "stageNote": "In main: 1e0d19d8c",
    "issues": [],
    "reviews": [
     "final checks"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T02:15:00+05:30",
    "step": 3,
    "stepState": "fixing",
    "round": "final checks"
