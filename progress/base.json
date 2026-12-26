@@ -1146,13 +1146,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The plan is written; the architect is reviewing it",
-   "stageNote": "The plan is written; the architect is reviewing it",
+   "note": "The plan is approved with six changes; the record of the agent's reads is being built",
+   "stageNote": "The plan is approved with six changes; the record of the agent's reads is being built",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T16:00:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "building"
   }
  ],
