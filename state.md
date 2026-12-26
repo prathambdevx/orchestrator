@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:28 AM IST.
+Last update: 26/12/2026, 5:31 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -68,6 +68,7 @@ Last update: 26/12/2026, 5:28 AM IST.
 | 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
+| 158 | Approve TWT's 11 data checks again | Base | TWT's bot has not warned about 'paid but no order', 'order paid twice', 'orders stalled', 'refund stuck' and 7 other checks since 22/12, 4:40 PM. Approve them again in Agents - Client, where they are listed for one short read. | Yes, approve them | Agents - Client | TWT data alerts | *I will read and approve there // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1471,6 +1472,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:25 AM | Base | Will incident posts be better with AWS access? | Asked Agents - Client 26/12 about 5:25 AM to check the code and each client's setup. Answer pending. |
 | 26/12, 5:26 AM | Base | TWT AWS done and tested 14/14; incident posts answer | Production change 5:22 AM after his two yeses in Agents - Client; 14 of 14 at 5:25 AM. Automatic incident posts are only partly better. Finding: twt-ec2-sg-prod has SSH open to the internet; nothing changed. (Withdrawn: question 157.) |
 | 26/12, 5:28 AM | Base | Close gaps in alerts and incidents | Sent to Base 26/12 about 5:28 AM with Agents - Client's findings. Gap list, plan and estimate pending. |
+| 26/12, 5:31 AM | Base | TWT: 11 data checks off since 22/12 | Includes paid but no order, order paid twice, orders stalled, refund stuck. Cause (Base): v0.3.39 stricter approval, old approvals expired after one post each. Agents - Client prepares them for re-approval. |
 
 ## Heavy jobs
 
