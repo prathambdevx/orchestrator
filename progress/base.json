@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:15 PM IST",
+ "updated": "26/12, 4:21 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -613,16 +613,16 @@
    "name": "Settings from Slack: stop switch for posts",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Signed off. Joins main right after the 0.3.44 release",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "In main (ca3617ac4), part of the next release",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: stop switch for posts",
      "title": "Settings from Slack: stop switch for posts",
-     "s": "signoff",
+     "s": "merged",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -630,8 +630,8 @@
    "reviews": [
     "Review round 2: clean"
    ],
-   "state": "signoff",
-   "note": "Signed off. Joins main right after the 0.3.44 release",
+   "state": "merged",
+   "note": "In main (ca3617ac4), part of the next release",
    "round": "Review round 2: clean",
    "title": "Settings from Slack: stop switch for posts",
    "step": 3,
