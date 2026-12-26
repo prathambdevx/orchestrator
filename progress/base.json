@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:40 AM IST",
+ "updated": "27/12, 12:43 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -912,10 +912,10 @@
    "branch": "catalogue-reads",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "One small gap found with a tried fix; the last independent check is still running",
-   "stageNote": "One small gap found with a tried fix; the last independent check is still running",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Last check: yes after three small changes, all with a tried fix. The builder makes them",
+   "stageNote": "Last check: yes after three small changes, all with a tried fix. The builder makes them",
    "issues": [],
    "reviews": [
     "sign-off"
