@@ -914,8 +914,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Last check: yes after three small changes, all with a tried fix. The builder makes them",
-   "stageNote": "Last check: yes after three small changes, all with a tried fix. The builder makes them",
+   "note": "The last changes are in and main is joined; it waits for the merge.",
+   "stageNote": "The last changes are in and main is joined; it waits for the merge.",
    "issues": [],
    "reviews": [
     "sign-off"
