@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "#640-643 plus #648 (half-done plan); new finish about 7:30 PM",
+   "stageNote": "Also #648: check every call before the first write; I start it when #640 to #643 are committed. Those four are coded and tested, and their simulated runs are...",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "#640-643 plus #648 (half-done plan); new finish about 7:30 PM",
+   "note": "Also #648: check every call before the first write; I start it when #640 to #643 are committed. Those four are coded and tested, and their simulated runs are...",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T19:30:00+05:30",
