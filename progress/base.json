@@ -570,7 +570,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slices 1-7 and maintenance signed off; fixing S9; S8 route rule in review; joining S3",
+   "stageNote": "Slices 1-7 and maintenance signed off; fixing S8 and S9; joining S3",
    "issues": [
     {
      "n": 636,
@@ -586,7 +586,7 @@
     "3 agents running"
    ],
    "state": "fixing",
-   "note": "Slices 1-7 and maintenance signed off; fixing S9; S8 route rule in review; joining S3",
+   "note": "Slices 1-7 and maintenance signed off; fixing S8 and S9; joining S3",
    "round": "3 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -625,8 +625,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "review",
-     "note": "Smaller route rule built; in review. About 27/12 4 AM"
+     "s": "fixing",
+     "note": "Review found false channel tags; one last fix. About 27/12 6 AM"
     },
     "S9 It corrects itself": {
      "s": "fixing",
