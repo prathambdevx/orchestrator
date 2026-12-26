@@ -912,19 +912,19 @@
    "branch": "catalogue-reads",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The review points are fixed; it waits for the check of the fixes and the sign-off.",
-   "stageNote": "The review points are fixed; it waits for the check of the fixes and the sign-off.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Fixed and joined with main; the last independent check takes the next free agent",
+   "stageNote": "Fixed and joined with main; the last independent check takes the next free agent",
    "issues": [],
    "reviews": [
-    "round 3"
+    "final check"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T01:45:00+05:30",
+   "etaAt": "2026-12-27T02:00:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "round 3"
+   "round": "final check"
   },
   {
    "id": "first-answer",
