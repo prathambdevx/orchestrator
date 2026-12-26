@@ -88,15 +88,25 @@ class Limits(Case):
     def test_reason_text_for_load_memory_and_slots(self):
         for kwargs, named in (({"load": 30}, "load is 30.0 (limit 20)"), ({"mem": 0}, "(minimum 2 GB)"), ({"jobs": 3}, "(limit 3)")):
             r = self.run_hook(**kwargs)
-            for part in (named, "Do other work first. If there is none, run `sleep 110` alone (in the background if a foreground sleep is refused), then try again.",
-                         "After 5 blocks, stop and report the test as NOT run, with this reason. Do not work around this check."):
+            for part in (named, "python3 ~/.claude/hooks/mac-run.py -- <command>", "Do not retry it directly.",
+                         "report the test as NOT run, with this reason. Do not work around this check."):
                 self.assertIn(part, r)
             self.assertNotIn(".off", r)
+            self.assertNotIn("sleep 110", r)
 
     def test_reason_text_for_disk(self):
         r = self.run_hook(disk=0, load=99)  # disk wins: waiting cannot fix it
         self.assertIn("(minimum 5 GB). Waiting will not help. Report it now: the disk needs a cleanup.", r)
         self.assertNotIn("sleep", r)
+        self.assertNotIn("mac-run", r)
+
+    def test_mac_run_is_never_blocked(self):
+        for command in ("python3 ~/.claude/hooks/mac-run.py -- bun test a.test.ts", "cd /x && python3 ~/.claude/hooks/mac-run.py --max-wait 5 -- mvn test | tail",
+                        "X=1 timeout 600 python3 ~/.claude/hooks/mac-run.py -- bash -c 'mvn test'",
+                        f'python3 ~/.claude/hooks/mac-run.py -- "{CHROME}" --headless x'):
+            self.assertIsNone(self.run_hook(command, load=99, mem=0, disk=0, jobs=9), command)
+        self.assertIsNotNone(self.run_hook("python3 ~/.claude/hooks/mac-run.py -- true && mvn test", load=99))
+        self.assertIsNone(self.run_hook(ps="1 0 01:00 python3 /a/mac-run.py -- bun test\n" * 9))  # a waiter holds no slot
 
 
 HEAVY = [

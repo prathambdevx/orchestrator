@@ -5,6 +5,7 @@ import os, re, subprocess, sys
 
 GLOBAL = os.path.expanduser("~/.claude/skills/build-loop-v2/SKILL.md")
 BASE = os.path.expanduser("~/Desktop/Repos/companyOS-base")
+BASE_ONLY = {"Client skills."}  # base ships client skills; no other repo does
 
 
 def rules(text):
@@ -25,6 +26,7 @@ def main():
     if r.returncode or not rules(r.stdout) or not rules(mine):
         sys.exit("skill-sync: CHECK FAILED, a copy could not be read")
     only_global, only_base = differences(mine, r.stdout)
+    only_base = [x for x in only_base if x not in BASE_ONLY]
     for where, found in (("only in the global skill", only_global), ("only in base's copy", only_base)):
         for x in found:
             print(f"{where}: {x[:120]}")
