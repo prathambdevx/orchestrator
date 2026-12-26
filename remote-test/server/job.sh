@@ -9,11 +9,23 @@ JOB=$1; CWD=$(printf %s "$2" | base64 -d); CMD=$(printf %s "$3" | base64 -d); TM
 [ "$TMO" -gt 14400 ] && TMO=14400
 case "$CWD" in /*|*..*) CWD="";; esac
 STATE=/var/lib/remote-test; DIR=/srv/jobs/$JOB; JOBHOME=/srv/cache/homes/$JOB
+JOBTMP=/tmp/j-${JOB##*-}   # short: some tests put unix sockets under TMPDIR
 touch "$STATE/last-activity"
+# Remove what finished jobs left in /tmp: entries with nothing changed since the oldest live job started.
+sweep_tmp() {
+  local age cutoff e
+  age=$(ps -eo etimes=,args= | awk '/job\.sh 20/ && $1>m {m=$1} END{print m+0}')
+  cutoff=$(( $(date +%s) - age - 60 ))
+  find "${1:-/tmp}" -mindepth 1 -maxdepth 1 -user "$(id -un)" ! -name '*.lock' -print0 | while IFS= read -r -d '' e; do
+    [ -n "$(find "$e" -newerct "@$cutoff" -print -quit 2>/dev/null)" ] && continue
+    chmod -R u+w "$e" 2>/dev/null; rm -rf "$e"
+  done
+}
 cleanup() { [ -n "${JOBPID:-}" ] && kill -TERM -- -"$JOBPID" 2>/dev/null; sleep 1; [ -n "${JOBPID:-}" ] && kill -KILL -- -"$JOBPID" 2>/dev/null
-  rm -rf "$DIR" "$JOBHOME"; touch "$STATE/last-activity"; }
+  chmod -R u+w "$JOBTMP" 2>/dev/null; rm -rf "$DIR" "$JOBHOME" "$JOBTMP"; sweep_tmp; touch "$STATE/last-activity"; }
 trap cleanup EXIT
 trap 'exit 129' HUP INT TERM   # SSH dropped or stopped: still clean up
+sweep_tmp
 mkdir -p "$DIR/checkout"
 tar -xz -C "$DIR/checkout" || { echo "[remote-test] could not unpack the source" >&2; exit 70; }
 # Up to 6 jobs at once; the others wait for a slot.
@@ -35,9 +47,9 @@ WD="$DIR/checkout/$CWD"; [ -d "$WD" ] || WD="$DIR/checkout"
 cd "$WD" || exit 70
 curl -s -m 2 -o /dev/null http://169.254.169.254/ && { echo "[remote-test] metadata service reachable: refusing to run" >&2; exit 70; }
 # Own HOME per job (no carry-over of ~/.m2, ~/.profile, config); only download caches are shared.
-mkdir -p "$JOBHOME"
+mkdir -p "$JOBHOME" "$JOBTMP"
 unset XDG_RUNTIME_DIR DBUS_SESSION_BUS_ADDRESS   # as in a client's service
-export REMOTE_TEST_JOB="$JOB" HOME="$JOBHOME" LANG=C.UTF-8 JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64 \
+export REMOTE_TEST_JOB="$JOB" HOME="$JOBHOME" TMPDIR="$JOBTMP" LANG=C.UTF-8 JAVA_HOME=/usr/lib/jvm/java-11-openjdk-amd64 \
   PATH="/home/runner/.bun/bin:/usr/local/bin:/usr/bin:/bin" BUN_INSTALL_CACHE_DIR=/srv/cache/bun \
   npm_config_cache=/srv/cache/npm PLAYWRIGHT_BROWSERS_PATH=/srv/cache/ms-playwright
 # setsid: own process group, so leftovers (servers, daemons) are killed at the end; the slot lock is not inherited.
