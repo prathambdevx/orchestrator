@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:57 AM IST.
+Last update: 27/12/2026, 2:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -309,6 +309,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:50 AM | One learning judge (proposal) | "'do we have a common agent for this ... update 676 to show this and incldue your suggestio n' (page 291398c3, 27/12)" | #676 shows who decides today and proposes one common judge; not yet approved to build. |
 | 27/12, 2:54 AM | Build #676 | "'ok buil 676 as well' (page 42de737e, 27/12)" | Base Keep builds #676 after #675's store and #653. |
 | 27/12, 2:57 AM | Learning goal | "'any channel (of course, private DMs are not a part of it) ... decide whether that entire conversation has something that could be made into a procedure ... used in any channel' (page 0327941f, 27/12)" | One judge over every non-private channel; learned procedures reused everywhere. Release date does not move without his answer. |
+| 27/12, 2:58 AM | Learning includes private channels | "'private channels should not be skipped either ... DMs are not a part of it because right now we have not enabled DMs ... redesign, plan, and review the plan, and update the 676. Then start working on it' (page 24a93acf, 27/12)" | Learn from every channel the agent is in. Safeguard (mine): from a private channel keep steps only, no words, names, data or link. |
 
 Answers I gave (my reading, not his words):
 
@@ -482,6 +483,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:53 AM | Base | #675 older sheets | Scripted sheets will show on the Reports page. Older ones wait for his answer. |
 | 27/12, 2:54 AM | Base | #676 build | Confirmed build (Base Keep, about 9:30 AM). Notes cover internal channels only; told him. |
 | 27/12, 2:57 AM | Base | #676 goal | His goal is wider than #676: all channels, one judge, reuse everywhere. Base asked to update and give an ETA. |
+| 27/12, 2:58 AM | Base | #676 redesign | Base to redesign, plan, get the plan reviewed, update #676, then build. Private channels now included. |
 
 ## Heavy jobs
 
