@@ -515,7 +515,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slice 1 joined (outage wording, board page); code and security review running",
+   "stageNote": "Slice 1: two reviewers are reading the joined code (code and security).",
    "issues": [
     {
      "n": 636,
@@ -531,7 +531,7 @@
     "review 1"
    ],
    "state": "review",
-   "note": "Slice 1 joined (outage wording, board page); code and security review running",
+   "note": "Slice 1: two reviewers are reading the joined code (code and security).",
    "round": "review 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T18:30:00+05:30",
@@ -578,8 +578,8 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 5,
-   "stepState": "building"
+   "step": 1,
+   "stepState": "review"
   },
   {
    "id": "linux-check-two",
