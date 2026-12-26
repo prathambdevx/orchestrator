@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:23 PM IST.
+Last update: 26/12/2026, 9:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -443,6 +443,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:54 PM | Base | Base Runs keeps the 2-agent limit | It will not take a raised limit from me; needs his word in its window. Load 18.9, so no extra session now. Base gives free places meanwhile. |
 | 26/12, 8:54 PM | Darzi | Two more Darzi fixes; stock transfers | reopen-guards and sql-commit-words building. File-mention and slash fixes live 8:49 PM. |
 | 26/12, 9:23 PM | Darzi | Juhu size fix live | He merged PR #829 at 9:02 PM; live 9:14 PM. IND-477035 is in Enigma, 4 items reserved. Till 'Add Size' not yet tried by anyone. Take-home fix live 9:17 PM. (Withdrawn: question 205.) |
+| 26/12, 9:33 PM | Darzi | Duplicate store reply | Sent to Darzi: delete the second 9:31 PM reply to BSC Juhu, answer 'yes, told' without reposting, and check with Base. |
 
 ## Heavy jobs
 
