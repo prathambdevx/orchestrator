@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Rebuilt around one guarded way to write a secret. The reviewer checks it",
+   "stageNote": "Code, round 4: I am reading the new design.",
    "issues": [
     {
      "n": "-",
@@ -685,12 +685,12 @@
     "Round 4"
    ],
    "state": "review",
-   "note": "Rebuilt around one guarded way to write a secret. The reviewer checks it",
+   "note": "Code, round 4: I am reading the new design.",
    "round": "Round 4",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T22:30:00+05:30",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "review"
   },
   {
    "id": "send-back",
