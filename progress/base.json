@@ -797,17 +797,16 @@
    "title": "Approve a flagged plan in Slack: the Read the flags window",
    "branch": "flags-window",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Both sentences fixed and read by the lead; last checks run, then it goes into main",
-   "stageNote": "Both sentences fixed and read by the lead; last checks run, then it goes into main",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (59b5f4a70), 5:51 PM",
+   "stageNote": "In main (59b5f4a70), 5:51 PM",
    "issues": [],
    "reviews": [
     "Last check"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T18:15:00+05:30",
    "step": 3,
    "stepState": "fixing",
    "round": "Last check"
