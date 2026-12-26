@@ -699,7 +699,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Refused calls go back to the diagnosis once; all four issues in one build",
+   "stageNote": "Plan is done for all four issues. #641 is committed; #640, #642 and #643 are coded, and their tests are running now.",
    "issues": [
     {
      "n": 640,
@@ -739,11 +739,13 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Refused calls go back to the diagnosis once; all four issues in one build",
+   "note": "Plan is done for all four issues. #641 is committed; #640, #642 and #643 are coded, and their tests are running now.",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T18:00:00+05:30",
-   "badge": "640"
+   "badge": "640",
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "procedure-tree",
