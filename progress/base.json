@@ -757,16 +757,19 @@
    "branch": "procedure-tree",
    "level": "L2",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Committed; the client-word scan flags two new files and waits for the lead to read it",
-   "stageNote": "Committed; the client-word scan flags two new files and waits for the lead to read it",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built and tested: all 79 live client procedures draw as trees, no line missing. The review runs",
+   "stageNote": "Built and tested: all 79 live client procedures draw as trees, no line missing. The review runs",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "Round 1"
+   ],
    "confidence": [],
    "etaAt": "2026-12-26T15:30:00+05:30",
    "step": 5,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "Round 1"
   },
   {
    "id": "all-runs",
