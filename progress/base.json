@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Third review found one common cause (two logins in one secret). Planned again: one guarded write for all",
+   "stageNote": "One guarded way to write a secret; it goes into main after settings from Slack",
    "issues": [
     {
      "n": "-",
@@ -685,10 +685,10 @@
     "Round 3"
    ],
    "state": "fixing",
-   "note": "Third review found one common cause (two logins in one secret). Planned again: one guarded write for all",
+   "note": "One guarded way to write a secret; it goes into main after settings from Slack",
    "round": "Round 3",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T19:30:00+05:30",
+   "etaAt": "2026-12-26T22:30:00+05:30",
    "step": 3,
    "stepState": "review"
   },
