@@ -46,6 +46,7 @@ Last update: 26/12/2026, 8:54 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 209 | Settings parts: include them all now? | Base | The release now waits for all smart alerts (about 6 PM on 27/12). The remaining 'settings from Slack' parts need about 10 hours, so they fit before that: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson. Build them into this release? | Yes, include them | Base | nothing yet | *Yes, include them all // No, next release |
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
+| 211 | Darzi: ask three stores about unbooked transfers | Darzi | Four stock transfers from 13 November were never booked in. Darzi already asked Sarani Kolkata. May it also ask Khan Market (STO-5414, 6 pieces), Phoenix Viman Nagar (STO-5437, 13) and Vegas Dwarka (STO-5441, 15) whether their parcels arrived? Asking changes no stock. | Yes | Darzi | the four transfers | *Yes, ask them // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -441,6 +442,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:51 PM | Base | Parallel rule | Sent to all running sessions and added to team rules and CLAUDE.md. |
 | 26/12, 8:52 PM | Base | Release waits for all of smart alerts | His call: release when the entire alerts work (#636) is done, about 6 PM on 27/12. Told Base and Base Alerts. (Withdrawn: question 208.) (Withdrawn: question 194.) |
 | 26/12, 8:54 PM | Base | Base Runs keeps the 2-agent limit | It will not take a raised limit from me; needs his word in its window. Load 18.9, so no extra session now. Base gives free places meanwhile. |
+| 26/12, 8:54 PM | Darzi | Two more Darzi fixes; stock transfers | reopen-guards and sql-commit-words building. File-mention and slash fixes live 8:49 PM. |
 
 ## Heavy jobs
 
