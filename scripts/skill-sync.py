@@ -9,6 +9,7 @@ BASE_ONLY = {"Client skills."}  # base ships client skills; no other repo does
 
 
 def rules(text):
+    text = re.sub(r" \(\d\d/\d\d\)", "", text)  # date stamps differ, the rule does not
     rows = re.findall(r"(?m)^\| \*\*L\d[^\n]*$", text)
     titles = re.findall(r"(?m)^(?:\d+\. |\s*- )\*\*([^*]+)\*\*", text)
     return set(rows) | {t.strip() for t in titles}

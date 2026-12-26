@@ -448,8 +448,9 @@ def main():
         if problem:
             limit, number, text = problem
             advice = ("Waiting will not help. Report it now: the disk needs a cleanup." if limit == "disk" else
-                      "Do other work first. If there is none, run `sleep 110` alone (in the background if a foreground sleep is refused), then try again. "
-                      "After 5 blocks, stop and report the test as NOT run, with this reason. Do not work around this check.")
+                      "Do not retry it directly. Run it as `python3 ~/.claude/hooks/mac-run.py -- <command>`, which waits for a free slot and then runs it "
+                      "(put it right before the heavy command; keep cd, variables and pipes outside; Bash timeout 600000, or run it in the background). "
+                      "If it gives up, run the same command again to keep your place. After 3 give-ups, report the test as NOT run, with this reason. Do not work around this check.")
             reason = f"mac-guard: not starting {kind} now, because {text}. {advice}"
             log_block(data.get("session_id"), limit, number)
             print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny",
