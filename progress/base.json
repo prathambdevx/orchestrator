@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:53 PM IST",
+ "updated": "26/12, 10:56 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,32 +570,32 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Slice 1 in sign-off; S3 re-check, S5 review, maintenance fixes, S8 build running; S6, S7 next",
+   "stage": "Review",
+   "stageNote": "Slice 1 sign-off: 3 faults, being fixed; S3 re-check, S5 review, maintenance, S8 running",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "6 agents running"
+    "slice 1 fixes"
    ],
-   "state": "signoff",
-   "note": "Slice 1 in sign-off; S3 re-check, S5 review, maintenance fixes, S8 build running; S6, S7 next",
-   "round": "6 agents running",
+   "state": "fixing",
+   "note": "Slice 1 sign-off: 3 faults, being fixed; S3 re-check, S5 review, maintenance, S8 running",
+   "round": "slice 1 fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
-     "s": "review",
-     "note": "Built; fresh sign-off running. About 11:30 PM"
+     "s": "fixing",
+     "note": "Sign-off found 3 faults; being fixed. About 27/12 12:30 AM"
     },
     "S2+S4 One post per problem, quiet channel": {
      "s": "review",
