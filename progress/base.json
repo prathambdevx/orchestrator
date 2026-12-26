@@ -781,13 +781,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Panel part: trial run with invented clients and screen checks passed",
-   "stageNote": "Panel part: trial run with invented clients and screen checks passed",
+   "note": "Panel part: saved and ready for review",
+   "stageNote": "Panel part: saved and ready for review",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 4,
+   "step": 5,
    "stepState": "building"
   },
   {
