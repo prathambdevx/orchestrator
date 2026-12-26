@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:52 AM IST",
- "release": "v0.3.43 is live. 17 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
+ "updated": "26/12, 7:55 AM IST",
+ "release": "v0.3.43 is live. 18 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -536,16 +536,16 @@
    "name": "Full test failures on Linux",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "No fault in what clients run; final checks",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged; no fault in what clients run",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Two possible faults on client servers",
      "title": "Two possible faults on client servers",
-     "s": "signoff",
+     "s": "merged",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -553,9 +553,8 @@
    "reviews": [
     "No review yet"
    ],
-   "state": "signoff",
-   "note": "No fault in what clients run; final checks",
-   "etaAt": "2026-12-26T08:10:00+05:30",
+   "state": "merged",
+   "note": "Merged; no fault in what clients run",
    "round": "No review yet",
    "title": "Full test failures on Linux"
   },
@@ -593,26 +592,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Only for clients that name admins",
+   "stage": "Sign-off",
+   "stageNote": "Reviewed; final checks",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "A removed person can still answer an old question",
      "title": "A removed person can still answer an old question",
-     "s": "review",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Review round 1: clean"
    ],
-   "state": "review",
-   "note": "Only for clients that name admins",
-   "etaAt": "2026-12-26T08:05:00+05:30",
-   "round": "Review round 1",
+   "state": "signoff",
+   "note": "Reviewed; final checks",
+   "etaAt": "2026-12-26T08:10:00+05:30",
+   "round": "Review round 1: clean",
    "title": "A removed person can still answer an old question"
   }
  ],
