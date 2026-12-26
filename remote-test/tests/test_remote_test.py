@@ -77,6 +77,31 @@ class PickFiles(unittest.TestCase):
         self.assertIn(b"src/a.ts", rt.git(co, "ls-files"))
         self.assertNotIn(b"new.ts", rt.git(co, "ls-files"))
 
+    def test_worktree_behind_main_gets_history_and_merge_base(self):
+        import io, shutil, tarfile
+        who = ["git", "-c", "user.name=t", "-c", "user.email=t@t"]
+        sh(self.d, *who, "commit", "-qm", "base")
+        base = rt.git(self.d, "rev-parse", "HEAD").decode().strip()
+        wt = tempfile.mkdtemp() + "/name-wt-x"
+        sh(self.d, "git", "worktree", "add", "-q", "-b", "side", wt)
+        sh(wt, *who, "commit", "-qm", "branch", "--allow-empty")
+        for i in range(6):  # main moves well past the branch point
+            sh(self.d, *who, "commit", "-qm", f"main{i}", "--allow-empty")
+        sh(self.d, "git", "update-ref", "refs/remotes/origin/main", "HEAD")
+        refs = os.path.join(os.path.dirname(rt.SHARD), "git-refs", os.path.basename(self.d) + ".txt")
+        open(refs, "w").write("")
+        try:
+            keep, _ = rt.pick_files(wt)
+            out = tempfile.mkdtemp()
+            tarfile.open(fileobj=io.BytesIO(rt.make_tar(wt, keep)), mode="r:gz").extractall(os.path.join(out, "checkout"), filter="data")
+        finally:
+            os.remove(refs)
+            shutil.rmtree(os.path.dirname(wt))
+        job = open(os.path.join(os.path.dirname(rt.SHARD), "server", "job.sh")).read()
+        setup = job[job.index('if [ -d "$DIR/checkout/.remote-test/git" ]'):job.index('WD="$DIR/checkout/$CWD"')]
+        subprocess.run(["bash", "-c", setup], env=dict(os.environ, DIR=out), check=True, capture_output=True)
+        self.assertEqual(rt.git(os.path.join(out, "checkout"), "merge-base", "origin/main", "HEAD").decode().strip(), base)
+
     def test_symlink_outside_repo_left_out(self):
         os.symlink("/etc/hosts", os.path.join(self.d, "link_out"))
         keep, skipped = rt.pick_files(self.d)

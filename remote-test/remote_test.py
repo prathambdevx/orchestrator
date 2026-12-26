@@ -64,6 +64,15 @@ def repo_root(start):
         return None
 
 
+def repo_name(root):
+    """The main repo's folder name, also from a worktree (companyOS-base-wt-x is companyOS-base)."""
+    try:
+        common = git(root, "rev-parse", "--path-format=absolute", "--git-common-dir").decode().strip()
+    except subprocess.CalledProcessError:
+        return os.path.basename(root)
+    return os.path.basename(os.path.dirname(common) if os.path.basename(common) == ".git" else root)
+
+
 def is_bsc(root):
     try:
         remotes = git(root, "remote", "-v").decode()
@@ -134,7 +143,7 @@ def pick_files(root):
 def history_snapshot(root, dest):
     """For a repo with git-refs/<repo>.txt: a shallow bare repo in dest (HEAD, origin/main, the listed commits and tags).
     Returns {"head": sha, "origin": sha} for the server to check out, or None."""
-    listing = os.path.join(os.path.dirname(SHARD), "git-refs", os.path.basename(root) + ".txt")
+    listing = os.path.join(os.path.dirname(SHARD), "git-refs", repo_name(root) + ".txt")
     if not os.path.exists(listing):
         return None
     if not _has_head(root):
@@ -162,12 +171,15 @@ def history_snapshot(root, dest):
         fetch(1, *specs)
     refs = {"head": git(root, "rev-parse", "HEAD").decode().strip()}
     main = subprocess.run(["git", "-C", root, "rev-parse", "-q", "--verify", "refs/remotes/origin/main"], capture_output=True, text=True)
-    ahead = 0
-    if main.returncode == 0:
-        refs["origin"] = main.stdout.strip()
-        ahead = int(git(root, "rev-list", "--count", f"{refs['origin']}..HEAD").decode())
-        fetch(2, f"{refs['origin']}:refs/rt/origin")
-    fetch(ahead + 2, f"{refs['head']}:refs/rt/head")  # the branch's own commits plus the parent the baseline gates compare with
+    if main.returncode != 0:
+        fetch(2, f"{refs['head']}:refs/rt/head")
+        return refs
+    refs["origin"] = main.stdout.strip()
+    count = lambda spec: int(git(root, "rev-list", "--count", spec).decode())
+    # Deep enough for `merge-base origin/main HEAD` on both sides, plus the parent the baseline gates compare with.
+    # One fetch: a second, shallower one would cut the chain again.
+    depth = max(count(f"{refs['origin']}..{refs['head']}"), count(f"{refs['head']}..{refs['origin']}")) + 2
+    fetch(depth, f"{refs['origin']}:refs/rt/origin", f"{refs['head']}:refs/rt/head")
     return refs
 
 
@@ -189,7 +201,7 @@ def make_tar(root, files, with_shard=False):
                     tar.addfile(info, io.BytesIO(data))
         if with_shard:
             tar.add(SHARD, arcname=".remote-test/shard_test.py", recursive=False)
-            timings = os.path.join(os.path.dirname(SHARD), "timings", os.path.basename(root) + ".json")
+            timings = os.path.join(os.path.dirname(SHARD), "timings", repo_name(root) + ".json")
             if os.path.exists(timings):
                 tar.add(timings, arcname=".remote-test/timings.json", recursive=False)
     return buf.getvalue()
@@ -282,7 +294,7 @@ def run(argv=None):
     cmd_str = cmd[0] if len(cmd) == 1 else " ".join(_q(c) for c in cmd)
     local_cmd = cmd_str
     if a.shard:
-        tm = os.path.join(os.path.dirname(SHARD), "timings", os.path.basename(repo_root(a.repo) or "none") + ".json")
+        tm = os.path.join(os.path.dirname(SHARD), "timings", repo_name(repo_root(a.repo) or "none") + ".json")
         local_cmd = f"REMOTE_TEST_TIMINGS={shlex.quote(tm)} python3 {shlex.quote(SHARD)} -j {min(2, a.shard)} -- {shlex.quote(cmd_str)}"
         cmd_str = f"python3 .remote-test/shard_test.py -j {a.shard} -- {shlex.quote(cmd_str)}"
     if a.setup:
