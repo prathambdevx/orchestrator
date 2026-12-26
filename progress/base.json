@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "One list of every hidden failure is written, fixes follow. Proof waits for the test server login, so the finish time moves",
-   "stageNote": "One list of every hidden failure is written, fixes follow. Proof waits for the test server login, so the finish time moves",
+   "note": "Fixes written and committed; writing the completeness check and inventory; test server login expired",
+   "stageNote": "Fixes written and committed; writing the completeness check and inventory; test server login expired",
    "issues": [],
    "reviews": [
     "Round 3"
