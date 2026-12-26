@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:22 AM IST.
+Last update: 26/12/2026, 11:23 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -73,6 +73,7 @@ Last update: 26/12/2026, 11:22 AM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 167 | Two rights for the new alerts | Base | May Smart alerts read AWS numbers and running services, and check the shop address once a minute? | Yes, both | Base | parts of #636 | *Yes, both // Only one (write which) // No |
+| 168 | Fix the refusal check in base | Darzi | Base has the same fault: it reads only the first result in a list, so a later refusal is missed. Should Base fix it? | Yes | Base | nothing now | *Yes, fix in base // Raise an issue only // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1508,6 +1509,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 9:39 AM | Base | 0.3.44 ready to release | 9:42 AM at eca0eec0a. Waits for his word in Base, then npm approval in the browser. Link Pulse projects first for Pulse clients; then update servers and /update each client repo. |
 | 26/12, 11:19 AM | Darzi | Failed Enigma actions on a BSC ticket | 11:19 AM: handed to Darzi: find the reason, fix, check base. No prod re-run or deploy without his yes in Darzi. |
 | 26/12, 11:22 AM | Darzi | Failed Enigma actions, IND-476660 | DO NOT press 'Run the remaining Enigma actions' on this ticket. Cause: the socks are in a non-sellable bin, Enigma refused the hold, Darzi did not notice. 4 items show ORDERED with nothing held; store has no done reply. Code fix building; finishing the ticket needs his yes for a prod stock write. |
+| 26/12, 11:23 AM | Darzi | IND-476660: cause and base check | Cause: refusal inside a list read as OK; and no send-back to diagnosis exists for Enigma actions. Darzi adds send-back for a clear refusal. Base has half: src/primitives/http/guard.ts:35 reads only the first list item; run.ts:147-149 counts any 200 as done without a refusal rule. |
 
 ## Heavy jobs
 
