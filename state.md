@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:06 PM IST.
+Last update: 26/12/2026, 1:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,6 +43,7 @@ Last update: 26/12/2026, 1:06 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
+| 176 | Merge the new-POS fix | Darzi | IND-476660: the delivery change ran, but the Shopify step refused the order because it knows only the old POS. When the review passes, may Darzi merge the small fix (live in about 2 minutes) and then finish the 4 socks? | Yes | Darzi | the 4 socks being sent; every take-home billed in the new POS | *Yes, merge and finish // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -355,6 +356,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:58 PM | Darzi | IND-476660: do not approve the waiting plan | Take-home order: Enigma and Shopify steps refuse an Eshopbox send, so the plan in #desk-approvals would stick half-done. Two questions for him; answers go to Darzi. |
 | 26/12, 1:01 PM | Darzi | His 'yes to all' to Darzi | His page message of 1:00 PM to Darzi (messages.jsonl), read by Darzi as yes to 173, 174, 175; Darzi is acting. It reached a Darzi agent, not the session: third time. (Withdrawn: question 173.) (Withdrawn: question 174.) (Withdrawn: question 175.) |
 | 26/12, 1:06 PM | Base | Flags window from Darzi | Sent to Base 1:07 PM: copy Darzi's 'Read the flags' approval window (commit 0b98511c). |
+| 26/12, 1:12 PM | Darzi | IND-476660: Shopify step failed | Delivery change ran; Shopify step refused (knows only the old POS). Nothing changed in Shopify, no stock moved, store not told. Fix built, in one Opus review. Refused-action fix (169) failed 3 rounds and was cut down. |
 
 ## Heavy jobs
 
