@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Saving the settings: fixing the faults of both reviews",
+   "stageNote": "All points of both reviews are fixed in the code; the test and model runs are still going on.",
    "issues": [
     {
      "n": "new",
@@ -387,10 +387,12 @@
     "After round 1"
    ],
    "state": "fixing",
-   "note": "Saving the settings: fixing the faults of both reviews",
+   "note": "All points of both reviews are fixed in the code; the test and model runs are still going on.",
    "round": "After round 1",
    "title": "Settings changed by a Slack message",
-   "etaAt": "2026-12-26T15:15:00+05:30"
+   "etaAt": "2026-12-26T15:15:00+05:30",
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "teach-without-learn",
