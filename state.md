@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:35 AM IST.
+Last update: 26/12/2026, 5:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,7 @@ Last update: 26/12/2026, 5:35 AM IST.
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
+| 160 | Build the self-proposed data checks (#636) | Base | Read ~/Desktop/HTML View/data-checks-plan.html. Base suggests: no check starts without a yes; developers and admins approve; existing clients also get the four starter checks, as a proposal. Build it (about 10 to 14 hours)? | Yes, with all three suggestions | Base | building #636 | *Yes, build with the three suggestions // Yes, but I change something (write it) // Not now |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1478,6 +1479,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:32 AM | Base | TWT: 11 checks prepared; one-time look back proposed | List at ~/Desktop/Docs/TWT-11-data-checks-to-approve.md. Nothing approved or changed. |
 | 26/12, 5:32 AM | Base | TWT 11 checks: he approved from the page | His page answer to 158 went to Agents - Client: 'i approve from here only go on'. Question 159 (look back) still open. |
 | 26/12, 5:35 AM | Base | Design: nightly run proposes data checks | Sent to Base 26/12 about 5:40 AM: GitHub issue and plan, design only, with my six suggestions. |
+| 26/12, 5:38 AM | Base | Design ready: data checks the bot proposes itself (#636) | Page ~/Desktop/HTML View/data-checks-plan.html. TWT's 11 checks were hand made on 15/12; the other four clients have none. Build waits for his yes. |
 
 ## Heavy jobs
 
