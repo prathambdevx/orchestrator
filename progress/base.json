@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:57 PM IST",
+ "updated": "26/12, 5:58 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -842,16 +842,16 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Both points fixed (174 tests pass). The reviewer checks the fixes and runs one lesson with the real AI model",
-   "stageNote": "Both points fixed (174 tests pass). The reviewer checks the fixes and runs one lesson with the real AI model",
+   "note": "Yes: the fixes hold, and three real lessons landed in the procedure steps",
+   "stageNote": "Yes: the fixes hold, and three real lessons landed in the procedure steps",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 5,
-   "stepState": "building",
+   "step": 3,
+   "stepState": "review",
    "round": "Round 2"
   },
   {
