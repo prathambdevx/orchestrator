@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 9:19 AM IST",
+ "updated": "26/12, 9:20 AM IST",
  "release": "v0.3.43 is live. 0.3.44: full test run passed (18,658 tests); last check ends about 9:30 AM. The release needs your word.",
  "stages": [
   "Plan",
@@ -610,6 +610,34 @@
    "note": "Merged",
    "round": "Review round 1: clean",
    "title": "A removed person can still answer an old question"
+  },
+  {
+   "id": "slack-connect",
+   "name": "Settings from Slack: how each system gets connected",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "The exact AWS place and key name for every plugin; next release",
+   "issues": [
+    {
+     "n": "-",
+     "num": "-",
+     "t": "Settings from Slack: how each system gets connected",
+     "title": "Settings from Slack: how each system gets connected",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "The exact AWS place and key name for every plugin; next release",
+   "round": "No review yet",
+   "title": "Settings from Slack: how each system gets connected",
+   "etaAt": "2026-12-26T13:30:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
