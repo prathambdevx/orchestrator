@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "New simple rule is in and joined with main; the last independent check runs",
+   "stageNote": "The fresh reader checks the new, simpler rule for a second change to one record",
    "issues": [
     {
      "n": 640,
@@ -771,13 +771,13 @@
     "fix check"
    ],
    "state": "signoff",
-   "note": "New simple rule is in and joined with main; the last independent check runs",
+   "note": "The fresh reader checks the new, simpler rule for a second change to one record",
    "round": "fix check",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-27T02:45:00+05:30",
    "badge": "640",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "signoff"
   },
   {
    "id": "procedure-tree",
