@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:59 PM IST",
+ "updated": "26/12, 11:00 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -398,7 +398,7 @@
     "Connect states": {
      "id": "slack-connect",
      "s": "review",
-     "note": "Code, round 6: read, probes and take-outs start now",
+     "note": "Code, round 6: probes and take-outs are run",
      "etaAt": "2026-12-27T02:15:00+05:30"
     },
     "Ask a new team": {
