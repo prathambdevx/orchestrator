@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Two rare ways left to get more rights without a clear yes. New approach: compare everybody's rights before and after",
+   "stageNote": "New approach: compare everybody's rights before and after a change",
    "issues": [
     {
      "n": "new",
@@ -387,10 +387,10 @@
     "Round 3"
    ],
    "state": "fixing",
-   "note": "Two rare ways left to get more rights without a clear yes. New approach: compare everybody's rights before and after",
+   "note": "New approach: compare everybody's rights before and after a change",
    "round": "Round 3",
    "title": "Settings changed by a Slack message",
-   "etaAt": "2026-12-26T22:15:00+05:30",
+   "etaAt": "2026-12-26T23:45:00+05:30",
    "step": 3,
    "stepState": "building"
   },
