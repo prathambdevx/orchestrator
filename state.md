@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:20 PM IST.
+Last update: 26/12/2026, 12:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -343,6 +343,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:18 PM | Base | Efficiency changes approved | Done: state archive, loop rules (global skill), stage.py for own cards. Asked: tests to server (Base), routing alarm (Test Server). Building: waiting queue for heavy jobs. |
 | 26/12, 12:18 PM | Base | Risky path rule | Sandbox, start-up, updater and deploys kept on it (reviewer finding). Open: whether wording-only message changes get one review. |
 | 26/12, 12:20 PM | Base | build-loop-v2 copies | Base pushed branch docs/loop-rules-2612 (c4dd0a1e6); merges to main after 0.3.44. scripts/skill-sync.py checks both copies. Teaching loop cut scope after 3 failed rounds; 4:00 PM. |
+| 26/12, 12:25 PM | Darzi | Trees: all 110 live | 12:24 PM: all 110 procedures live as trees (total is 110, not 109). Tree-only guard in Opus review; both Trees sessions stay until it is live. |
 
 ## Heavy jobs
 
