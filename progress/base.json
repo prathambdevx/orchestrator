@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "The final check runs now",
+   "stageNote": "Final check: I read the change and all earlier rounds.",
    "issues": [
     {
      "n": "new",
@@ -447,12 +447,12 @@
     "Round 3, final check"
    ],
    "state": "signoff",
-   "note": "The final check runs now",
+   "note": "Final check: I read the change and all earlier rounds.",
    "etaAt": "2026-12-26T15:00:00+05:30",
    "round": "Round 3, final check",
    "title": "\"Build this\" in a thread",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "signoff"
   },
   {
    "id": "test-full-command",
