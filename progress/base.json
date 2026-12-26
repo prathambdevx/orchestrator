@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:23 AM IST",
+ "updated": "27/12, 2:24 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,15 +570,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "S5 in sign-off; joining S3 to slice 1; rebuilding S8 route rule; S9 building",
+   "stage": "Review",
+   "stageNote": "Held alert tickets no longer send their error text to developers; touched tests, types and scan pass.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -586,8 +586,8 @@
    "reviews": [
     "6 agents running"
    ],
-   "state": "signoff",
-   "note": "S5 in sign-off; joining S3 to slice 1; rebuilding S8 route rule; S9 building",
+   "state": "fixing",
+   "note": "Held alert tickets no longer send their error text to developers; touched tests, types and scan pass.",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
