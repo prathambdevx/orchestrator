@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:11 AM IST",
+ "updated": "27/12, 2:14 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Round 4 fixes done; two data check hits wait for the lead",
+   "stageNote": "Joining S3 to slice 1; rebuilding S8 route rule; finishing S5; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "4 agents running"
    ],
    "state": "fixing",
-   "note": "Round 4 fixes done; two data check hits wait for the lead",
+   "note": "Joining S3 to slice 1; rebuilding S8 route rule; finishing S5; S9 building",
    "round": "4 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -607,7 +607,7 @@
     },
     "S3 Effect and cause": {
      "s": "fixing",
-     "note": "Re-checks passed but for 3 small fixes. About 27/12 3 AM"
+     "note": "Fixes in; last path being checked, then join. About 27/12 4 AM"
     },
     "S5 Never blind in silence": {
      "s": "fixing",
@@ -626,8 +626,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "fixing",
-     "note": "Per-route rule cut; removing it. About 27/12 3 AM"
+     "s": "building",
+     "note": "Route rule re-planned, being rebuilt. About 27/12 5:30 AM"
     },
     "S9 It corrects itself": {
      "s": "building",
