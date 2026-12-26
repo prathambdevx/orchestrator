@@ -1519,6 +1519,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:30 AM | Darzi | Trees: usage cap lifted | 11:31 AM: convert the remaining 11 now. |
 | 26/12, 11:31 AM | Darzi | Trees: tree-only check, then remove Darzi Trees sessions | 11:34 AM: Darzi checks that new and edited procedures can only be tree format. After its yes and all 11 converted: team.py remove 'Darzi Trees' and 'Darzi Trees 2'. |
 | 26/12, 11:33 AM | Darzi | Tree format only: not yet | Answer NO: the code check accepts new prose procedures, prose added to a tree, and pushes, hand edits and undo are unchecked. Fix designed, starts when an agent is free; merge needs his yes. Both Trees sessions stay listed. Darzi runs 3 agents; 4 tree agents paused for memory. |
+| 26/12, 11:33 AM | Base | Send-back faults: #640-#643 | Building one fix, about 6:00 PM, next release. None is new in 0.3.44. |
 
 ## Heavy jobs
 
