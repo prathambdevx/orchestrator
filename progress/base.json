@@ -1063,15 +1063,16 @@
    "title": "Settings from Slack: ask for a system not connected",
    "branch": "settings-5",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: 3b (uses its code)",
-   "stageNote": "waits for: 3b (uses its code)",
+   "note": "Not started: waits for the code of 'connect steps' (it uses it)",
+   "stageNote": "Not started: waits for the code of 'connect steps' (it uses it)",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "eta": "No time yet: not started"
+   "eta": "No time yet: not started",
+   "etaAt": "2026-12-27T07:00:00+05:30"
   },
   {
    "id": "settings-7d1",
