@@ -925,14 +925,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The fixes are written and saved; the server checks run now",
-   "stageNote": "The fixes are written and saved; the server checks run now",
+   "note": "The '@/path' gap is being closed for every run; server tests run now",
+   "stageNote": "The '@/path' gap is being closed for every run; server tests run now",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T22:00:00+05:30",
+   "etaAt": "2026-12-26T23:00:00+05:30",
    "step": 2,
    "stepState": "fixing",
    "round": "Round 1"
