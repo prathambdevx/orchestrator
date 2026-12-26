@@ -778,14 +778,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Panel fix written, its full tests pass (1,058); the agent side waits for a free place",
-   "stageNote": "Panel fix written, its full tests pass (1,058); the agent side waits for a free place",
+   "note": "Session Base Runs fixes the agent side; the panel fix is written and its full tests pass",
+   "stageNote": "Session Base Runs fixes the agent side; the panel fix is written and its full tests pass",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T21:30:00+05:30",
+   "etaAt": "2026-12-26T20:30:00+05:30",
    "step": 3,
    "stepState": "review",
    "round": "Round 2"
