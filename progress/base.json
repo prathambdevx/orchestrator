@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:10 PM IST",
+ "updated": "26/12, 7:15 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -513,24 +513,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "S3 built and in review; slice 1 replay fixes being written",
+   "stageNote": "S3 review found 7 problems, being fixed; slice 1 replay fixes running",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "S3 review 1"
+    "S3 fix round 1"
    ],
-   "state": "review",
-   "note": "S3 built and in review; slice 1 replay fixes being written",
-   "round": "S3 review 1",
+   "state": "fixing",
+   "note": "S3 review found 7 problems, being fixed; slice 1 replay fixes running",
+   "round": "S3 fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T23:30:00+05:30",
    "badge": "636",
