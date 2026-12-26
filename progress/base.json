@@ -776,18 +776,18 @@
    "branch": "all-runs",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Fixes are committed; last tests run now, then the review and a fresh last check",
-   "stageNote": "Fixes are committed; last tests run now, then the review and a fresh last check",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Failed work is now recorded as failed in every listed place",
+   "stageNote": "Failed work is now recorded as failed in every listed place",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T21:30:00+05:30",
-   "step": 3,
-   "stepState": "review",
+   "step": 2,
+   "stepState": "fixing",
    "round": "Round 2"
   },
   {
