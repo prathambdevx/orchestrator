@@ -401,7 +401,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Answering and single documents passed; four small fixes left. Learning from a forwarded message comes in a later part",
+   "stageNote": "Last small fixes done and re-run; only two comments wait for the lead.",
    "issues": [
     {
      "n": "new",
@@ -417,7 +417,7 @@
     "Last small fixes"
    ],
    "state": "fixing",
-   "note": "Answering and single documents passed; four small fixes left. Learning from a forwarded message comes in a later part",
+   "note": "Last small fixes done and re-run; only two comments wait for the lead.",
    "etaAt": "2026-12-26T16:00:00+05:30",
    "round": "Last small fixes",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
