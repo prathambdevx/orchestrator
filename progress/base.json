@@ -515,7 +515,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Slice 1 part B building; S1 built, rescanning, joins after part B; S6 guards fixed after security review; board built, waits for join",
+   "stageNote": "Slice 1 (one post per problem): plan done, now wiring it into the live flow with tests.",
    "issues": [
     {
      "n": 636,
@@ -531,7 +531,7 @@
     "build"
    ],
    "state": "building",
-   "note": "Slice 1 part B building; S1 built, rescanning, joins after part B; S6 guards fixed after security review; board built, waits for join",
+   "note": "Slice 1 (one post per problem): plan done, now wiring it into the live flow with tests.",
    "round": "build",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T18:30:00+05:30",
@@ -577,7 +577,9 @@
      "s": "signed",
      "note": "Merges after 0.3.44 is out"
     }
-   }
+   },
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "linux-check-two",
