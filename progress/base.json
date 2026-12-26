@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Security: the blocking point is closed; three rare gaps stay, all with a small fix",
+   "stageNote": "One more small fix comes: three rare cases where money could move twice",
    "issues": [
     {
      "n": 640,
@@ -771,10 +771,10 @@
     "final check"
    ],
    "state": "signoff",
-   "note": "Security: the blocking point is closed; three rare gaps stay, all with a small fix",
+   "note": "One more small fix comes: three rare cases where money could move twice",
    "round": "final check",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
-   "etaAt": "2026-12-27T01:15:00+05:30",
+   "etaAt": "2026-12-27T01:45:00+05:30",
    "badge": "640",
    "step": 3,
    "stepState": "signoff"
