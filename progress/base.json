@@ -399,9 +399,9 @@
    "name": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
    "branch": "feat/teach-without-learn",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
-   "stageNote": "Lost 4 of 13 DM requests with the real model; in the release only if clean by 9:30 AM",
+   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
    "issues": [
     {
      "n": "new",
@@ -417,8 +417,8 @@
     "Review round 1: failed, fixing"
    ],
    "state": "fixing",
-   "note": "Lost 4 of 13 DM requests with the real model; in the release only if clean by 9:30 AM",
-   "etaAt": "2026-12-26T12:00:00+05:30",
+   "note": "Paused until 9:40 AM to save Claude usage; next release",
+   "etaAt": "2026-12-26T14:30:00+05:30",
    "round": "Review round 1: failed, fixing",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
@@ -427,9 +427,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
-   "stageNote": "6 more real problems; moved to the next release",
+   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
    "issues": [
     {
      "n": "new",
@@ -445,8 +445,8 @@
     "Review round 1: fixing"
    ],
    "state": "fixing",
-   "note": "6 more real problems; moved to the next release",
-   "etaAt": "2026-12-26T12:00:00+05:30",
+   "note": "Paused until 9:40 AM to save Claude usage; next release",
+   "etaAt": "2026-12-26T14:30:00+05:30",
    "round": "Review round 1: fixing",
    "title": "\"Build this\" in a thread"
   },
@@ -537,9 +537,9 @@
    "name": "Two possible faults on client servers",
    "branch": "",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
-   "stageNote": "Both faults are not real on the Linux server; correcting the tests",
+   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
    "issues": [
     {
      "n": "-",
@@ -555,8 +555,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Both faults are not real on the Linux server; correcting the tests",
-   "etaAt": "2026-12-26T08:30:00+05:30",
+   "note": "Paused until 9:40 AM to save Claude usage; next release",
+   "etaAt": "2026-12-26T11:00:00+05:30",
    "round": "No review yet",
    "title": "Two possible faults on client servers"
   },
@@ -565,9 +565,9 @@
    "name": "Settings from Slack: stop switch for posts",
    "branch": "",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
-   "stageNote": "Next release",
+   "stageNote": "Paused until 9:40 AM to save Claude usage; next release",
    "issues": [
     {
      "n": "-",
@@ -583,8 +583,8 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Next release",
-   "etaAt": "2026-12-26T08:30:00+05:30",
+   "note": "Paused until 9:40 AM to save Claude usage; next release",
+   "etaAt": "2026-12-26T11:00:00+05:30",
    "round": "No review yet",
    "title": "Settings from Slack: stop switch for posts"
   }
