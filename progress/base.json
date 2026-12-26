@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixes joined with main; one data check hit waits for the lead",
+   "stageNote": "Re-checking S3, S6; fixing slice 1, S8, maintenance; S7 fixed; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixes joined with main; one data check hit waits for the lead",
+   "note": "Re-checking S3, S6; fixing slice 1, S8, maintenance; S7 fixed; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -606,8 +606,8 @@
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
-     "s": "fixing",
-     "note": "Fixing 3 security and 4 code faults. About 27/12 2 AM"
+     "s": "review",
+     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
     },
     "S5 Never blind in silence": {
      "s": "waiting",
