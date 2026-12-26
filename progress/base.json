@@ -891,16 +891,16 @@
    "branch": "learn-talk",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The independent check is finished; its report is with the lead.",
-   "stageNote": "The independent check is finished; its report is with the lead.",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "The design holds; three small faults from the sign-off are being fixed",
+   "stageNote": "The design holds; three small faults from the sign-off are being fixed",
    "issues": [],
    "reviews": [
-    "final check"
+    "sign-off"
    ],
    "confidence": [],
-   "round": "final check",
+   "round": "sign-off",
    "etaAt": "2026-12-27T04:45:00+05:30",
    "step": 3,
    "stepState": "signoff"
