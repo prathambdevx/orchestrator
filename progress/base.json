@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Six parts being built side by side; test server works again. S8 and S9 wait for S3 and S6",
+   "stageNote": "All parts signed off about 27/12 noon; then one check of the whole and the 30-day replay, done by 6 PM",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "7 parts running"
    ],
    "state": "building",
-   "note": "Six parts being built side by side; test server works again. S8 and S9 wait for S3 and S6",
+   "note": "All parts signed off about 27/12 noon; then one check of the whole and the 30-day replay, done by 6 PM",
    "round": "7 parts running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -537,43 +537,43 @@
    "tasks": {
     "S1 Shop or server down": {
      "s": "building",
-     "note": "Joined into slice 1; final changes and server checks running"
+     "note": "Server checks on the joined slice. Signed off about 11:30 PM"
     },
     "S2+S4 One post per problem, quiet channel": {
      "s": "building",
-     "note": "Last two post rules being written; then review and sign-off"
+     "note": "Last two post rules. Signed off about 11:30 PM"
     },
     "Board list": {
      "s": "building",
-     "note": "Joined into slice 1; reviewed with it"
+     "note": "Joined into slice 1. Signed off about 11:30 PM"
     },
     "S3 Effect and cause": {
      "s": "building",
-     "note": "Review fixes written; being tested now, then re-checked"
+     "note": "Fixes written, being tested, then re-checked. Signed off about 27/12 2 AM"
     },
     "S5 Never blind in silence": {
      "s": "building",
-     "note": "Started 8:50 PM"
+     "note": "Being built. Signed off about 27/12 6 AM"
     },
     "S6 Own checks without approval": {
      "s": "building",
-     "note": "Guard code reviewed; now being wired in"
+     "note": "Being wired in. Signed off about 27/12 7 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "building",
-     "note": "Started 8:50 PM"
+     "note": "Being built. Signed off about 27/12 6 AM"
     },
     "Maintenance from Slack": {
      "s": "building",
-     "note": "Started 8:55 PM"
+     "note": "Being built. Signed off about 27/12 3 AM"
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "waiting",
-     "note": "waits for: S3 to be built (same files and posts)"
+     "note": "waits for: a free builder, about 10 PM. Signed off about 27/12 11 AM"
     },
     "S9 It corrects itself": {
      "s": "waiting",
-     "note": "waits for: S3 and S6 to be built"
+     "note": "waits for: S6 to be built, about midnight. Signed off about 27/12 12 noon"
     },
     "Line-count fix": {
      "s": "signed",
