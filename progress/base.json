@@ -392,7 +392,7 @@
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
      "s": "review",
-     "note": "Review of connecting a system: three probe runs done on the test server",
+     "note": "Review of connecting a system: finished, problems to fix before it can go on",
      "etaAt": "2026-12-27T02:30:00+05:30"
     },
     "Connect states": {
