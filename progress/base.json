@@ -819,17 +819,16 @@
    "title": "Second opinion runs again after new facts, and a true line for a failed run",
    "branch": "opinion-limit",
    "level": "L2",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Finished: every check passed; it goes into main right after the 0.3.44 release",
-   "stageNote": "Finished: every check passed; it goes into main right after the 0.3.44 release",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (ca3617ac4), part of the next release",
+   "stageNote": "In main (ca3617ac4), part of the next release",
    "issues": [],
    "reviews": [
     "Passed"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T14:30:00+05:30",
    "round": "Passed",
    "step": 3,
    "stepState": "signoff"
