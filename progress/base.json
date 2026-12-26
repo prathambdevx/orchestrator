@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:16 AM IST",
- "release": "v0.3.43 is live. 19 items are merged and not released. Only the newer-message fix is left (8:50 AM), then the full test run. A release needs your word.",
+ "updated": "26/12, 8:28 AM IST",
+ "release": "v0.3.43 is live. main is final for this release (eca0eec0a, 8:29 AM); the full test run on the server ends about 9:00 AM. The release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -267,23 +267,22 @@
    "name": "Three fixes from Darzi, score mode on in fix mode",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Clear to merge; two short tests left",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged",
    "issues": [
     {
      "n": 0,
      "t": "Ported fixes and score mode default",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [
     "Review round 6: clean"
    ],
-   "state": "signoff",
-   "note": "Clear to merge; two short tests left",
-   "etaAt": "2026-12-26T08:30:00+05:30",
+   "state": "merged",
+   "note": "Merged",
    "round": "Review round 6: clean"
   },
   {
@@ -399,26 +398,26 @@
    "branch": "feat/teach-without-learn",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "All 9 review points written, checks left; next release",
+   "stage": "Sign-off",
+   "stageNote": "All 9 points fixed; security re-check and final sign-off; next release",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "fixing",
+     "s": "signoff",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1: failed, fixing"
+    "Review round 1: fixed"
    ],
-   "state": "fixing",
-   "note": "All 9 review points written, checks left; next release",
-   "etaAt": "2026-12-26T12:00:00+05:30",
-   "round": "Review round 1: failed, fixing",
+   "state": "signoff",
+   "note": "All 9 points fixed; security re-check and final sign-off; next release",
+   "etaAt": "2026-12-26T11:00:00+05:30",
+   "round": "Review round 1: fixed",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
@@ -565,25 +564,25 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Two real problems; next release",
+   "stageNote": "Next release",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: stop switch for posts",
      "title": "Settings from Slack: stop switch for posts",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1: fixing 2"
+    "Review round 2"
    ],
-   "state": "fixing",
-   "note": "Two real problems; next release",
-   "etaAt": "2026-12-26T11:00:00+05:30",
-   "round": "Review round 1: fixing 2",
+   "state": "review",
+   "note": "Next release",
+   "etaAt": "2026-12-26T10:30:00+05:30",
+   "round": "Review round 2",
    "title": "Settings from Slack: stop switch for posts"
   },
   {
