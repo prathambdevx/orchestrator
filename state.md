@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:33 AM IST.
+Last update: 26/12/2026, 11:36 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -890,6 +890,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:28 AM | Base send-back faults | "'check everythuing in base ... if its issue raise issue and start fixing'" | Base checks, raises issues and builds the fix; release still needs his word. |
 | 26/12, 11:30 AM | Tree conversions and usage limits | "'do not worry about usage limits ... convert the remaining'" | No 85% stop for tree conversions; other limits (agents, gate) stay. |
 | 26/12, 11:31 AM | Darzi Trees sessions | "'once done detach those session from orch list after confirming ... tree format only'" | Remove both Darzi Trees sessions from the team after conversions are done and tree-only is confirmed. |
+| 26/12, 11:36 AM | Closed session windows | "'if a session wants to pass work ... that session should be able to start that window'" | Any team session may open a closed one with windows.py open before sending; not while memory is held. |
 
 Answers I gave (my reading, not his words):
 
@@ -1520,6 +1521,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:31 AM | Darzi | Trees: tree-only check, then remove Darzi Trees sessions | 11:34 AM: Darzi checks that new and edited procedures can only be tree format. After its yes and all 11 converted: team.py remove 'Darzi Trees' and 'Darzi Trees 2'. |
 | 26/12, 11:33 AM | Darzi | Tree format only: not yet | Answer NO: the code check accepts new prose procedures, prose added to a tree, and pushes, hand edits and undo are unchecked. Fix designed, starts when an agent is free; merge needs his yes. Both Trees sessions stay listed. Darzi runs 3 agents; 4 tree agents paused for memory. |
 | 26/12, 11:33 AM | Base | Send-back faults: #640-#643 | Building one fix, about 6:00 PM, next release. None is new in 0.3.44. |
+| 26/12, 11:36 AM | Darzi | Passing work to a closed session | Rule added to team.py: a session opens the window with scripts/windows.py open, then sends. Trees sessions are open (bsc-enigma-39, bsc-enigma-96). |
 
 ## Heavy jobs
 
