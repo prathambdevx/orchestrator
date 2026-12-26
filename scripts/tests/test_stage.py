@@ -19,5 +19,14 @@ class Apply(unittest.TestCase):
             stage.apply({"loops": []}, "x", "review", "n")
 
 
+
+
+class Step(unittest.TestCase):
+    def test_step_is_tied_to_its_stage(self):
+        d = {"loops": [{"id": "a"}]}
+        stage.apply(d, "a", "building", "n", step="3")
+        self.assertEqual((d["loops"][0]["step"], d["loops"][0]["stepState"]), (3, "building"))
+
+
 if __name__ == "__main__":
     unittest.main()

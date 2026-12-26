@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """A session updates its own loop card, so the Orchestrator does not relay every step.
-Usage: stage.py <loop-id> <building|review|fixing|signoff|merged> "<short note>" [--round "..."] [--eta HH:MM] [--page base]
+Usage: stage.py <loop-id> <building|review|fixing|signoff|merged> "<short note>" [--step N] [--round "..."] [--eta HH:MM]
+       steps: building 1 plan 2 tests 3 code 4 simulated run 5 committed; review and signoff 1 read 2 ran 3 verdict; fixing 1 read 2 fixed 3 re-run [--page base]
        stage.py --list [--page base]"""
 import datetime, fcntl, json, os, subprocess, sys
 
@@ -11,12 +12,14 @@ import common, importlib.util
 STAGE = {"building": "Build", "review": "Review", "fixing": "Review", "signoff": "Sign-off", "merged": "Merged"}
 
 
-def apply(data, lid, state, note, rnd=None, eta=None, now=None):
+def apply(data, lid, state, note, rnd=None, eta=None, now=None, step=None):
     loop = next((l for l in data["loops"] if l["id"] == lid), None)
     if not loop or state not in STAGE:
         raise ValueError(f"unknown loop or state: {lid} {state}")
     now = now or datetime.datetime.now(common.IST)
     loop.update(state=state, stage=STAGE[state], note=common.redact(note, 160), active=state != "merged")
+    if step is not None:
+        loop.update(step=int(step), stepState=state)
     if rnd:
         loop["round"] = common.redact(rnd, 60)
     if eta:
@@ -32,7 +35,7 @@ def apply(data, lid, state, note, rnd=None, eta=None, now=None):
 
 def main(argv):
     opts = {}
-    for k in ("--round", "--eta", "--page"):
+    for k in ("--round", "--eta", "--page", "--step"):
         if k in argv:
             i = argv.index(k)
             opts[k] = argv[i + 1]
@@ -50,7 +53,7 @@ def main(argv):
             return
         if len(argv) != 3:
             sys.exit(__doc__)
-        apply(data, argv[0], argv[1], argv[2], opts.get("--round"), opts.get("--eta"))
+        apply(data, argv[0], argv[1], argv[2], opts.get("--round"), opts.get("--eta"), step=opts.get("--step"))
         s = importlib.util.spec_from_file_location("ls", os.path.join(ROOT, "scripts", "loops-sync.py"))
         m = importlib.util.module_from_spec(s)
         s.loader.exec_module(m)
