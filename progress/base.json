@@ -946,9 +946,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Review done: one blocking problem, two rare ones, server checks still open",
-   "stageNote": "Review done: one blocking problem, two rare ones, server checks still open",
+   "state": "fixing",
+   "note": "Code review found one blocking fault: a heading could keep old steps in use",
+   "stageNote": "Code review found one blocking fault: a heading could keep old steps in use",
    "issues": [],
    "reviews": [
     "Round 1"
