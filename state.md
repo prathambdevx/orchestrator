@@ -365,6 +365,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:17 PM | Base | Darzi's six faults checked in base | Base has three. #648 (high) started, joins send-back, about 7:30 PM. #646 and #647 wait for his go. |
 | 26/12, 1:20 PM | Base | Darzi and Base share fixes | Told both sessions; added to the team rules. |
 | 26/12, 1:25 PM | Base | #646 and #647 started | Sent to Base on his page message to the Orchestrator. (Withdrawn: question 177.) (Withdrawn: question 178.) |
+| 26/12, 1:25 PM | Darzi | IND-476660 done; tree view live | 1:25 PM: fix live (4886eb8f), plan ran, store replied; 4 socks reserved at Eshopbox. Open: Mittal on 4 units in the Kolkata bin. Tree view live, 110 of 110. |
 
 ## Heavy jobs
 
