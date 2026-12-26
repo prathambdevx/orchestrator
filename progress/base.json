@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:34 AM IST",
+ "updated": "26/12, 11:37 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -389,7 +389,8 @@
    "state": "fixing",
    "note": "Save part fixing; the Slack part waits for teaching and moves to the evening",
    "round": "Review round 1: fixing",
-   "title": "Settings changed by a Slack message"
+   "title": "Settings changed by a Slack message",
+   "etaAt": "2026-12-26T15:15:00+05:30"
   },
   {
    "id": "teach-without-learn",
@@ -411,12 +412,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: fixing 7"
+    "Review round 3: fixing"
    ],
    "state": "fixing",
    "note": "Final review failed (7 points); next release",
-   "etaAt": "2026-12-26T14:30:00+05:30",
-   "round": "Review round 3: fixing 7",
+   "etaAt": "2026-12-26T14:45:00+05:30",
+   "round": "Review round 3: fixing",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
@@ -439,12 +440,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Code review round 2: fixing 3"
+    "Code review round 2: fixing"
    ],
    "state": "fixing",
    "note": "3 small harmful points, then final sign-off; next release",
-   "etaAt": "2026-12-26T13:00:00+05:30",
-   "round": "Code review round 2: fixing 3",
+   "etaAt": "2026-12-26T13:30:00+05:30",
+   "round": "Code review round 2: fixing",
    "title": "\"Build this\" in a thread"
   },
   {
@@ -679,7 +680,7 @@
    "note": "Built; review starting",
    "round": "Review round 1",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T14:00:00+05:30"
+   "etaAt": "2026-12-26T14:15:00+05:30"
   },
   {
    "id": "send-back",
