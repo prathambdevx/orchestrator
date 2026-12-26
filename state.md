@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:20 PM IST.
+Last update: 26/12/2026, 3:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -41,6 +41,8 @@ Last update: 26/12/2026, 3:20 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
+| 190 | Darzi: put the security fix live | Darzi | Small runs that sort Slack messages and e-mails can also run commands in Darzi's data folder. 5,091 runs of the last 30 days were checked: nobody has used it. The fix takes the tools away and locks the folder. May Darzi put it live as soon as its security check and final sign-off pass? | Yes | Darzi | the security fix | *Yes, live once both pass // Ask me again then |
+| 191 | Lessons that let the agent do more | Darzi | When a conversation suggests the agent should do MORE by itself (change stock or money, delete, or need fewer approvals), may that wait for a developer's yes in the developers' channel? Everything else it learns alone. In 14 days: about 6 general rules, 4 learned alone, 2 would need a yes. Counts for Darzi and base. | Yes | Darzi | the learning build | *Yes, a developer approves those // No, learn everything alone |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -402,6 +404,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:08 PM | Base | 189 answered | No step length limit and no report; told Darzi too. |
 | 26/12, 3:09 PM | Base | 48 answered | Unsent 'no change' first answer: fix in this release if not already fixed or being worked on; delivered to Base. |
 | 26/12, 3:20 PM | Base | 0.3.44 waits for #656 | Unsent first answer being fixed, about 5 PM; then only his 'release'. #657 security point raised for 0.3.45, no known use. |
+| 26/12, 3:28 PM | Darzi | Two Darzi questions | Small-runs security fix and an approval rule for learning lessons that widen Darzi's power. |
 
 ## Heavy jobs
 
