@@ -430,29 +430,29 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Last small cut committed 8037f4cf1; checks re-run, only a scan hit left for the lead.",
+   "stage": "Sign-off",
+   "stageNote": "The part that could start the wrong build is cut out; the last full check runs",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "\"Build this\" in a thread",
      "title": "\"Build this\" in a thread",
-     "s": "fixing",
+     "s": "signoff",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Round 3, last cut"
+    "Passed after the cut"
    ],
-   "state": "fixing",
-   "note": "Last small cut committed 8037f4cf1; checks re-run, only a scan hit left for the lead.",
-   "etaAt": "2026-12-26T15:15:00+05:30",
-   "round": "Round 3, last cut",
+   "state": "signoff",
+   "note": "The part that could start the wrong build is cut out; the last full check runs",
+   "etaAt": "2026-12-26T14:30:00+05:30",
+   "round": "Passed after the cut",
    "title": "\"Build this\" in a thread",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 2,
+   "stepState": "signoff"
   },
   {
    "id": "test-full-command",
