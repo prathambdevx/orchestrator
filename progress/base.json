@@ -671,7 +671,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Read round two of both reviews.",
+   "stageNote": "Two tests and small faults from round 2 are being fixed",
    "issues": [
     {
      "n": "-",
@@ -687,10 +687,10 @@
     "Round 2"
    ],
    "state": "fixing",
-   "note": "Read round two of both reviews.",
+   "note": "Two tests and small faults from round 2 are being fixed",
    "round": "Round 2",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T16:30:00+05:30",
+   "etaAt": "2026-12-26T17:30:00+05:30",
    "step": 1,
    "stepState": "fixing"
   },
