@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:27 PM IST.
+Last update: 26/12/2026, 2:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -279,6 +279,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:25 PM | Base #646 and #647 | "'ask base to start this #646 and #647' (page message to the Orchestrator, 26/12)" | Base builds both for 0.3.45. |
 | 26/12, 1:38 PM | Old releases | "'ask it delete all version before and only keep .43' (page message to the Orchestrator, 26/12)" | Delete v0.3.19 to v0.3.42; keep v0.3.43. |
 | 26/12, 1:47 PM | Mokobara writes | "'no need for any risky delete explanation, as long as they don't happen without approval click it's fine' (to Agents - Client, 26/12)" | No need to ask Rachit; approval click is enough. |
+| 26/12, 2:36 PM | Darzi approves tickets itself | "'keep your monitor on and look after tickets that come in approval or in devs channel, approve it yourself if it seems right, do not ask me, this applies to all kinds of tickets' (to Darzi, 26/12)" | Given in the Darzi session. Applies to Darzi only; not to releases, deploys or other sessions. |
 
 Answers I gave (my reading, not his words):
 
@@ -385,6 +386,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:03 PM | Darzi | Tree-only rule ready | Passed final review, not live. Joggers (IND-473112) not sent yet: the resend step is being fixed, then one plan for him to approve. |
 | 26/12, 2:03 PM | Base | Project Creds/Docs canvas | Sent to Agents - Client: Word template plus canvas in devx os internal, clients Ugaao, Knya, Asaya, Moxie. No channel message; no real secrets. |
 | 26/12, 2:27 PM | Darzi | Joggers plan ready | IND-473112: wrong lesson corrected (Procedure 1, line 3c is the live resend step). Plan waits for his approval. |
+| 26/12, 2:36 PM | Darzi | Standing approval given to Darzi | He told Darzi directly (page, landed in main) to watch tickets and approve the right ones itself. |
 
 ## Heavy jobs
 
