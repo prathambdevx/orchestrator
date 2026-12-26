@@ -6,10 +6,11 @@ import windows
 
 
 class Windows(unittest.TestCase):
-    def test_only_an_idle_session_with_no_agents_closes(self):
+    def test_a_working_session_or_one_with_agents_stays_open(self):
         with mock.patch.object(windows.common, "running_agents", return_value=[]):
             self.assertEqual(windows.refusal("close", {"sessionId": "a", "status": "idle"}), "")
-            for status in ("busy", "shell", "waiting", None):
+            self.assertEqual(windows.refusal("close", {"sessionId": "a", "status": "shell"}), "")
+            for status in ("busy", "waiting", None):
                 self.assertTrue(windows.refusal("close", {"sessionId": "a", "status": status}), status)
         with mock.patch.object(windows.common, "running_agents", return_value=["x"]):
             self.assertTrue(windows.refusal("close", {"sessionId": "a", "status": "idle"}))

@@ -6,6 +6,10 @@ import json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+META = os.path.expanduser("~/Desktop/Repos/claude-session-manager/data/meta.json")
+# Sessions outside the team that were closed from here, so the page can reopen them.
+CLOSED = os.path.join(ROOT, "board", "closed-windows.json")
 MANAGER = os.environ.get("TEAM_MANAGER", "http://127.0.0.1:4321")
 AGENT_WINDOW = 600
 
@@ -16,21 +20,49 @@ def refusal(do, live):
         return "Its window is already open" if live else ""
     if not live:
         return "Its window is already closed"
-    if live.get("status") != "idle":
-        return "It is working or has a background task, so it stays open"
+    if live.get("status") not in ("idle", "shell"):  # "shell": Claude waits, a background task runs
+        return "It is working, so it stays open"
     if common.running_agents(live["sessionId"], AGENT_WINDOW):
         return "It has agents running, so it stays open"
     return ""
+
+
+def read(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def outside(live):
+    """Sessions that are not in the team: running ones with a name of their own, and ones closed from here."""
+    mine = {s["sessionId"] for s in common.config()["sessions"]}
+    named = {v["name"]: sid for sid, v in read(META).items() if v.get("name") and sid in live}
+    found = {**read(CLOSED), **named}
+    return [{"name": n, "sessionId": i} for n, i in sorted(found.items()) if i not in mine and n != "Orchestrator"]
+
+
+def remember(do, name, sid):
+    kept = read(CLOSED)
+    if do == "close":
+        kept[name] = sid
+    else:
+        kept.pop(name, None)
+    with open(CLOSED, "w", encoding="utf-8") as f:
+        json.dump(kept, f)
 
 
 def act(do, name):
     """(ok, one line for the user)."""
     if do not in ("open", "close"):
         return False, "Choose open or close"
-    s = next((s for s in common.config()["sessions"] if s["name"] == name), None)
-    if not s:
-        return False, f"{name} is not in the team"
-    live = common.live_sessions(common.processes())[0].get(s["sessionId"])
+    running = common.live_sessions(common.processes())[0]
+    team = common.config()["sessions"]
+    s = next((s for s in team + outside(running) if s["name"] == name), None)
+    if not s or name == "Orchestrator":
+        return False, f"{name} is not a session that can be {'opened' if do == 'open' else 'closed'} here"
+    live = running.get(s["sessionId"])
     why = refusal(do, live)
     if why:
         return False, f"{name}: {why}"
@@ -43,6 +75,8 @@ def act(do, name):
         return False, f"{name}: the session manager did not do it ({type(e).__name__})"
     if not reply.get("ok"):
         return False, f"{name}: the session manager did not do it"
+    if s not in team:
+        remember(do, name, s["sessionId"])
     return True, f"{name}: window {'opened' if do == 'open' else 'closed'}"
 
 

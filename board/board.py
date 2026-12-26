@@ -135,6 +135,12 @@ def sessions():
     return out
 
 
+def others():
+    """Sessions outside the team, for the window panel."""
+    running = common.live_sessions(common.processes())[0]
+    return [{"name": s["name"], "live": s["sessionId"] in running, "status": (running.get(s["sessionId"]) or {}).get("status") or "", "agents": []} for s in windows.outside(running)]
+
+
 def mac():
     load, mem, swap, level = common.read_machine()
     disk = shutil.disk_usage("/System/Volumes/Data")
@@ -167,6 +173,7 @@ def collect():
     part("sessions", sessions, [])
     part("mac", mac, None)
     part("outside", outside, [])
+    part("others", others, [])
     part("usage", usage_limits, None)
     try:
         state = read("state.md")

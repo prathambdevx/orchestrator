@@ -115,6 +115,7 @@ const group = (q) => sent(q) ? "Answered" : urgent(q) ? "Urgent" : /^nothing|^di
 const urgent = (q) => /urgent/i.test(q["Question"]) && !/not urgent/i.test(q["Question"]);
 function state(s) {
   if (!s.live) return ["Window closed", ""];
+  if (s.status === "shell" && !s.agents.length) return ["Idle · background task", ""];
   if (s.agents.length) return [`Working · ${count(s.agents.length, "agent")}`, "t"];
   return s.status === "busy" ? ["Working", "t"] : ["Idle", ""];
 }
@@ -233,14 +234,15 @@ function talk(team) {
 // The team drawer: remove asks twice; add needs one line on what the session owns.
 let sure = "", chosen = "", owns = "", moving = false;
 function winView() {
-  const team = D.sessions.filter((s) => s.name !== "Orchestrator"), idle = team.filter((s) => s.live && s.status === "idle" && !s.agents.length);
+  const team = [...D.sessions.filter((s) => s.name !== "Orchestrator"), ...(D.others || [])], idle = team.filter((s) => s.live && s.status === "idle" && !s.agents.length);
+  const can = (s) => !s.live || (["idle", "shell"].includes(s.status) && !s.agents.length);
   return { ic: "hub", t: "Session windows", sub: `${team.filter((s) => s.live).length} of ${team.length} windows open`, body:
-    `<p class="txt">Closing a window stops that session until you open it again. It stays in the team and keeps its history. A session that is working cannot be closed.</p>` +
-    team.map((s) => `<div class="rw"><span class="lb">${SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${state(s)[1]}">${esc(state(s)[0])}</div></div><button class="btn sm" data-win="${s.live ? "close" : "open"}" data-name="${esc(s.name)}" ${moving || (s.live && !idle.includes(s)) ? "disabled" : ""}>${s.live ? "Close window" : "Open"}</button></div>`).join(""),
+    `<p class="txt">Closing a window stops that session until you open it again. It keeps its history. A working session cannot be closed. Closing one with a background task also stops that task.</p>` +
+    team.map((s) => `<div class="rw"><span class="lb">${SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${state(s)[1]}">${esc(state(s)[0])}</div></div><button class="btn sm" data-win="${s.live ? "close" : "open"}" data-name="${esc(s.name)}" ${moving || !can(s) ? "disabled" : ""}>${s.live ? "Close window" : "Open"}</button></div>`).join(""),
     foot: `<span class="note">${idle.length} idle now</span><button class="btn pri" data-win="close" data-name="*" ${moving || !idle.length ? "disabled" : ""}>Close all idle</button>` };
 }
 async function changeWindow(what, name) {
-  const names = name === "*" ? D.sessions.filter((s) => s.name !== "Orchestrator" && s.live && s.status === "idle" && !s.agents.length).map((s) => s.name) : [name];
+  const names = name === "*" ? [...D.sessions, ...(D.others || [])].filter((s) => s.name !== "Orchestrator" && s.live && s.status === "idle" && !s.agents.length).map((s) => s.name) : [name];
   moving = true; panel("w:all", true);
   const said = [];
   for (const n of names) {
