@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:54 AM IST",
+ "updated": "27/12, 2:55 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "0 of 10 parts in main, 5 being worked on, 5 waiting",
-   "stageNote": "0 of 10 parts in main, 5 being worked on, 5 waiting",
+   "note": "1 of 10 parts in main, 4 being worked on, 5 waiting",
+   "stageNote": "1 of 10 parts in main, 4 being worked on, 5 waiting",
    "issues": [
     {
      "n": "new",
@@ -391,9 +391,8 @@
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "fixing",
-     "note": "Connect test results: one verdict function for new and running systems",
-     "etaAt": "2026-12-27T03:20:00+05:30"
+     "s": "merged",
+     "note": "In main: an admin changes a setting by telling the agent"
     },
     "Connect states": {
      "id": "slack-connect",
