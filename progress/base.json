@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:48 PM IST",
+ "updated": "26/12, 6:49 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -778,17 +778,17 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Fixes built and proved; Opus review of the fixes started",
-   "stageNote": "Fixes built and proved; Opus review of the fixes started",
+   "note": "Agent part built and tested, main joined. Review runs; one small fix is expected after it",
+   "stageNote": "Agent part built and tested, main joined. Review runs; one small fix is expected after it",
    "issues": [],
    "reviews": [
-    "Round 2"
+    "Round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T21:30:00+05:30",
+   "etaAt": "2026-12-26T22:00:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "Round 2"
+   "round": "Round 1"
   },
   {
    "id": "flags-window",
