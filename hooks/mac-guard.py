@@ -404,6 +404,8 @@ def goes_remote(command, cwd):
             return False
         import importlib.util
         path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "remote-test", "hooks", "route-heavy.py")
+        if not os.path.exists(path):  # the installed copy lives in ~/.claude/hooks
+            path = os.path.expanduser("~/Desktop/Repos/orchestrator/remote-test/hooks/route-heavy.py")
         spec = importlib.util.spec_from_file_location("route_heavy", path)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
