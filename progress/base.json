@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:05 AM IST",
+ "updated": "26/12, 6:06 AM IST",
  "release": "v0.3.43 is live. 14 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -456,26 +456,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Second review",
+   "stage": "Sign-off",
+   "stageNote": "Review round 2 clean; final checks",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "One command for the full test run (bun run test:full)",
      "title": "One command for the full test run (bun run test:full)",
-     "s": "review",
+     "s": "signoff",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2"
+    "Review round 2: clean"
    ],
-   "state": "review",
-   "note": "Second review",
-   "etaAt": "2026-12-26T07:00:00+05:30",
-   "round": "Review round 2",
+   "state": "signoff",
+   "note": "Review round 2 clean; final checks",
+   "etaAt": "2026-12-26T06:30:00+05:30",
+   "round": "Review round 2: clean",
    "title": "One command for the full test run (bun run test:full)"
   },
   {
@@ -512,7 +512,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Part 1 of 9. About 1.5 to 2 days in all (estimate); not in this release",
+   "stageNote": "Part 1 of 9, 4 agents in parallel. Main part signed off 11:00 PM today; all parts 28/12 about 2:00 PM (rough); not in this release",
    "issues": [
     {
      "n": 636,
@@ -528,9 +528,10 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Part 1 of 9. About 1.5 to 2 days in all (estimate); not in this release",
+   "note": "Part 1 of 9, 4 agents in parallel. Main part signed off 11:00 PM today; all parts 28/12 about 2:00 PM (rough); not in this release",
    "round": "No review yet",
-   "title": "Smart alerts (#636)"
+   "title": "Smart alerts (#636)",
+   "etaAt": "2026-12-28T14:00:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
