@@ -512,27 +512,27 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Re-running tests on the test server",
+   "stage": "Build",
+   "stageNote": "AWS wait over. Slice 1 final changes; S3 checks; S5, S6, S7 started. S8, S9 wait on S3 and S6",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "S3 fix round 1"
+    "slices in parallel"
    ],
-   "state": "fixing",
-   "note": "Re-running tests on the test server",
-   "round": "S3 fix round 1",
+   "state": "building",
+   "note": "AWS wait over. Slice 1 final changes; S3 checks; S5, S6, S7 started. S8, S9 wait on S3 and S6",
+   "round": "slices in parallel",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-26T23:30:00+05:30",
+   "etaAt": "2026-12-26T23:59:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
