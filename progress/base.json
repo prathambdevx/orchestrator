@@ -403,9 +403,9 @@
     },
     "Ask a new team": {
      "id": "settings-teams",
-     "s": "fixing",
-     "note": "The first faults are closed; two new ones in who takes which matter are being fixed",
-     "etaAt": "2026-12-27T03:15:00+05:30"
+     "s": "review",
+     "note": "Who takes what is fixed; the security reviewer checks it with the next free agent",
+     "etaAt": "2026-12-27T04:00:00+05:30"
     },
     "3b Connect steps": {
      "id": "settings-3b",
