@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:09 PM IST",
+ "updated": "26/12, 11:18 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing review faults: slice 1, S3, S5, maintenance; S6 in review; S8 building; S7 next",
+   "stageNote": "Fixing review faults: slice 1, S3, S5, S6, maintenance; S8 building; S7 next",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing review faults: slice 1, S3, S5, maintenance; S6 in review; S8 building; S7 next",
+   "note": "Fixing review faults: slice 1, S3, S5, S6, maintenance; S8 building; S7 next",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -614,8 +614,8 @@
      "note": "Fixing 4 review faults. About 27/12 4 AM"
     },
     "S6 Own checks without approval": {
-     "s": "review",
-     "note": "In review. About 27/12 7 AM"
+     "s": "fixing",
+     "note": "Fixing 2 review faults. About 27/12 5 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "waiting",
