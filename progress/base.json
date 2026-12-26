@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:56 PM IST",
+ "updated": "26/12, 7:57 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Review fixes written; tests wait for the test server login",
+   "stageNote": "Waiting for the AWS sign-in click: fixes written, tests cannot run",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "S3 fix round 1"
    ],
    "state": "fixing",
-   "note": "Review fixes written; tests wait for the test server login",
+   "note": "Waiting for the AWS sign-in click: fixes written, tests cannot run",
    "round": "S3 fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T23:30:00+05:30",
