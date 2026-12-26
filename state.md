@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:55 PM IST.
+Last update: 26/12/2026, 2:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,6 +44,7 @@ Last update: 26/12/2026, 1:55 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
+| 184 | Tree format only, live | Darzi | Put the tree format only rule live in Darzi? It will refuse any new procedure or edit that is not a tree and rewrite it as one. A developer's direct file edit or an undo is still kept, and Darzi asks in the developers' channel to convert it. It also fixes a fault where a requested lesson could be lost silently. | Yes | Darzi | nothing urgent | *Yes, put it live // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -380,6 +381,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:48 PM | Base | 132 done; new base issues | All five client repos at v0.3.43, 24 old releases deleted. #646/#647 and build-this about 3:15 PM. |
 | 26/12, 1:52 PM | Base | #651 raised | All five agents healthy. #651 (lookups wait for Approve on one live client) waits for his go. |
 | 26/12, 1:55 PM | Base | #651 corrected; one question for three issues | #651 is not urgent (a person can list the read by hand). Teaching without learn is finished, in its last full check. (Withdrawn: question 181.) (Withdrawn: question 182.) |
+| 26/12, 2:03 PM | Darzi | Tree-only rule ready | Passed final review, not live. Joggers (IND-473112) not sent yet: the resend step is being fixed, then one plan for him to approve. |
 
 ## Heavy jobs
 
