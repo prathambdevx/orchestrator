@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The security points are fixed and committed; the full checks run now.",
+   "stageNote": "The three security points are fixed, committed and tested; the two reviewers can check them.",
    "issues": [
     {
      "n": 640,
@@ -771,12 +771,12 @@
     "Round 2"
    ],
    "state": "fixing",
-   "note": "The security points are fixed and committed; the full checks run now.",
+   "note": "The three security points are fixed, committed and tested; the two reviewers can check them.",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-27T00:15:00+05:30",
    "badge": "640",
-   "step": 2,
+   "step": 3,
    "stepState": "fixing"
   },
   {
