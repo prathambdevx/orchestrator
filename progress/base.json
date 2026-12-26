@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Writing failing tests for the review findings",
+   "stageNote": "Review fixes written; tests wait for the test server login",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "S3 fix round 1"
    ],
    "state": "fixing",
-   "note": "Writing failing tests for the review findings",
+   "note": "Review fixes written; tests wait for the test server login",
    "round": "S3 fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T23:30:00+05:30",
@@ -576,7 +576,7 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 1,
+   "step": 2,
    "stepState": "fixing"
   },
   {
