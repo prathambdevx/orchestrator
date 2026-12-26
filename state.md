@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 4:20 PM IST.
+Last update: 26/12/2026, 4:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -40,7 +40,6 @@ Last update: 26/12/2026, 4:20 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 192 | Open a 'Base Runs' helper session | Base | Base has all 8 agent places full and asks for one more session for two waiting parts (runs in the panel, and reading only the steps). Gain: the runs part about 8:30 PM instead of 9:30 PM. Cost: more load on the Mac, which hit its limit at 3:39 PM. Open it? | Yes, with at most 2 agents and tests on the test server | Base | the two waiting parts | *Yes, at most 2 agents, tests on server // No, wait for a free place |
 | 193 | Release without waiting for all alerts | Base | The alerts work (#636) is complete only about 28/12 in the afternoon; its first part is ready tonight. Should the single release go without waiting for all of it? | Yes, ship the rest later | Base | the release time | *Release without waiting // Wait for all of it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -288,6 +287,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:11 PM | Learning that widens the agent's power | "Yes, a developer approves those (answer 191, 26/12)" | Counts for Darzi and base; everything else is learned alone. |
 | 26/12, 4:12 PM | Darzi: put the security fix live (question 190) | "I choose: Yes, live once both pass" | His answer on the page, sent to Darzi |
 | 26/12, 4:14 PM | One release | "Told Base at 4:12 PM: release all current work together in the next release (as Base reported)" | No separate 0.3.44; wait for all parts in main, then his 'release'. |
+| 26/12, 4:22 PM | Opening sessions for speed | "'yes to finish work faster you are allowed to start another session, its job as orch to decide how to finish work faster' (page, 26/12)" | The Orchestrator may open a session when it speeds up work, within the Mac limits. |
 
 Answers I gave (my reading, not his words):
 
@@ -413,6 +413,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 4:14 PM | Base | One release for all current work | He told Base at 4:12 PM: release everything together; 0.3.44 does not go alone. One 'release' word when all parts are in main. (Withdrawn: question 166.) |
 | 26/12, 4:19 PM | Darzi | Learning example page; new finish times | Slack-style example at ~/Desktop/HTML View/darzi-learning-example-slack.html. Darzi: first answer ~5:15 PM, learning ~6 PM. Alerts: slice 1 7:30 PM, all of #636 28/12 noon. |
 | 26/12, 4:20 PM | Base | Base asks for a helper session | Base's 8 agent places are full; it asks to open 'Base Runs'. Waits for his yes. Eight finished parts are merging into main. |
+| 26/12, 4:22 PM | Base | Base Runs session opened | He said yes: I may open sessions to finish faster. Base Runs does panel runs and steps-only reading, at most 2 agents, tests on the server. (Withdrawn: question 192.) |
 
 ## Heavy jobs
 
