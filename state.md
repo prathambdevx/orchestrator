@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:40 PM IST.
+Last update: 26/12/2026, 1:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 26/12/2026, 1:40 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
-| 180 | Mokobara write switch | Base | Mokobara's settings had writes switched off for Medusa, Unicommerce and ClickUp. In v0.3.43 that switch does nothing: the agent can offer a write and a person must click Approve. Is that fine for Mokobara, or should Rachit be asked? | Ask Rachit | Agents - Client | nothing (the update PRs do not depend on it) | *Ask Rachit // Fine as it is |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -276,6 +275,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:20 PM | Darzi and Base share fixes | "'darzi and base session has to communicate so they can copy each other fixes and they do not work twice'" | Ask the other session before building a fix; port it. |
 | 26/12, 1:25 PM | Base #646 and #647 | "'ask base to start this #646 and #647' (page message to the Orchestrator, 26/12)" | Base builds both for 0.3.45. |
 | 26/12, 1:38 PM | Old releases | "'ask it delete all version before and only keep .43' (page message to the Orchestrator, 26/12)" | Delete v0.3.19 to v0.3.42; keep v0.3.43. |
+| 26/12, 1:47 PM | Mokobara writes | "'no need for any risky delete explanation, as long as they don't happen without approval click it's fine' (to Agents - Client, 26/12)" | No need to ask Rachit; approval click is enough. |
 
 Answers I gave (my reading, not his words):
 
@@ -375,6 +375,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:38 PM | Base | Update PRs without AWS | Four /update commits ready without AWS; code and security reviews running, then PRs, nothing merged. Separate: the bsc-enigma-admin AWS login needs one sign-in (an earlier login try signed it out). (Withdrawn: question 179.) |
 | 26/12, 1:38 PM | Base | Delete releases before v0.3.43 | Sent to Base on his page message; repos not yet updated (PRs in review). |
 | 26/12, 1:40 PM | Base | Four update PRs open | Eume #7, Comet #13, Mokobara #15, Sensory #2, TWT #2; 0 failed checks, none merged. Base reads his answer to 132 as covering the merges. |
+| 26/12, 1:47 PM | Base | Mokobara write switch | His message to Agents - Client: writes are fine as long as nothing runs without the approval click. (Withdrawn: question 180.) |
 
 ## Heavy jobs
 
