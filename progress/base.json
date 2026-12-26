@@ -1018,12 +1018,12 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Base code, not the client's files; removing it from the requester's thread. For 0.3.45",
-   "stageNote": "Base code, not the client's files; removing it from the requester's thread. For 0.3.45",
+   "note": "Built and tested; the review starts in the next free agent place",
+   "stageNote": "Built and tested; the review starts in the next free agent place",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "step": 3,
+   "step": 5,
    "stepState": "building",
    "etaAt": "2026-12-26T23:00:00+05:30"
   }
