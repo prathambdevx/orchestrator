@@ -513,26 +513,26 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slice 1: fixes in, re-check running; S3 building; 30-day replay running",
+   "stageNote": "Slice 1: re-check left 2 problems, being fixed; then fresh sign-off",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "review 2 (fixes)"
+    "fix round 2"
    ],
-   "state": "review",
-   "note": "Slice 1: fixes in, re-check running; S3 building; 30-day replay running",
-   "round": "review 2 (fixes)",
+   "state": "fixing",
+   "note": "Slice 1: re-check left 2 problems, being fixed; then fresh sign-off",
+   "round": "fix round 2",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-26T19:30:00+05:30",
+   "etaAt": "2026-12-26T20:00:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
