@@ -366,6 +366,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:20 PM | Base | Darzi and Base share fixes | Told both sessions; added to the team rules. |
 | 26/12, 1:25 PM | Base | #646 and #647 started | Sent to Base on his page message to the Orchestrator. (Withdrawn: question 177.) (Withdrawn: question 178.) |
 | 26/12, 1:25 PM | Darzi | IND-476660 done; tree view live | 1:25 PM: fix live (4886eb8f), plan ran, store replied; 4 socks reserved at Eshopbox. Open: Mittal on 4 units in the Kolkata bin. Tree view live, 110 of 110. |
+| 26/12, 1:25 PM | Base | 132: update client repos, then delete old releases | His answer never reached Base by the page; pointed Base to the record in answers.jsonl on his page message to the Orchestrator. Waiting for Base's reply. |
 
 ## Heavy jobs
 
