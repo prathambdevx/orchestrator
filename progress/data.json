@@ -43,11 +43,14 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Builder started",
-   "stageNote": "Builder started",
+   "note": "Builder started: reproduce the fault first",
+   "stageNote": "Builder started: reproduce the fault first",
    "issues": [],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-27T05:15:00+05:30"
   },
   {
    "id": "check-crash",
