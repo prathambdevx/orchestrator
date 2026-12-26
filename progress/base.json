@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:02 PM IST",
+ "updated": "26/12, 4:05 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -701,14 +701,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code: NO for the merge, 7 harmful findings; the worst is a done call that runs twice in fix mode with no click.",
+   "stageNote": "Both reviews said no; the nine blocking points and the small ones are being fixed, one rule for the record of what ran.",
    "issues": [
     {
      "n": 640,
      "num": 640,
      "t": "A refused API call does not go back to diagnosis",
      "title": "A refused API call does not go back to diagnosis",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/640"
     },
     {
@@ -716,7 +716,7 @@
      "num": 641,
      "t": "A 200 answer that says no counts as done",
      "title": "A 200 answer that says no counts as done",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/641"
     },
     {
@@ -724,7 +724,7 @@
      "num": 642,
      "t": "Records not moved after an approved run go unnoticed",
      "title": "Records not moved after an approved run go unnoticed",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/642"
     },
     {
@@ -732,7 +732,7 @@
      "num": 643,
      "t": "Database errors sent to the wrong place",
      "title": "Database errors sent to the wrong place",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/643"
     }
    ],
@@ -740,14 +740,14 @@
    "reviews": [
     "Round 1"
    ],
-   "state": "review",
-   "note": "Code: NO for the merge, 7 harmful findings; the worst is a done call that runs twice in fix mode with no click.",
+   "state": "fixing",
+   "note": "Both reviews said no; the nine blocking points and the small ones are being fixed, one rule for the record of what ran.",
    "round": "Round 1",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T20:30:00+05:30",
    "badge": "640",
-   "step": 3,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "procedure-tree",
