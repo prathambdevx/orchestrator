@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:29 PM IST.
+Last update: 26/12/2026, 12:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,6 +43,7 @@ Last update: 26/12/2026, 12:29 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
+| 173 | Merge the tree view | Darzi | May Darzi merge the tree view to its main? It goes live on the board in about 2 minutes and changes only the Brain pages, not what Darzi reads or does. Screenshots are in Desktop/HTML View/procedure-tree-shots/. | Yes | Darzi | the tree view going live | *Yes, merge // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -345,6 +346,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:20 PM | Base | build-loop-v2 copies | Base pushed branch docs/loop-rules-2612 (c4dd0a1e6); merges to main after 0.3.44. scripts/skill-sync.py checks both copies. Teaching loop cut scope after 3 failed rounds; 4:00 PM. |
 | 26/12, 12:25 PM | Darzi | Trees: all 110 live | 12:24 PM: all 110 procedures live as trees (total is 110, not 109). Tree-only guard in Opus review; both Trees sessions stay until it is live. |
 | 26/12, 12:29 PM | Darzi | Trees: sessions removed; writer already makes trees | Both Trees sessions removed on his word. Darzi's prompts order tree format (30 of 30 since 20/11); code does not yet refuse prose, the tree-only check is a safety net still to go live. |
+| 26/12, 12:39 PM | Darzi | Tree view ready | Built and reviewed; waits for his yes to merge (answer in Darzi). Base has the drawing file. |
 
 ## Heavy jobs
 
