@@ -947,14 +947,14 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Ran the sandbox probes and compared the old and new rules",
-   "stageNote": "Ran the sandbox probes and compared the old and new rules",
+   "note": "Verdict: no harmful finding, five small ones; the Linux probe still has to run",
+   "stageNote": "Verdict: no harmful finding, five small ones; the Linux probe still has to run",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Round 2"
   },
