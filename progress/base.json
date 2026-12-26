@@ -822,16 +822,16 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Review passed with nothing harmful; the last full check runs",
-   "stageNote": "Review passed with nothing harmful; the last full check runs",
+   "note": "Finished: every check passed; it goes into main right after the 0.3.44 release",
+   "stageNote": "Finished: every check passed; it goes into main right after the 0.3.44 release",
    "issues": [],
    "reviews": [
-    "Round 1 passed"
+    "Passed"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T14:30:00+05:30",
-   "round": "Round 1 passed",
-   "step": 2,
+   "round": "Passed",
+   "step": 3,
    "stepState": "signoff"
   }
  ],
