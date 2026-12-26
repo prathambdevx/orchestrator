@@ -391,9 +391,9 @@
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "review",
-     "note": "Third check done: the six points hold, two open points in adding a list.",
-     "etaAt": "2026-12-27T03:15:00+05:30"
+     "s": "signoff",
+     "note": "Three faults fixed, all 13 scenarios pass; the reviewer checks only the fixes",
+     "etaAt": "2026-12-27T03:00:00+05:30"
     },
     "Connect states": {
      "id": "slack-connect",
