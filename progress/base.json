@@ -778,15 +778,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Fixes written and committed; writing the completeness check and inventory; test server login expired",
-   "stageNote": "Fixes written and committed; writing the completeness check and inventory; test server login expired",
+   "note": "Completeness check added; writing the last tests while the test server login is renewed",
+   "stageNote": "Completeness check added; writing the last tests while the test server login is renewed",
    "issues": [],
    "reviews": [
     "Round 3"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T23:00:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "fixing",
    "round": "Round 3"
   },
