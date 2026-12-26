@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:04 AM IST",
+ "updated": "27/12, 2:08 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -626,8 +626,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "fixing",
-     "note": "Per-route rule being simplified, last try. About 27/12 4 AM"
+     "s": "review",
+     "note": "Simplified; last check running. About 27/12 3 AM"
     },
     "S9 It corrects itself": {
      "s": "building",
@@ -996,9 +996,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built; one independent review and 12 real conversations are running",
-   "stageNote": "Built; one independent review and 12 real conversations are running",
+   "state": "fixing",
+   "note": "Four small faults found, one of them common; being fixed",
+   "stageNote": "Four small faults found, one of them common; being fixed",
    "issues": [],
    "reviews": [
     "round 1"
@@ -1006,7 +1006,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-27T04:00:00+05:30",
+   "etaAt": "2026-12-27T04:30:00+05:30",
    "round": "round 1"
   },
   {
