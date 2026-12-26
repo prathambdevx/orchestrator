@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:33 PM IST.
+Last update: 26/12/2026, 9:35 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -34,7 +34,6 @@ Last update: 26/12/2026, 9:33 PM IST.
 | 117 | Darzi: close the Shopify read hole | Darzi | Fix first: Darzi's Shopify read check can be tricked, so a change passes as a read, and the server's Shopify token can write. Confirmed on a local copy, not tried against Shopify. Build the fix? A yes covers the merge after tests and review. | Yes, fix it first | Darzi | the hole stays open | *Yes, fix it first // Not now |
 | 120 | Darzi: keep a failed staging PR open | Darzi | When an Enigma fix fails, should Darzi keep its staging PR open, marked 'fix failed, do not merge'? You said on 24/12 not to change the Enigma PR flow, so this needs a clear yes. | Yes | Darzi | nothing | *Yes // Leave it as it is |
 | 127 | Darzi plan running twice | Darzi | If a Darzi plan changes the database and then its Enigma action fails, the same plan can run again by itself (when a person approved the first run and score mode is on). Stock could be added twice. Fix it so SQL that already ran never runs again; only the failed step is retried, or a person decides? A yes covers the merge after tests and review. | Yes, fix it | Darzi | nothing; the risk stays until fixed | *Yes, fix it // No, leave it |
-| 132 | Delete old releases when | Base | You chose to keep only v0.3.43, so 24 old releases go. Delete now, or after /update in the five client repos? If now, the repos still name deleted versions, so a new server built from them would fail until updated. | After /update | Base | deleting the 24 old releases | *After /update // Delete now |
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
@@ -295,6 +294,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:22 PM | Opening sessions for speed | "'yes to finish work faster you are allowed to start another session, its job as orch to decide how to finish work faster' (page, 26/12)" | The Orchestrator may open a session when it speeds up work, within the Mac limits. |
 | 26/12, 8:51 PM | Parallel work | "'whenever any work can start parallely any slice can start do not wait' (page, 26/12; he had said it before)" | Every part that can start, starts; a wait needs a named dependency. I check this on each report. |
 | 26/12, 8:52 PM | Release timing | "'we will release when entire alerts module is done' (page, 26/12)" | 0.3.45 waits for all of #636, about 6 PM 27/12. |
+| 26/12, 9:35 PM | Delete old releases when (question 132) | "is it deleted if yes remove this ques" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -444,6 +444,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:54 PM | Darzi | Two more Darzi fixes; stock transfers | reopen-guards and sql-commit-words building. File-mention and slash fixes live 8:49 PM. |
 | 26/12, 9:23 PM | Darzi | Juhu size fix live | He merged PR #829 at 9:02 PM; live 9:14 PM. IND-477035 is in Enigma, 4 items reserved. Till 'Add Size' not yet tried by anyone. Take-home fix live 9:17 PM. (Withdrawn: question 205.) |
 | 26/12, 9:33 PM | Darzi | Duplicate store reply | Sent to Darzi: delete the second 9:31 PM reply to BSC Juhu, answer 'yes, told' without reposting, and check with Base. |
+| 26/12, 9:35 PM | Base | 132 closed | Old releases are deleted; question removed from his page. |
 
 ## Heavy jobs
 
