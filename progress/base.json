@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The review is finished: not ready to merge, five small fixes first.",
+   "stageNote": "Two reviews: 8 points to fix, each small. Nobody without the right can save, but a copied name could make the wrong person admin, and work in the same messag...",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,11 +386,11 @@
    "reviews": [
     "Round 1"
    ],
-   "state": "review",
-   "note": "The review is finished: not ready to merge, five small fixes first.",
+   "state": "fixing",
+   "note": "Two reviews: 8 points to fix, each small. Nobody without the right can save, but a copied name could make the wrong person admin, and work in the same messag...",
    "round": "Round 1",
    "title": "Settings changed by a Slack message",
-   "etaAt": "2026-12-26T20:00:00+05:30",
+   "etaAt": "2026-12-26T21:30:00+05:30",
    "step": 3,
    "stepState": "review"
   },
