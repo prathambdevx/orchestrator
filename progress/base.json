@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "New agents held for Mac load. Slice 1 in sign-off; S3, S5, S8 running; S6, S7 built; maintenance needs fixes",
+   "stageNote": "Slice 1 in sign-off; S3, S8 running; S5, S6, S7 built, reviews held for Mac load",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "held for Mac load"
    ],
    "state": "signoff",
-   "note": "New agents held for Mac load. Slice 1 in sign-off; S3, S5, S8 running; S6, S7 built; maintenance needs fixes",
+   "note": "Slice 1 in sign-off; S3, S8 running; S5, S6, S7 built, reviews held for Mac load",
    "round": "held for Mac load",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -610,8 +610,8 @@
      "note": "Fixes written, being tested, then re-checked. Signed off about 27/12 2 AM"
     },
     "S5 Never blind in silence": {
-     "s": "building",
-     "note": "Being built. Signed off about 27/12 6 AM"
+     "s": "waiting",
+     "note": "waits for: a free reviewer, held for Mac load (built). Signed off about 27/12 6 AM"
     },
     "S6 Own checks without approval": {
      "s": "waiting",
