@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:52 PM IST.
+Last update: 26/12/2026, 12:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -348,6 +348,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:29 PM | Darzi | Trees: sessions removed; writer already makes trees | Both Trees sessions removed on his word. Darzi's prompts order tree format (30 of 30 since 20/11); code does not yet refuse prose, the tree-only check is a safety net still to go live. |
 | 26/12, 12:39 PM | Darzi | Tree view ready | Built and reviewed; waits for his yes to merge (answer in Darzi). Base has the drawing file. |
 | 26/12, 12:52 PM | Darzi | IND-476660 socks | 12:48 PM: store says the 4 socks are not at its store, so the approved bin move (170) will not be done. Darzi is moving the send to Eshopbox and asking Mittal about 4 units. Code fix not merged: sign-off failed (5 points), round 2 running. |
+| 26/12, 12:54 PM | Base | Job queue installed | mac-run.py and the new mac-guard.py installed after review (yes, safe). Old hook kept as mac-guard.py.bak-2612. Minor points left for later. |
 
 ## Heavy jobs
 
