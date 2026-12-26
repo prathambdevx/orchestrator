@@ -780,18 +780,18 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Agent part: review fixes committed; waiting on the lead for the word scan",
-   "stageNote": "Agent part: review fixes committed; waiting on the lead for the word scan",
+   "state": "review",
+   "note": "The fixes are in; the reviewer checks them",
+   "stageNote": "The fixes are in; the reviewer checks them",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "Round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T21:00:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "Round 1"
+   "round": "Round 2"
   },
   {
    "id": "flags-window",
