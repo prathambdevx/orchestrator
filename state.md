@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:30 AM IST.
+Last update: 27/12/2026, 4:01 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -498,6 +498,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:03 AM | Base | #676 ETA | One common method added; about 4 PM. 0.3.45 holds only if done before alerts end (about 6 PM). |
 | 27/12, 3:03 AM | Base | #675 ETA | Every sheet saved; about 8:00 AM (estimate, no code yet). |
 | 27/12, 3:30 AM | Darzi | Two fixes live | Crashed second opinion retry (3:02 AM) and POS calls from any store channel (3:24 AM) are live. 25 of 25 signed off (Darzi's report). Refresh call not yet run from a real ticket. |
+| 27/12, 4:01 AM | Base | TWT alerts comparison page | Sent to Agents - Client: score TWT's error channels against our one-channel design, local HTML. |
 
 ## Heavy jobs
 
