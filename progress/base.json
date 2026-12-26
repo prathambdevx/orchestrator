@@ -778,17 +778,17 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Verdict: not ready to prove; two test files cannot load and one normal case is marked failed",
-   "stageNote": "Verdict: not ready to prove; two test files cannot load and one normal case is marked failed",
+   "note": "All hidden failures fixed. Tests and the review run at the same time",
+   "stageNote": "All hidden failures fixed. Tests and the review run at the same time",
    "issues": [],
    "reviews": [
-    "Round 3"
+    "Round 4"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T23:00:00+05:30",
    "step": 3,
    "stepState": "review",
-   "round": "Round 3"
+   "round": "Round 4"
   },
   {
    "id": "flags-window",
