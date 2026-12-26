@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "26/12, 11:40 PM IST",
+ "updated": "27/12, 12:00 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -11,6 +11,28 @@
   "Merged"
  ],
  "loops": [
+  {
+   "id": "check-crash",
+   "name": "A crashed second check never lets a plan run alone",
+   "branch": "fix/check-crash-waits",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Builder started",
+   "stageNote": "Builder started",
+   "issues": [
+    {
+     "n": 660,
+     "t": "Retry the second check once, then wait for a click",
+     "s": "building",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "etaAt": "2026-12-27T01:15:00+05:30"
+  },
   {
    "id": "exam-size",
    "name": "The nightly exam reads only what it needs",
