@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:08 AM IST.
+Last update: 26/12/2026, 9:39 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -71,6 +71,8 @@ Last update: 26/12/2026, 9:08 AM IST.
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
 | 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
+| 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
+| 167 | Two rights for the new alerts | Base | May Smart alerts read AWS numbers and running services, and check the shop address once a minute? | Yes, both | Base | parts of #636 | *Yes, both // Only one (write which) // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1503,6 +1505,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 6:53 AM | Darzi | Trees: 86 of 109 live | 6:53 AM: all 30 finished trees live, 23 left (7 13 16 17 19 23 24 29 30 34 35 45 47 49 56 57 58 59 61 63 69 70 76). Second go not before 9:40 AM (5-hour usage above his 85%). |
 | 26/12, 8:28 AM | Darzi | Trees: second go sent | 8:30 AM: convert 10 more, then more up to 85% usage, max 3 agents (his words of 26/12). Usage 37% at send. |
 | 26/12, 9:08 AM | Darzi | Trees: 98 of 109 live | 9:08 AM: the 10 plus 34 and 45 are live. 11 left (7 13 16 24 35 47 56 57 59 63 76), start after the 11:50 AM reset. Usage 81% of 5 hours. |
+| 26/12, 9:39 AM | Base | 0.3.44 ready to release | 9:42 AM at eca0eec0a. Waits for his word in Base, then npm approval in the browser. Link Pulse projects first for Pulse clients; then update servers and /update each client repo. |
 
 ## Heavy jobs
 
