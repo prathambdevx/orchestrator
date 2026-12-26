@@ -946,9 +946,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Security points fixed; only the server checks are left",
-   "stageNote": "Security points fixed; only the server checks are left",
+   "state": "review",
+   "note": "Security check: nothing harmful. The server tests run",
+   "stageNote": "Security check: nothing harmful. The server tests run",
    "issues": [],
    "reviews": [
     "Round 2"
