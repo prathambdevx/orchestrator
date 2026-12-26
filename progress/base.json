@@ -370,13 +370,13 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Reading: simulated runs pass; docs and last checks now.",
+   "stage": "Review",
+   "stageNote": "Saving: every fix is checked again; the reviewers can read it.",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "building",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,13 +386,13 @@
    "reviews": [
     "Saving round 2, reading started"
    ],
-   "state": "building",
-   "note": "Reading: simulated runs pass; docs and last checks now.",
+   "state": "fixing",
+   "note": "Saving: every fix is checked again; the reviewers can read it.",
    "round": "Saving round 2, reading started",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T19:30:00+05:30",
-   "step": 4,
-   "stepState": "building"
+   "step": 3,
+   "stepState": "fixing"
   },
   {
    "id": "teach-without-learn",
