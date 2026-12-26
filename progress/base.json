@@ -947,14 +947,14 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The test server login had expired, so only small probes were run on the Mac",
-   "stageNote": "The test server login had expired, so only small probes were run on the Mac",
+   "note": "Review done: one blocking problem, two rare ones, server checks still open",
+   "stageNote": "Review done: one blocking problem, two rare ones, server checks still open",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Round 1"
   },
