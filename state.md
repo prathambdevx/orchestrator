@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:58 AM IST.
+Last update: 27/12/2026, 2:59 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -484,6 +484,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:54 AM | Base | #676 build | Confirmed build (Base Keep, about 9:30 AM). Notes cover internal channels only; told him. |
 | 27/12, 2:57 AM | Base | #676 goal | His goal is wider than #676: all channels, one judge, reuse everywhere. Base asked to update and give an ETA. |
 | 27/12, 2:58 AM | Base | #676 redesign | Base to redesign, plan, get the plan reviewed, update #676, then build. Private channels now included. |
+| 27/12, 2:59 AM | Base | #676 rewritten | About 12 PM, release date holds (Base's estimate). Sent back: private channels still left out. |
 
 ## Heavy jobs
 
