@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:21 AM IST",
+ "updated": "27/12, 1:22 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -912,19 +912,19 @@
    "branch": "catalogue-reads",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The last changes are in and main is joined; it waits for the merge.",
-   "stageNote": "The last changes are in and main is joined; it waits for the merge.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Last fixes read; final checks on the newest main run now",
+   "stageNote": "Last fixes read; final checks on the newest main run now",
    "issues": [],
    "reviews": [
-    "sign-off"
+    "final checks"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T02:15:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "sign-off"
+   "round": "final checks"
   },
   {
    "id": "first-answer",
