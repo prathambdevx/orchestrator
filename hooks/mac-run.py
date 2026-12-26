@@ -88,23 +88,6 @@ def take_ticket(command):
     return path, ticket, seq
 
 
-def goes_to_server(command, env):
-    """True when remote-test's route-heavy hook sends this command, typed directly, to the test server."""
-    try:
-        here = os.path.dirname(os.path.realpath(__file__))
-        path = os.path.join(here, "..", "remote-test", "hooks", "route-heavy.py")
-        if not os.path.exists(path):  # the installed copy lives in ~/.claude/hooks
-            path = os.path.expanduser("~/Desktop/Repos/orchestrator/remote-test/hooks/route-heavy.py")
-        found = importlib.util.spec_from_file_location("route_heavy", path)
-        route = importlib.util.module_from_spec(found)
-        found.loader.exec_module(route)
-        prefix = [f"{k}={env[k]}" for k in ("ALLOW_FULL_SUITE", "REMOTE_TEST") if env.get(k) in ("0", "1")]
-        return (os.path.exists(route.RT) and os.path.exists(route.CONFIG)
-                and route.goes_to_server(" ".join([*prefix, shlex.join(command)]), os.getcwd()))
-    except Exception:
-        return False
-
-
 def with_running(ps_text, running):
     """Shows each mac-run job ({pid: start time}) to guard.count_jobs as one job, also before ps can see it."""
     lines, parents = [], {}
@@ -142,6 +125,22 @@ def problem(running):
         guard.output_of = read
 
 
+@contextlib.contextmanager
+def interruptible():
+    """While waiting, SIGTERM (the Bash tool's timeout) or SIGALRM says that nothing ran before mac-run stops."""
+    def stop(number, frame):
+        not_run(f"mac-run got {signal.Signals(number).name} while waiting. "
+                "Run the same command again within 5 minutes to keep your place.")
+        raise SystemExit(128 + number)
+
+    old = {number: signal.signal(number, stop) for number in (signal.SIGTERM, signal.SIGALRM)}
+    try:
+        yield
+    finally:
+        for number, handler in old.items():
+            signal.signal(number, handler)
+
+
 def wait_for_slot(command, max_wait):
     """Holds until it is this command's turn and the checks pass; returns (path, open ticket), or None after saying why not."""
     path, ticket, seq = take_ticket(command)
@@ -149,7 +148,8 @@ def wait_for_slot(command, max_wait):
     while True:
         with locked():
             others = [t for t in tickets() if t[5] and t[0] != path]
-            ahead = sum(t[2] == "waiting" and t[1] < seq for t in others)
+            ahead = sum(t[2] == "waiting" and t[1] < seq and time.time() - os.path.getmtime(t[0]) <= guard.STALE_TICKET
+                        for t in others)
             if ahead:
                 found = "queue", f"{ahead} earlier command(s) are waiting"
             else:
@@ -184,7 +184,7 @@ def run(command, env):
     try:
         child = subprocess.Popen(command, env=env)
     except OSError as e:
-        say(f"cannot start {command[0]}: {e.strerror}")
+        not_run(f"cannot start {command[0]}: {e.strerror}")
         return 127 if isinstance(e, FileNotFoundError) else 126
     for number in (signal.SIGINT, signal.SIGTERM, signal.SIGHUP, signal.SIGALRM):
         signal.signal(number, forward)
@@ -207,12 +207,16 @@ def main(argv, env=None):
     except ValueError:
         say(USAGE)
         return 2
-    if goes_to_server(command, os.environ if env is None else env):
-        say("NOT started: run this without mac-run, it goes to the test server.")
+    given = os.environ if env is None else env
+    prefix = [f"{k}={given[k]}" for k in ("ALLOW_FULL_SUITE", "REMOTE_TEST") if given.get(k) in ("0", "1")]
+    server = guard.server_command(" ".join([*prefix, shlex.join(command)]), os.getcwd())
+    if server:
+        not_run(f"this run goes to the test server. Run this without mac-run (add your pipe after it): {server}")
         return 2
     if os.path.exists(os.environ.get("MAC_GUARD_OFF") or os.path.expanduser("~/.claude/hooks/mac-guard.off")):
         return run(command, env)  # the owner's off switch, as in the hook
-    held = wait_for_slot(command, max_wait * 60)
+    with interruptible():
+        held = wait_for_slot(command, max_wait * 60)
     if not held:
         return 75
     say(f"starting {os.path.basename(command[0])}")

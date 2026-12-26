@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Tests pipe hook JSON into the script; every measured value and path is faked, so nothing heavy runs.
-import fcntl, json, os, subprocess, sys, tempfile, unittest
+import fcntl, json, os, subprocess, sys, tempfile, time, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOOK = os.environ.get("HOOK_UNDER_TEST") or os.path.join(HERE, "mac-guard.py")
@@ -36,7 +36,7 @@ class Case(unittest.TestCase):
     def run_hook(self, command="mvn test", load=1.0, mem=8 * GIB, disk=50 * 10**9, jobs=0, ps=None,
                  stdin=None, tool="Bash", env=None):
         e = {k: v for k, v in os.environ.items() if not k.startswith("MAC_GUARD")}
-        e.update(MAC_GUARD_LOAD=str(load), MAC_GUARD_DISK_FREE=str(disk), MAC_GUARD_LOG=self.log,
+        e.update(HOME=self.dir, MAC_GUARD_LOAD=str(load), MAC_GUARD_DISK_FREE=str(disk), MAC_GUARD_LOG=self.log,
                  MAC_GUARD_OFF=self.off, MAC_GUARD_VMSTAT_FILE=self.write("vm", vmstat(mem)),
                  MAC_GUARD_PS_FILE=self.write("ps", job_lines(jobs) if ps is None else ps),
                  MAC_GUARD_QUEUE=os.path.join(self.dir, "queue"))
@@ -79,15 +79,23 @@ class Limits(Case):
         self.write(".config/remote-test/config.json", "{}")
         stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base,
                             "tool_input": {"command": "ALLOW_FULL_SUITE=1 bun test"}})
-        reason = self.run_hook(stdin=stdin, jobs=9, env={"HOME": self.dir})
-        self.assertIn("run this without mac-run, it goes to the test server", reason or "")
+        os.makedirs(os.path.join(self.dir, ".local", "bin"))
+        self.write(".local/bin/remote-test", "")
+        reason = self.run_hook(stdin=stdin, jobs=9) or ""  # still refused over the limit
+        self.assertIn("run this without mac-run, it goes to the test server", reason)
+        self.assertNotIn("mac-run.py", reason)
+        server = reason.split("needs no Mac slot: ", 1)[-1]
+        self.assertIn("/.local/bin/remote-test --timeout", server)
+        self.assertIsNone(self.run_hook(server, load=99, mem=0, disk=0, jobs=9))  # the printed command itself passes
 
-    def ticket(self, state, live):
+    def ticket(self, state, live, age=0):
         os.makedirs(os.path.join(self.dir, "queue", "q"), exist_ok=True)
-        f = open(os.path.join(self.dir, "queue", "q", f"{state}{live}"), "w")
+        path = os.path.join(self.dir, "queue", "q", f"{state}{live}{age}")
+        f = open(path, "w")
         self.addCleanup(f.close)
         f.write(f"1 {state} 0 123")
         f.flush()
+        os.utime(path, (time.time() - age,) * 2)
         if live:
             fcntl.flock(f, fcntl.LOCK_EX)
         else:
@@ -96,6 +104,7 @@ class Limits(Case):
     def test_direct_run_refused_while_a_live_waiter_is_queued(self):
         self.ticket("waiting", False)  # a dead waiter does not hold anyone back
         self.ticket("running", True)
+        self.ticket("waiting", True, age=61)  # nor does one that stopped updating its ticket
         self.assertIsNone(self.run_hook())
         self.ticket("waiting", True)
         self.assertIn("1 command(s) are waiting in the mac-run queue", self.run_hook() or "")

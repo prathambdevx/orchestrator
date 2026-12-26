@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # PreToolUse on Bash: deny a new heavy job (bun test, mvn, headless Chrome) when the Mac is short of CPU, memory, disk or job slots.
-import fcntl, json, os, re, sys
+import fcntl, json, os, re, sys, time
 
 MAX_LOAD, MIN_FREE_MEM, MIN_FREE_DISK, MAX_JOBS = 20, 2 * 1024**3, 5 * 10**9, 3
 MAX_AGE = 30 * 60  # an older job is stuck or idle and holds no slot
+STALE_TICKET = 60  # a mac-run waiter updates its ticket every 15 s; an older ticket holds nobody back
 FAST = re.compile(r"bun|mvn|chrom|headless", re.I)  # no match means not heavy, so nothing else runs
 PLAIN = re.compile(r"[^\s'\"\\$`;&|()<>#]+")
 CHROMES = {"google chrome", "google chrome canary", "google chrome for testing", "chromium", "chrome",
@@ -404,7 +405,7 @@ def queue_problem():
     for name in os.listdir(folder) if os.path.isdir(folder) else []:
         try:
             with open(os.path.join(folder, name)) as f:
-                if f.read().split()[1] != "waiting":
+                if f.read().split()[1] != "waiting" or time.time() - os.fstat(f.fileno()).st_mtime > STALE_TICKET:
                     continue
                 try:
                     fcntl.flock(f, fcntl.LOCK_SH | fcntl.LOCK_NB)
@@ -414,6 +415,22 @@ def queue_problem():
             continue
     if waiting:
         return "queue", str(waiting), f"{waiting} command(s) are waiting in the mac-run queue"
+
+
+def server_command(command, cwd):
+    """The command remote-test's route-heavy hook would run on the test server instead, else None. Advice only: no limit reads it."""
+    try:
+        import importlib.util
+        path = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "remote-test", "hooks", "route-heavy.py")
+        if not os.path.exists(path):  # the installed copy lives in ~/.claude/hooks
+            path = os.path.expanduser("~/Desktop/Repos/orchestrator/remote-test/hooks/route-heavy.py")
+        spec = importlib.util.spec_from_file_location("route_heavy", path)
+        route = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(route)
+        if os.path.exists(route.RT) and os.path.exists(route.CONFIG) and route.goes_to_server(command, cwd):
+            return route.decide(command, cwd)
+    except Exception:
+        return None
 
 
 def log_block(session, limit, number):
@@ -451,9 +468,11 @@ def main():
             advice = ("Waiting will not help. Report it now: the disk needs a cleanup." if limit == "disk" else
                       "Do not retry it directly. Run it as `python3 ~/.claude/hooks/mac-run.py -- <command>`, which waits for a free slot and then runs it "
                       f"(put it right before the heavy command; keep cd, variables and pipes outside; Bash timeout 600000{background}). "
-                      "Exception, for a companyOS-base full suite, folder or 3+ test files: run this without mac-run, it goes to the test server "
-                      "(try it directly again later). If mac-run gives up, run the same command again to keep your place. "
+                      "If mac-run gives up, run the same command again to keep your place. "
                       "After 3 give-ups, report the test as NOT run, with this reason. Do not work around this check.")
+            server = server_command(command, data.get("cwd") or os.getcwd())
+            if server:
+                advice = f"Do not retry it directly: run this without mac-run, it goes to the test server and needs no Mac slot: {server}"
             reason = f"mac-guard: not starting {kind} now, because {text}. {advice}"
             log_block(data.get("session_id"), limit, number)
             print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny",

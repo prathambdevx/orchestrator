@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Tests of mac-run.py: readings come from fake files and the queue lives in a temp folder, so nothing heavy runs.
-import contextlib, importlib.util, os, signal, subprocess, sys, tempfile, time, unittest
+import contextlib, fcntl, importlib.util, json, os, signal, subprocess, sys, tempfile, time, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUN = os.path.join(HERE, "mac-run.py")
@@ -32,6 +32,9 @@ class Case(unittest.TestCase):
         self.jobs(0)
         self.memory(8 * GIB)
         self.env = {k: v for k, v in os.environ.items() if not k.startswith("MAC_GUARD")}
+        os.makedirs(os.path.join(self.dir, "bin"))
+        os.chmod(self.write("bin/bun", "#!/bin/sh\necho FAKE-BUN\n"), 0o755)
+        self.env.update(HOME=self.dir, PATH=os.path.join(self.dir, "bin") + os.pathsep + os.environ["PATH"])
         self.env.update(MAC_GUARD_LOAD="1", MAC_GUARD_DISK_FREE=str(50 * 10**9), MAC_GUARD_OFF=os.path.join(self.dir, "off"),
                         MAC_GUARD_VMSTAT_FILE=os.path.join(self.dir, "vm"), MAC_GUARD_PS_FILE=os.path.join(self.dir, "ps"))
         self.procs = []
@@ -149,13 +152,24 @@ class Run(Case):
         self.write(".local/bin/remote-test", "")
         p = subprocess.run([sys.executable, self.harness, RUN, self.state, "--max-wait", "0", "--", *command], cwd=base,
                            env={**self.env, "HOME": self.dir, **env}, capture_output=True, text=True, timeout=30)
+        self.assertNotIn("FAKE-BUN", p.stdout)
         return p.returncode, p.stderr
 
     def test_refuses_a_run_that_goes_to_the_test_server(self):
         for command, env in ((("bun", "test", "src"), {}), (("bun", "test"), {"ALLOW_FULL_SUITE": "1"})):
             code, err = self.server(*command, **env)
             self.assertEqual(code, 2, err)
-            self.assertIn("run this without mac-run, it goes to the test server", err)
+            self.assertTrue(err.startswith("error: fail: tests NOT run"), err)
+            self.assertIn("goes to the test server", err)
+            printed = err.strip().split("(add your pipe after it): ", 1)[-1]
+            typed = " ".join([*(f"{k}={v}" for k, v in env.items()), *command])
+            payload = {"tool_name": "Bash", "cwd": os.path.realpath(os.path.join(self.dir, "companyOS-base")),
+                       "tool_input": {"command": typed}}
+            hook = subprocess.run([sys.executable, os.path.join(HERE, "mac-guard.py")], capture_output=True, text=True, timeout=30,
+                                  env={**self.env, "MAC_GUARD_LOAD": "99", "MAC_GUARD_LOG": os.path.join(self.dir, "log")},
+                                  input=json.dumps(payload))
+            reason = json.loads(hook.stdout)["hookSpecificOutput"]["permissionDecisionReason"]
+            self.assertEqual(reason.split("needs no Mac slot: ", 1)[-1], printed)
         self.jobs(3)  # these stay on the Mac, so they queue as usual
         for command, env in ((("bun", "test", "a.test.ts"), {}), (("bun", "test", "src"), {"REMOTE_TEST": "0"})):
             self.assertEqual(self.server(*command, **env)[0], 75)
@@ -170,6 +184,7 @@ class Run(Case):
         code, _, err = self.finish(self.start("/no/such/program"))
         self.assertEqual(code, 127)
         self.assertNotIn("Traceback", err)
+        self.assertIn("\nerror: fail: tests NOT run: cannot start /no/such/program", "\n" + err)
         self.assertEqual(subprocess.run([sys.executable, RUN, "echo"], capture_output=True).returncode, 2)
 
     def test_signal_reaches_the_job(self):
@@ -242,6 +257,34 @@ class Queue(Case):
 
     def test_place_lost_after_5_minutes(self):
         self.assertEqual(self.give_up_then_return(301), ["B-start", "A-start"])
+
+
+    def test_signal_while_waiting_says_not_run(self):
+        self.jobs(3)
+        for number in (signal.SIGTERM, signal.SIGALRM):
+            p = self.start("echo", "ran", wait="1")
+            self.waiting(p)
+            p.send_signal(number)
+            code, out, err = self.finish(p)
+            self.assertEqual((code, out), (128 + number, ""))
+            self.assertTrue(err.startswith("error: fail: tests NOT run"), err)
+
+    def other_waiter(self, age):
+        os.makedirs(os.path.join(self.state, "q"), exist_ok=True)
+        path = os.path.join(self.state, "q", "other")
+        f = open(path, "w")
+        self.addCleanup(f.close)
+        fcntl.flock(f, fcntl.LOCK_EX)
+        f.write("0 waiting 0 123")
+        f.flush()
+        os.utime(path, (time.time() - age,) * 2)
+        code = self.finish(self.start("echo", "ran", wait="0.005"))[0]
+        f.close()
+        return code
+
+    def test_waiter_not_updated_for_60_seconds_is_ignored(self):
+        self.assertEqual(self.other_waiter(0), 75)
+        self.assertEqual(self.other_waiter(61), 0)
 
 
 class Counting(Case):
