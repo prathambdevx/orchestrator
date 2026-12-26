@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:06 PM IST",
+ "updated": "26/12, 7:07 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -512,15 +512,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Committed; ready for review.",
+   "stage": "Review",
+   "stageNote": "Slice 1 replay fixes under way; S3 (cause and fix this) is in code and security review.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "building",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -528,8 +528,8 @@
    "reviews": [
     "fix round 2 + replay"
    ],
-   "state": "building",
-   "note": "Committed; ready for review.",
+   "state": "fixing",
+   "note": "Slice 1 replay fixes under way; S3 (cause and fix this) is in code and security review.",
    "round": "fix round 2 + replay",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T22:00:00+05:30",
@@ -576,8 +576,8 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 5,
-   "stepState": "building"
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "linux-check-two",
