@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "All 24 hidden failures fixed in code. Proof waits for the test server login",
-   "stageNote": "All 24 hidden failures fixed in code. Proof waits for the test server login",
+   "note": "Outage test written and last job steps read and fixed; waiting for the test server to prove it",
+   "stageNote": "Outage test written and last job steps read and fixed; waiting for the test server to prove it",
    "issues": [],
    "reviews": [
     "Round 3"
