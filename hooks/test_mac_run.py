@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Tests of mac-run.py: readings come from fake files and the queue lives in a temp folder, so nothing heavy runs.
-import importlib.util, os, signal, subprocess, sys, tempfile, time, unittest
+import contextlib, importlib.util, os, signal, subprocess, sys, tempfile, time, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUN = os.path.join(HERE, "mac-run.py")
@@ -39,8 +39,8 @@ class Case(unittest.TestCase):
 
     def stop(self):
         for p in self.procs:
-            if p.poll() is None:
-                p.kill()
+            with contextlib.suppress(ProcessLookupError, PermissionError):
+                os.killpg(p.pid, signal.SIGKILL)  # the whole group, or an orphaned job keeps the pipes open
             p.communicate()
 
     def write(self, name, text):
@@ -58,7 +58,8 @@ class Case(unittest.TestCase):
 
     def start(self, *command, wait="0.5", env=None, stdin=subprocess.DEVNULL):
         p = subprocess.Popen([sys.executable, self.harness, RUN, self.state, "--max-wait", wait, "--", *command],
-                             env={**self.env, **(env or {})}, stdin=stdin, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+                             env={**self.env, **(env or {})}, stdin=stdin, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                             start_new_session=True)
         self.procs.append(p)
         return p
 
@@ -108,22 +109,62 @@ class Run(Case):
         code, out, err = self.finish(self.start("echo", "ran", wait="0.01"))
         self.assertEqual((code, out), (75, ""))
         last = err.strip().splitlines()[-1]
-        self.assertIn("NOT run", last)
+        self.assertTrue(last.startswith("error: fail: tests NOT run"), last)
         self.assertIn("3 heavy jobs", last)
 
     def test_disk_does_not_wait(self):
         code, out, err = self.finish(self.start("echo", "ran", env={"MAC_GUARD_DISK_FREE": "0"}, wait="5"))
         self.assertEqual((code, out), (75, ""))
         self.assertIn("disk", err)
+        self.assertTrue(err.startswith("error: fail: tests NOT run"), err)
 
-    def test_off_switch_and_unreadable_numbers(self):
+    def test_off_switch(self):
         self.jobs(9)
         self.write("off", "")
         self.assertEqual(self.finish(self.start("echo", "ran"))[:2], (0, "ran\n"))
+
+    def test_a_failed_reading_means_wait(self):
         gone = os.path.join(self.dir, "missing")
-        os.remove(os.path.join(self.dir, "off"))
-        p = self.start("echo", "ran", env={"MAC_GUARD_PS_FILE": gone, "MAC_GUARD_VMSTAT_FILE": gone})
+        for name in ("MAC_GUARD_PS_FILE", "MAC_GUARD_VMSTAT_FILE"):
+            code, out, err = self.finish(self.start("echo", "ran", env={name: gone}, wait="0.005"))
+            self.assertEqual((code, out), (75, ""), err)
+            self.assertIn("could not be read", err)
+        os.rename(os.path.join(self.dir, "vm"), gone)
+        p = self.start("echo", "ran")
+        self.waiting(p)
+        os.rename(gone, os.path.join(self.dir, "vm"))
         self.assertEqual(self.finish(p)[:2], (0, "ran\n"))
+
+    def test_default_wait_is_4_minutes(self):
+        m, seen = load_run(), []
+        m.wait_for_slot = lambda command, max_wait: seen.append(max_wait)
+        m.main(["--", "true"], {})
+        self.assertEqual(seen, [240])
+
+    def server(self, *command, **env):
+        base = os.path.join(self.dir, "companyOS-base")
+        for folder in (".config/remote-test", ".local/bin", "companyOS-base/src"):
+            os.makedirs(os.path.join(self.dir, folder), exist_ok=True)
+        self.write(".config/remote-test/config.json", "{}")
+        self.write(".local/bin/remote-test", "")
+        p = subprocess.run([sys.executable, self.harness, RUN, self.state, "--max-wait", "0", "--", *command], cwd=base,
+                           env={**self.env, "HOME": self.dir, **env}, capture_output=True, text=True, timeout=30)
+        return p.returncode, p.stderr
+
+    def test_refuses_a_run_that_goes_to_the_test_server(self):
+        for command, env in ((("bun", "test", "src"), {}), (("bun", "test"), {"ALLOW_FULL_SUITE": "1"})):
+            code, err = self.server(*command, **env)
+            self.assertEqual(code, 2, err)
+            self.assertIn("run this without mac-run, it goes to the test server", err)
+        self.jobs(3)  # these stay on the Mac, so they queue as usual
+        for command, env in ((("bun", "test", "a.test.ts"), {}), (("bun", "test", "src"), {"REMOTE_TEST": "0"})):
+            self.assertEqual(self.server(*command, **env)[0], 75)
+
+    def test_sigalrm_reaches_the_job(self):
+        p = self.start("sh", "-c", "trap 'exit 8' ALRM; echo up; while :; do sleep 0.05; done")
+        self.assertEqual(p.stdout.readline(), "up\n")
+        p.send_signal(signal.SIGALRM)
+        self.assertEqual(self.finish(p)[0], 8)
 
     def test_command_not_found_and_usage(self):
         code, _, err = self.finish(self.start("/no/such/program"))

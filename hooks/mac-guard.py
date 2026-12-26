@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # PreToolUse on Bash: deny a new heavy job (bun test, mvn, headless Chrome) when the Mac is short of CPU, memory, disk or job slots.
-import json, os, re, sys
+import fcntl, json, os, re, sys
 
 MAX_LOAD, MIN_FREE_MEM, MIN_FREE_DISK, MAX_JOBS = 20, 2 * 1024**3, 5 * 10**9, 3
 MAX_AGE = 30 * 60  # an older job is stuck or idle and holds no slot
@@ -397,21 +397,23 @@ def jobs_problem():
         return "jobs", str(running), f"{running} heavy jobs are already running (limit {MAX_JOBS})"
 
 
-def goes_remote(command, cwd):
-    """True when remote-test's route-heavy hook will send this command to the test server (its config present)."""
-    try:
-        if os.environ.get("MAC_GUARD_NO_REMOTE") or not os.path.exists(os.path.expanduser("~/.config/remote-test/config.json")):
-            return False
-        import importlib.util
-        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "remote-test", "hooks", "route-heavy.py")
-        if not os.path.exists(path):  # the installed copy lives in ~/.claude/hooks
-            path = os.path.expanduser("~/Desktop/Repos/orchestrator/remote-test/hooks/route-heavy.py")
-        spec = importlib.util.spec_from_file_location("route_heavy", path)
-        mod = importlib.util.module_from_spec(spec)
-        spec.loader.exec_module(mod)
-        return bool(mod.goes_to_server(command, cwd))
-    except Exception:
-        return False
+def queue_problem():
+    """A live mac-run waiter goes first; a direct heavy command must not jump it."""
+    folder = os.path.join(os.environ.get("MAC_GUARD_QUEUE") or os.path.expanduser("~/.claude/hooks/state/mac-run"), "q")
+    waiting = 0
+    for name in os.listdir(folder) if os.path.isdir(folder) else []:
+        try:
+            with open(os.path.join(folder, name)) as f:
+                if f.read().split()[1] != "waiting":
+                    continue
+                try:
+                    fcntl.flock(f, fcntl.LOCK_SH | fcntl.LOCK_NB)
+                except OSError:
+                    waiting += 1  # its mac-run still holds the lock
+        except (OSError, IndexError):
+            continue
+    if waiting:
+        return "queue", str(waiting), f"{waiting} command(s) are waiting in the mac-run queue"
 
 
 def log_block(session, limit, number):
@@ -438,19 +440,20 @@ def main():
     kind = heavy(command)
     if not kind:
         return
-    if goes_remote(command, data.get("cwd") or os.getcwd()):
-        return  # remote-test's hook sends this run to the test server: it takes no Mac slot
-    for check in (disk_problem, load_problem, memory_problem, jobs_problem):
+    for check in (disk_problem, load_problem, memory_problem, jobs_problem, queue_problem):
         try:
             problem = check()
         except Exception:
             continue  # an unreadable number never blocks
         if problem:
             limit, number, text = problem
+            background = ", or run it in the background" if kind == "bun test" and not data.get("agent_id") else ""
             advice = ("Waiting will not help. Report it now: the disk needs a cleanup." if limit == "disk" else
                       "Do not retry it directly. Run it as `python3 ~/.claude/hooks/mac-run.py -- <command>`, which waits for a free slot and then runs it "
-                      "(put it right before the heavy command; keep cd, variables and pipes outside; Bash timeout 600000, or run it in the background). "
-                      "If it gives up, run the same command again to keep your place. After 3 give-ups, report the test as NOT run, with this reason. Do not work around this check.")
+                      f"(put it right before the heavy command; keep cd, variables and pipes outside; Bash timeout 600000{background}). "
+                      "Exception, for a companyOS-base full suite, folder or 3+ test files: run this without mac-run, it goes to the test server "
+                      "(try it directly again later). If mac-run gives up, run the same command again to keep your place. "
+                      "After 3 give-ups, report the test as NOT run, with this reason. Do not work around this check.")
             reason = f"mac-guard: not starting {kind} now, because {text}. {advice}"
             log_block(data.get("session_id"), limit, number)
             print(json.dumps({"hookSpecificOutput": {"hookEventName": "PreToolUse", "permissionDecision": "deny",

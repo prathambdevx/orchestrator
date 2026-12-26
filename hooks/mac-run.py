@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # One command that waits for a heavy-job slot: `mac-run.py [--max-wait MIN] -- <command...>`, first come first served, mac-guard's limits.
-import contextlib, fcntl, hashlib, importlib.util, os, signal, subprocess, sys, time
+import contextlib, fcntl, hashlib, importlib.util, os, shlex, signal, subprocess, sys, time
 
 spec = importlib.util.spec_from_file_location("mac_guard", os.path.join(os.path.dirname(os.path.realpath(__file__)), "mac-guard.py"))
 guard = importlib.util.module_from_spec(spec)
@@ -10,6 +10,10 @@ STATE_DIR = os.path.expanduser("~/.claude/hooks/state/mac-run")
 POLL = 15
 KEEP_PLACE = 5 * 60  # a command asked again this soon after it gave up keeps its place
 USAGE = "usage: mac-run.py [--max-wait MINUTES] -- <command...>"
+
+
+def not_run(why):
+    print(f"error: fail: tests NOT run: {why}", file=sys.stderr, flush=True)
 
 
 def say(text):
@@ -84,6 +88,23 @@ def take_ticket(command):
     return path, ticket, seq
 
 
+def goes_to_server(command, env):
+    """True when remote-test's route-heavy hook sends this command, typed directly, to the test server."""
+    try:
+        here = os.path.dirname(os.path.realpath(__file__))
+        path = os.path.join(here, "..", "remote-test", "hooks", "route-heavy.py")
+        if not os.path.exists(path):  # the installed copy lives in ~/.claude/hooks
+            path = os.path.expanduser("~/Desktop/Repos/orchestrator/remote-test/hooks/route-heavy.py")
+        found = importlib.util.spec_from_file_location("route_heavy", path)
+        route = importlib.util.module_from_spec(found)
+        found.loader.exec_module(route)
+        prefix = [f"{k}={env[k]}" for k in ("ALLOW_FULL_SUITE", "REMOTE_TEST") if env.get(k) in ("0", "1")]
+        return (os.path.exists(route.RT) and os.path.exists(route.CONFIG)
+                and route.goes_to_server(" ".join([*prefix, shlex.join(command)]), os.getcwd()))
+    except Exception:
+        return False
+
+
 def with_running(ps_text, running):
     """Shows each mac-run job ({pid: start time}) to guard.count_jobs as one job, also before ps can see it."""
     lines, parents = [], {}
@@ -113,7 +134,8 @@ def problem(running):
             try:
                 found = check()
             except Exception:
-                continue  # as in the hook: an unreadable number never blocks
+                name = check.__name__.removesuffix("_problem")
+                return "reading", f"the {name} reading could not be read"
             if found:
                 return found[0], found[2]
     finally:
@@ -137,13 +159,13 @@ def wait_for_slot(command, max_wait):
                 return path, ticket
             if found[0] == "disk":
                 os.remove(path)
-                say(f"NOT run: {found[1]}. Waiting will not help: the disk needs a cleanup.")
+                not_run(f"{found[1]}. Waiting will not help: the disk needs a cleanup.")
                 return None
         left = max_wait - (time.monotonic() - start)
         if left <= 0:
             os.utime(path)
-            say(f"gave up after {max_wait / 60:g} minutes, command NOT run, because {found[1]}. "
-                "Your place is kept for 5 minutes: run the same command again to keep it.")
+            not_run(f"mac-run gave up after {max_wait / 60:g} minutes, because {found[1]}. "
+                    "Your place is kept for 5 minutes: run the same command again to keep it.")
             return None
         if not told:
             say(f"waiting to start, because {found[1]}.")
@@ -164,14 +186,14 @@ def run(command, env):
     except OSError as e:
         say(f"cannot start {command[0]}: {e.strerror}")
         return 127 if isinstance(e, FileNotFoundError) else 126
-    for number in (signal.SIGINT, signal.SIGTERM, signal.SIGHUP):
+    for number in (signal.SIGINT, signal.SIGTERM, signal.SIGHUP, signal.SIGALRM):
         signal.signal(number, forward)
     code = child.wait()
     return code if code >= 0 else 128 - code
 
 
 def main(argv, env=None):
-    max_wait = 9.0
+    max_wait = 4.0
     try:
         split = argv.index("--")
         options, command = argv[:split], argv[split + 1:]
@@ -184,6 +206,9 @@ def main(argv, env=None):
             raise ValueError
     except ValueError:
         say(USAGE)
+        return 2
+    if goes_to_server(command, os.environ if env is None else env):
+        say("NOT started: run this without mac-run, it goes to the test server.")
         return 2
     if os.path.exists(os.environ.get("MAC_GUARD_OFF") or os.path.expanduser("~/.claude/hooks/mac-guard.off")):
         return run(command, env)  # the owner's off switch, as in the hook

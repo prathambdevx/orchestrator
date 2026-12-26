@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # Tests pipe hook JSON into the script; every measured value and path is faked, so nothing heavy runs.
-import json, os, subprocess, sys, tempfile, unittest
+import fcntl, json, os, subprocess, sys, tempfile, unittest
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HOOK = os.environ.get("HOOK_UNDER_TEST") or os.path.join(HERE, "mac-guard.py")
@@ -38,7 +38,8 @@ class Case(unittest.TestCase):
         e = {k: v for k, v in os.environ.items() if not k.startswith("MAC_GUARD")}
         e.update(MAC_GUARD_LOAD=str(load), MAC_GUARD_DISK_FREE=str(disk), MAC_GUARD_LOG=self.log,
                  MAC_GUARD_OFF=self.off, MAC_GUARD_VMSTAT_FILE=self.write("vm", vmstat(mem)),
-                 MAC_GUARD_PS_FILE=self.write("ps", job_lines(jobs) if ps is None else ps))
+                 MAC_GUARD_PS_FILE=self.write("ps", job_lines(jobs) if ps is None else ps),
+                 MAC_GUARD_QUEUE=os.path.join(self.dir, "queue"))
         e.update(env or {})
         if stdin is None:
             stdin = json.dumps({"session_id": "abc-123", "tool_name": tool, "tool_input": {"command": command}})
@@ -71,15 +72,43 @@ class Limits(Case):
         self.assertIsNone(self.run_hook(disk=5 * 10**9))
         self.assertIn("disk", self.run_hook(disk=5 * 10**9 - 1))
 
-    def test_run_sent_to_test_server_takes_no_slot(self):
-        base = os.path.expanduser("~/Desktop/Repos/companyOS-base")
-        if not (os.path.isdir(base) and os.path.exists(os.path.expanduser("~/.config/remote-test/config.json"))):
-            self.skipTest("no Base checkout or remote-test config")
-        cmd = "ALLOW_FULL_SUITE=1 BUNDLE_DIR=bundles/test bun test"
-        stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base, "tool_input": {"command": cmd}})
-        self.assertIsNone(self.run_hook(stdin=stdin, jobs=9))  # routed: allowed even with every slot taken
-        stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base, "tool_input": {"command": "bun test src/a.test.ts"}})
-        self.assertIsNotNone(self.run_hook(stdin=stdin, jobs=9))  # stays on the Mac: still limited
+    def test_a_run_bound_for_the_test_server_is_still_limited(self):
+        base = os.path.join(self.dir, "companyOS-base")
+        os.makedirs(os.path.join(self.dir, ".config", "remote-test"))
+        os.makedirs(base)
+        self.write(".config/remote-test/config.json", "{}")
+        stdin = json.dumps({"session_id": "abc-123", "tool_name": "Bash", "cwd": base,
+                            "tool_input": {"command": "ALLOW_FULL_SUITE=1 bun test"}})
+        reason = self.run_hook(stdin=stdin, jobs=9, env={"HOME": self.dir})
+        self.assertIn("run this without mac-run, it goes to the test server", reason or "")
+
+    def ticket(self, state, live):
+        os.makedirs(os.path.join(self.dir, "queue", "q"), exist_ok=True)
+        f = open(os.path.join(self.dir, "queue", "q", f"{state}{live}"), "w")
+        self.addCleanup(f.close)
+        f.write(f"1 {state} 0 123")
+        f.flush()
+        if live:
+            fcntl.flock(f, fcntl.LOCK_EX)
+        else:
+            f.close()
+
+    def test_direct_run_refused_while_a_live_waiter_is_queued(self):
+        self.ticket("waiting", False)  # a dead waiter does not hold anyone back
+        self.ticket("running", True)
+        self.assertIsNone(self.run_hook())
+        self.ticket("waiting", True)
+        self.assertIn("1 command(s) are waiting in the mac-run queue", self.run_hook() or "")
+        self.assertIsNone(self.run_hook("python3 ~/.claude/hooks/mac-run.py -- mvn test"))
+        self.assertIsNone(self.run_hook("ls bun"))
+
+    def test_background_suggested_only_for_bun_test_in_the_main_session(self):
+        def reason(command, **extra):
+            stdin = json.dumps({"session_id": "a", "tool_name": "Bash", "tool_input": {"command": command}, **extra})
+            return self.run_hook(stdin=stdin, load=99)
+        self.assertIn("in the background", reason("bun test a.test.ts"))
+        self.assertNotIn("background", reason("bun test a.test.ts", agent_id="x1"))
+        self.assertNotIn("background", reason("mvn test"))
 
     def test_jobs(self):
         self.assertIsNone(self.run_hook(jobs=2))
