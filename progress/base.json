@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:25 AM IST",
+ "updated": "27/12, 1:27 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing small faults: slice 1, S3, S6, S8, maintenance; S7 fixed; S9 building",
+   "stageNote": "Fixes joined with main; one data check hit waits for the lead",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing small faults: slice 1, S3, S6, S8, maintenance; S7 fixed; S9 building",
+   "note": "Fixes joined with main; one data check hit waits for the lead",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -614,8 +614,8 @@
      "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
-     "s": "fixing",
-     "note": "Sign-off found 1 fault; fixing. About 27/12 2:30 AM"
+     "s": "signoff",
+     "note": "Last fault fixed; being confirmed. About 27/12 2:15 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "waiting",
@@ -1077,6 +1077,23 @@
    "state": "building",
    "note": "waits for: a free agent (about 1:45 AM); Darzi's reviewed fix; for 0.3.45",
    "stageNote": "waits for: a free agent (about 1:45 AM); Darzi's reviewed fix; for 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-27T06:30:00+05:30"
+  },
+  {
+   "id": "exam-size",
+   "badge": "669",
+   "name": "The nightly exam reads only what it needs (#669)",
+   "title": "The nightly exam reads only what it needs (#669)",
+   "branch": "exam-size",
+   "level": "L3",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "waits for: a free agent (about 2:15 AM); Darzi's reviewed fix; for 0.3.45",
+   "stageNote": "waits for: a free agent (about 2:15 AM); Darzi's reviewed fix; for 0.3.45",
    "issues": [],
    "reviews": [],
    "confidence": [],
