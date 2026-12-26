@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:46 AM IST",
+ "updated": "26/12, 6:54 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -509,9 +509,9 @@
    "name": "Smart alerts (#636)",
    "branch": "",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
-   "stageNote": "Part 1 of 9, 4 agents in parallel. Main part signed off 11:00 PM today; all parts 28/12 about 2:00 PM (rough); not in this release",
+   "stageNote": "Paused until 9:40 AM to save Claude usage for the release. Main part about 28/12 2:00 AM, all parts 28/12 evening (rough)",
    "issues": [
     {
      "n": 636,
@@ -527,10 +527,10 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Part 1 of 9, 4 agents in parallel. Main part signed off 11:00 PM today; all parts 28/12 about 2:00 PM (rough); not in this release",
+   "note": "Paused until 9:40 AM to save Claude usage for the release. Main part about 28/12 2:00 AM, all parts 28/12 evening (rough)",
    "round": "No review yet",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-28T14:00:00+05:30"
+   "etaAt": "2026-12-28T19:00:00+05:30"
   },
   {
    "id": "linux-check-two",
