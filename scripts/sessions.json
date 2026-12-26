@@ -51,15 +51,6 @@
       "worktreePrefixes": []
     },
     {
-      "name": "Darzi Trees",
-      "sessionId": "78f6b3a5-9926-476e-8da8-9bb6042548ab",
-      "owns": "converting Darzi procedures to tree format (helper of Darzi)",
-      "repos": [
-        "bsc-enigma"
-      ],
-      "worktreePrefixes": []
-    },
-    {
       "name": "Darzi Trees 2",
       "sessionId": "77da24d7-24f2-4e4e-93fe-71e1fbe3f6bb",
       "owns": "converting Darzi procedures to tree format (helper of Darzi)",
@@ -100,6 +91,15 @@
       "name": "Enigma Migration",
       "sessionId": "6f285db1-9013-4c2e-8045-4b99c943921b",
       "owns": "the plan to move Enigma modules to the new POS, and its AWS cost",
+      "repos": [
+        "bsc-enigma"
+      ],
+      "worktreePrefixes": []
+    },
+    {
+      "name": "Darzi Trees",
+      "sessionId": "78f6b3a5-9926-476e-8da8-9bb6042548ab",
+      "owns": "converting Darzi procedures to tree format (helper of Darzi)",
       "repos": [
         "bsc-enigma"
       ],
