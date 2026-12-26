@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:29 AM IST.
+Last update: 27/12/2026, 2:35 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -300,6 +300,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:59 PM | Settings parts, crashed second check, lost-message fix | "'yes for all 3' (page f14b4dec, 27/12), answering 209, 199 (#660), 213 (#667)" | Settings parts go into 0.3.45 if they do not delay it; a crashed second check retries once, then waits (Darzi and base); base copies Darzi's lost-message fix, this release if ready. |
 | 27/12, 2:26 AM | Lost export script | "'yes raise github issue and this should be fixed right now noly for next release' (page 2209bb9f, 27/12)" | Base raises the issue and fixes it now, for 0.3.45. |
 | 27/12, 2:29 AM | Export scripts | "'We should allow Python, and also in the prompt, we should mention which are the languages that we accept' (page c8855acb, 27/12)" | Allow Python; name the accepted languages in the prompt; one issue for exports and the operations learning gap. Timing of Python: my proposal is after 0.3.45, not yet confirmed. |
+| 27/12, 2:35 AM | #674 folder cleanup | "'i agree with this ... it only rmeoves after ticket is done or theres no acitvity for 24hours' (page f162cb39, 27/12)" | Keep folders between runs; remove only when the ticket is done or after 24 hours with no activity. |
 
 Answers I gave (my reading, not his words):
 
@@ -461,6 +462,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:35 AM | Darzi | Repeating a change without a click | Darzi found no code stops the same change running twice after a plan fails part way. Base's guard asks a click for every repeat. Nothing built. |
 | 27/12, 2:26 AM | Base | Export script and temp folder lost | Sent to Base: raise an issue and fix it in 0.3.45; check whether the folder changed inside one run. |
 | 27/12, 2:29 AM | Base | Export sheets and operations learning | Base reviews and raises ONE issue; folder fix and the language line in 0.3.45. |
+| 27/12, 2:35 AM | Base | #674 script folders between runs | He agrees; Base builds it for 0.3.45. |
 
 ## Heavy jobs
 
