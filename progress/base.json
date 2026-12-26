@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:45 PM IST",
+ "updated": "26/12, 11:46 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Fixes done; the last independent check is running",
+   "stageNote": "The fresh reader has read the whole change and starts its own test runs",
    "issues": [
     {
      "n": 640,
@@ -771,13 +771,13 @@
     "final check"
    ],
    "state": "signoff",
-   "note": "Fixes done; the last independent check is running",
+   "note": "The fresh reader has read the whole change and starts its own test runs",
    "round": "final check",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-27T01:15:00+05:30",
    "badge": "640",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "signoff"
   },
   {
    "id": "procedure-tree",
