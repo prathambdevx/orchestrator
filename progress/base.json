@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:10 PM IST",
+ "updated": "26/12, 6:11 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -961,13 +961,16 @@
    "branch": "settings-teams",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Started; no finish time yet",
-   "stageNote": "Started; no finish time yet",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built: the agent asks who is in an unknown team and saves the answer. Code review with the real AI model runs",
+   "stageNote": "Built: the agent asks who is in an unknown team and saves the answer. Code review with the real AI model runs",
    "issues": [],
-   "reviews": [],
-   "confidence": []
+   "reviews": [
+    "Round 1"
+   ],
+   "confidence": [],
+   "round": "Round 1"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
