@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 6:43 PM IST.
+Last update: 26/12/2026, 6:59 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -427,6 +427,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:54 PM | Darzi | 198 widened to base | Base has the same gap (#660); one answer counts for both. (Withdrawn: question 198.) |
 | 26/12, 6:11 PM | Darzi | Darzi work all live | First answer 5:28, learning 5:55, new facts restart second opinion 6:06, batch status 6:10 PM. 195, 196, 199 open; nothing blocked. No real thread learned from yet. |
 | 26/12, 6:43 PM | Darzi | IND-477035 blocked by a duplicate sizing row | A paid Juhu order cannot sync into Enigma. Needs his yes for a one-row prod delete. |
+| 26/12, 6:59 PM | Base | Base 6:57 PM | Steps-only merged. Rollout note: older servers need 'npm run deploy -- --skip-secrets' once (#661). Latest ETA 10:45 PM. |
 
 ## Heavy jobs
 
