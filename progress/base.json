@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Agent part: old against new and wide tests",
-   "stageNote": "Agent part: old against new and wide tests",
+   "note": "Agent part: simulated run against the new panel",
+   "stageNote": "Agent part: simulated run against the new panel",
    "issues": [],
    "reviews": [
     "Panel part, round 3"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 3,
+   "step": 4,
    "stepState": "building",
    "round": "Panel part, round 3"
   },
