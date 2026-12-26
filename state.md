@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:25 PM IST.
+Last update: 26/12/2026, 1:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -367,6 +367,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:25 PM | Base | #646 and #647 started | Sent to Base on his page message to the Orchestrator. (Withdrawn: question 177.) (Withdrawn: question 178.) |
 | 26/12, 1:25 PM | Darzi | IND-476660 done; tree view live | 1:25 PM: fix live (4886eb8f), plan ran, store replied; 4 socks reserved at Eshopbox. Open: Mittal on 4 units in the Kolkata bin. Tree view live, 110 of 110. |
 | 26/12, 1:25 PM | Base | 132: update client repos, then delete old releases | His answer never reached Base by the page; pointed Base to the record in answers.jsonl on his page message to the Orchestrator. Waiting for Base's reply. |
+| 26/12, 1:26 PM | Base | 132: PRs being prepared | Client update PRs being prepared (nothing merged). Merge and delete wait for his words in Base: 'merge the updates and delete the old releases'. #646/#647 about 3:30 PM. |
 
 ## Heavy jobs
 
