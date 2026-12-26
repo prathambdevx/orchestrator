@@ -69,6 +69,7 @@ Last update: 26/12/2026, 5:32 AM IST.
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
 | 158 | Approve TWT's 11 data checks again | Base | TWT's bot has not warned about 'paid but no order', 'order paid twice', 'orders stalled', 'refund stuck' and 7 other checks since 22/12, 4:40 PM. Approve them again in Agents - Client, where they are listed for one short read. | Yes, approve them | Agents - Client | TWT data alerts | *I will read and approve there // Not now |
+| 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1474,6 +1475,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:28 AM | Base | Close gaps in alerts and incidents | Sent to Base 26/12 about 5:28 AM with Agents - Client's findings. Gap list, plan and estimate pending. |
 | 26/12, 5:31 AM | Base | TWT: 11 data checks off since 22/12 | Includes paid but no order, order paid twice, orders stalled, refund stuck. Cause (Base): v0.3.39 stricter approval, old approvals expired after one post each. Agents - Client prepares them for re-approval. |
 | 26/12, 5:32 AM | Base | TWT errors against incident posts | Sent to Agents - Client 26/12 about 5:33 AM (read only). Result pending. |
+| 26/12, 5:32 AM | Base | TWT: 11 checks prepared; one-time look back proposed | List at ~/Desktop/Docs/TWT-11-data-checks-to-approve.md. Nothing approved or changed. |
 
 ## Heavy jobs
 
