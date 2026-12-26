@@ -1146,12 +1146,12 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Started: first the judge gets to see what the agent read; the design is reviewed beside it",
-   "stageNote": "Started: first the judge gets to see what the agent read; the design is reviewed beside it",
+   "note": "Plan reviewed; private channels in. About 1:00 PM",
+   "stageNote": "Plan reviewed; private channels in. About 1:00 PM",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T12:00:00+05:30",
+   "etaAt": "2026-12-27T13:00:00+05:30",
    "step": 1,
    "stepState": "building"
   }
