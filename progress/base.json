@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The review has read the plan, the code and the replay results.",
+   "stageNote": "The review has run the tests, the old against new comparison and its own probes.",
    "issues": [
     {
      "n": "new",
@@ -387,11 +387,11 @@
     "Round 1"
    ],
    "state": "review",
-   "note": "The review has read the plan, the code and the replay results.",
+   "note": "The review has run the tests, the old against new comparison and its own probes.",
    "round": "Round 1",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T20:00:00+05:30",
-   "step": 1,
+   "step": 2,
    "stepState": "review"
   },
   {
