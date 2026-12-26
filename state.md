@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:54 AM IST.
+Last update: 27/12/2026, 2:57 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -308,6 +308,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:46 AM | Procedures decided by the agent | "'it shouldnt as kprocedure whether to make somehtin procedure or not, our agent should be smart enough to do that on its own' (page c8dab264, 27/12)" | No yes to create or amend a learned procedure, no fixed second-ask rule. Running a data change still needs Approve (my reading). |
 | 27/12, 2:50 AM | One learning judge (proposal) | "'do we have a common agent for this ... update 676 to show this and incldue your suggestio n' (page 291398c3, 27/12)" | #676 shows who decides today and proposes one common judge; not yet approved to build. |
 | 27/12, 2:54 AM | Build #676 | "'ok buil 676 as well' (page 42de737e, 27/12)" | Base Keep builds #676 after #675's store and #653. |
+| 27/12, 2:57 AM | Learning goal | "'any channel (of course, private DMs are not a part of it) ... decide whether that entire conversation has something that could be made into a procedure ... used in any channel' (page 0327941f, 27/12)" | One judge over every non-private channel; learned procedures reused everywhere. Release date does not move without his answer. |
 
 Answers I gave (my reading, not his words):
 
@@ -480,6 +481,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:50 AM | Base | #676 one learning judge | Asked Base to add today vs one common judge to #676, with its own view. |
 | 27/12, 2:53 AM | Base | #675 older sheets | Scripted sheets will show on the Reports page. Older ones wait for his answer. |
 | 27/12, 2:54 AM | Base | #676 build | Confirmed build (Base Keep, about 9:30 AM). Notes cover internal channels only; told him. |
+| 27/12, 2:57 AM | Base | #676 goal | His goal is wider than #676: all channels, one judge, reuse everywhere. Base asked to update and give an ETA. |
 
 ## Heavy jobs
 
