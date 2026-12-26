@@ -495,6 +495,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:02 AM | Base | #676 and #675 ETAs | #676 1:30 PM with shared channels; #675 7:00 AM with older sheets. 0.3.45 holds (estimates). |
 | 27/12, 3:02 AM | Base | #676 one method | Sent to Base: the same research-then-write method for every new or edited procedure. |
 | 27/12, 3:03 AM | Base | #675 every export | Sent to Base Keep: save the query or script of every exported sheet. |
+| 27/12, 3:03 AM | Base | #676 ETA | One common method added; about 4 PM. 0.3.45 holds only if done before alerts end (about 6 PM). |
 
 ## Heavy jobs
 
