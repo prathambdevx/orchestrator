@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 6:20 AM IST.
+Last update: 26/12/2026, 6:22 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,7 @@ Last update: 26/12/2026, 6:20 AM IST.
 | 143 | Invoice link lifetime | Eshopbox | Enigma accepts an S3 signed link with 24 hours or more left, but Eshopbox wants invoice and e-way bill links that stay readable through fulfilment. Ask ops to use permanent links, or wait for Eshopbox to save copies? | Wait for Eshopbox to save copies | Eshopbox | nothing yet; affects links during fulfilment | *Wait for Eshopbox to save copies // Ask ops to use permanent links |
 | 156 | May a teacher take back another person's rule | Base | In base, may a teacher take back a rule that another person taught? The answer would name who taught it, and the developers' channel gets one line. | Yes | Base | nothing before tonight | *Yes, with the name and one line in the developers' channel // No, only the person who taught it |
 | 159 | One-time TWT check for the missed days | Base | After re-approval the checks only look back 24 hours to 3 days. May Agents - Client run the payment, order and refund checks once, read only, over everything since 22/12, 4:40 PM on TWT's live database? | Yes, read only | Agents - Client | finding problems from the days the checks were off | *Yes, run once, read only // No |
+| 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -1496,6 +1497,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 6:17 AM | Base | #636: hide Mute and Pause; new first message | Sent to Base. Draft first message shown to him, waits for his ok. |
 | 26/12, 6:19 AM | Base | #636 wording: no 'shop down' | He told Base Alerts from the page. |
 | 26/12, 6:20 AM | Base | #636 first message approved | Approved text sent to Base word for word (26/12). |
+| 26/12, 6:22 AM | Base | #636 hello message: one line not fully true | Approved words are in; one question to him. |
 
 ## Heavy jobs
 
