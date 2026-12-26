@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:00 PM IST",
+ "updated": "26/12, 11:01 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slice 1 sign-off: 3 faults, being fixed; S3 re-check, S5 review, maintenance, S8 running",
+   "stageNote": "Fixing review faults: slice 1, S3, S5, maintenance; S8 building; S6, S7 wait for reviewers",
    "issues": [
     {
      "n": 636,
@@ -584,11 +584,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "slice 1 fixes"
+    "6 agents running"
    ],
    "state": "fixing",
-   "note": "Slice 1 sign-off: 3 faults, being fixed; S3 re-check, S5 review, maintenance, S8 running",
-   "round": "slice 1 fixes",
+   "note": "Fixing review faults: slice 1, S3, S5, maintenance; S8 building; S6, S7 wait for reviewers",
+   "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -606,12 +606,12 @@
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
-     "s": "review",
-     "note": "Code and security re-check running. About 27/12 1 AM"
+     "s": "fixing",
+     "note": "Fixing 3 security faults; code re-check running. About 27/12 2 AM"
     },
     "S5 Never blind in silence": {
-     "s": "review",
-     "note": "In review. About 27/12 4 AM"
+     "s": "fixing",
+     "note": "Fixing 4 review faults. About 27/12 4 AM"
     },
     "S6 Own checks without approval": {
      "s": "waiting",
