@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:19 PM IST",
+ "updated": "26/12, 6:23 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slice 1: fixing the faults the 30-day replay found; S3 is being built.",
+   "stageNote": "Slice 1 replay fixes under way; S3 (cause and fix this) is written, not reviewed yet.",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "fix round 2 + replay"
    ],
    "state": "fixing",
-   "note": "Slice 1: fixing the faults the 30-day replay found; S3 is being built.",
+   "note": "Slice 1 replay fixes under way; S3 (cause and fix this) is written, not reviewed yet.",
    "round": "fix round 2 + replay",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T22:00:00+05:30",
