@@ -42,6 +42,7 @@ Last update: 26/12/2026, 12:18 PM IST.
 | 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
+| 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -339,6 +340,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:03 PM | Base | Slice size | No change: related things stay in one slice. |
 | 26/12, 12:06 PM | Base | Tests move to the server | 12:07 PM: asked Base to send all test runs it can to the test server, so nothing queues on the Mac. |
 | 26/12, 12:18 PM | Base | Efficiency changes approved | Done: state archive, loop rules (global skill), stage.py for own cards. Asked: tests to server (Base), routing alarm (Test Server). Building: waiting queue for heavy jobs. |
+| 26/12, 12:18 PM | Base | Risky path rule | Sandbox, start-up, updater and deploys kept on it (reviewer finding). Open: whether wording-only message changes get one review. |
 
 ## Heavy jobs
 
