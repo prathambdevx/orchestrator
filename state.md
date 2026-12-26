@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:50 AM IST.
+Last update: 26/12/2026, 11:51 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -72,7 +72,6 @@ Last update: 26/12/2026, 11:50 AM IST.
 | 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
-| 171 | Build the tree view on the board | Darzi | Darzi's mock-up draws a procedure as a tree, with Tree / Text switch. Build it on the board's procedures page? | Yes, Tree by default | Darzi | nothing now | *Yes, Tree by default // Yes, Text by default // Changes first (write which) // No |
 
 ### Draft 1, to Janak in `#vendor-stock`, as Pratham (NOT sent)
 
@@ -893,6 +892,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:50 AM | Two rights for the new alerts (question 167) | "I choose: Yes, both" | His answer on the page, sent to Base |
 | 26/12, 11:50 AM | Merge the Darzi refusal fix (question 169) | "I choose: Yes, merge" | His answer on the page, sent to Darzi |
 | 26/12, 11:50 AM | Finish IND-476660 on prod (question 170) | "I choose: Yes, after the fix is live" | His answer on the page, sent to Darzi |
+| 26/12, 11:51 AM | Tree view | "'do this tree thing for both base and darzi, so all our client correctly sees tree not just text'" | Build it in both; Tree first, Text one click away; model reads text. |
 
 Answers I gave (my reading, not his words):
 
@@ -1528,6 +1528,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:49 AM | Base | Mac memory relief switched on | scripts/relief.py runs. Fathom, Slack and Chrome stay until the call check is tested in a real call. |
 | 26/12, 11:50 AM | Base | Smart alerts: two rights | His yes reached Base and Base Alerts, with limits: reads only, setting values never shown, no change on a client's AWS before rollout. |
 | 26/12, 11:50 AM | Darzi | IND-476660: both yeses given | Merge the fix after sign-off, then finish the ticket on prod. |
+| 26/12, 11:51 AM | Darzi | Tree view on the board, Darzi and base | 11:54 AM: handed to Darzi (build) and Base (check client formats, build). Merge and release still need his yes. (Withdrawn: question 171.) |
 
 ## Heavy jobs
 
