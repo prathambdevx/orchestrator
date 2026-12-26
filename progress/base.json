@@ -922,14 +922,15 @@
    "title": "Small reading runs get no tools and their own empty folder (#657)",
    "branch": "small-runs",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Waiting for Darzi's fix, then port; for 0.3.45",
-   "stageNote": "Waiting for Darzi's fix, then port; for 0.3.45",
+   "note": "Porting the reviewed fix",
+   "stageNote": "Porting the reviewed fix",
    "issues": [],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-26T21:30:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
