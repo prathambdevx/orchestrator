@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 4:14 PM IST.
+Last update: 26/12/2026, 4:19 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -409,6 +409,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 4:11 PM | Darzi | 191 answered | Lessons that let the agent do more wait for a developer's yes; delivered to Darzi, Base told. |
 | 26/12, 4:12 PM | Darzi | 190 answered | Security fix goes live once its security check and sign-off pass; delivered to Darzi. |
 | 26/12, 4:14 PM | Base | One release for all current work | He told Base at 4:12 PM: release everything together; 0.3.44 does not go alone. One 'release' word when all parts are in main. (Withdrawn: question 166.) |
+| 26/12, 4:19 PM | Darzi | Learning example page; new finish times | Slack-style example at ~/Desktop/HTML View/darzi-learning-example-slack.html. Darzi: first answer ~5:15 PM, learning ~6 PM. Alerts: slice 1 7:30 PM, all of #636 28/12 noon. |
 
 ## Heavy jobs
 
