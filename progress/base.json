@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:55 AM IST",
- "release": "v0.3.43 is live. 18 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
+ "updated": "26/12, 7:57 AM IST",
+ "release": "v0.3.43 is live. 19 items are merged and not released. Only the newer-message fix is left (9:00 AM), then the full test run until about 9:45 AM. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -591,16 +591,16 @@
    "name": "A removed person can still answer an old question",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Reviewed; final checks",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "A removed person can still answer an old question",
      "title": "A removed person can still answer an old question",
-     "s": "signoff",
+     "s": "merged",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -608,9 +608,8 @@
    "reviews": [
     "Review round 1: clean"
    ],
-   "state": "signoff",
-   "note": "Reviewed; final checks",
-   "etaAt": "2026-12-26T08:10:00+05:30",
+   "state": "merged",
+   "note": "Merged",
    "round": "Review round 1: clean",
    "title": "A removed person can still answer an old question"
   }
