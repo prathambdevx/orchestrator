@@ -79,7 +79,7 @@ def main(argv):
     page = opts.get("--page", "base")
     if page not in ("base", "darzi", "inventory", "enigma"):
         sys.exit("unknown page")
-    path = os.path.join(ROOT, "progress", page + ".json")
+    path = os.path.join(ROOT, "progress", ("data" if page == "darzi" else page) + ".json")  # Darzi's cards live in data.json
     with open(os.path.join(ROOT, "board", "stage.lock"), "w") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         with open(path) as f:
