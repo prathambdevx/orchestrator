@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:58 PM IST.
+Last update: 26/12/2026, 1:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,9 +43,6 @@ Last update: 26/12/2026, 12:58 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
-| 173 | Merge the tree view | Darzi | May Darzi merge the tree view to its main? It goes live on the board in about 2 minutes and changes only the Brain pages, not what Darzi reads or does. Screenshots are in Desktop/HTML View/procedure-tree-shots/. | Yes | Darzi | the tree view going live | *Yes, merge // No |
-| 174 | IND-476660: change to delivery | Darzi | Do NOT approve the plan now waiting in #desk-approvals. May Darzi change IND-476660 from take-home to delivery, mark only the 4 socks as other store, reopen those 4 in Shopify and send them from Eshopbox to the Kolkata store? The 3 navy socks already taken stay delivered. The same change worked on IND-474700 (delivered 23/12). | Yes | Darzi | the 4 socks reaching the customer | *Yes, change to delivery // No |
-| 175 | Same way every time | Darzi | If yes: may Darzi do the same for every take-home order where the store says the item was not taken and only Eshopbox has stock? Procedure 82 already describes it, marked as not signed off by you. | Yes | Darzi | nothing now | *Yes, use it every time // No, ask me each time |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -271,6 +268,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 12:18 PM | Work efficiency | "'i agree with all this do this all things u mentioned'" | Queue instead of refuse; tests on server; L3 only for real risk; re-plan after 3 failed rounds; archive state; sessions update own cards. |
 | 26/12, 12:20 PM | build-loop-v2 copies | "'make sure our skill build loop v2 and in that repo are in sync always'" | A rule change goes into both copies; skill-sync.py checks it. |
 | 26/12, 12:57 PM | Runs in admin panel | "'runs of everything should be shown not just store channel ... so we know that it isnt failing'" | Base lists the gaps, raises an issue, builds it. |
+| 26/12, 1:01 PM | Darzi: tree view, IND-476660, take-home rule | "'yes to all' (page message to Darzi, 26/12 1:00 PM)" | Merge the tree view; change IND-476660 to delivery; same for such take-home orders. |
 
 Answers I gave (my reading, not his words):
 
@@ -354,6 +352,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:54 PM | Base | Job queue installed | mac-run.py and the new mac-guard.py installed after review (yes, safe). Old hook kept as mac-guard.py.bak-2612. Minor points left for later. |
 | 26/12, 12:57 PM | Base | Admin panel: show every run | Sent to Base 12:57 PM: check which runs are missing (test, ops, devs channels, DMs, jobs, failed starts), raise an issue and build. |
 | 26/12, 12:58 PM | Darzi | IND-476660: do not approve the waiting plan | Take-home order: Enigma and Shopify steps refuse an Eshopbox send, so the plan in #desk-approvals would stick half-done. Two questions for him; answers go to Darzi. |
+| 26/12, 1:01 PM | Darzi | His 'yes to all' to Darzi | His page message of 1:00 PM to Darzi (messages.jsonl), read by Darzi as yes to 173, 174, 175; Darzi is acting. It reached a Darzi agent, not the session: third time. (Withdrawn: question 173.) (Withdrawn: question 174.) (Withdrawn: question 175.) |
 
 ## Heavy jobs
 
