@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 2:25 AM IST",
+ "updated": "27/12, 2:32 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -62,8 +62,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Security recheck found two gaps; being closed",
-   "stageNote": "Security recheck found two gaps; being closed",
+   "note": "Last findings being fixed, then a short recheck",
+   "stageNote": "Last findings being fixed, then a short recheck",
    "issues": [
     {
      "n": 1,
@@ -74,7 +74,7 @@
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T02:55:00+05:30"
+   "etaAt": "2026-12-27T03:20:00+05:30"
   },
   {
    "id": "already-told",
