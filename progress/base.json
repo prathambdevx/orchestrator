@@ -1007,6 +1007,22 @@
    "issues": [],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "no-approver-line",
+   "badge": "fix",
+   "name": "Store replies no longer say who approved, or when",
+   "title": "Store replies no longer say who approved, or when",
+   "branch": "no-approver-line",
+   "level": "L2",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Sent to Base; for 0.3.45",
+   "stageNote": "Sent to Base; for 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
