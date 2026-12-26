@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 4:29 PM IST.
+Last update: 26/12/2026, 5:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,6 +42,8 @@ Last update: 26/12/2026, 4:29 PM IST.
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 193 | Release without waiting for all alerts | Base | The alerts work (#636) is complete only about 28/12 in the afternoon; its first part is ready tonight. Should the single release go without waiting for all of it? | Yes, ship the rest later | Base | the release time | *Release without waiting // Wait for all of it |
 | 194 | Release with the main settings parts only | Base | 'Settings from Slack' has parts not started yet: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson (this includes your answer on teachers taking back rules). They need about 10 more hours, which moves the release to about 27/12 morning. Release with saving, reading, connect states and teams, and put the rest in the release after? | Yes, rest in the release after | Base | the release time | *Yes, release the main parts // No, wait for all parts |
+| 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
+| 196 | Learning: plain facts wait for a yes too | Darzi | You decided that a rule letting the agent do more waits for a developer's yes. The first version is stricter: plain facts (how something works, who handles what) also wait for a yes. OK for the first version? | Yes, for the first version | Darzi | the learning release | *Yes, for the first version // No, learn plain facts without a yes |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -416,6 +418,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 4:20 PM | Base | Base asks for a helper session | Base's 8 agent places are full; it asks to open 'Base Runs'. Waits for his yes. Eight finished parts are merging into main. |
 | 26/12, 4:22 PM | Base | Base Runs session opened | He said yes: I may open sessions to finish faster. Base Runs does panel runs and steps-only reading, at most 2 agents, tests on the server. (Withdrawn: question 192.) |
 | 26/12, 4:29 PM | Base | Settings from Slack: which parts ship | Saving passed; connect re-planned to 7:30 PM; teams started. The last parts would move the release to 27/12 morning. |
+| 26/12, 5:08 PM | Darzi | IND-473633 fixed past a written stop | Darzi sent a plan past Procedure 82's 'stop and tag Pratham' under the approve-it-yourself rule; it ran at 4:59 PM and worked. Not taught. Two questions on the page. |
 
 ## Heavy jobs
 
