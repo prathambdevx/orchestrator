@@ -1009,15 +1009,16 @@
    "title": "Settings from Slack: corrections by link or picture",
    "branch": "settings-7c",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
-   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "note": "Not started: takes the second free agent place, code is ready",
+   "stageNote": "Not started: takes the second free agent place, code is ready",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "eta": "No time yet: not started"
+   "eta": "No time yet: not started",
+   "etaAt": "2026-12-27T06:00:00+05:30"
   },
   {
    "id": "settings-4b",
