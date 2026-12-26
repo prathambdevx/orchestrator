@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:49 PM IST",
+ "updated": "26/12, 8:50 PM IST",
  "release": "One release. Without smart alerts it can be ready about 4:00 AM on 27/12, with them about 10 AM. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Waiting for the AWS sign-in click: fixes written, tests cannot run",
+   "stageNote": "Re-running tests on the test server",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "S3 fix round 1"
    ],
    "state": "fixing",
-   "note": "Waiting for the AWS sign-in click: fixes written, tests cannot run",
+   "note": "Re-running tests on the test server",
    "round": "S3 fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T23:30:00+05:30",
@@ -576,7 +576,7 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 2,
+   "step": 3,
    "stepState": "fixing"
   },
   {
