@@ -428,16 +428,16 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Finished: every check passed; it goes into main right after the 0.3.44 release",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "In main (ca3617ac4), part of the next release",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "\"Build this\" in a thread",
      "title": "\"Build this\" in a thread",
-     "s": "signoff",
+     "s": "merged",
      "url": ""
     }
    ],
@@ -445,9 +445,8 @@
    "reviews": [
     "Passed"
    ],
-   "state": "signoff",
-   "note": "Finished: every check passed; it goes into main right after the 0.3.44 release",
-   "etaAt": "2026-12-26T14:30:00+05:30",
+   "state": "merged",
+   "note": "In main (ca3617ac4), part of the next release",
    "round": "Passed",
    "title": "\"Build this\" in a thread",
    "step": 3,
