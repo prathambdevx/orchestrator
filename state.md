@@ -43,7 +43,6 @@ Last update: 26/12/2026, 1:14 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
-| 176 | Merge the new-POS fix | Darzi | IND-476660: the delivery change ran, but the Shopify step refused the order because it knows only the old POS. When the review passes, may Darzi merge the small fix (live in about 2 minutes) and then finish the 4 socks? | Yes | Darzi | the 4 socks being sent; every take-home billed in the new POS | *Yes, merge and finish // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -272,6 +271,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:01 PM | Darzi: tree view, IND-476660, take-home rule | "'yes to all' (page message to Darzi, 26/12 1:00 PM)" | Merge the tree view; change IND-476660 to delivery; same for such take-home orders. |
 | 26/12, 1:06 PM | Flags window in base | "'yes ask base to copy this window from darzi'" | Base ports Darzi's approval window. |
 | 26/12, 1:14 PM | Darzi faults in base | "'ask the base session as well ... bug which might impact workflow ... base has to start fixing without asking ... other: raise issue and let orch know ... important ones: raise and start fixing'" | Base fixes workflow-breaking and important ones at once; raises and asks for the rest. |
+| 26/12, 1:14 PM | IND-476660 Shopify fix | "'once that socks plan issue is fixed approve it as well' (page message to Darzi, 26/12 1:13 PM)" | Darzi merges the fix after review and runs the socks plan. |
 
 Answers I gave (my reading, not his words):
 
@@ -359,6 +359,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:06 PM | Base | Flags window from Darzi | Sent to Base 1:07 PM: copy Darzi's 'Read the flags' approval window (commit 0b98511c). |
 | 26/12, 1:12 PM | Darzi | IND-476660: Shopify step failed | Delivery change ran; Shopify step refused (knows only the old POS). Nothing changed in Shopify, no stock moved, store not told. Fix built, in one Opus review. Refused-action fix (169) failed 3 rounds and was cut down. |
 | 26/12, 1:14 PM | Base | Rule: Darzi faults checked in base | His page message to Darzi at 1:13 PM landed in the main session; rule passed to Base. |
+| 26/12, 1:14 PM | Darzi | 176 answered by his page message | Darzi got it in its main session: merge the Shopify fix when the review passes, then run the socks plan. (Withdrawn: question 176.) |
 
 ## Heavy jobs
 
