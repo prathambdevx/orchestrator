@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:05 AM IST",
+ "updated": "27/12, 12:10 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The last check found two faults: a second write could run without a click, and a second Pulse request stopped for a card",
+   "stageNote": "One rule replaces the comparison of a new change with what already ran; its table is written.",
    "issues": [
     {
      "n": 640,
@@ -771,13 +771,13 @@
     "final fixes"
    ],
    "state": "fixing",
-   "note": "The last check found two faults: a second write could run without a click, and a second Pulse request stopped for a card",
+   "note": "One rule replaces the comparison of a new change with what already ran; its table is written.",
    "round": "final fixes",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-27T02:30:00+05:30",
    "badge": "640",
-   "step": 3,
-   "stepState": "signoff"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "procedure-tree",
