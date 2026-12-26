@@ -23,6 +23,7 @@
 .node:hover{border-color:var(--text2)}
 .hub{overflow-x:auto;overflow-y:hidden}
 .winrow{display:flex;margin:-6px 0 10px}
+.node .lb[data-win]{cursor:pointer}.node .lb[data-win]:hover{outline:2px solid var(--text2);outline-offset:2px}
 .nodes{align-items:stretch}.nodes .node{flex-direction:column;justify-content:flex-start;text-align:center;gap:10px;padding:16px 8px;border-radius:18px}
 .nodes .node .rt{width:100%}.nodes .node .rn,.nodes .node .rs{overflow-wrap:break-word;hyphens:manual;line-height:1.3}.nodes .node .rn{font-size:14.5px}.nodes .node .rs{font-size:12.5px;margin-top:3px}
 .wires{display:block;width:100%;height:76px}
@@ -138,7 +139,7 @@ let broken = [];
 function draw() {
   broken = [];
   const boss = D.sessions.find((s) => s.name === "Orchestrator"), team = D.sessions.filter((s) => s !== boss);
-  const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
+  const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}" data-win="show" data-name="${esc(s.name)}" title="${s.live ? "Go to its window" : "Open its window"}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
   put("boss", node(boss || { name: "Orchestrator", live: false, agents: [] }, ICON.hub));
   put("nodes", team.map((s) => node(s, SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase()))).join(""));
   // Past about ten sessions the row scrolls sideways, so a card never gets too narrow to read.
@@ -252,6 +253,11 @@ async function changeWindow(what, name) {
   moving = false;
   if (openKey === "w:all") panel("w:all", true);
   toast(said.join(" · "));
+}
+async function showWindow(name) {
+  let ok = false, message = `${name}: not done. Try again.`;
+  try { const r = await fetch("/window", { method: "POST", headers: { "Content-Type": "application/json", "X-Key": "__KEY__" }, body: JSON.stringify({ do: "show", name }) }); ok = r.ok; message = (await r.json()).message || message; } catch (e) {}
+  if (!ok || /opened/.test(message)) toast(message);
 }
 function teamView() {
   const team = D.sessions.filter((s) => s.name !== "Orchestrator"), free = D.outside || [];
@@ -443,6 +449,7 @@ document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-open],[data-filter],[data-say],[data-send],[data-pick],[data-unpic],[data-file],[data-more],[data-clean],[data-win],[data-out],[data-in],[data-new],[data-join],[data-done],[data-close]");
   if (e.target === $("scrim")) return close();
   if (!t || !D) return;
+  if (t.dataset.win === "show") return showWindow(t.dataset.name);
   if (t.dataset.win) return changeWindow(t.dataset.win, t.dataset.name);
   if (t.dataset.out) { if (sure === t.dataset.out) return changeTeam("remove", sure); sure = t.dataset.out; panel(openKey, true); return document.querySelector(`[data-out="${CSS.escape(sure)}"]`)?.focus({ preventScroll: true }); }
   if (t.dataset.in) { chosen = chosen === t.dataset.in ? "" : t.dataset.in; owns = ""; sure = ""; panel(openKey, true); return $("owns")?.focus(); }

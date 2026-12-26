@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Closes or reopens the Ghostty window of a team session. The session stays in the team and keeps its history.
 Usage: windows.py close|open "<manager name>" ...    close refuses a session that is not idle."""
-import json, os, sys, urllib.request
+import json, os, subprocess, sys, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import common
@@ -53,8 +53,41 @@ def remember(do, name, sid):
         json.dump(kept, f)
 
 
+FOCUS = """on run argv
+  tell application "Ghostty"
+    repeat with t in terminals
+      if tty of t is (item 1 of argv) then
+        focus t
+        activate
+        return "ok"
+      end if
+    end repeat
+  end tell
+  return "none"
+end run"""
+
+
+def focus(name, pid):
+    """Brings the window of a running session to the front, found by its terminal."""
+    tty = subprocess.run(["ps", "-o", "tty=", "-p", str(pid)], capture_output=True, text=True, timeout=5).stdout.strip()
+    r = subprocess.run(["osascript", "-e", FOCUS, "/dev/" + tty], capture_output=True, text=True, timeout=20)
+    return (True, f"{name}: window in front") if r.stdout.strip() == "ok" else (False, f"{name}: its window was not found")
+
+
 def act(do, name):
-    """(ok, one line for the user)."""
+    """(ok, one line for the user). show: bring the window to the front, or open it if closed."""
+    if do == "show":
+        running = common.live_sessions(common.processes())[0]
+        if name == "Orchestrator":
+            me = next((d for d in running.values() if os.path.realpath(d.get("cwd") or "/") == os.path.realpath(ROOT)), None)
+        else:
+            s = next((s for s in common.config()["sessions"] + outside(running) if s["name"] == name), None)
+            if not s:
+                return False, f"{name} is not a session that can be shown here"
+            me = running.get(s["sessionId"])
+        if me:
+            return focus(name, me["pid"])
+        do = "open"
     if do not in ("open", "close"):
         return False, "Choose open or close"
     running = common.live_sessions(common.processes())[0]
