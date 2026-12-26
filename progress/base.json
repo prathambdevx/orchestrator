@@ -968,8 +968,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Four problems left: a private teacher's name could show, and 'yes, but Bill has left' was lost. One rule per cause",
-   "stageNote": "Four problems left: a private teacher's name could show, and 'yes, but Bill has left' was lost. One rule per cause",
+   "note": "Four problems fixed in code, not tested yet. Tests and the third check wait for the test server login",
+   "stageNote": "Four problems fixed in code, not tested yet. Tests and the third check wait for the test server login",
    "issues": [],
    "reviews": [
     "Round 2"
