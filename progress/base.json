@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:57 AM IST",
+ "updated": "26/12, 6:05 AM IST",
  "release": "v0.3.43 is live. 14 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -512,7 +512,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Slice 1: plan sent to Base for a check. Posts about 9:00 AM, sign-off about 1:30 PM; not in this release",
+   "stageNote": "Part 1 of 9. About 1.5 to 2 days in all (estimate); not in this release",
    "issues": [
     {
      "n": 636,
@@ -528,10 +528,9 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Slice 1: plan sent to Base for a check. Posts about 9:00 AM, sign-off about 1:30 PM; not in this release",
+   "note": "Part 1 of 9. About 1.5 to 2 days in all (estimate); not in this release",
    "round": "No review yet",
-   "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-26T13:30:00+05:30"
+   "title": "Smart alerts (#636)"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
