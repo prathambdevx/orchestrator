@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:31 AM IST",
+ "updated": "27/12, 12:36 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -61,21 +61,21 @@
    "branch": "fix/coupon-refresh",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "POS calls from any channel when the procedure names them",
-   "stageNote": "POS calls from any channel when the procedure names them",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built and tested; review, security check and sign-off",
+   "stageNote": "Built and tested; review, security check and sign-off",
    "issues": [
     {
      "n": 1,
      "t": "Works from any store channel, waits for an Approve click, then checks the till",
-     "s": "building",
+     "s": "review",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T01:30:00+05:30"
+   "etaAt": "2026-12-27T01:40:00+05:30"
   },
   {
    "id": "already-told",
