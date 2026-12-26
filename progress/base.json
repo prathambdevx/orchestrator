@@ -698,15 +698,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Security: started the second check of the fixes.",
+   "stage": "Review",
+   "stageNote": "One new fault: a change that worked was called 'not known' because of a side note. Small fix; the security check runs",
    "issues": [
     {
      "n": 640,
      "num": 640,
      "t": "A refused API call does not go back to diagnosis",
      "title": "A refused API call does not go back to diagnosis",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/640"
     },
     {
@@ -714,7 +714,7 @@
      "num": 641,
      "t": "A 200 answer that says no counts as done",
      "title": "A 200 answer that says no counts as done",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/641"
     },
     {
@@ -722,7 +722,7 @@
      "num": 642,
      "t": "Records not moved after an approved run go unnoticed",
      "title": "Records not moved after an approved run go unnoticed",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/642"
     },
     {
@@ -730,7 +730,7 @@
      "num": 643,
      "t": "Database errors sent to the wrong place",
      "title": "Database errors sent to the wrong place",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/643"
     }
    ],
@@ -738,8 +738,8 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "signoff",
-   "note": "Security: started the second check of the fixes.",
+   "state": "fixing",
+   "note": "One new fault: a change that worked was called 'not known' because of a side note. Small fix; the security check runs",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T21:30:00+05:30",
