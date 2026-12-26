@@ -847,16 +847,16 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built; the review starts now",
-   "stageNote": "Built; the review starts now",
+   "note": "Read the whole change, the rules and every place that writes or reports a lesson",
+   "stageNote": "Read the whole change, the rules and every place that writes or reports a lesson",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
-   "step": 5,
-   "stepState": "building",
+   "step": 1,
+   "stepState": "review",
    "round": "Round 1"
   },
   {
