@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:51 PM IST",
+ "updated": "26/12, 10:52 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,25 +570,25 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Checks re-run; ready for the re-check",
+   "stage": "Sign-off",
+   "stageNote": "Slice 1 in sign-off; S3 re-check, S5 review, maintenance fixes, S8 build running; S6, S7 next",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "held for Mac load"
+    "6 agents running"
    ],
-   "state": "fixing",
-   "note": "Checks re-run; ready for the re-check",
-   "round": "held for Mac load",
+   "state": "signoff",
+   "note": "Slice 1 in sign-off; S3 re-check, S5 review, maintenance fixes, S8 build running; S6, S7 next",
+   "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -606,24 +606,24 @@
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
-     "s": "waiting",
-     "note": "waits for: the reviewers, held for Mac load (fixes built and tested). About 27/12 2 AM"
+     "s": "review",
+     "note": "Code and security re-check running. About 27/12 1 AM"
     },
     "S5 Never blind in silence": {
-     "s": "waiting",
-     "note": "waits for: a free reviewer, held for Mac load (built). Signed off about 27/12 6 AM"
+     "s": "review",
+     "note": "In review. About 27/12 4 AM"
     },
     "S6 Own checks without approval": {
      "s": "waiting",
-     "note": "waits for: a free reviewer, held for Mac load (built). Signed off about 27/12 7 AM"
+     "note": "waits for: a free agent slot (built). About 27/12 7 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "waiting",
-     "note": "waits for: a free reviewer, held for Mac load (built). Signed off about 27/12 7 AM"
+     "note": "waits for: a free agent slot (built). About 27/12 7 AM"
     },
     "Maintenance from Slack": {
-     "s": "waiting",
-     "note": "waits for: a builder slot, held for Mac load (6 review faults to fix). About 27/12 2 AM"
+     "s": "building",
+     "note": "Fixing 6 review faults. About 27/12 2 AM"
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "building",
