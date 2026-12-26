@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:28 PM IST",
+ "updated": "26/12, 4:29 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -370,13 +370,13 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Saving is reviewed: 0 harmful. It waits for the reading part; both go in together",
+   "stage": "Build",
+   "stageNote": "Saving passed its review (0 harmful). Reading the messages is still being built; both go in together",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "signoff",
+     "s": "building",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,8 +386,8 @@
    "reviews": [
     "Round 3"
    ],
-   "state": "signoff",
-   "note": "Saving is reviewed: 0 harmful. It waits for the reading part; both go in together",
+   "state": "building",
+   "note": "Saving passed its review (0 harmful). Reading the messages is still being built; both go in together",
    "round": "Round 3",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T19:30:00+05:30",
