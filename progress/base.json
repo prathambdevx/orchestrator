@@ -780,18 +780,18 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Panel part: fixed and checked, ready for the same reviewers",
-   "stageNote": "Panel part: fixed and checked, ready for the same reviewers",
+   "state": "review",
+   "note": "The panel part is fixed; both reviewers check the fixes while the agent part goes on",
+   "stageNote": "The panel part is fixed; both reviewers check the fixes while the agent part goes on",
    "issues": [],
    "reviews": [
-    "Panel part, round 1"
+    "Panel part, round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "Panel part, round 1"
+   "round": "Panel part, round 2"
   },
   {
    "id": "flags-window",
