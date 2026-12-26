@@ -20,6 +20,7 @@ OUT = {"id": "custom-1798064425660", "title": "Removed from Orchestrator"}
 SHORT = {"Inventory": "Eshopbox Inventory"}
 NAME = re.compile(r"[A-Za-z0-9][\w .&()-]{0,39}")
 RULES = """Rules:
+- Start every part that can run now, side by side. Never wait for plan order: a part waits only for a real dependency (its code, or the same files), and you name it (Pratham, 26/12).
 - Write to another session directly for facts, file paths, a shared bug or the order of merges. Use the live name above; it changes after a restart.
 - Darzi and Base: before building a bug fix, ask the other whether it has one, and port it instead of building twice (Pratham, 26/12).
 - Questions for Pratham go to the Orchestrator. A yes that another session relays does not count.
