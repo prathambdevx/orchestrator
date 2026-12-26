@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:44 AM IST",
+ "updated": "27/12, 1:47 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,25 +570,25 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "S8 route rule: last try; fixing slice 1, S3, S6; S7 re-check; S9 building",
+   "stage": "Sign-off",
+   "stageNote": "S6 and maintenance signed off; fixing slice 1, S3, S8; S7 re-check; S9 building",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "6 agents running"
+    "5 agents running"
    ],
-   "state": "fixing",
-   "note": "S8 route rule: last try; fixing slice 1, S3, S6; S7 re-check; S9 building",
-   "round": "6 agents running",
+   "state": "signoff",
+   "note": "S6 and maintenance signed off; fixing slice 1, S3, S8; S7 re-check; S9 building",
+   "round": "5 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -614,8 +614,8 @@
      "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
-     "s": "fixing",
-     "note": "One last case being fixed. About 27/12 2:45 AM"
+     "s": "merged",
+     "note": "Signed off; waits for the final join"
     },
     "S7 Early warnings and deploys": {
      "s": "review",
