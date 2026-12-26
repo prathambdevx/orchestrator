@@ -57,3 +57,4 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - 26/12 about 12:12 PM: worktrees get git history (repo name from the common git dir), merge-base works; job.sh has 6 slots (deployed). Flow page: ~/Desktop/HTML View/mac-to-test-server.html
 - Routing alarm: `python3 -I route_check.py` (exit 1 + one line: hook not set up, or a session's latest heavy run of the last hour ran on the Mac). Run by the Orchestrator's Mac guard.
 - TLA jar for Base's updater model check: `/srv/cache/tla/tla2tools-1.8.0.jar` (sha256 28db9aef..., copied 26/12; copy again after a rebuild of the server).
+- 26/12 about 10:40 PM: job places stay at 6 (tried 8 for a few minutes, then reverted): with 6 held, 5-min sample CPU averaged about 54%, peaked 92%, load peaked 31 on 16 vCPU (8 cores); memory max 6.8 of 30 GB. job.sh now logs each job's wait to /var/lib/remote-test/waits.log (server).

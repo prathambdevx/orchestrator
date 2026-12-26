@@ -17,12 +17,13 @@ trap 'exit 129' HUP INT TERM   # SSH dropped or stopped: still clean up
 mkdir -p "$DIR/checkout"
 tar -xz -C "$DIR/checkout" || { echo "[remote-test] could not unpack the source" >&2; exit 70; }
 # Up to 6 jobs at once; the others wait for a slot.
-SLOT=""
+SLOT=""; T0=$SECONDS
 while [ -z "$SLOT" ]; do
   for i in 1 2 3 4 5 6; do exec {fd}>"$STATE/slot$i.lock"; if flock -n $fd; then SLOT=$i; break; fi; exec {fd}>&-; done
   [ -z "$SLOT" ] && { echo "[remote-test] waiting for a free slot" >&2; sleep 10; }
 done
 echo "[remote-test] job $JOB, slot $SLOT, $(nproc) CPU" >&2
+echo "$(date -u +%FT%TZ) $JOB waited=$((SECONDS-T0))s load=$(cut -d' ' -f1 /proc/loadavg)" >> "$STATE/waits.log" 2>/dev/null
 # The Mac's HEAD, origin/main and the history the tests read (shallow); local changes stay as changes on top of HEAD.
 if [ -d "$DIR/checkout/.remote-test/git" ]; then
   ( cd "$DIR/checkout" && mv .remote-test/git .git && git config core.bare false && echo .remote-test/ >> .git/info/exclude &&
