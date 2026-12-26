@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 1:06 PM IST",
+ "updated": "26/12, 1:08 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -800,12 +800,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Ships with 0.3.45; merges after the refused-actions fix",
-   "stageNote": "Ships with 0.3.45; merges after the refused-actions fix",
+   "note": "Reading the source and today's approve code",
+   "stageNote": "Reading the source and today's approve code",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-26T20:30:00+05:30"
+   "etaAt": "2026-12-26T20:30:00+05:30",
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
