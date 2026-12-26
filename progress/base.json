@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:27 AM IST",
+ "updated": "26/12, 6:35 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -269,7 +269,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "A request could be lost after a \"thanks\"; being fixed",
+   "stageNote": "Code written, proof running",
    "issues": [
     {
      "n": 0,
@@ -282,7 +282,7 @@
     "Review round 4: failed, fixing"
    ],
    "state": "fixing",
-   "note": "A request could be lost after a \"thanks\"; being fixed",
+   "note": "Code written, proof running",
    "etaAt": "2026-12-26T09:30:00+05:30",
    "round": "Review round 4: failed, fixing"
   },
@@ -316,22 +316,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Only the fixes, with final checks",
+   "stageNote": "3 more real cases, each a one-line fix",
    "issues": [
     {
      "n": 630,
      "t": "Re-check and tell the store",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 4"
+    "Review round 4: fixing"
    ],
-   "state": "review",
-   "note": "Only the fixes, with final checks",
-   "etaAt": "2026-12-26T07:15:00+05:30",
-   "round": "Review round 4"
+   "state": "fixing",
+   "note": "3 more real cases, each a one-line fix",
+   "etaAt": "2026-12-26T07:45:00+05:30",
+   "round": "Review round 4: fixing"
   },
   {
    "id": "creds-hang-words",
@@ -531,6 +531,62 @@
    "round": "No review yet",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-28T14:00:00+05:30"
+  },
+  {
+   "id": "linux-check-two",
+   "name": "Two possible faults on client servers",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "A long database answer cut short; a changed settings file not noticed. Checked before the release",
+   "issues": [
+    {
+     "n": "-",
+     "num": "-",
+     "t": "Two possible faults on client servers",
+     "title": "Two possible faults on client servers",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "A long database answer cut short; a changed settings file not noticed. Checked before the release",
+   "etaAt": "2026-12-26T08:30:00+05:30",
+   "round": "No review yet",
+   "title": "Two possible faults on client servers"
+  },
+  {
+   "id": "slack-stop-switch",
+   "name": "Settings from Slack: stop switch for posts",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Next release",
+   "issues": [
+    {
+     "n": "-",
+     "num": "-",
+     "t": "Settings from Slack: stop switch for posts",
+     "title": "Settings from Slack: stop switch for posts",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "Next release",
+   "etaAt": "2026-12-26T08:30:00+05:30",
+   "round": "No review yet",
+   "title": "Settings from Slack: stop switch for posts"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
