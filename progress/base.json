@@ -669,14 +669,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "All small points fixed. Test runs and the last check wait for the test server login",
+   "stageNote": "Running the tests on the small fixes",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: how each system gets connected",
      "title": "Settings from Slack: how each system gets connected",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -684,8 +684,8 @@
    "reviews": [
     "Round 5"
    ],
-   "state": "review",
-   "note": "All small points fixed. Test runs and the last check wait for the test server login",
+   "state": "fixing",
+   "note": "Running the tests on the small fixes",
    "round": "Round 5",
    "title": "Settings from Slack: how each system gets connected",
    "etaAt": "2026-12-26T23:15:00+05:30",
