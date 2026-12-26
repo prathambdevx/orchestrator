@@ -980,8 +980,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Signed off: safe to merge, only small points left",
-   "stageNote": "Signed off: safe to merge, only small points left",
+   "note": "Signed off, all checks pass; waits for Base to merge",
+   "stageNote": "Signed off, all checks pass; waits for Base to merge",
    "issues": [],
    "reviews": [
     "Round 2"
