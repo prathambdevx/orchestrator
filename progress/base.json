@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:58 PM IST",
+ "updated": "26/12, 5:59 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -840,19 +840,19 @@
    "branch": "tree-only",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Yes: the fixes hold, and three real lessons landed in the procedure steps",
-   "stageNote": "Yes: the fixes hold, and three real lessons landed in the procedure steps",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Review passed, also with the real AI model. A fresh reviewer does the last check on the joined version",
+   "stageNote": "Review passed, also with the real AI model. A fresh reviewer does the last check on the joined version",
    "issues": [],
    "reviews": [
-    "Round 2"
+    "Last check"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T20:30:00+05:30",
+   "etaAt": "2026-12-26T20:00:00+05:30",
    "step": 3,
    "stepState": "review",
-   "round": "Round 2"
+   "round": "Last check"
   },
   {
    "id": "learn-talk",
