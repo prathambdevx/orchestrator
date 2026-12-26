@@ -1080,15 +1080,16 @@
    "title": "Settings from Slack: how the agent talks",
    "branch": "settings-7d1",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: 4b (same files)",
-   "stageNote": "waits for: 4b (same files)",
+   "note": "Not started: waits for the code of 'stop or move a post' (same files)",
+   "stageNote": "Not started: waits for the code of 'stop or move a post' (same files)",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "eta": "No time yet: not started"
+   "eta": "No time yet: not started",
+   "etaAt": "2026-12-27T06:30:00+05:30"
   },
   {
    "id": "settings-7d2",
