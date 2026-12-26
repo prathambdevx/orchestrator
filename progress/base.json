@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:37 PM IST",
+ "updated": "26/12, 11:39 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing review faults: slice 1, S3, S5, S6, maintenance; S8 building; S7 next",
+   "stageNote": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S8 building; S7 next",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing review faults: slice 1, S3, S5, S6, maintenance; S8 building; S7 next",
+   "note": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S8 building; S7 next",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -610,8 +610,8 @@
      "note": "Fixing 3 security and 4 code faults. About 27/12 2 AM"
     },
     "S5 Never blind in silence": {
-     "s": "fixing",
-     "note": "Fixing 4 review faults. About 27/12 4 AM"
+     "s": "review",
+     "note": "4 faults fixed; being re-checked, then sign-off. About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
      "s": "fixing",
