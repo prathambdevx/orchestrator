@@ -1025,15 +1025,16 @@
    "title": "Settings from Slack: stop or move a post",
    "branch": "settings-4b",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
-   "stageNote": "waits for: a free agent place (Base), or your 'yes, 6 agents' in Base Runs",
+   "note": "Not started: waits for a free agent place",
+   "stageNote": "Not started: waits for a free agent place",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "eta": "No time yet: not started"
+   "eta": "No time yet: not started",
+   "etaAt": "2026-12-27T04:30:00+05:30"
   },
   {
    "id": "settings-7a",
