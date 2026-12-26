@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:41 AM IST",
+ "updated": "27/12, 1:42 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,15 +570,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Maintenance signed off; S3 passed code re-check; re-checking S7, S8; fixing slice 1, S3, S6; S9 building",
+   "stage": "Review",
+   "stageNote": "S8 route rule: last try; fixing slice 1, S3, S6; S7 re-check; S9 building",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -586,8 +586,8 @@
    "reviews": [
     "6 agents running"
    ],
-   "state": "signoff",
-   "note": "Maintenance signed off; S3 passed code re-check; re-checking S7, S8; fixing slice 1, S3, S6; S9 building",
+   "state": "fixing",
+   "note": "S8 route rule: last try; fixing slice 1, S3, S6; S7 re-check; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -626,8 +626,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "review",
-     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
+     "s": "fixing",
+     "note": "Per-route rule being simplified, last try. About 27/12 4 AM"
     },
     "S9 It corrects itself": {
      "s": "building",
