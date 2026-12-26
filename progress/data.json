@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 3:24 AM IST",
+ "updated": "27/12, 3:30 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -11,6 +11,44 @@
   "Merged"
  ],
  "loops": [
+  {
+   "id": "check-lock",
+   "name": "A plan with no second check never runs by itself",
+   "branch": "fix/check-lock",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Builder started",
+   "stageNote": "Builder started",
+   "issues": [
+    {
+     "n": 660,
+     "t": "Refuse an automatic run without a finished check",
+     "s": "building",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-27T05:00:00+05:30"
+  },
+  {
+   "id": "pool-heal",
+   "name": "A dropped database connection heals by itself",
+   "branch": "fix/pool-heal",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Builder started",
+   "stageNote": "Builder started",
+   "issues": [],
+   "confidence": [],
+   "reviews": []
+  },
   {
    "id": "check-crash",
    "name": "A crashed second check never lets a plan run alone",
