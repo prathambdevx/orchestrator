@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Orders are understood 98 of 99 times, and nothing else starts a build. Waits for a free agent place for the final check",
+   "stageNote": "The final check runs now",
    "issues": [
     {
      "n": "new",
@@ -444,12 +444,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Round 3, final check waits"
+    "Round 3, final check"
    ],
    "state": "signoff",
-   "note": "Orders are understood 98 of 99 times, and nothing else starts a build. Waits for a free agent place for the final check",
+   "note": "The final check runs now",
    "etaAt": "2026-12-26T15:00:00+05:30",
-   "round": "Round 3, final check waits",
+   "round": "Round 3, final check",
    "title": "\"Build this\" in a thread",
    "step": 3,
    "stepState": "fixing"
