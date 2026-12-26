@@ -915,8 +915,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The code check and the security check are running side by side",
-   "stageNote": "The code check and the security check are running side by side",
+   "note": "The security check said yes; the code check is still running",
+   "stageNote": "The security check said yes; the code check is still running",
    "issues": [],
    "reviews": [
     "round 3"
