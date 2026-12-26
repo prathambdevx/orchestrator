@@ -947,8 +947,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Fixing the faults the code review found",
-   "stageNote": "Fixing the faults the code review found",
+   "note": "Review found one rare fault: after a failed copy the agent could read old steps. Being fixed",
+   "stageNote": "Review found one rare fault: after a failed copy the agent could read old steps. Being fixed",
    "issues": [],
    "reviews": [
     "Round 1"
