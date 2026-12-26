@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Last small cut: cut made, one fix and five gap tests pass; running probes.",
+   "stageNote": "Last small cut committed 8037f4cf1; checks re-run, only a scan hit left for the lead.",
    "issues": [
     {
      "n": "new",
@@ -447,11 +447,11 @@
     "Round 3, last cut"
    ],
    "state": "fixing",
-   "note": "Last small cut: cut made, one fix and five gap tests pass; running probes.",
+   "note": "Last small cut committed 8037f4cf1; checks re-run, only a scan hit left for the lead.",
    "etaAt": "2026-12-26T15:15:00+05:30",
    "round": "Round 3, last cut",
    "title": "\"Build this\" in a thread",
-   "step": 2,
+   "step": 3,
    "stepState": "fixing"
   },
   {
