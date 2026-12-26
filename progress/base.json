@@ -759,12 +759,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Reusing Darzi's reviewed drawing file; for 0.3.45",
-   "stageNote": "Reusing Darzi's reviewed drawing file; for 0.3.45",
+   "note": "Read the brief and wrote the list of cases",
+   "stageNote": "Read the brief and wrote the list of cases",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-26T15:30:00+05:30"
+   "etaAt": "2026-12-26T15:30:00+05:30",
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
