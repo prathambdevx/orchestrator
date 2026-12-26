@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:01 AM IST",
+ "updated": "27/12, 2:03 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -618,8 +618,8 @@
      "note": "Signed off; waits for the final join"
     },
     "S7 Early warnings and deploys": {
-     "s": "fixing",
-     "note": "8 of 10 confirmed; 2 small ones being fixed. About 27/12 4:15 AM"
+     "s": "signoff",
+     "note": "Last 2 fixed; being confirmed"
     },
     "Maintenance from Slack": {
      "s": "merged",
@@ -1090,11 +1090,11 @@
    "title": "The nightly exam reads only what it needs (#669)",
    "branch": "exam-size",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for: a free agent (about 2:15 AM); Darzi's reviewed fix; for 0.3.45",
-   "stageNote": "waits for: a free agent (about 2:15 AM); Darzi's reviewed fix; for 0.3.45",
+   "note": "Builder is writing it; not in main yet. Darzi's reviewed fix, for 0.3.45",
+   "stageNote": "Builder is writing it; not in main yet. Darzi's reviewed fix, for 0.3.45",
    "issues": [],
    "reviews": [],
    "confidence": [],
