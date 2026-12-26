@@ -669,7 +669,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Re-running the checks on the new commit",
+   "stageNote": "Two small fixes against losing a saved login are written, tests run. Goes into main after settings",
    "issues": [
     {
      "n": "-",
@@ -685,10 +685,10 @@
     "Round 4"
    ],
    "state": "fixing",
-   "note": "Re-running the checks on the new commit",
+   "note": "Two small fixes against losing a saved login are written, tests run. Goes into main after settings",
    "round": "Round 4",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T22:45:00+05:30",
+   "etaAt": "2026-12-26T23:15:00+05:30",
    "step": 3,
    "stepState": "fixing"
   },
