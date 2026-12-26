@@ -781,15 +781,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Panel part, code, round 2: all cases, the page and the old logs are run again; the verdict is being written.",
-   "stageNote": "Panel part, code, round 2: all cases, the page and the old logs are run again; the verdict is being written.",
+   "note": "Panel part, code, round 2: not yet, most points are gone but one failed run can still be hidden in a thread; the fix is one line.",
+   "stageNote": "Panel part, code, round 2: not yet, most points are gone but one failed run can still be hidden in a thread; the fix is one line.",
    "issues": [],
    "reviews": [
     "Panel part, round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Panel part, round 2"
   },
