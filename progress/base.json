@@ -803,14 +803,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Fixing the last refusal sentences",
-   "stageNote": "Fixing the last refusal sentences",
+   "note": "One gap left: a sentence that says a plan did not run after a part of it ran",
+   "stageNote": "One gap left: a sentence that says a plan did not run after a part of it ran",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T18:30:00+05:30",
+   "etaAt": "2026-12-26T19:00:00+05:30",
    "step": 1,
    "stepState": "fixing",
    "round": "Round 2"
