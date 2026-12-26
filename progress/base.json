@@ -881,13 +881,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The new tests are written: 16 of 23 fail on the old code, all pass now.",
-   "stageNote": "The new tests are written: 16 of 23 fail on the old code, all pass now.",
+   "note": "The reader, the refresh and the texts are changed.",
+   "stageNote": "The reader, the refresh and the texts are changed.",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "building"
   },
   {
