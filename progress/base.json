@@ -409,9 +409,9 @@
     },
     "3b Connect steps": {
      "id": "settings-3b",
-     "s": "review",
-     "note": "All six faults fixed; the check takes the next free agent",
-     "etaAt": "2026-12-27T05:15:00+05:30"
+     "s": "fixing",
+     "note": "Adding a list to a system that is on becomes its own small path",
+     "etaAt": "2026-12-27T05:30:00+05:30"
     },
     "7c Corrections": {
      "id": "settings-7c",
