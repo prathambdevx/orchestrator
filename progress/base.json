@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:08 PM IST",
+ "updated": "26/12, 4:09 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Saving: every fix is checked again; the reviewers can read it.",
+   "stageNote": "Code, round 3: the last fixes are read",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "review",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,13 +386,13 @@
    "reviews": [
     "Saving round 2, reading started"
    ],
-   "state": "fixing",
-   "note": "Saving: every fix is checked again; the reviewers can read it.",
+   "state": "review",
+   "note": "Code, round 3: the last fixes are read",
    "round": "Saving round 2, reading started",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T19:30:00+05:30",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "review"
   },
   {
    "id": "teach-without-learn",
