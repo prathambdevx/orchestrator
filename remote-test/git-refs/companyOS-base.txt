@@ -1,0 +1,5 @@
+# commits and tags that Base tests read from git history (sent as depth-1 snapshots)
+cf706db8
+da4f2e99
+fc93353
+v0.3.19

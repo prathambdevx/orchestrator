@@ -30,7 +30,7 @@ cat > /etc/systemd/system/remote-test-clean.service <<'U'
 Description=remote-test: remove job folders left by a stop
 [Service]
 Type=oneshot
-ExecStart=/bin/sh -c 'rm -rf /srv/jobs/*'
+ExecStart=/bin/sh -c 'rm -rf /srv/jobs/* /srv/cache/homes/*'
 [Install]
 WantedBy=multi-user.target
 U
@@ -56,7 +56,7 @@ iptables -C OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT 2>/d
 systemctl restart ssh || true
 apt-get update
 apt-get install -y git curl unzip zip jq build-essential python3 python3-venv python3-pip \
-  openjdk-11-jdk-headless openjdk-17-jdk-headless maven ca-certificates iptables-persistent bubblewrap
+  openjdk-11-jdk-headless openjdk-17-jdk-headless maven ca-certificates iptables-persistent bubblewrap socat
 netfilter-persistent save
 update-alternatives --set java /usr/lib/jvm/java-11-openjdk-amd64/bin/java || true
 curl -fsSL https://deb.nodesource.com/setup_22.x | bash -

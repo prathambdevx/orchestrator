@@ -16,6 +16,7 @@ import shlex
 import subprocess
 import sys
 import tarfile
+import tempfile
 import time
 import uuid
 
@@ -83,6 +84,10 @@ def _has_head(root):
     return subprocess.run(["git", "-C", root, "rev-parse", "--verify", "-q", "HEAD"], capture_output=True).returncode == 0
 
 
+class KeyLike(Exception):
+    """A changed or new file holds a key-like value: the run stops, so a test file never goes missing silently."""
+
+
 def pick_files(root):
     """Tracked files (already on the git host) plus untracked files that git does not ignore. Untracked files with a
     denied name or a key-looking body are left out; tracked ones are kept (tests often have fake-secret fixtures)."""
@@ -91,7 +96,7 @@ def pick_files(root):
     changed = {x for x in git(root, "diff", "--name-only", "-z", "HEAD").split(b"\0") if x} if _has_head(root) else set()
     tracked -= changed
     out = git(root, "ls-files", "-co", "--exclude-standard", "-z").split(b"\0")
-    keep, skipped, total = [], [], 0
+    keep, skipped, keyed, total = [], [], [], 0
     for raw in out:
         if not raw:
             continue
@@ -115,13 +120,55 @@ def pick_files(root):
         if not is_tracked:
             with open(full, "rb") as f:
                 if KEY_RE.search(f.read(8 * 1024 * 1024)):
-                    skipped.append(rel)
+                    keyed.append(rel)
                     continue
         total += size
         keep.append(rel)
+    if keyed:
+        raise KeyLike(", ".join(keyed[:8]))
     if total > MAX_TOTAL:
         raise SystemExit(f"[remote-test] repo is {total >> 20} MB after filtering; limit is {MAX_TOTAL >> 20} MB")
     return keep, skipped
+
+
+def history_snapshot(root, dest):
+    """For a repo with git-refs/<repo>.txt: a shallow bare repo in dest (HEAD, origin/main, the listed commits and tags).
+    Returns {"head": sha, "origin": sha} for the server to check out, or None."""
+    listing = os.path.join(os.path.dirname(SHARD), "git-refs", os.path.basename(root) + ".txt")
+    if not os.path.exists(listing):
+        return None
+    if not _has_head(root):
+        return None
+    specs = []
+    with open(listing) as f:
+        for name in (x.strip() for x in f):
+            if not name or name.startswith("#"):
+                continue
+            tag = subprocess.run(["git", "-C", root, "rev-parse", "-q", "--verify", f"refs/tags/{name}"], capture_output=True)
+            if tag.returncode == 0:
+                specs.append(f"refs/tags/{name}:refs/tags/{name}")
+                continue
+            sha = subprocess.run(["git", "-C", root, "rev-parse", "-q", "--verify", f"{name}^{{commit}}"], capture_output=True, text=True)
+            if sha.returncode == 0:
+                specs.append(f"{sha.stdout.strip()}:refs/rt/{name}")
+            else:
+                log(f"git history: {name} is not in this clone; tests that read it will fail")
+    subprocess.run(["git", "init", "-q", "--bare", dest], check=True, capture_output=True)
+    def fetch(depth, *what):
+        subprocess.run(["git", "-C", dest, "fetch", "-q", f"--depth={depth}", "--no-tags", "file://" + os.path.abspath(root), *what],
+                       check=True, capture_output=True)
+
+    if specs:
+        fetch(1, *specs)
+    refs = {"head": git(root, "rev-parse", "HEAD").decode().strip()}
+    main = subprocess.run(["git", "-C", root, "rev-parse", "-q", "--verify", "refs/remotes/origin/main"], capture_output=True, text=True)
+    ahead = 0
+    if main.returncode == 0:
+        refs["origin"] = main.stdout.strip()
+        ahead = int(git(root, "rev-list", "--count", f"{refs['origin']}..HEAD").decode())
+        fetch(2, f"{refs['origin']}:refs/rt/origin")
+    fetch(ahead + 2, f"{refs['head']}:refs/rt/head")  # the branch's own commits plus the parent the baseline gates compare with
+    return refs
 
 
 def make_tar(root, files, with_shard=False):
@@ -129,6 +176,17 @@ def make_tar(root, files, with_shard=False):
     with tarfile.open(fileobj=buf, mode="w:gz", compresslevel=5) as tar:
         for rel in files:
             tar.add(os.path.join(root, rel), arcname=rel, recursive=False)
+        with tempfile.TemporaryDirectory() as tmp:
+            refs = history_snapshot(root, os.path.join(tmp, "git"))
+            if refs:
+                tar.add(os.path.join(tmp, "git"), arcname=".remote-test/git")
+                sent = set(files)
+                tracked = [x for x in git(root, "ls-files", "-z").split(b"\0") if x.decode("utf-8", "surrogateescape") in sent]
+                extra = {"tracked": b"".join(x + b"\0" for x in tracked), **{k: v.encode() for k, v in refs.items()}}
+                for name, data in extra.items():
+                    info = tarfile.TarInfo(f".remote-test/{name}")
+                    info.size = len(data)
+                    tar.addfile(info, io.BytesIO(data))
         if with_shard:
             tar.add(SHARD, arcname=".remote-test/shard_test.py", recursive=False)
             timings = os.path.join(os.path.dirname(SHARD), "timings", os.path.basename(root) + ".json")
@@ -260,7 +318,12 @@ def run(argv=None):
         log("BSC repos are not allowed on this server (config allow_bsc=false)")
         return unavailable("BSC repo") if a.fallback_local else EX_REFUSED
     rel_cwd = os.path.relpath(os.path.realpath(a.repo), os.path.realpath(root))
-    files, skipped = pick_files(root)
+    try:
+        files, skipped = pick_files(root)
+    except KeyLike as e:
+        log(f"refused: these changed or new files hold a key-like value and would be missing on the server: {e}. "
+            "Commit them (committed files are copied), remove the value, or run on the Mac")
+        return EX_REFUSED
     if skipped:
         log(f"left out {len(skipped)} file(s) (secrets, big or outside the repo): {', '.join(skipped[:8])}{' ...' if len(skipped) > 8 else ''}")
     if a.dry_run:

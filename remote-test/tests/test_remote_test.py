@@ -26,7 +26,7 @@ class PickFiles(unittest.TestCase):
         sh(self.d, "git", "add", "src/a.ts", "src/fixtures/.env.example", ".gitignore", "tracked_secret.pem")
         # untracked, not ignored
         open(os.path.join(self.d, ".env"), "w").write("REAL=secret")
-        open(os.path.join(self.d, "notes.txt"), "w").write("token ghp_" + "a" * 36)
+        open(os.path.join(self.d, "notes.csv"), "w").write("a,b")
         open(os.path.join(self.d, "new.ts"), "w").write("export const x = 1")
         os.makedirs(os.path.join(self.d, ".claude"))
         open(os.path.join(self.d, ".claude", "settings.local.json"), "w").write("{}")
@@ -38,10 +38,44 @@ class PickFiles(unittest.TestCase):
         self.assertIn("src/fixtures/.env.example", keep)  # tracked: already on the git host
         self.assertIn("tracked_secret.pem", keep)
         self.assertNotIn("ignored.txt", keep)
-        for bad in (".env", "notes.txt"):
+        for bad in (".env", "notes.csv"):
             self.assertNotIn(bad, keep)
             self.assertIn(bad, skipped)
         self.assertNotIn(".claude/settings.local.json", keep)  # left out by the deny list or the global gitignore
+
+    def test_key_like_value_in_a_new_file_stops_the_run(self):
+        open(os.path.join(self.d, "new.test.ts"), "w").write("token ghp_" + "a" * 36)
+        with self.assertRaises(rt.KeyLike) as e:
+            rt.pick_files(self.d)
+        self.assertIn("new.test.ts", str(e.exception))
+        self.assertNotIn("ghp_", str(e.exception))
+
+    def test_history_snapshot_reaches_the_server_copy(self):
+        import io, tarfile
+        sh(self.d, "git", "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "one")
+        sh(self.d, "git", "tag", "v1")
+        first = rt.git(self.d, "rev-parse", "HEAD").decode().strip()
+        refs = os.path.join(os.path.dirname(rt.SHARD), "git-refs", os.path.basename(self.d) + ".txt")
+        open(refs, "w").write(f"{first[:8]}\nv1\n")
+        try:
+            keep, _ = rt.pick_files(self.d)
+            out = tempfile.mkdtemp()
+            tarfile.open(fileobj=io.BytesIO(rt.make_tar(self.d, keep)), mode="r:gz").extractall(out, filter="data")
+        finally:
+            os.remove(refs)
+        job = open(os.path.join(os.path.dirname(rt.SHARD), "server", "job.sh")).read()
+        setup = job[job.index('if [ -d "$DIR/checkout/.remote-test/git" ]'):job.index('WD="$DIR/checkout/$CWD"')]
+        os.rename(out, out + "-checkout")
+        os.makedirs(out)
+        os.rename(out + "-checkout", os.path.join(out, "checkout"))
+        subprocess.run(["bash", "-c", setup], env=dict(os.environ, DIR=out), check=True, capture_output=True)
+        co = os.path.join(out, "checkout")
+        self.assertEqual(rt.git(co, "cat-file", "-t", first).strip(), b"commit")
+        self.assertEqual(rt.git(co, "rev-parse", "v1").decode().strip(), first)
+        self.assertEqual(rt.git(co, "rev-parse", "HEAD").decode().strip(), first)
+        self.assertEqual(rt.git(co, "diff", "--cached", "--name-only"), b"")
+        self.assertIn(b"src/a.ts", rt.git(co, "ls-files"))
+        self.assertNotIn(b"new.ts", rt.git(co, "ls-files"))
 
     def test_symlink_outside_repo_left_out(self):
         os.symlink("/etc/hosts", os.path.join(self.d, "link_out"))
