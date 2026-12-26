@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:43 AM IST",
+ "updated": "27/12, 12:51 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing: slice 1, S3, S6, S7, maintenance; S8 fixed; S9 building",
+   "stageNote": "Fixing: slice 1, S3, S7, maintenance; S8 re-check; S6 fixed; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing: slice 1, S3, S6, S7, maintenance; S8 fixed; S9 building",
+   "note": "Fixing: slice 1, S3, S7, maintenance; S8 re-check; S6 fixed; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -614,8 +614,8 @@
      "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
-     "s": "fixing",
-     "note": "Re-check found 1 more fault; fixing. About 27/12 3 AM"
+     "s": "waiting",
+     "note": "waits for: a free reviewer (faults fixed; sign-off next). About 27/12 3 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "fixing",
@@ -626,8 +626,8 @@
      "note": "Fixing 6 review faults. About 27/12 2 AM"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "waiting",
-     "note": "waits for: a free reviewer (faults fixed). About 27/12 3 AM"
+     "s": "review",
+     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
     },
     "S9 It corrects itself": {
      "s": "building",
