@@ -951,9 +951,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Server checks pass; the simulated run against main is running",
-   "stageNote": "Server checks pass; the simulated run against main is running",
+   "state": "review",
+   "note": "Server checks pass; the reviewer checks the fixes",
+   "stageNote": "Server checks pass; the reviewer checks the fixes",
    "issues": [],
    "reviews": [
     "Round 2"
