@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:19 AM IST",
+ "updated": "26/12, 6:22 AM IST",
  "release": "v0.3.43 is live. 15 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -316,22 +316,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "One common rule for all cases being built",
+   "stageNote": "Only the fixes, with final checks",
    "issues": [
     {
      "n": 630,
      "t": "Re-check and tell the store",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 3: fixing 3 harmful, 3 minor (all rare)"
+    "Review round 4"
    ],
-   "state": "fixing",
-   "note": "One common rule for all cases being built",
-   "etaAt": "2026-12-26T06:30:00+05:30",
-   "round": "Review round 3: fixing 3 harmful, 3 minor (all rare)"
+   "state": "review",
+   "note": "Only the fixes, with final checks",
+   "etaAt": "2026-12-26T07:30:00+05:30",
+   "round": "Review round 4"
   },
   {
    "id": "creds-hang-words",
