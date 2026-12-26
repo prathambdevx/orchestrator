@@ -669,14 +669,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 3: not yet, a shared secret can still be lost.",
+   "stageNote": "Third review found one common cause (two logins in one secret). Planned again: one guarded write for all",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: how each system gets connected",
      "title": "Settings from Slack: how each system gets connected",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
@@ -684,11 +684,11 @@
    "reviews": [
     "Round 3"
    ],
-   "state": "review",
-   "note": "Code, round 3: not yet, a shared secret can still be lost.",
+   "state": "fixing",
+   "note": "Third review found one common cause (two logins in one secret). Planned again: one guarded write for all",
    "round": "Round 3",
    "title": "Settings from Slack: how each system gets connected",
-   "etaAt": "2026-12-26T18:00:00+05:30",
+   "etaAt": "2026-12-26T19:30:00+05:30",
    "step": 3,
    "stepState": "review"
   },
