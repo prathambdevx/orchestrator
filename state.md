@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 8:51 PM IST.
+Last update: 26/12/2026, 8:52 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -40,12 +40,11 @@ Last update: 26/12/2026, 8:51 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 194 | Release with the main settings parts only | Base | 'Settings from Slack' has parts not started yet: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson (this includes your answer on teachers taking back rules). They need about 10 more hours, which moves the release to about 27/12 morning. Release with saving, reading, connect states and teams, and put the rest in the release after? | Yes, rest in the release after | Base | the release time | *Yes, release the main parts // No, wait for all parts |
 | 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 205 | URGENT: merge sizing-module PR #829 | Darzi | May sizing-module PR #829 be merged to master? It fixes the paid BSC Juhu order that cannot sync (IND-477035) and 'Add Size' at the till: a size saved twice no longer fails, and no rows are deleted. Merging releases to prod by itself. Master build passed; Darzi's own review OK with 4 minor findings; the order-sync path has a unit test only. https://bitbucket.org/bsctech/sizing-module/pull-requests/829 | Yes | Darzi | a paid order and the till | *Yes, merge // No |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
-| 208 | 0.3.45: wait for smart alerts? | Base | With the first two smart alert parts the release can be ready about 6:00 AM on 27/12 (if the second passes its check at 2 AM); without them about 4:00 AM. The first part is not good enough alone. Wait the extra 2 hours? | Yes, wait: only 2 hours | Base | the release time | *Wait for the two alert parts // Release without smart alerts |
+| 209 | Settings parts: include them all now? | Base | The release now waits for all smart alerts (about 6 PM on 27/12). The remaining 'settings from Slack' parts need about 10 hours, so they fit before that: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson. Build them into this release? | Yes, include them | Base | nothing yet | *Yes, include them all // No, next release |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -294,6 +293,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:14 PM | One release | "Told Base at 4:12 PM: release all current work together in the next release (as Base reported)" | No separate 0.3.44; wait for all parts in main, then his 'release'. |
 | 26/12, 4:22 PM | Opening sessions for speed | "'yes to finish work faster you are allowed to start another session, its job as orch to decide how to finish work faster' (page, 26/12)" | The Orchestrator may open a session when it speeds up work, within the Mac limits. |
 | 26/12, 8:51 PM | Parallel work | "'whenever any work can start parallely any slice can start do not wait' (page, 26/12; he had said it before)" | Every part that can start, starts; a wait needs a named dependency. I check this on each report. |
+| 26/12, 8:52 PM | Release timing | "'we will release when entire alerts module is done' (page, 26/12)" | 0.3.45 waits for all of #636, about 6 PM 27/12. |
 
 Answers I gave (my reading, not his words):
 
@@ -438,6 +438,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:50 PM | Base | 0.3.45 estimate ~4 AM without alerts | With smart alerts not before ~10 AM. 196 closed by Base and Darzi: 191 already says plain facts are learned alone. #660 is question 199. (Withdrawn: question 196.) |
 | 26/12, 8:51 PM | Base | Release estimate updated | With the two alert parts about 6 AM on 27/12 (if S3 passes at 2 AM); without about 4 AM. (Withdrawn: question 197.) |
 | 26/12, 8:51 PM | Base | Parallel rule | Sent to all running sessions and added to team rules and CLAUDE.md. |
+| 26/12, 8:52 PM | Base | Release waits for all of smart alerts | His call: release when the entire alerts work (#636) is done, about 6 PM on 27/12. Told Base and Base Alerts. (Withdrawn: question 208.) (Withdrawn: question 194.) |
 
 ## Heavy jobs
 
