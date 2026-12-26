@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 1:24 AM IST",
+ "updated": "27/12, 1:28 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -38,22 +38,21 @@
    "name": "The nightly exam reads only what it needs",
    "branch": "fix/exam-prompt-size",
    "level": "L3",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Recheck passed but for two rare untrue lines",
-   "stageNote": "Recheck passed but for two rare untrue lines",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 1:27 AM; first real night tonight",
+   "stageNote": "Live since 1:27 AM; first real night tonight",
    "issues": [
     {
      "n": 1,
      "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
-     "s": "fixing",
+     "s": "merged",
      "url": "#"
     }
    ],
    "confidence": [],
-   "reviews": [],
-   "etaAt": "2026-12-27T01:55:00+05:30"
+   "reviews": []
   },
   {
    "id": "coupon-refresh",
