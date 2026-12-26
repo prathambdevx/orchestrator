@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:42 PM IST",
+ "updated": "26/12, 5:46 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -880,15 +880,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built. In a replay one backend went from 0 to 28 free reads. Code review runs, security review next",
-   "stageNote": "Built. In a replay one backend went from 0 to 28 free reads. Code review runs, security review next",
+   "state": "fixing",
+   "note": "Review: 6 ways a changing call could become free in special code. The rule is being fixed: anything unclear waits",
+   "stageNote": "Review: 6 ways a changing call could become free in special code. The rule is being fixed: anything unclear waits",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T21:00:00+05:30",
+   "etaAt": "2026-12-26T22:30:00+05:30",
    "step": 5,
    "stepState": "building",
    "round": "Round 1"
