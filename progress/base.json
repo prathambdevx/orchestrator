@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:36 AM IST",
+ "updated": "26/12, 11:10 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -398,26 +398,26 @@
    "branch": "feat/teach-without-learn",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "First of two documents could be lost; being fixed. Next release",
+   "stage": "Sign-off",
+   "stageNote": "All fixes done; final review by a fresh reviewer; next release",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
      "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files",
-     "s": "fixing",
+     "s": "signoff",
      "url": ""
     }
    ],
    "confidence": [],
    "reviews": [
-    "Code review round 2: fixing 1"
+    "Review round 3 (final)"
    ],
-   "state": "fixing",
-   "note": "First of two documents could be lost; being fixed. Next release",
-   "etaAt": "2026-12-26T12:00:00+05:30",
-   "round": "Code review round 2: fixing 1",
+   "state": "signoff",
+   "note": "All fixes done; final review by a fresh reviewer; next release",
+   "etaAt": "2026-12-26T12:15:00+05:30",
+   "round": "Review round 3 (final)",
    "title": "Teachers can teach anywhere without writing learn, also with PDF, md and Word files"
   },
   {
