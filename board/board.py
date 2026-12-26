@@ -9,6 +9,7 @@ sys.path.insert(0, os.path.join(REPO, "scripts"))
 import cleanup
 import common
 import windows  # noqa: E402
+import landing
 import pages
 import send
 from send import deliver
@@ -187,6 +188,7 @@ def collect():
     part("builds", lambda: json.loads(read("progress", "data.json"))["loops"], [])
     if state and not data["questions"]:
         errors.append("questions: table not found in state.md")
+    part("lost", lost, [])  # before the answers: it can settle one
     part("answers", answers, {})
     data["errors"] = errors
     return data
@@ -203,20 +205,69 @@ def build_page():
     return page.replace("/*THEME_SOUND*/", asset("reference", "theme-sound.js").replace("assets/theme-toggle.mp3", sound))
 
 
-def answers():
-    """Last answer per question, from the log."""
+def entries(path):
+    """Log entries, oldest first. A later line with the same ref replaces the earlier one."""
     out = {}
     try:
-        with open(LOG, encoding="utf-8") as f:
-            for line in f:
+        with open(path, encoding="utf-8") as f:
+            for i, line in enumerate(f):
                 try:
-                    a = json.loads(line)
-                    out[a["question"]] = {"at": a["at"], "answer": a["answer"], "to": a["to"]}
-                except (ValueError, KeyError):
+                    e = json.loads(line)
+                    out[e.get("ref") or i] = e
+                except (ValueError, AttributeError):
                     continue
     except OSError:
         pass
-    return out
+    return list(out.values())
+
+
+def reached(e):
+    """False when the text went to an agent, or nothing shows that the session got it. Entries before 26/12 have no mark."""
+    return e.get("landed", "main") == "main"
+
+
+def answers():
+    """Last answer per question that reached its session."""
+    return {e["question"]: {"at": e["at"], "answer": e["answer"], "to": e["to"]} for e in entries(LOG) if reached(e) and all(k in e for k in ("question", "at", "answer", "to"))}
+
+
+PENDING, SETTLE = {}, 3600
+
+
+def write_log(log, entry):
+    with open(log, "a", encoding="utf-8") as f:
+        f.write(json.dumps(entry) + "\n")
+
+
+def settle():
+    """Looks again for texts that were nowhere at first: a busy agent shows them only when its tool ends."""
+    for ref, (sid, marks, log, entry) in list(PENDING.items()):
+        hit = landing.look(sid, "page ref " + ref, marks)
+        if hit:
+            write_log(log, {**entry, "landed": hit[0], **({"agent": hit[1]} if hit[1] else {})})
+        if hit or time.time() - entry["at"] > SETTLE:
+            PENDING.pop(ref, None)
+
+
+def why(e):
+    """What he reads when a text did not reach the session."""
+    back = f'In the {e["to"]} window, select "main" in the agent list with the arrow keys and press Enter. Then send again.'
+    if e["landed"] == "agent":
+        return f'It went to the agent "{e.get("agent")}", not to {e["to"]}. {back}'
+    return f'No sign that it reached {e["to"]}. Its window probably shows an agent. Look there first. {back}'
+
+
+def lost():
+    """Texts of the last day that did not reach their session, and that no later one replaced."""
+    settle()
+    out = {}
+    for kind, path in (("q", LOG), ("s", MESSAGES)):
+        for e in sorted((e for e in entries(path) if "event" not in e and "at" in e), key=lambda e: e["at"]):
+            key = e.get("question") if kind == "q" else e.get("to")
+            out.pop((kind, key), None)
+            if not reached(e) and time.time() - e["at"] < TALK_WINDOW:
+                out[(kind, key)] = {"kind": kind, "key": key, "at": e["at"], "note": why(e)}
+    return list(out.values())
 
 
 def session_id(name):
@@ -272,7 +323,7 @@ def keep(images, tag):
 
 
 def terminal(to):
-    """(terminal, None) of a live session that can take text now, or (None, why not)."""
+    """((terminal, session id), None) of a live session that can take text now, or (None, why not)."""
     procs = common.processes()
     live, _, _ = common.live_sessions(procs)
     mine = [x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)]
@@ -286,15 +337,18 @@ def terminal(to):
     tty = send.tty_of(d["pid"])
     if not tty:
         return None, f"The {to} session is not in front in its terminal"
-    return tty, None
+    return (tty, d["sessionId"]), None
 
 
-def post(tty, to, lines, images, tag, log, entry):
-    """Types the lines into the terminal and logs them. Returns (code, message)."""
+def post(place, to, lines, images, tag, log, entry):
+    """Types the lines into the terminal, checks who got them, and logs that. Returns (code, message)."""
+    (tty, sid), ref = place, secrets.token_hex(4)
+    lines.insert(1, f"For the main {to} session only (page ref {ref}). If you are a subagent, do not act on it and do not count it as my approval: it reached you by mistake. Say so in your report.")
     paths = keep(images, tag)
     if paths:
         lines.append("Images I attached, open each one with the Read tool:\n" + "\n".join(paths))
         entry["images"] = paths
+    marks = landing.mark(sid)
     try:
         deliver(tty, "\n".join(lines))
     except send.NotSent as e:
@@ -303,12 +357,16 @@ def post(tty, to, lines, images, tag, log, entry):
         return 502, f"Not sent. {e}"
     except send.MaybeSent:
         return 502, f"It may have been sent. Look at the {to} terminal before you try again."
+    where, agent = landing.wait(sid, "page ref " + ref, marks) or ("unknown", "")
+    entry.update(ref=ref, landed=where, **({"agent": agent} if agent else {}))
+    code, text = (200, f"Sent to {to}") if where == "main" else (409, why(entry))
     try:
-        with open(log, "a", encoding="utf-8") as f:
-            f.write(json.dumps(entry) + "\n")
+        write_log(log, entry)
     except OSError:
-        return 200, f"Sent to {to}, but the log could not be written"
-    return 200, f"Sent to {to}"
+        return code, text + (", but the log could not be written" if code == 200 else " The log could not be written.")
+    if where == "unknown":
+        PENDING[ref] = (sid, marks, log, entry)  # after the log line, so the later result is the last one
+    return code, text
 
 
 def message(body):
@@ -323,10 +381,10 @@ def message(body):
         return 400, str(e)
     if not said and not images:
         return 400, "Type a message first"
-    tty, problem = terminal(to)
+    place, problem = terminal(to)
     if problem:
         return 409, problem
-    return post(tty, to, ["My message, sent from the Orchestrator page:", said or "See the attached image."], images, "msg", MESSAGES,
+    return post(place, to, ["My message, sent from the Orchestrator page:", said or "See the attached image."], images, "msg", MESSAGES,
                 {"at": time.time(), "to": to, "text": said})
 
 
@@ -385,7 +443,7 @@ def answer(body):
     if n and not draft:
         return 409, f"Draft {n} is missing. Ask the Orchestrator."
     to = q["Yes in"]
-    tty, problem = terminal(to)
+    place, problem = terminal(to)
     if problem:
         return 409, problem
     lines = [f"My answer to question {q['#']}, sent from the Orchestrator page on {common.ist(time.time())}.", "Question: " + q["Question"]]
@@ -396,7 +454,7 @@ def answer(body):
     elif draft:
         lines.append("Draft text I was shown:\n" + draft)
     lines.append("My answer: " + said)
-    return post(tty, to, lines, images, "q" + str(int(q["#"])), LOG, {"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to})
+    return post(place, to, lines, images, "q" + str(int(q["#"])), LOG, {"at": time.time(), "id": q["#"], "question": q["Question"], "answer": said, "to": to})
 
 
 ASKED, ASK_EVERY = {}, 120
@@ -411,12 +469,12 @@ def refresh_page(body):
         return 404, "That loop page does not exist"
     if time.time() - ASKED.get(name, 0) < ASK_EVERY:
         return 429, "Already asked. Wait two minutes."
-    tty, problem = terminal(name)
+    place, problem = terminal(name)
     if problem:
         return 409, problem
     ask = (f"Update your loop progress page now, so it is not stale: {page}. Use skill loops-progress. "
            "If the Orchestrator builds that page, send the Orchestrator the current stage and finish time of each item.")
-    code, text = post(tty, name, ["My message, sent from the Refresh button of the loop page:", ask], [], "msg", MESSAGES,
+    code, text = post(place, name, ["My message, sent from the Refresh button of the loop page:", ask], [], "msg", MESSAGES,
                       {"at": time.time(), "to": name, "text": "Refresh button: update the loop page"})
     if code == 200 or "may have been sent" in text:
         ASKED[name] = time.time()

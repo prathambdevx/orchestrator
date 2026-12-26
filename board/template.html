@@ -107,6 +107,8 @@ const SESSION = { "Inventory": "Eshopbox Inventory" };
 const STAGE = { planning: ["Not started", ""], building: ["Building", "t"], built: ["Built", "t"], review: ["In review", "a"], fixing: ["Fixing review findings", "a"], signoff: ["Final sign-off", "t"], signed: ["Signed off", "g"], merged: ["Merged", "g"], invalid: ["Not valid", ""] };
 let showDone = false; try { showDone = localStorage.getItem("showDone") === "1" } catch (e) {}
 const typed = {}, sent = (q) => (D.answers || {})[q["Question"]];
+// A text that went to an agent instead of the session.
+const lost = (kind, key) => (D.lost || []).find((x) => x.kind === kind && x.key === key), lostNote = (x) => x ? `<p class="lbl">Not delivered · ${ago(x.at)} ago</p><p class="txt" style="color:var(--red)">${esc(x.note)}</p>` : "";
 let D = null, filter = "All", openKey = null, lastFocus = null;
 
 const count = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
@@ -139,7 +141,7 @@ let broken = [];
 function draw() {
   broken = [];
   const boss = D.sessions.find((s) => s.name === "Orchestrator"), team = D.sessions.filter((s) => s !== boss);
-  const node = (s, lb) => { const [t, c] = state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}" data-win="show" data-name="${esc(s.name)}" title="${s.live ? "Go to its window" : "Open its window"}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
+  const node = (s, lb) => { const [t, c] = lost("s", s.name) ? ["Message not delivered", "r"] : state(s); return `<button class="node" data-open="s:${esc(s.name)}"><span class="lb ${c === "t" ? "on" : ""}" data-win="show" data-name="${esc(s.name)}" title="${s.live ? "Go to its window" : "Open its window"}">${lb}</span><div class="rt"><div class="rn">${esc(s.name)}</div><div class="rs ${c}">${esc(t)}</div></div></button>`; };
   put("boss", node(boss || { name: "Orchestrator", live: false, agents: [] }, ICON.hub));
   put("nodes", team.map((s) => node(s, SHORT[s.name] || esc(s.name.slice(0, 2).toUpperCase()))).join(""));
   // Past about ten sessions the row scrolls sideways, so a card never gets too narrow to read.
@@ -158,7 +160,7 @@ function draw() {
     groups.map(([g, c, list]) => { const done = g === "Answered", pill = `<span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span>`, n = `<span class="age">${count(list.length, "question")}</span>`;
       return (done ? `<h3 class="ghead"><button class="gtog" data-done aria-expanded="${showDone}"><span class="chev" aria-hidden="true">${showDone ? "▾" : "▸"}</span>${pill}${n}</button></h3>` : `<h3 class="ghead">${pill}${n}</h3>`) +
       `<div class="rows"${done && !showDone ? " hidden" : ""}>` +
-      list.map((q) => row("q:" + q["#"], q["#"], title(q), q["Session"], "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
+      list.map((q) => row("q:" + q["#"], q["#"], title(q), lost("q", q["Question"]) ? "Not delivered" : q["Session"], lost("q", q["Question"]) ? "r" : "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
 
   part("Mac health", () => drawMac(D.mac, team, D.usage));
 
@@ -317,7 +319,7 @@ function content(key) {
     const facts = s.live ? [["Address", s.address], ["Folder", s.cwd], ["CPU and memory", `${s.cpu}% · ${s.gb} GB`], ["Heavy jobs", s.jobs.join(", ") || "None"], ["Talked with", talked(s)], ["Status changed", s.since ? ago(s.since) + " ago" : ""]] : [["Status", "Not running " + s.why]];
     const mine = D.questions.filter((q) => (SESSION[q["Session"]] || q["Session"]) === id);
     return { ic: "hub", t: s.name, sub: state(s)[0], body:
-      replies(s) +
+      lostNote(lost("s", s.name)) + replies(s) +
       (s.agents?.length ? `<p class="lbl">Agents active in the last 10 minutes</p>${s.agents.map((a) => `<div class="rw"><span class="lb on">${esc((a.type || "A").slice(0, 2).toUpperCase())}</span><div class="rt"><div class="rn">${esc(a.name)}</div><div class="rs">${esc(a.type)}</div></div></div>`).join("")}` : "") +
       (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") + files(s) +
       s.summary.filter((x) => !/^Waits for Pratham/.test(x.k)).map((x) => field(esc(plain(x.k)), x.v)).join("") +
@@ -327,7 +329,7 @@ function content(key) {
   if (k === "q") {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
     const dn = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
-    return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
+    return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: lostNote(lost("q", q["Question"])) + (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
       field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
       (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
       foot: reply(id, choices(q).length ? "Or type your own answer" : "Type an answer", q["Yes in"]) };
@@ -418,9 +420,9 @@ function cleanView() {
   return { ic: "mac", t: "Disk cleanup", sub: C.running ? (C.other ? "A cleanup started outside this page is running" : C.dry ? "Preview running, nothing is deleted" : "Cleaning now") : done ? (C.dry ? "Preview finished, nothing was deleted" : "Finished") : `${D.mac ? D.mac.disk.toFixed(1) + " GB free now" : ""}`, body: steps,
     foot: `<span class="note">${C.running ? "You can close this panel. It keeps running." : "Preview shows the list first and deletes nothing."}</span><button class="btn" data-clean="dry" ${C.running ? "disabled" : ""}>Preview</button><button class="btn pri" data-clean="go" ${C.running ? "disabled" : ""}>Clean now</button>` };
 }
-function toast(text) {
+function toast(text, ms = 5000) {
   $("toast").firstElementChild.textContent = text; $("toast").classList.add("on");
-  clearTimeout(toast.t); toast.t = setTimeout(() => $("toast").classList.remove("on"), 5000);
+  clearTimeout(toast.t); toast.t = setTimeout(() => $("toast").classList.remove("on"), ms);
 }
 let sending = false, asked = null, holdUntil = 0;
 // What he is looking at. An answer carries this copy, so the server can refuse when anything changed.
@@ -441,7 +443,7 @@ async function sendAnswer(id, text, yes) {
   } catch (e) {}
   sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
   if (ok) { delete typed[id]; delete picked[id]; delete images[id]; $("say").value = ""; }
-  const y = scrollY; toast(message); await load();
+  const y = scrollY; toast(message, ok ? 5000 : 15000); await load();
   if (ok) close();
   scrollTo({ top: y, behavior: "instant" });
 }

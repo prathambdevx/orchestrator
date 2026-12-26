@@ -2,7 +2,7 @@
 import base64, http.client, json, os, sys, tempfile, threading, unittest
 
 TMP = tempfile.mkdtemp()
-os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP, BOARD_MESSAGES=os.path.join(TMP, "messages.jsonl"), MON_SESSIONS_CONFIG=os.path.join(TMP, "sessions.json"))
+os.environ.update(BOARD_ROOT=TMP, BOARD_LOG=os.path.join(TMP, "answers.jsonl"), BOARD_PORT="4399", BOARD_KEY=os.path.join(TMP, "key"), BOARD_JOB=os.path.join(TMP, "job.json"), BOARD_IMAGES=os.path.join(TMP, "images"), BOARD_PAGES=TMP, BOARD_MESSAGES=os.path.join(TMP, "messages.jsonl"), MON_SESSIONS_CONFIG=os.path.join(TMP, "sessions.json"), MON_PROJECTS_DIR=os.path.join(TMP, "projects"))
 with open(os.environ["MON_SESSIONS_CONFIG"], "w") as f:
     json.dump({"sessions": [{"name": n, "sessionId": "id-" + n, "repos": [], "worktreePrefixes": []} for n in ("Eshopbox", "Eshopbox Inventory", "Darzi", "Base")]}, f)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -27,6 +27,19 @@ STATE = """## Questions held for Pratham
 TTY_OF = send.tty_of
 
 
+def write(sid, record, agent=None):
+    """Adds one record to a fake transcript, in the real folder layout: <project>/<sid>.jsonl and <project>/<sid>/subagents/agent-<id>.jsonl."""
+    folder = os.path.join(TMP, "projects", "-repo", *([sid, "subagents"] if agent else []))
+    os.makedirs(folder, exist_ok=True)
+    with open(os.path.join(folder, f"agent-{agent}.jsonl" if agent else sid + ".jsonl"), "a") as f:
+        f.write(json.dumps({"timestamp": "2026-12-26T07:30:28.531Z", "sessionId": sid, "isSidechain": bool(agent), **record}) + "\n")
+
+
+def typed(text):
+    """What an idle main session writes for a text typed into its prompt."""
+    return {"type": "user", "message": {"role": "user", "content": text}, "origin": {"kind": "human"}, "promptSource": "typed"}
+
+
 class Board(unittest.TestCase):
     def setUp(self):
         with open(os.path.join(TMP, "state.md"), "w") as f:
@@ -35,7 +48,8 @@ class Board(unittest.TestCase):
             os.remove(board.LOG)
         self.sent, self.status = [], "idle"
         ids = {s["name"]: s["sessionId"] for s in board.common.config()["sessions"]}
-        board.deliver = lambda tty, text: self.sent.append((tty, text))
+        by_tty = {"/dev/ttys4": ids["Darzi"], "/dev/ttys5": ids["Eshopbox Inventory"]}
+        board.deliver = lambda tty, text: (self.sent.append((tty, text)), write(by_tty[tty], typed(text)))
         board.send.tty_of = lambda pid: f"/dev/ttys{pid}"
         board.common.processes = lambda: {}
         board.common.live_sessions = lambda p: ({ids["Darzi"]: {"pid": 4, "status": self.status, "sessionId": ids["Darzi"]},
@@ -103,7 +117,8 @@ class Board(unittest.TestCase):
 
     def test_message_goes_to_the_named_session_only(self):
         self.assertEqual(board.message({"to": "Darzi", "text": "!rm x"})[0], 200)
-        self.assertEqual(self.sent, [("/dev/ttys4", "My message, sent from the Orchestrator page:\n!rm x")])
+        self.assertEqual(self.sent[0][0], "/dev/ttys4")
+        self.assertTrue(self.sent[0][1].startswith("My message, sent from the Orchestrator page:\n") and self.sent[0][1].endswith("\n!rm x"))
         self.assertEqual(board.message({"to": "Nobody", "text": "hi"})[0], 404)
         self.assertEqual(board.message({"to": "Darzi", "text": "  "})[0], 400)
         self.assertEqual(board.message({"to": "Base", "text": "hi"})[0], 409)

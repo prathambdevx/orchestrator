@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Moves answered questions into the decisions log of state.md. Usage: close_question.py <number> [...]"""
-import json, os, re, sys
+import os, re, sys
 import board
 
 MARK = "\nAnswers I gave (my reading"
 
 
 def answers():
-    with open(board.LOG, encoding="utf-8") as f:
-        return [json.loads(l) for l in f if l.strip()]
+    """Only answers that reached their session."""
+    return [a for a in board.entries(board.LOG) if board.reached(a)]
 
 
 def close(s, n, log):
