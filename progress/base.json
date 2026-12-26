@@ -867,15 +867,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Darzi's part live since 5:55 PM; this card is the port into base",
-   "stageNote": "Darzi's part live since 5:55 PM; this card is the port into base",
+   "note": "Base learns by itself from finished conversations; tests run, then the reviews",
+   "stageNote": "Base learns by itself from finished conversations; tests run, then the reviews",
    "issues": [],
    "reviews": [
     "Build"
    ],
    "confidence": [],
    "round": "Build",
-   "etaAt": "2026-12-27T02:00:00+05:30"
+   "etaAt": "2026-12-27T02:30:00+05:30"
   },
   {
    "id": "catalogue-reads",
