@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:26 PM IST.
+Last update: 26/12/2026, 1:29 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,6 +43,7 @@ Last update: 26/12/2026, 1:26 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
+| 179 | AWS sign-in for updates | Base | To prepare the four /update pull requests, the updater must read each client's server, and this Mac has no AWS login for Mokobara, Eume and Comet (one login), or Sensory. Will you sign in? Or should Rachit and Kaushal run /update for theirs, and you sign in for Sensory only? | I sign in | Agents - Client | the four update PRs, and so deleting the 24 old releases | *I will sign in (open the login tabs) // Rachit and Kaushal run theirs, I do Sensory |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -368,6 +369,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:25 PM | Darzi | IND-476660 done; tree view live | 1:25 PM: fix live (4886eb8f), plan ran, store replied; 4 socks reserved at Eshopbox. Open: Mittal on 4 units in the Kolkata bin. Tree view live, 110 of 110. |
 | 26/12, 1:25 PM | Base | 132: update client repos, then delete old releases | His answer never reached Base by the page; pointed Base to the record in answers.jsonl on his page message to the Orchestrator. Waiting for Base's reply. |
 | 26/12, 1:26 PM | Base | 132: PRs being prepared | Client update PRs being prepared (nothing merged). Merge and delete wait for his words in Base: 'merge the updates and delete the old releases'. #646/#647 about 3:30 PM. |
+| 26/12, 1:29 PM | Base | 132: AWS sign-ins needed | The update PRs need AWS logins for Mokobara, Eume/Comet and Sensory. Asked him; answer in Agents - Client. |
 
 ## Heavy jobs
 
