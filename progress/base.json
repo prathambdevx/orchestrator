@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:16 AM IST",
+ "updated": "26/12, 10:27 AM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The save (slice 1): security and code review; the Slack part comes after teaching is merged",
+   "stageNote": "Save part: 2 real problems; code review still running; next release",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -384,12 +384,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 1 (slice 1)"
+    "Review round 1: security failed, fixing"
    ],
-   "state": "review",
-   "note": "The save (slice 1): security and code review; the Slack part comes after teaching is merged",
-   "etaAt": "2026-12-26T13:00:00+05:30",
-   "round": "Review round 1 (slice 1)",
+   "state": "fixing",
+   "note": "Save part: 2 real problems; code review still running; next release",
+   "etaAt": "2026-12-26T14:00:00+05:30",
+   "round": "Review round 1: security failed, fixing",
    "title": "Settings changed by a Slack message"
   },
   {
