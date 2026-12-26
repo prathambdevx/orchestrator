@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:59 PM IST.
+Last update: 27/12/2026, 1:35 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -41,6 +41,7 @@ Last update: 26/12/2026, 11:59 PM IST.
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
+| 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -455,6 +456,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 10:13 PM | Base | Steps-only reading in main; #667 | adea68c8c merged 10:12 PM. #667: a question Slack does not accept is lost silently. |
 | 26/12, 11:39 PM | Darzi | POS code refresh not tied to channel | He told Darzi directly (page). |
 | 26/12, 11:59 PM | Base | 209, 199, 213 answered | 'yes for all 3' (page message f14b4dec, 27/12) to the table of 209, 199, 213, each recommended yes. Sent to Base and Darzi. (Withdrawn: question 209.) (Withdrawn: question 199.) (Withdrawn: question 213.) |
+| 27/12, 1:35 AM | Darzi | Repeating a change without a click | Darzi found no code stops the same change running twice after a plan fails part way. Base's guard asks a click for every repeat. Nothing built. |
 
 ## Heavy jobs
 
