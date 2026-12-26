@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:57 AM IST",
+ "updated": "26/12, 9:19 AM IST",
  "release": "v0.3.43 is live. 0.3.44: full test run passed (18,658 tests); last check ends about 9:30 AM. The release needs your word.",
  "stages": [
   "Plan",
@@ -563,26 +563,25 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "One rare gap and three small points; goes into main after 0.3.44",
+   "stage": "Sign-off",
+   "stageNote": "Clear to merge; goes into main after 0.3.44, for 0.3.45",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: stop switch for posts",
      "title": "Settings from Slack: stop switch for posts",
-     "s": "fixing",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: passed, small fixes"
+    "Review round 2: clean"
    ],
-   "state": "fixing",
-   "note": "One rare gap and three small points; goes into main after 0.3.44",
-   "etaAt": "2026-12-26T10:30:00+05:30",
-   "round": "Review round 2: passed, small fixes",
+   "state": "signoff",
+   "note": "Clear to merge; goes into main after 0.3.44, for 0.3.45",
+   "round": "Review round 2: clean",
    "title": "Settings from Slack: stop switch for posts"
   },
   {
