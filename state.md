@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 8:54 PM IST.
+Last update: 26/12/2026, 9:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,7 +42,6 @@ Last update: 26/12/2026, 8:54 PM IST.
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
-| 205 | URGENT: merge sizing-module PR #829 | Darzi | May sizing-module PR #829 be merged to master? It fixes the paid BSC Juhu order that cannot sync (IND-477035) and 'Add Size' at the till: a size saved twice no longer fails, and no rows are deleted. Merging releases to prod by itself. Master build passed; Darzi's own review OK with 4 minor findings; the order-sync path has a unit test only. https://bitbucket.org/bsctech/sizing-module/pull-requests/829 | Yes | Darzi | a paid order and the till | *Yes, merge // No |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 209 | Settings parts: include them all now? | Base | The release now waits for all smart alerts (about 6 PM on 27/12). The remaining 'settings from Slack' parts need about 10 hours, so they fit before that: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson. Build them into this release? | Yes, include them | Base | nothing yet | *Yes, include them all // No, next release |
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
@@ -443,6 +442,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:52 PM | Base | Release waits for all of smart alerts | His call: release when the entire alerts work (#636) is done, about 6 PM on 27/12. Told Base and Base Alerts. (Withdrawn: question 208.) (Withdrawn: question 194.) |
 | 26/12, 8:54 PM | Base | Base Runs keeps the 2-agent limit | It will not take a raised limit from me; needs his word in its window. Load 18.9, so no extra session now. Base gives free places meanwhile. |
 | 26/12, 8:54 PM | Darzi | Two more Darzi fixes; stock transfers | reopen-guards and sql-commit-words building. File-mention and slash fixes live 8:49 PM. |
+| 26/12, 9:23 PM | Darzi | Juhu size fix live | He merged PR #829 at 9:02 PM; live 9:14 PM. IND-477035 is in Enigma, 4 items reserved. Till 'Add Size' not yet tried by anyone. Take-home fix live 9:17 PM. (Withdrawn: question 205.) |
 
 ## Heavy jobs
 
