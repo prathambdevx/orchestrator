@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:50 PM IST",
+ "updated": "26/12, 7:56 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -944,15 +944,15 @@
    "title": "The agent reads only the steps of a procedure, not its history (part of #653)",
    "branch": "steps-only",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "state": "merged",
-   "note": "Merged (283f85c81)",
-   "stageNote": "Merged (283f85c81)",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Committed; final server checks wait for a test server login",
+   "stageNote": "Committed; final server checks wait for a test server login",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "step": 4,
+   "step": 5,
    "stepState": "building"
   },
   {
