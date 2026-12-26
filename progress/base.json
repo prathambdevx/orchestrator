@@ -512,15 +512,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "AWS wait over. Slice 1 final changes; S3 checks; S5, S6, S7 started. S8, S9 wait on S3 and S6",
+   "stage": "Review",
+   "stageNote": "First part: all 19 approved problems are told, final checks run. Cause part: fixes are being tested",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "building",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -528,8 +528,8 @@
    "reviews": [
     "slices in parallel"
    ],
-   "state": "building",
-   "note": "AWS wait over. Slice 1 final changes; S3 checks; S5, S6, S7 started. S8, S9 wait on S3 and S6",
+   "state": "fixing",
+   "note": "First part: all 19 approved problems are told, final checks run. Cause part: fixes are being tested",
    "round": "slices in parallel",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T23:59:00+05:30",
