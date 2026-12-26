@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:50 AM IST.
+Last update: 27/12/2026, 2:53 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,6 +43,7 @@ Last update: 27/12/2026, 2:50 AM IST.
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
+| 216 | Older scripted sheets | Base | #675 saves only sheets sent after the change. Also add scripted sheets sent before, such as your finance report? | Yes: add them from the scripts kept on the tickets, so they show in One-time reports and can be rerun. | Base | Only the older sheets; #675 is being built | *Yes, add the older ones // No, only new ones |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -476,6 +477,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:47 AM | Base | Last approval wait in learning (#653) | #675 updated: the agent decides alone and asks nobody. One older wait remains in #653. |
 | 27/12, 2:48 AM | Base | #676 operations procedures | Own issue raised: #676, about 9:30 AM. #675 keeps the sheets, about 6:30 AM. #660 merged. |
 | 27/12, 2:50 AM | Base | #676 one learning judge | Asked Base to add today vs one common judge to #676, with its own view. |
+| 27/12, 2:53 AM | Base | #675 older sheets | Scripted sheets will show on the Reports page. Older ones wait for his answer. |
 
 ## Heavy jobs
 
