@@ -781,16 +781,16 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Panel part built: every run with its place and result, failing work on top. Two reviews run; the agent part is being built",
-   "stageNote": "Panel part built: every run with its place and result, failing work on top. Two reviews run; the agent part is being built",
+   "note": "Panel part, round 1: reading the change, the contract and the real senders.",
+   "stageNote": "Panel part, round 1: reading the change, the contract and the real senders.",
    "issues": [],
    "reviews": [
     "Panel part, round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 5,
-   "stepState": "building",
+   "step": 1,
+   "stepState": "review",
    "round": "Panel part, round 1"
   },
   {
