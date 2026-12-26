@@ -861,15 +861,14 @@
    "title": "Learn from a ticket's whole conversation, and read only the tree",
    "branch": "learn-talk",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Final sign-off YES, real-model test passed; last security confirmation running",
-   "stageNote": "Final sign-off YES, real-model test passed; last security confirmation running",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "Live on Darzi since 5:55 PM (f514e151); sign-off and security YES",
+   "stageNote": "Live on Darzi since 5:55 PM (f514e151); sign-off and security YES",
    "issues": [],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2026-12-26T18:30:00+05:30"
+   "confidence": []
   },
   {
    "id": "catalogue-reads",
