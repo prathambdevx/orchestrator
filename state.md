@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:36 PM IST.
+Last update: 26/12/2026, 2:45 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,6 @@ Last update: 26/12/2026, 2:36 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 184 | Tree format only, live | Darzi | Put the tree format only rule live in Darzi? It will refuse any new procedure or edit that is not a tree and rewrite it as one. A developer's direct file edit or an undo is still kept, and Darzi asks in the developers' channel to convert it. It also fixes a fault where a requested lesson could be lost silently. | Yes | Darzi | nothing urgent | *Yes, put it live // Not now |
 | 185 | Approve the joggers resend | Darzi | Approve the plan for IND-473112? It makes two new Eshopbox orders (black XL and beige XL, 4,990 each on paper), both to the Kurla store, in two parcels. No SQL. Score 94, second opinion passed. You can press Approve on the ticket, or say yes and Darzi presses it. | Yes | Darzi | the two joggers reaching the store | *Yes, approve // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -280,6 +279,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:38 PM | Old releases | "'ask it delete all version before and only keep .43' (page message to the Orchestrator, 26/12)" | Delete v0.3.19 to v0.3.42; keep v0.3.43. |
 | 26/12, 1:47 PM | Mokobara writes | "'no need for any risky delete explanation, as long as they don't happen without approval click it's fine' (to Agents - Client, 26/12)" | No need to ask Rachit; approval click is enough. |
 | 26/12, 2:36 PM | Darzi approves tickets itself | "'keep your monitor on and look after tickets that come in approval or in devs channel, approve it yourself if it seems right, do not ask me, this applies to all kinds of tickets' (to Darzi, 26/12)" | Given in the Darzi session. Applies to Darzi only; not to releases, deploys or other sessions. |
+| 26/12, 2:45 PM | Tree-only rule live | "'ok switch it on and confirm with base session that it also works this way' (to Darzi, 26/12)" | Darzi puts it live; asks Base; answers whether diagnosis reads only the tree. |
 
 Answers I gave (my reading, not his words):
 
@@ -387,6 +387,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:03 PM | Base | Project Creds/Docs canvas | Sent to Agents - Client: Word template plus canvas in devx os internal, clients Ugaao, Knya, Asaya, Moxie. No channel message; no real secrets. |
 | 26/12, 2:27 PM | Darzi | Joggers plan ready | IND-473112: wrong lesson corrected (Procedure 1, line 3c is the live resend step). Plan waits for his approval. |
 | 26/12, 2:36 PM | Darzi | Standing approval given to Darzi | He told Darzi directly (page, landed in main) to watch tickets and approve the right ones itself. |
+| 26/12, 2:45 PM | Darzi | Tree-only: switch on | He told Darzi directly to switch it on and confirm base works the same way. (Withdrawn: question 184.) |
 
 ## Heavy jobs
 
