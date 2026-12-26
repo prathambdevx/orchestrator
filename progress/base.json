@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 2:56 AM IST",
+ "updated": "27/12, 2:57 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1146,8 +1146,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Waits for the store of kept sheets, and for the conversation reader to be in main",
-   "stageNote": "Waits for the store of kept sheets, and for the conversation reader to be in main",
+   "note": "On hold: the scope is changing, waits for the new brief",
+   "stageNote": "On hold: the scope is changing, waits for the new brief",
    "issues": [],
    "reviews": [],
    "confidence": [],
