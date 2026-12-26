@@ -962,9 +962,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built: the agent asks who is in an unknown team and saves the answer. Code review with the real AI model runs",
-   "stageNote": "Built: the agent asks who is in an unknown team and saves the answer. Code review with the real AI model runs",
+   "state": "fixing",
+   "note": "Review with the real AI model found 6 problems, for example 'finance team' taken as 'Billing' without a question. All are being fixed",
+   "stageNote": "Review with the real AI model found 6 problems, for example 'finance team' taken as 'Billing' without a question. All are being fixed",
    "issues": [],
    "reviews": [
     "Round 1"
