@@ -397,7 +397,7 @@
     "Connect states": {
      "id": "slack-connect",
      "s": "signoff",
-     "note": "Probes ran on the test server",
+     "note": "One leak to fix before the merge",
      "etaAt": "2026-12-27T03:55:00+05:30"
     },
     "Ask a new team": {
