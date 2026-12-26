@@ -781,8 +781,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Panel part: the review found ways a failed run could be hidden; they are being fixed. Security review runs",
-   "stageNote": "Panel part: the review found ways a failed run could be hidden; they are being fixed. Security review runs",
+   "note": "Panel part: both reviews are in; everything they found is being fixed in one round",
+   "stageNote": "Panel part: both reviews are in; everything they found is being fixed in one round",
    "issues": [],
    "reviews": [
     "Panel part, round 1"
