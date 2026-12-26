@@ -1,0 +1,20 @@
+#!/bin/bash
+# The release run for Base on the test server. Usage: final-run <output folder> [folders for a short trial]. Run from the companyOS-base checkout.
+set -u
+OUT=$1; shift; ONLY="$*"; HERE=$(cd "$(dirname "$0")" && pwd); mkdir -p "$OUT"
+B64=$(base64 < "$HERE/final_run.py" | tr -d '\n')
+"$HOME/.local/bin/remote-test" --timeout 7200 --setup '(bun install --frozen-lockfile >/dev/null 2>&1 || bun install >/dev/null 2>&1)' -- \
+  "exec 9>/srv/cache/full-suite.lock; flock 9; echo $B64 | base64 -d > /tmp/final_run.py; python3 /tmp/final_run.py $ONLY; rc=\$?; echo =====LOGS=====; tar -cz -C .final-logs . | base64; echo =====END=====; exit \$rc" > "$OUT/raw.txt" 2>&1
+RC=$?
+python3 -I - "$OUT" <<'PY'
+import base64, io, os, sys, tarfile
+out = sys.argv[1]
+raw = open(os.path.join(out, "raw.txt"), errors="replace").read()
+head, _, rest = raw.partition("=====LOGS=====\n")
+blob, _, tail = rest.partition("=====END=====\n")
+open(os.path.join(out, "run.log"), "w").write(head + tail)
+if blob:
+    tarfile.open(fileobj=io.BytesIO(base64.b64decode("".join(blob.split()))), mode="r:gz").extractall(os.path.join(out, "logs"), filter="data")
+PY
+grep -E "^== test:full|^=====|^FINAL|^\[remote-test\] (refused|unavailable|done)" "$OUT/run.log"
+exit $RC

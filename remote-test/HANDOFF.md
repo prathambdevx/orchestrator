@@ -53,3 +53,4 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - 50-file rerun: 7 pass, 43 fail (`rt/base-perfile3.txt`, logs `rt/perfile3-logs/`). shadow-follow and shadow-waiting must run alone.
 - `strace` installed on the server. An orphan full-suite job (SSH gone, job still running) was stopped at 4:37 AM: job.sh does not notice a dropped client. Not fixed.
 - Deck: `~/Desktop/HTML View/tests-cores-memory-deck/tests-cores-memory.html`.
+- **Final run (Base's rule, 26/12):** from the companyOS-base checkout, `~/Desktop/Repos/orchestrator/remote-test/final-run <out folder>`. It runs `test:full` with 8 groups, then each failed or unrun file alone; `FINAL-FAILED` lines are the findings. Accepted: autocat.e2e, shadow-follow, shadow-waiting, codefix/shadow (and whatever new list Base sends); bundle-shapes counts from the Mac.
