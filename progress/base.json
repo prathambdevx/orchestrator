@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Third check said no, so the approach changed: one list of every hidden failure, then one fix round",
-   "stageNote": "Third check said no, so the approach changed: one list of every hidden failure, then one fix round",
+   "note": "One list of every hidden failure is written, fixes follow. Proof waits for the test server login, so the finish time moves",
+   "stageNote": "One list of every hidden failure is written, fixes follow. Proof waits for the test server login, so the finish time moves",
    "issues": [],
    "reviews": [
     "Round 3"
