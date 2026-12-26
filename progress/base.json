@@ -782,14 +782,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Last fix round, then proof, fix check and fresh sign-off; time holds if no blocking fault is found",
-   "stageNote": "Last fix round, then proof, fix check and fresh sign-off; time holds if no blocking fault is found",
+   "note": "Earlier faults are fixed; 3 new ones found. Last round, and the change is made smaller",
+   "stageNote": "Earlier faults are fixed; 3 new ones found. Last round, and the change is made smaller",
    "issues": [],
    "reviews": [
     "Round 4"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T00:30:00+05:30",
+   "etaAt": "2026-12-27T01:00:00+05:30",
    "step": 3,
    "stepState": "review",
    "round": "Round 4"
