@@ -781,8 +781,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Panel part, round 1: reading the change, the contract and the real senders.",
-   "stageNote": "Panel part, round 1: reading the change, the contract and the real senders.",
+   "note": "Panel part built: every run with its place and result, failing work on top. Its code review runs; the agent part is being built",
+   "stageNote": "Panel part built: every run with its place and result, failing work on top. Its code review runs; the agent part is being built",
    "issues": [],
    "reviews": [
     "Panel part, round 1"
