@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:27 AM IST",
- "release": "v0.3.43 is live. 16 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
+ "updated": "26/12, 7:36 AM IST",
+ "release": "v0.3.43 is live. 17 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
   "Build",
@@ -371,13 +371,13 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Part 1a in final sign-off; the other parts come later",
+   "stage": "Build",
+   "stageNote": "Part 1a (admins list) merged; the saving part is being built, next release",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "signoff",
+     "s": "building",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -385,12 +385,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: clean; final sign-off"
+    "Part 1a signed off"
    ],
-   "state": "signoff",
-   "note": "Part 1a in final sign-off; the other parts come later",
-   "etaAt": "2026-12-26T08:15:00+05:30",
-   "round": "Review round 2: clean; final sign-off",
+   "state": "building",
+   "note": "Part 1a (admins list) merged; the saving part is being built, next release",
+   "etaAt": "2026-12-26T13:00:00+05:30",
+   "round": "Part 1a signed off",
    "title": "Settings changed by a Slack message"
   },
   {
@@ -555,7 +555,7 @@
    ],
    "state": "building",
    "note": "Resumed",
-   "etaAt": "2026-12-26T08:30:00+05:30",
+   "etaAt": "2026-12-26T09:00:00+05:30",
    "round": "No review yet",
    "title": "Two possible faults on client servers"
   },
@@ -586,6 +586,34 @@
    "etaAt": "2026-12-26T10:00:00+05:30",
    "round": "Review round 1",
    "title": "Settings from Slack: stop switch for posts"
+  },
+  {
+   "id": "removed-person-answer",
+   "name": "A removed person can still answer an old question",
+   "branch": "",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Only for clients that name admins; waits if not clean by 10:00",
+   "issues": [
+    {
+     "n": "-",
+     "num": "-",
+     "t": "A removed person can still answer an old question",
+     "title": "A removed person can still answer an old question",
+     "s": "building",
+     "url": "https://github.com/devx-commerce/companyOS-base"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "No review yet"
+   ],
+   "state": "building",
+   "note": "Only for clients that name admins; waits if not clean by 10:00",
+   "etaAt": "2026-12-26T08:45:00+05:30",
+   "round": "No review yet",
+   "title": "A removed person can still answer an old question"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
