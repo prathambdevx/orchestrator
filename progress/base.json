@@ -509,7 +509,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "First sample posts about 11:30 AM; all parts 28/12 about 4:00 PM (rough)",
+   "stageNote": "Slice 1 posts match, part B building; S1 review 3:00 PM, slice 1 signed off 6:00 PM; all parts 28/12 about 4 PM (rough)",
    "issues": [
     {
      "n": 636,
@@ -525,7 +525,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "First sample posts about 11:30 AM; all parts 28/12 about 4:00 PM (rough)",
+   "note": "Slice 1 posts match, part B building; S1 review 3:00 PM, slice 1 signed off 6:00 PM; all parts 28/12 about 4 PM (rough)",
    "round": "No review yet",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-28T16:00:00+05:30"
