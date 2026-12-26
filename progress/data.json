@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:16 AM IST",
+ "updated": "27/12, 12:18 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -17,21 +17,21 @@
    "branch": "fix/check-crash-waits",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Builder started",
-   "stageNote": "Builder started",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built and tested; review and sign-off run side by side",
+   "stageNote": "Built and tested; review and sign-off run side by side",
    "issues": [
     {
      "n": 660,
      "t": "Retry the second check once, then wait for a click",
-     "s": "building",
+     "s": "review",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T01:15:00+05:30"
+   "etaAt": "2026-12-27T01:05:00+05:30"
   },
   {
    "id": "exam-size",
