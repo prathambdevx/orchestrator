@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:59 AM IST",
+ "updated": "26/12, 12:19 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -509,7 +509,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "First posts match the approved page; all parts 28/12 about 4:00 PM (rough)",
+   "stageNote": "Slice 1 part B building; S1 built, rescanning, joins after part B; S6 guards fixed after security review; board built, waits for join",
    "issues": [
     {
      "n": 636,
@@ -522,13 +522,13 @@
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "build"
    ],
    "state": "building",
-   "note": "First posts match the approved page; all parts 28/12 about 4:00 PM (rough)",
-   "round": "No review yet",
+   "note": "Slice 1 part B building; S1 built, rescanning, joins after part B; S6 guards fixed after security review; board built, waits for join",
+   "round": "build",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-28T16:00:00+05:30",
+   "etaAt": "2026-12-26T18:30:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
