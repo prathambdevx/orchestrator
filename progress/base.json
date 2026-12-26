@@ -803,15 +803,15 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Code: ran the tests, probes and undo checks on the test server",
-   "stageNote": "Code: ran the tests, probes and undo checks on the test server",
+   "note": "Code: one harmful finding, a second approver is told nothing ran after the plan ran",
+   "stageNote": "Code: one harmful finding, a second approver is told nothing ran after the plan ran",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:00:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review",
    "round": "Round 1"
   },
