@@ -811,6 +811,23 @@
    "etaAt": "2026-12-26T20:30:00+05:30",
    "step": 3,
    "stepState": "building"
+  },
+  {
+   "id": "opinion-limit",
+   "badge": "646",
+   "name": "Second opinion runs again after new facts, and a true line for a failed run",
+   "title": "Second opinion runs again after new facts, and a true line for a failed run",
+   "branch": "opinion-limit",
+   "level": "L2",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Second opinion runs again after new facts, and a true line for a failed run; for 0.3.45",
+   "stageNote": "Second opinion runs again after new facts, and a true line for a failed run; for 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-26T15:30:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
