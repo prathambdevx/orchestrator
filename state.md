@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:31 AM IST.
+Last update: 26/12/2026, 5:32 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1473,6 +1473,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:26 AM | Base | TWT AWS done and tested 14/14; incident posts answer | Production change 5:22 AM after his two yeses in Agents - Client; 14 of 14 at 5:25 AM. Automatic incident posts are only partly better. Finding: twt-ec2-sg-prod has SSH open to the internet; nothing changed. (Withdrawn: question 157.) |
 | 26/12, 5:28 AM | Base | Close gaps in alerts and incidents | Sent to Base 26/12 about 5:28 AM with Agents - Client's findings. Gap list, plan and estimate pending. |
 | 26/12, 5:31 AM | Base | TWT: 11 data checks off since 22/12 | Includes paid but no order, order paid twice, orders stalled, refund stuck. Cause (Base): v0.3.39 stricter approval, old approvals expired after one post each. Agents - Client prepares them for re-approval. |
+| 26/12, 5:32 AM | Base | TWT errors against incident posts | Sent to Agents - Client 26/12 about 5:33 AM (read only). Result pending. |
 
 ## Heavy jobs
 
