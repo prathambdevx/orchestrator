@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:56 AM IST.
+Last update: 26/12/2026, 6:01 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1487,6 +1487,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:42 AM | Base | TWT discount 500s: cause being checked | Asked Agents - Client 26/12 for a read-only cause check and a draft note. Nothing sent to TWT. (Withdrawn: question 162.) |
 | 26/12, 5:45 AM | Base | #636 rewritten: bot decides its own checks, far fewer posts | His decision in Base: no proposals or approvals for checks, remove noise. Base: 1,346 incident-channel posts in 30 days, 23 replied to; aim at most 140. (Withdrawn: question 160.) |
 | 26/12, 5:56 AM | Base | Smart alerts (#636): build approved, new session | Base Alerts (c4efd2f5, companyos-base-53) builds slice 1 of 4, reports to Base. Not in this morning's release. (Withdrawn: question 163.) |
+| 26/12, 6:01 AM | Base | Session windows button on the page | 26/12: closed idle windows of Eshopbox Inventory, Darzi Trees, Darzi Trees 2 at his request. Reopen with the page button or scripts/windows.py open before sending to them. |
 
 ## Heavy jobs
 
