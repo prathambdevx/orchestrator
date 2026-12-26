@@ -515,7 +515,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Slice 1 (one post per problem): plan done, now wiring it into the live flow with tests.",
+   "stageNote": "Slice 1: new posts are wired into the live flow; hello message, buttons and docs are left.",
    "issues": [
     {
      "n": 636,
@@ -531,7 +531,7 @@
     "build"
    ],
    "state": "building",
-   "note": "Slice 1 (one post per problem): plan done, now wiring it into the live flow with tests.",
+   "note": "Slice 1: new posts are wired into the live flow; hello message, buttons and docs are left.",
    "round": "build",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T18:30:00+05:30",
