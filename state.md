@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:01 PM IST.
+Last update: 26/12/2026, 1:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -269,6 +269,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 12:20 PM | build-loop-v2 copies | "'make sure our skill build loop v2 and in that repo are in sync always'" | A rule change goes into both copies; skill-sync.py checks it. |
 | 26/12, 12:57 PM | Runs in admin panel | "'runs of everything should be shown not just store channel ... so we know that it isnt failing'" | Base lists the gaps, raises an issue, builds it. |
 | 26/12, 1:01 PM | Darzi: tree view, IND-476660, take-home rule | "'yes to all' (page message to Darzi, 26/12 1:00 PM)" | Merge the tree view; change IND-476660 to delivery; same for such take-home orders. |
+| 26/12, 1:06 PM | Flags window in base | "'yes ask base to copy this window from darzi'" | Base ports Darzi's approval window. |
 
 Answers I gave (my reading, not his words):
 
@@ -353,6 +354,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:57 PM | Base | Admin panel: show every run | Sent to Base 12:57 PM: check which runs are missing (test, ops, devs channels, DMs, jobs, failed starts), raise an issue and build. |
 | 26/12, 12:58 PM | Darzi | IND-476660: do not approve the waiting plan | Take-home order: Enigma and Shopify steps refuse an Eshopbox send, so the plan in #desk-approvals would stick half-done. Two questions for him; answers go to Darzi. |
 | 26/12, 1:01 PM | Darzi | His 'yes to all' to Darzi | His page message of 1:00 PM to Darzi (messages.jsonl), read by Darzi as yes to 173, 174, 175; Darzi is acting. It reached a Darzi agent, not the session: third time. (Withdrawn: question 173.) (Withdrawn: question 174.) (Withdrawn: question 175.) |
+| 26/12, 1:06 PM | Base | Flags window from Darzi | Sent to Base 1:07 PM: copy Darzi's 'Read the flags' approval window (commit 0b98511c). |
 
 ## Heavy jobs
 
