@@ -778,17 +778,17 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Third review: listing every place that hides a failure before fixing",
-   "stageNote": "Third review: listing every place that hides a failure before fixing",
+   "note": "Third check said no, so the approach changed: one list of every hidden failure, then one fix round",
+   "stageNote": "Third check said no, so the approach changed: one list of every hidden failure, then one fix round",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "Round 3"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T23:00:00+05:30",
    "step": 1,
    "stepState": "fixing",
-   "round": "Round 1"
+   "round": "Round 3"
   },
   {
    "id": "flags-window",
