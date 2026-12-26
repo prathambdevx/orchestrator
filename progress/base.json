@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:19 AM IST",
+ "updated": "27/12, 1:21 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -391,8 +391,8 @@
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "fixing",
-     "note": "Last check: the save rule holds; three small faults in how a yes is read are being fixed",
+     "s": "review",
+     "note": "The last fixes are read; the third check now runs.",
      "etaAt": "2026-12-27T03:15:00+05:30"
     },
     "Connect states": {
