@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 2: the tests, the crash probes and the runs without each fix are done",
+   "stageNote": "Code, round 2: every earlier point is fixed; two short texts to people are wrong and need a change first",
    "issues": [
     {
      "n": "new",
@@ -387,11 +387,11 @@
     "Round 2"
    ],
    "state": "review",
-   "note": "Code, round 2: the tests, the crash probes and the runs without each fix are done",
+   "note": "Code, round 2: every earlier point is fixed; two short texts to people are wrong and need a change first",
    "round": "Round 2",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T15:15:00+05:30",
-   "step": 2,
+   "step": 3,
    "stepState": "review"
   },
   {
