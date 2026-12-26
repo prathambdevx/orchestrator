@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 6:54 PM IST",
+ "updated": "26/12, 6:57 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -839,17 +839,16 @@
    "title": "Procedures are written only as trees, checked by code",
    "branch": "tree-only",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Sign-off points fixed; the word scan has two new hits for the lead",
-   "stageNote": "Sign-off points fixed; the word scan has two new hits for the lead",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (283f85c81). Rules are saved only as steps, and a teacher is always told when one is not saved",
+   "stageNote": "In main (283f85c81). Rules are saved only as steps, and a teacher is always told when one is not saved",
    "issues": [],
    "reviews": [
     "Last check"
    ],
    "confidence": [],
-   "etaAt": "2026-12-26T20:30:00+05:30",
    "step": 5,
    "stepState": "building",
    "round": "Last check"
