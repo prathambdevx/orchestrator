@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 7:26 AM IST",
+ "updated": "26/12, 7:27 AM IST",
  "release": "v0.3.43 is live. 16 items are merged and not released. Main closes at 10:00 AM IST for the full test; anything not signed off then stays out. A release needs your word.",
  "stages": [
   "Plan",
@@ -510,7 +510,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Part 1 of 9 signed off about 6:00 PM, main part 27/12 1:00 AM, all parts 28/12 about 4:00 PM (rough)",
+   "stageNote": "First sample posts about 11:30 AM; all parts 28/12 about 4:00 PM (rough)",
    "issues": [
     {
      "n": 636,
@@ -526,7 +526,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Part 1 of 9 signed off about 6:00 PM, main part 27/12 1:00 AM, all parts 28/12 about 4:00 PM (rough)",
+   "note": "First sample posts about 11:30 AM; all parts 28/12 about 4:00 PM (rough)",
    "round": "No review yet",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-28T16:00:00+05:30"
@@ -565,26 +565,26 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Code done, checks on the Mac left; next release",
+   "stage": "Review",
+   "stageNote": "Daily summary and weekly and monthly reports; next release",
    "issues": [
     {
      "n": "-",
      "num": "-",
      "t": "Settings from Slack: stop switch for posts",
      "title": "Settings from Slack: stop switch for posts",
-     "s": "building",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base"
     }
    ],
    "confidence": [],
    "reviews": [
-    "No review yet"
+    "Review round 1"
    ],
-   "state": "building",
-   "note": "Code done, checks on the Mac left; next release",
+   "state": "review",
+   "note": "Daily summary and weekly and monthly reports; next release",
    "etaAt": "2026-12-26T10:00:00+05:30",
-   "round": "No review yet",
+   "round": "Review round 1",
    "title": "Settings from Slack: stop switch for posts"
   }
  ],
