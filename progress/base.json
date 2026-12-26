@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:15 PM IST",
+ "updated": "26/12, 10:17 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -731,7 +731,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security check: three rare ways to send a change twice. All three are being closed",
+   "stageNote": "The security points are fixed and committed; the full checks run now.",
    "issues": [
     {
      "n": 640,
@@ -771,13 +771,13 @@
     "Round 2"
    ],
    "state": "fixing",
-   "note": "Security check: three rare ways to send a change twice. All three are being closed",
+   "note": "The security points are fixed and committed; the full checks run now.",
    "round": "Round 2",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-27T00:15:00+05:30",
    "badge": "640",
-   "step": 3,
-   "stepState": "signoff"
+   "step": 2,
+   "stepState": "fixing"
   },
   {
    "id": "procedure-tree",
