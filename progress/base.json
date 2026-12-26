@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:33 PM IST",
+ "updated": "26/12, 4:34 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -940,12 +940,12 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Plan and scenario matrix written",
-   "stageNote": "Plan and scenario matrix written",
+   "note": "Code and new tests in place",
+   "stageNote": "Code and new tests in place",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 3,
    "stepState": "building"
   },
   {
