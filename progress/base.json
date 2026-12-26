@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:06 PM IST",
+ "updated": "26/12, 10:07 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -980,16 +980,16 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Signed off, all checks pass; waits for Base to merge",
-   "stageNote": "Signed off, all checks pass; waits for Base to merge",
+   "note": "Signed off; last checks on the joined code are running",
+   "stageNote": "Signed off; last checks on the joined code are running",
    "issues": [],
    "reviews": [
-    "Round 2"
+    "sign-off"
    ],
    "confidence": [],
    "step": 3,
    "stepState": "signoff",
-   "round": "Round 2",
+   "round": "sign-off",
    "etaAt": "2026-12-26T23:00:00+05:30"
   },
   {
