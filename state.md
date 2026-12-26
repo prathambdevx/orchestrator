@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:17 PM IST.
+Last update: 26/12/2026, 1:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -274,6 +274,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:06 PM | Flags window in base | "'yes ask base to copy this window from darzi'" | Base ports Darzi's approval window. |
 | 26/12, 1:14 PM | Darzi faults in base | "'ask the base session as well ... bug which might impact workflow ... base has to start fixing without asking ... other: raise issue and let orch know ... important ones: raise and start fixing'" | Base fixes workflow-breaking and important ones at once; raises and asks for the rest. |
 | 26/12, 1:14 PM | IND-476660 Shopify fix | "'once that socks plan issue is fixed approve it as well' (page message to Darzi, 26/12 1:13 PM)" | Darzi merges the fix after review and runs the socks plan. |
+| 26/12, 1:20 PM | Darzi and Base share fixes | "'darzi and base session has to communicate so they can copy each other fixes and they do not work twice'" | Ask the other session before building a fix; port it. |
 
 Answers I gave (my reading, not his words):
 
@@ -363,6 +364,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:14 PM | Base | Rule: Darzi faults checked in base | His page message to Darzi at 1:13 PM landed in the main session; rule passed to Base. |
 | 26/12, 1:14 PM | Darzi | 176 answered by his page message | Darzi got it in its main session: merge the Shopify fix when the review passes, then run the socks plan. (Withdrawn: question 176.) |
 | 26/12, 1:17 PM | Base | Darzi's six faults checked in base | Base has three. #648 (high) started, joins send-back, about 7:30 PM. #646 and #647 wait for his go. |
+| 26/12, 1:20 PM | Base | Darzi and Base share fixes | Told both sessions; added to the team rules. |
 
 ## Heavy jobs
 
