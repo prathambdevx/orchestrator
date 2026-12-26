@@ -25,6 +25,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Base Alerts** | `c4efd2f5-04a7-43f5-a5ae-957f4346dc38` | `companyos-base-53` | `~/Desktop/Repos/companyOS-base` | alerts and incidents in companyOS-base (#636) |
 | **Base Runs** | `a7c5339a-f613-46e6-b65f-4711a42e143e` | `companyos-base-7a` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (26/12): panel runs and steps-only reading; reports to Base |
 | **Base Runs** | `a7c5339a-f613-46e6-b65f-4711a42e143e` | `companyos-base-7a` | `~/Desktop/Repos/companyOS-base` | helper for Base: panel runs (#644, agent side) and steps-only reading (#653); reports to Base, only Base merges |
+| **Base Keep** | `f270b91d-4396-4291-b73b-ac65ac30c7ca` | `companyos-base-98` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (27/12): builds #675 and #676; reports to Base, only Base merges |
 
 Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 
