@@ -43,7 +43,6 @@ Last update: 27/12/2026, 3:01 AM IST.
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 217 | Channels shared with another company | Base | Should the agent learn in channels shared with another company? Outsiders there could teach it something false. | Yes, but only from your colleagues' words and the agent's own checks, never from outsiders. Adds about 30 minutes. | Base | Nothing; they stay out until you answer | *Yes, colleagues and own checks only // No, keep these channels out |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -312,6 +311,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:58 AM | Learning includes private channels | "'private channels should not be skipped either ... DMs are not a part of it because right now we have not enabled DMs ... redesign, plan, and review the plan, and update the 676. Then start working on it' (page 24a93acf, 27/12)" | Learn from every channel the agent is in. Safeguard (mine): from a private channel keep steps only, no words, names, data or link. |
 | 27/12, 3:01 AM | Older scripted sheets (question 216) | "I choose: Yes, add the older ones" | His answer on the page, sent to Base |
 | 27/12, 3:01 AM | 216 older sheets | "'I choose: Yes, add the older ones' (page answer 562143d8, 27/12)" | #675 also keeps scripted sheets sent before the change. |
+| 27/12, 3:01 AM | 217 shared channels | "'yes it should beacuse channel might be shared' (page 5bea145d, 27/12), after my recommendation" | #676 learns in shared channels from colleagues' words and the agent's own checks, never from outsiders. |
 
 Answers I gave (my reading, not his words):
 
@@ -489,6 +489,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:59 AM | Base | #676 rewritten | About 12 PM, release date holds (Base's estimate). Sent back: private channels still left out. |
 | 27/12, 2:59 AM | Base | #676 planned | Private channels in (enforced by code), plan reviewed, about 1 PM; 0.3.45 holds. |
 | 27/12, 3:01 AM | Base | #675 older sheets | Page answer: add the older ones. Sent to Base Keep. |
+| 27/12, 3:01 AM | Base | #676 shared channels | In, from colleagues' words and own checks only. Sent to Base. (Withdrawn: question 217.) |
 
 ## Heavy jobs
 
