@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:49 AM IST.
+Last update: 26/12/2026, 11:50 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -72,7 +72,6 @@ Last update: 26/12/2026, 11:49 AM IST.
 | 164 | Hello message: 'every minute' | Base | In the approved welcome message, 'I watch your logs and data every minute' is not fully true: logs are read every minute, but some data checks run every 15 minutes or slower. Change it to 'I watch your logs every minute, and I check your data regularly.'? | Yes, change the line | Base | nothing, the approved words stay until you answer | *Yes, change the line // Keep my approved words |
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
-| 167 | Two rights for the new alerts | Base | May Smart alerts read AWS numbers and running services, and check the shop address once a minute? | Yes, both | Base | parts of #636 | *Yes, both // Only one (write which) // No |
 | 169 | Merge the Darzi refusal fix | Darzi | After tests, Opus review and fresh sign-off, may Darzi merge the fix? It deploys by itself in about 2 minutes. | Yes | Darzi | the fix going live | *Yes, merge // No |
 | 170 | Finish IND-476660 on prod | Darzi | May Darzi move 3 navy and 1 black sock to the store's sellable bin, hold them for the 4 items, clear the old deducted mark, sync Shopify and tell the store? Mittal approved the put-back and hold, not the bin move. | Yes, after the fix is live | Darzi | the 4 socks being shipped | *Yes, after the fix is live // No |
 | 171 | Build the tree view on the board | Darzi | Darzi's mock-up draws a procedure as a tree, with Tree / Text switch. Build it on the board's procedures page? | Yes, Tree by default | Darzi | nothing now | *Yes, Tree by default // Yes, Text by default // Changes first (write which) // No |
@@ -893,6 +892,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 11:31 AM | Darzi Trees sessions | "'once done detach those session from orch list after confirming ... tree format only'" | Remove both Darzi Trees sessions from the team after conversions are done and tree-only is confirmed. |
 | 26/12, 11:36 AM | Closed session windows | "'if a session wants to pass work ... that session should be able to start that window'" | Any team session may open a closed one with windows.py open before sending; not while memory is held. |
 | 26/12, 11:49 AM | Closing things on low memory | "'allow our script to close unnecesary thing if required' ... 'it is allowd to cclose chrome, nbut it should be last resort, and i agree with ur list'" | Leftovers, idle windows, agent test runs, unused apps, Slack and VS Code, Chrome last. |
+| 26/12, 11:50 AM | Two rights for the new alerts (question 167) | "I choose: Yes, both" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1526,6 +1526,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:36 AM | Darzi | Passing work to a closed session | Rule added to team.py: a session opens the window with scripts/windows.py open, then sends. Trees sessions are open (bsc-enigma-39, bsc-enigma-96). |
 | 26/12, 11:48 AM | Darzi | Tree shape mock-up ready | ~/Desktop/HTML View/procedure-tree-shape-mockup.html (Procedure 72, before and after). Not built on the board. |
 | 26/12, 11:49 AM | Base | Mac memory relief switched on | scripts/relief.py runs. Fathom, Slack and Chrome stay until the call check is tested in a real call. |
+| 26/12, 11:50 AM | Base | Smart alerts: two rights | His yes reached Base and Base Alerts, with limits: reads only, setting values never shown, no change on a client's AWS before rollout. |
 
 ## Heavy jobs
 
