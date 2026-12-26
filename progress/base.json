@@ -427,7 +427,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "\"can you build this?\" after an answer must work; then fresh sign-off; next release",
+   "stageNote": "Natural orders like 'can you build this?' must count; then the final sign-off",
    "issues": [
     {
      "n": "new",
@@ -440,12 +440,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Review round 2: all 10 fixed, 1 more"
+    "After round 2"
    ],
    "state": "fixing",
-   "note": "\"can you build this?\" after an answer must work; then fresh sign-off; next release",
+   "note": "Natural orders like 'can you build this?' must count; then the final sign-off",
    "etaAt": "2026-12-26T14:30:00+05:30",
-   "round": "Review round 2: all 10 fixed, 1 more",
+   "round": "After round 2",
    "title": "\"Build this\" in a thread"
   },
   {
