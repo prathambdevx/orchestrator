@@ -893,15 +893,17 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Built; 24 real-model cases passed. A new independent reviewer checks the whole part",
-   "stageNote": "Built; 24 real-model cases passed. A new independent reviewer checks the whole part",
+   "note": "The fresh sign-off has read the whole change.",
+   "stageNote": "The fresh sign-off has read the whole change.",
    "issues": [],
    "reviews": [
     "final check"
    ],
    "confidence": [],
    "round": "final check",
-   "etaAt": "2026-12-27T04:45:00+05:30"
+   "etaAt": "2026-12-27T04:45:00+05:30",
+   "step": 1,
+   "stepState": "signoff"
   },
   {
    "id": "catalogue-reads",
