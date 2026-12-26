@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 3:07 PM IST.
+Last update: 26/12/2026, 3:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,7 +42,6 @@ Last update: 26/12/2026, 3:07 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 189 | Step length limit | Base | Should a procedure step have a hard length limit? On 23/11 you decided on no limit. The proposal keeps that: refuse history inside a step, and only report a very long step. | No limit | Base | nothing | *No limit, only report long ones // Set a hard limit |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -282,6 +281,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 3:05 PM | Approve the joggers resend (question 185) | "I choose: Yes, approve" | His answer on the page, sent to Darzi |
 | 26/12, 3:06 PM | May a teacher take back another person's rule (question 156) | "I choose: Yes, with the name and one line in the developers' channel" | His answer on the page, sent to Base |
 | 26/12, 3:07 PM | Hello message: 'every minute' (question 164) | "I choose: Yes, change the line" | His answer on the page, sent to Base |
+| 26/12, 3:08 PM | Step length limit (question 189) | "I choose: No limit, only report long ones no limit , and no need to rpeort anything either" | His answer on the page, sent to Base |
+| 26/12, 3:08 PM | Procedure step length | "'no limit, and no need to report anything either' (answer 189, 26/12)" | No limit and no report, in Darzi and base. |
 
 Answers I gave (my reading, not his words):
 
@@ -398,6 +399,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 3:05 PM | Darzi | Joggers approved | His yes to 185 reached Darzi; it presses Approve. |
 | 26/12, 3:06 PM | Base | 156 answered | Teachers may take back another person's rule, naming them, with one line in the developers' channel; delivered to Base. |
 | 26/12, 3:07 PM | Base | 164 answered | Welcome line changes to 'I watch your logs every minute, and I check your data regularly.'; delivered to Base. |
+| 26/12, 3:08 PM | Base | 189 answered | No step length limit and no report; told Darzi too. |
 
 ## Heavy jobs
 
