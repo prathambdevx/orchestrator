@@ -759,13 +759,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Screen checks pass at all four widths; looking at the pictures now",
-   "stageNote": "Screen checks pass at all four widths; looking at the pictures now",
+   "note": "Old-against-new run and screen checks pass; final checks running",
+   "stageNote": "Old-against-new run and screen checks pass; final checks running",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-26T15:30:00+05:30",
-   "step": 3,
+   "step": 4,
    "stepState": "building"
   },
   {
