@@ -1072,14 +1072,17 @@
    "branch": "slack-refused",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Builder is testing it; a refused message is kept and sent once",
-   "stageNote": "Builder is testing it; a refused message is kept and sent once",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built; its review runs",
+   "stageNote": "Built; its review runs",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "round 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-27T06:30:00+05:30"
+   "etaAt": "2026-12-27T06:30:00+05:30",
+   "round": "round 1"
   },
   {
    "id": "exam-size",
