@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 3:29 AM IST",
+ "updated": "27/12, 3:31 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -995,19 +995,19 @@
    "branch": "already-told",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The last fault is fixed; a fresh reviewer checks everything, 15 real conversations run",
-   "stageNote": "The last fault is fixed; a fresh reviewer checks everything, 15 real conversations run",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Sign-off found 3 small faults; being fixed",
+   "stageNote": "Sign-off found 3 small faults; being fixed",
    "issues": [],
    "reviews": [
-    "fresh sign-off"
+    "after the sign-off"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-27T04:30:00+05:30",
-   "round": "fresh sign-off"
+   "etaAt": "2026-12-27T05:15:00+05:30",
+   "round": "after the sign-off"
   },
   {
    "id": "no-approver-line",
