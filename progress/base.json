@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security fix done, newest main joined. The last security check runs; tests wait for the test server login",
+   "stageNote": "Two rare ways left to get more rights without a clear yes. New approach: compare everybody's rights before and after",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,8 +386,8 @@
    "reviews": [
     "Round 3"
    ],
-   "state": "review",
-   "note": "Security fix done, newest main joined. The last security check runs; tests wait for the test server login",
+   "state": "fixing",
+   "note": "Two rare ways left to get more rights without a clear yes. New approach: compare everybody's rights before and after",
    "round": "Round 3",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T22:15:00+05:30",
