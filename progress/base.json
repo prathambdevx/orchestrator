@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 11:40 PM IST",
+ "updated": "26/12, 11:41 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S8 building; S7 next",
+   "stageNote": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S7 in review; S8 built; S9 next",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S8 building; S7 next",
+   "note": "Fixing review faults: slice 1, S3, S6, maintenance; S5 re-check; S7 in review; S8 built; S9 next",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -618,16 +618,16 @@
      "note": "Fixing 2 review faults. About 27/12 5 AM"
     },
     "S7 Early warnings and deploys": {
-     "s": "waiting",
-     "note": "waits for: a free agent slot (built). About 27/12 7 AM"
+     "s": "review",
+     "note": "In review. About 27/12 6 AM"
     },
     "Maintenance from Slack": {
      "s": "building",
      "note": "Fixing 6 review faults. About 27/12 2 AM"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "building",
-     "note": "Started 10:45 PM. Signed off about 27/12 11 AM"
+     "s": "waiting",
+     "note": "waits for: a free reviewer (built). About 27/12 7 AM"
     },
     "S9 It corrects itself": {
      "s": "waiting",
