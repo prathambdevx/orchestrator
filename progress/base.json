@@ -968,14 +968,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Four problems fixed in code, not tested yet. Tests and the third check wait for the test server login",
-   "stageNote": "Four problems fixed in code, not tested yet. Tests and the third check wait for the test server login",
+   "note": "Four problems fixed; server tests run now, then the third check",
+   "stageNote": "Four problems fixed; server tests run now, then the third check",
    "issues": [],
    "reviews": [
     "Round 2"
    ],
    "confidence": [],
-   "round": "Round 2"
+   "round": "Round 2",
+   "etaAt": "2026-12-26T01:45:00+05:30"
   }
  ],
  "eta": "Fixes about 7:30 AM; settings-from-Slack parts 1-3 about 3:00 PM, all about 2:00 AM IST on 27/12 (estimates)",
