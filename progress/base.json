@@ -1090,14 +1090,17 @@
    "branch": "exam-size",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Builder is writing it; not in main yet. Darzi's reviewed fix, for 0.3.45",
-   "stageNote": "Builder is writing it; not in main yet. Darzi's reviewed fix, for 0.3.45",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built; one review runs",
+   "stageNote": "Built; one review runs",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "round 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-27T06:30:00+05:30"
+   "etaAt": "2026-12-27T05:30:00+05:30",
+   "round": "round 1"
   },
   {
    "id": "keep-folders",
