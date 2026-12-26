@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:12 AM IST",
+ "updated": "27/12, 12:14 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -41,8 +41,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Cause found: 3 whole files in one prompt; builder started",
-   "stageNote": "Cause found: 3 whole files in one prompt; builder started",
+   "note": "Built; checking it with the real exam",
+   "stageNote": "Built; checking it with the real exam",
    "issues": [
     {
      "n": 1,
