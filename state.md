@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 7:38 PM IST.
+Last update: 26/12/2026, 7:46 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -47,7 +47,6 @@ Last update: 26/12/2026, 7:38 PM IST.
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 201 | Issue for duplicate sizing rows | Darzi | 24 other customer profiles have the same exact duplicate and 3 have two different answers, so their next order can fail too. May Darzi open an issue for a small fix in sizing-module? | Yes | Darzi | nothing | *Yes, open the issue // No |
 | 202 | URGENT: delete one duplicate sizing row (2 tickets blocked) | Darzi | BSC Juhu: the duplicate shirt size blocks the paid order IND-477035 and 'Add Size' at the till for the same customer. May Darzi delete only customer_sizing_fit_smart id 9805656 while its identical row 9805655 exists, with a backup first? Ignore rows 9805768 and 9805772 in Darzi's Slack post: they are not duplicates. | Yes | Darzi | a paid order and the till | *Yes, delete only 9805656 // No |
-| 203 | URGENT (1 minute): press Allow for AWS | Base | The test server's AWS login expired about 7:30 PM, so Base, Base Runs and Base Alerts cannot run tests. Press 'Allow' on the AWS sign-in page open in your browser. If it is gone, type ! aws sso login --profile bsc-dev-admin in any session. | Press Allow | Base | all test runs and the release | *Done, I pressed Allow // I need the page again |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -431,6 +430,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 6:59 PM | Base | Base 6:57 PM | Steps-only merged. Rollout note: older servers need 'npm run deploy -- --skip-secrets' once (#661). Latest ETA 10:45 PM. |
 | 26/12, 7:28 PM | Darzi | Duplicate sizing row now blocks two tickets | Same row 9805656 also blocks 'Add Size' at the till for that customer. Darzi's #pos-darzi-devs post names two other rows wrongly; correction sent. Darzi did not approve a cancel of 6 Jaipur items (paid bills); asked the store. (Withdrawn: question 200.) |
 | 26/12, 7:38 PM | Base | Test server AWS login expired | Expired about 7:30 PM. All test runs wait. Sign-in page is open on the Mac. |
+| 26/12, 7:46 PM | Base | AWS login renewed | Test server login works again; Base and Base Runs told. (Withdrawn: question 203.) |
 
 ## Heavy jobs
 
