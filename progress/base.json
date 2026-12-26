@@ -780,9 +780,9 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Panel part, code, round 2: not yet, most points are gone but one failed run can still be hidden in a thread; the fix is one line.",
-   "stageNote": "Panel part, code, round 2: not yet, most points are gone but one failed run can still be hidden in a thread; the fix is one line.",
+   "state": "fixing",
+   "note": "Security passed the panel part; one failure that could stay hidden is being fixed",
+   "stageNote": "Security passed the panel part; one failure that could stay hidden is being fixed",
    "issues": [],
    "reviews": [
     "Panel part, round 2"
