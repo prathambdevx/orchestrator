@@ -893,17 +893,17 @@
    "branch": "learn-talk",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Base learns by itself from finished conversations; tests run, then the reviews",
-   "stageNote": "Base learns by itself from finished conversations; tests run, then the reviews",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built: 10 of 10 risky lessons wait, 7 of 8 safe ones are learned alone. The code review is running",
+   "stageNote": "Built: 10 of 10 risky lessons wait, 7 of 8 safe ones are learned alone. The code review is running",
    "issues": [],
    "reviews": [
-    "Build"
+    "round 1"
    ],
    "confidence": [],
-   "round": "Build",
-   "etaAt": "2026-12-27T02:30:00+05:30"
+   "round": "round 1",
+   "etaAt": "2026-12-27T03:00:00+05:30"
   },
   {
    "id": "catalogue-reads",
