@@ -397,9 +397,9 @@
     },
     "Connect states": {
      "id": "slack-connect",
-     "s": "fixing",
-     "note": "Re-run done; no failure comes from this branch",
-     "etaAt": "2026-12-27T01:30:00+05:30"
+     "s": "review",
+     "note": "Built and tested; waits for its reviewer (the Mac is full, no new agent for now)",
+     "etaAt": "2026-12-27T02:15:00+05:30"
     },
     "Ask a new team": {
      "id": "settings-teams",
