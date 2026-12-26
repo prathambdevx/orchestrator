@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Tests and code are written for all four issues (#640 to #643). The new tests pass and fail on the old code; the wide test run is on now, then the simulated run.",
+   "stageNote": "Code and tests are written for all four issues; the new simulated scenarios give the right result, and the comparison of the old scenarios is next.",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "No review yet"
    ],
    "state": "building",
-   "note": "Tests and code are written for all four issues (#640 to #643). The new tests pass and fail on the old code; the wide test run is on now, then the simulated run.",
+   "note": "Code and tests are written for all four issues; the new simulated scenarios give the right result, and the comparison of the old scenarios is next.",
    "round": "No review yet",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T18:00:00+05:30",
