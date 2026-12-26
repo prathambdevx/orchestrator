@@ -274,6 +274,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 1:14 PM | IND-476660 Shopify fix | "'once that socks plan issue is fixed approve it as well' (page message to Darzi, 26/12 1:13 PM)" | Darzi merges the fix after review and runs the socks plan. |
 | 26/12, 1:20 PM | Darzi and Base share fixes | "'darzi and base session has to communicate so they can copy each other fixes and they do not work twice'" | Ask the other session before building a fix; port it. |
 | 26/12, 1:25 PM | Base #646 and #647 | "'ask base to start this #646 and #647' (page message to the Orchestrator, 26/12)" | Base builds both for 0.3.45. |
+| 26/12, 1:38 PM | Old releases | "'ask it delete all version before and only keep .43' (page message to the Orchestrator, 26/12)" | Delete v0.3.19 to v0.3.42; keep v0.3.43. |
 
 Answers I gave (my reading, not his words):
 
@@ -371,6 +372,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:29 PM | Base | 132: AWS sign-ins needed | The update PRs need AWS logins for Mokobara, Eume/Comet and Sensory. Asked him; answer in Agents - Client. |
 | 26/12, 1:34 PM | Darzi | IND-473112 joggers lesson looks wrong | Learned at 11:35 AM (Procedure 1, line 3a). CMS hides Initiate Shipping for Eshopbox items; both joggers still Ready to ship at 1:35 PM, so probably not being sent. Darzi is asking him in its terminal. |
 | 26/12, 1:38 PM | Base | Update PRs without AWS | Four /update commits ready without AWS; code and security reviews running, then PRs, nothing merged. Separate: the bsc-enigma-admin AWS login needs one sign-in (an earlier login try signed it out). (Withdrawn: question 179.) |
+| 26/12, 1:38 PM | Base | Delete releases before v0.3.43 | Sent to Base on his page message; repos not yet updated (PRs in review). |
 
 ## Heavy jobs
 
