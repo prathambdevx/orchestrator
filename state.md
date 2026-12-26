@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 5:53 PM IST.
+Last update: 26/12/2026, 5:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,7 @@ Last update: 26/12/2026, 5:53 PM IST.
 | 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
 | 196 | Learning: plain facts wait for a yes too | Darzi | You decided that a rule letting the agent do more waits for a developer's yes. The first version is stricter: plain facts (how something works, who handles what) also wait for a yes. OK for the first version? | Yes, for the first version | Darzi | the learning release | *Yes, for the first version // No, learn plain facts without a yes |
 | 197 | 0.3.45: wait for smart alerts? | Base | A 30-day replay shows 93% fewer posts, but the first alerts part alone is not good enough: most titles only say 'New errors in <service>', and some order and payment problems get no post. It can ship only with the part that finds effect and cause, expected about 10 AM on 27/12. Wait for both, or release without smart alerts when the rest is ready? | Wait: other parts also run into the morning | Base | the release time | *Wait for the two alert parts // Release without smart alerts |
-| 198 | Darzi: retry a crashed second opinion | Darzi | When Darzi's second opinion crashes, a plan scoring 60 or more still runs without that check (it was so before today). Should Darzi try the check once more, and wait for your click only if it fails again? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
+| 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -422,6 +422,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 5:08 PM | Darzi | IND-473633 fixed past a written stop | Darzi sent a plan past Procedure 82's 'stop and tag Pratham' under the approve-it-yourself rule; it ran at 4:59 PM and worked. Not taught. Two questions on the page. |
 | 26/12, 5:52 PM | Base | Base state 5:55 PM; alerts first part not good enough | Flags window merged early. Catalogue 10:30 PM; steps-only 8:30; refused actions and small runs 9:30; settings later than 8 PM (3 security points). (Withdrawn: question 193.) |
 | 26/12, 5:53 PM | Darzi | Second opinion crash question; first answer live | First-answer fix live 5:28 PM. Learning about 6:30 PM. |
+| 26/12, 5:54 PM | Darzi | 198 widened to base | Base has the same gap (#660); one answer counts for both. (Withdrawn: question 198.) |
 
 ## Heavy jobs
 
