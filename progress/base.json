@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:04 PM IST",
+ "updated": "26/12, 8:05 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -947,15 +947,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Code review found one blocking fault: a heading could keep old steps in use",
-   "stageNote": "Code review found one blocking fault: a heading could keep old steps in use",
+   "note": "Fixing the faults the code review found",
+   "stageNote": "Fixing the faults the code review found",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "step": 3,
-   "stepState": "review",
+   "step": 6,
+   "stepState": "fixing",
    "round": "Round 1"
   },
   {
