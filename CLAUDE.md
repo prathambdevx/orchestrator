@@ -90,6 +90,8 @@ The machine is an Apple Silicon Mac with **10 cores and 16 GB RAM**. On 24/12 at
 - Allow **one heavy job at a time** across all sessions, and keep a queue. Heavy jobs are `mvn verify` or `mvn test` on Enigma, a full `bun test` on Darzi or base, a big build-loop batch, and headless Chrome screenshot runs. Ask a session to tell you before it starts one, and when it ends.
 - When the numbers have been back under the limits for 5 minutes, tell the held sessions they may go on, in queue order.
 
+**Exception (Pratham, 26/12):** `scripts/relief.py` may close things in a real memory emergency, in the order he approved; Chrome last. Keep it running while this session runs.
+
 **What you may not do:** kill a process or a session, close a terminal, or change any session's settings. If the Mac is close to crashing, tell Pratham what is using the resources (pid, session, command, CPU, RSS) and what you would stop. He decides.
 
 ## Questions from sessions come to you first

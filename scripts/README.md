@@ -57,3 +57,4 @@ EOF
 `remote-test/` (not a check): runs a heavy test command on an EC2 server over SSM; its AWS side was deleted on 25/12/2026; how to create it again is in `remote-test/README.md`.
 - `loops-sync.py <data.json>`: makes each loop card's issue rows, now line and review round match its state. Run before building the loop page.
 | `windows.py` | Closes or reopens a team session's window (the page button "Session windows" uses it). Refuses a session that is not idle. `python3 scripts/windows.py close "<name>"`. Open a closed session before you send to it. |
+| `relief.py` | Frees memory in an emergency (Pratham approved the order, 26/12): leftovers, idle windows, agent test runs, unused apps, Slack and VS Code, Chrome last. `python3 scripts/relief.py --dry-run` shows the list; without it, it watches and acts. |
