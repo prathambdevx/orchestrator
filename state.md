@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:48 PM IST.
+Last update: 26/12/2026, 1:52 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,6 +44,7 @@ Last update: 26/12/2026, 1:48 PM IST.
 | 166 | Release 0.3.44 | Base | 0.3.44 is ready (18,658 server tests pass; one outdated test fails on the Mac, the product is right). Release it? You approve npm once in the browser. | Yes, release | Base | 19 merged items reaching clients | *Release // Not yet |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 181 | Start base #649 and #650 | Base | Base wants to start two new items after the current 0.3.45 work: #649 (the update tools read the version from the admin panel and change nothing without asking) and #650 (teach the agent by forwarding a message). Start them? | Yes | Base | nothing | *Yes, both // Only #649 // Not now |
+| 182 | Start base #651 | Base | Base #651 (medium): on one live client, eight lookups that only read data wait for an Approve click, and the list changes between two runs of the same code. This is Rachit's first point. Start it, ahead of #649 and #650? | Yes | Base | faster answers for that client | *Yes, start it first // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -378,6 +379,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:40 PM | Base | Four update PRs open | Eume #7, Comet #13, Mokobara #15, Sensory #2, TWT #2; 0 failed checks, none merged. Base reads his answer to 132 as covering the merges. |
 | 26/12, 1:47 PM | Base | Mokobara write switch | His message to Agents - Client: writes are fine as long as nothing runs without the approval click. (Withdrawn: question 180.) |
 | 26/12, 1:48 PM | Base | 132 done; new base issues | All five client repos at v0.3.43, 24 old releases deleted. #646/#647 and build-this about 3:15 PM. |
+| 26/12, 1:52 PM | Base | #651 raised | All five agents healthy. #651 (lookups wait for Approve on one live client) waits for his go. |
 
 ## Heavy jobs
 
