@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 12:54 PM IST.
+Last update: 26/12/2026, 12:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -268,6 +268,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 12:06 PM | Where tests run | "'goal is to shorten the queue on mac, or maybe not having to queeu anything at all in mac since we have server'" | Run tests on the server wherever possible; Mac only for what cannot run there. |
 | 26/12, 12:18 PM | Work efficiency | "'i agree with all this do this all things u mentioned'" | Queue instead of refuse; tests on server; L3 only for real risk; re-plan after 3 failed rounds; archive state; sessions update own cards. |
 | 26/12, 12:20 PM | build-loop-v2 copies | "'make sure our skill build loop v2 and in that repo are in sync always'" | A rule change goes into both copies; skill-sync.py checks it. |
+| 26/12, 12:57 PM | Runs in admin panel | "'runs of everything should be shown not just store channel ... so we know that it isnt failing'" | Base lists the gaps, raises an issue, builds it. |
 
 Answers I gave (my reading, not his words):
 
@@ -349,6 +350,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 12:39 PM | Darzi | Tree view ready | Built and reviewed; waits for his yes to merge (answer in Darzi). Base has the drawing file. |
 | 26/12, 12:52 PM | Darzi | IND-476660 socks | 12:48 PM: store says the 4 socks are not at its store, so the approved bin move (170) will not be done. Darzi is moving the send to Eshopbox and asking Mittal about 4 units. Code fix not merged: sign-off failed (5 points), round 2 running. |
 | 26/12, 12:54 PM | Base | Job queue installed | mac-run.py and the new mac-guard.py installed after review (yes, safe). Old hook kept as mac-guard.py.bak-2612. Minor points left for later. |
+| 26/12, 12:57 PM | Base | Admin panel: show every run | Sent to Base 12:57 PM: check which runs are missing (test, ops, devs channels, DMs, jobs, failed starts), raise an issue and build. |
 
 ## Heavy jobs
 
