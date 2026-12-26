@@ -481,6 +481,11 @@ def refresh_page(body):
     return code, text
 
 
+# The frame is sealed, so the page tells its wrapper where it is scrolled and takes it back after a reload.
+KEEP_SCROLL = ('<script>addEventListener("scroll",()=>parent.postMessage({y:scrollY},"*"));'
+               'addEventListener("message",e=>{if(e.source===parent&&e.data.scrollTo)scrollTo(0,e.data.scrollTo)})</script>')
+
+
 def loop_page(name):
     """A bar with the Refresh button around the sealed loop page."""
     with open(os.path.join(HERE, "loop.html"), encoding="utf-8") as f:
@@ -522,7 +527,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             with open(page, encoding="utf-8") as f:
                 # Its own origin: a script in a progress page can never read the key or send an answer.
                 # Room beside the theme toggle for the wrapper's Refresh button.
-                return self.reply(200, f.read().replace('<button class="tgl" id="tg"', '<span style="width:34px;flex:none"></span><button class="tgl" id="tg"'), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"), *FRAME.items()))
+                return self.reply(200, f.read().replace('<button class="tgl" id="tg"', '<span style="width:34px;flex:none"></span><button class="tgl" id="tg"').replace("</body>", KEEP_SCROLL + "</body>"), "text/html", (("Content-Security-Policy", "sandbox allow-scripts allow-popups allow-popups-to-escape-sandbox"), *FRAME.items()))
         self.reply(404, "{}")
 
     def do_POST(self):
