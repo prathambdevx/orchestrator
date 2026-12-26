@@ -914,17 +914,17 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Fixed and joined with main; the last independent check takes the next free agent",
-   "stageNote": "Fixed and joined with main; the last independent check takes the next free agent",
+   "note": "One small gap found with a tried fix; the last independent check is still running",
+   "stageNote": "One small gap found with a tried fix; the last independent check is still running",
    "issues": [],
    "reviews": [
-    "final check"
+    "sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T02:00:00+05:30",
+   "etaAt": "2026-12-27T02:15:00+05:30",
    "step": 3,
    "stepState": "fixing",
-   "round": "final check"
+   "round": "sign-off"
   },
   {
    "id": "first-answer",
