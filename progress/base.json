@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:00 PM IST",
+ "updated": "26/12, 4:02 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code: ran the new tests, 27 own checks and 34 undo checks; the simulated runs are being repeated on the Mac.",
+   "stageNote": "Code: NO for the merge, 7 harmful findings; the worst is a done call that runs twice in fix mode with no click.",
    "issues": [
     {
      "n": 640,
@@ -741,12 +741,12 @@
     "Round 1"
    ],
    "state": "review",
-   "note": "Code: ran the new tests, 27 own checks and 34 undo checks; the simulated runs are being repeated on the Mac.",
+   "note": "Code: NO for the merge, 7 harmful findings; the worst is a done call that runs twice in fix mode with no click.",
    "round": "Round 1",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T20:30:00+05:30",
    "badge": "640",
-   "step": 2,
+   "step": 3,
    "stepState": "review"
   },
   {
