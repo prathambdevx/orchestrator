@@ -863,14 +863,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "First version works, but too much waited for a yes. Now it learns facts and corrections by itself, as decided",
-   "stageNote": "First version works, but too much waited for a yes. Now it learns facts and corrections by itself, as decided",
+   "note": "Learns facts and corrections by itself; server tests run now, then the reviews",
+   "stageNote": "Learns facts and corrections by itself; server tests run now, then the reviews",
    "issues": [],
    "reviews": [
     "Build"
    ],
    "confidence": [],
-   "round": "Build"
+   "round": "Build",
+   "etaAt": "2026-12-26T02:00:00+05:30"
   },
   {
    "id": "catalogue-reads",
