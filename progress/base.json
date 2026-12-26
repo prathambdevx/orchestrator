@@ -431,7 +431,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Order wording fixed; real model: clear orders built 98 of 99, one joke still builds, retuning it.",
+   "stageNote": "Real model: orders built 98 of 99, unwanted builds 0 of 129; checking forged orders now.",
    "issues": [
     {
      "n": "new",
@@ -447,7 +447,7 @@
     "After round 2"
    ],
    "state": "fixing",
-   "note": "Order wording fixed; real model: clear orders built 98 of 99, one joke still builds, retuning it.",
+   "note": "Real model: orders built 98 of 99, unwanted builds 0 of 129; checking forged orders now.",
    "etaAt": "2026-12-26T14:30:00+05:30",
    "round": "After round 2",
    "title": "\"Build this\" in a thread",
