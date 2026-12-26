@@ -94,13 +94,16 @@ def evidence_problem(route, minutes):
     since = time.time() - minutes * 60
     latest = {}  # session -> its latest heavy run; a later run on the server clears the alarm
     for path in glob.glob(f"{HOME}/.claude/projects/*/*.jsonl") + glob.glob(f"{HOME}/.claude/projects/*/*/subagents/**/*.jsonl", recursive=True):
-        if os.path.getmtime(path) < since:
-            continue
         parts = os.path.relpath(path, f"{HOME}/.claude/projects").split(os.sep)
         session = parts[1].removesuffix(".jsonl")
-        for run in runs(path, since, route):
-            if run[0] >= latest.get(session, run)[0]:  # equal times: the later line wins
-                latest[session] = run
+        try:
+            if os.path.getmtime(path) < since:
+                continue
+            for run in runs(path, since, route):
+                if run[0] >= latest.get(session, run)[0]:  # equal times: the later line wins
+                    latest[session] = run
+        except FileNotFoundError:
+            continue  # removed while the check ran
     bad = sorted((at, s) for s, (at, on_mac) in latest.items() if on_mac)
     if not bad:
         return None

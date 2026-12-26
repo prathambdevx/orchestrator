@@ -67,6 +67,14 @@ class RouteCheck(unittest.TestCase):
         self.transcript("Ran 3 tests across 3 files.", "[remote-test] done: exit 0 in 9s")
         self.assertEqual(self.check()[0], 0)
 
+    def test_a_transcript_that_is_gone_is_skipped(self):
+        # A dangling link is listed like a file but cannot be read, as a transcript removed mid-check.
+        self.transcript("Ran 3 tests across 3 files.")
+        os.symlink(os.path.join(self.home, "gone"), os.path.join(self.home, ".claude/projects/p/00000000.jsonl"))
+        code, out = self.check()
+        self.assertEqual(code, 1, out)
+        self.assertIn("abcdef12 ran a heavy test on the Mac", out)
+
     def test_mac_mode_is_not_an_alarm(self):
         self.put(".config/remote-test/mode", "mac\n")
         self.transcript("Ran 3 tests across 3 files.")
