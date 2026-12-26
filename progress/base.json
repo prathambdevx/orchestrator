@@ -914,15 +914,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "The security check said yes; the code check is still running",
-   "stageNote": "The security check said yes; the code check is still running",
+   "state": "fixing",
+   "note": "Two small faults from the code check are being fixed; the security check said yes",
+   "stageNote": "Two small faults from the code check are being fixed; the security check said yes",
    "issues": [],
    "reviews": [
     "round 3"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T01:15:00+05:30",
+   "etaAt": "2026-12-27T01:45:00+05:30",
    "step": 1,
    "stepState": "review",
    "round": "round 3"
