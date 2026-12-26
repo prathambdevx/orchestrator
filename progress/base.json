@@ -946,16 +946,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Review faults fixed and committed; server checks wait for a test server login",
-   "stageNote": "Review faults fixed and committed; server checks wait for a test server login",
+   "state": "review",
+   "note": "Read the changes and the sandbox rules",
+   "stageNote": "Read the changes and the sandbox rules",
    "issues": [],
    "reviews": [
     "Round 1"
    ],
    "confidence": [],
-   "step": 7,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "review",
    "round": "Round 1"
   },
   {
