@@ -701,7 +701,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security: not ready; a step that already ran can still run again by itself in some cases.",
+   "stageNote": "Security review done: 5 gaps to close; the code review is finishing",
    "issues": [
     {
      "n": 640,
@@ -741,7 +741,7 @@
     "Round 1"
    ],
    "state": "review",
-   "note": "Security: not ready; a step that already ran can still run again by itself in some cases.",
+   "note": "Security review done: 5 gaps to close; the code review is finishing",
    "round": "Round 1",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T20:30:00+05:30",
