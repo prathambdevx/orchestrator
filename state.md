@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:52 PM IST.
+Last update: 26/12/2026, 3:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -394,6 +394,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:50 PM | Base | Base #653 raised; runs page live | Learning gap raised as #653, not started. Admin panel shows every run since 2:27 PM (#644 panel part). |
 | 26/12, 2:51 PM | Base | One design for learning and procedures | Darzi builds first, Base ports after review. 186 and 187 merged into one question. (Withdrawn: question 186.) (Withdrawn: question 187.) |
 | 26/12, 2:52 PM | Base | Base to start the learning port | His message to Darzi; passed to Base. 189 (step limit) still open. (Withdrawn: question 188.) |
+| 26/12, 3:02 PM | Base | #653 explained; catalogue fix queued | #653 updated with line, timing, cost and re-runs. #651 catalogue fix waits for an agent place, about 10 PM. |
 
 ## Heavy jobs
 
