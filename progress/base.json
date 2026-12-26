@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 1:14 PM IST",
+ "updated": "26/12, 1:17 PM IST",
  "release": "v0.3.43 is live. 0.3.44 is ready at eca0eec0a (18,658 tests pass on the server; 978 of 979 skipped-file tests pass on the Mac, the one failure is an outdated test). It waits only for your word.",
  "stages": [
   "Plan",
@@ -779,18 +779,18 @@
    "branch": "all-runs",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Panel part built: every run with its place and result, failing work on top. Its code review runs; the agent part is being built",
-   "stageNote": "Panel part built: every run with its place and result, failing work on top. Its code review runs; the agent part is being built",
+   "stage": "Build",
+   "state": "building",
+   "note": "Agent part: plan made, writing the tests",
+   "stageNote": "Agent part: plan made, writing the tests",
    "issues": [],
    "reviews": [
     "Panel part, round 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T22:00:00+05:30",
-   "step": 1,
-   "stepState": "review",
+   "step": 2,
+   "stepState": "building",
    "round": "Panel part, round 1"
   },
   {
