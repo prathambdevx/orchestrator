@@ -312,6 +312,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:01 AM | Older scripted sheets (question 216) | "I choose: Yes, add the older ones" | His answer on the page, sent to Base |
 | 27/12, 3:01 AM | 216 older sheets | "'I choose: Yes, add the older ones' (page answer 562143d8, 27/12)" | #675 also keeps scripted sheets sent before the change. |
 | 27/12, 3:01 AM | 217 shared channels | "'yes it should beacuse channel might be shared' (page 5bea145d, 27/12), after my recommendation" | #676 learns in shared channels from colleagues' words and the agent's own checks, never from outsiders. |
+| 27/12, 3:02 AM | One method for procedures | "'after that, the technique is the same. We read the entire conversation and other things around it ... (logs, database code), and then only we make a procedure' (page 77d0510c, 27/12)" | Every procedure write or edit, from any trigger, reads the whole conversation and needed evidence first, then records exact APIs and queries. |
 
 Answers I gave (my reading, not his words):
 
@@ -491,6 +492,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:01 AM | Base | #675 older sheets | Page answer: add the older ones. Sent to Base Keep. |
 | 27/12, 3:01 AM | Base | #676 shared channels | In, from colleagues' words and own checks only. Sent to Base. (Withdrawn: question 217.) |
 | 27/12, 3:02 AM | Base | #676 and #675 ETAs | #676 1:30 PM with shared channels; #675 7:00 AM with older sheets. 0.3.45 holds (estimates). |
+| 27/12, 3:02 AM | Base | #676 one method | Sent to Base: the same research-then-write method for every new or edited procedure. |
 
 ## Heavy jobs
 
