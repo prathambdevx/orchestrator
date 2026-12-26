@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 5:56 PM IST",
+ "updated": "26/12, 5:57 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -861,14 +861,17 @@
    "title": "Learn from a ticket's whole conversation, and read only the tree",
    "branch": "learn-talk",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "state": "merged",
-   "note": "Live on Darzi since 5:55 PM (f514e151); sign-off and security YES",
-   "stageNote": "Live on Darzi since 5:55 PM (f514e151); sign-off and security YES",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Darzi's reviewed code is out; base builds its part now",
+   "stageNote": "Darzi's reviewed code is out; base builds its part now",
    "issues": [],
-   "reviews": [],
-   "confidence": []
+   "reviews": [
+    "Build"
+   ],
+   "confidence": [],
+   "round": "Build"
   },
   {
    "id": "catalogue-reads",
