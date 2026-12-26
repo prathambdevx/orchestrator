@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 9:42 PM IST.
+Last update: 26/12/2026, 10:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -39,7 +39,6 @@ Last update: 26/12/2026, 9:42 PM IST.
 | 165 | Tell TWT: 3 refunds and discount errors | Base | 3 refunds on TWT did not reach Razorpay (22/12 3:25 PM, 24/12 7:52 PM, 25/12 4:41 PM) and discount apply returns 500 for invalid coupons. Should Agents - Client draft one note to TWT's developers for you to read before it is sent? | Yes, draft it now | Agents - Client | possibly 3 customers' refunds | *Yes, draft it, I read it before it is sent // Not now |
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
-| 195 | Darzi: may it pass the routing-failed stop | Darzi | IND-473633: a polo billed as take-home still had to be sent and the order's routing was FAILED. Procedure 82 says stop and tag you. Darzi went past it at 4:59 PM (cleared the mark, reopened only the polo, sent it to Eshopbox); it worked. May it do this itself next time, only when the store or ops says the item was not taken, it is ORDERED with no shipment, not deducted, not in a plan, and Eshopbox has stock? | Yes, under those conditions | Darzi | the written rule | *Yes, under those conditions // No, keep stopping and tagging me |
 | 199 | Crashed second check: may the plan still run? | Darzi | Counts for Darzi and base. When the second check of a plan crashes, a plan scoring 60 or more still runs without it. Should it be tried once more, and if it crashes again wait for an Approve click, as it already does when the check is off or its limit is reached? On 25/12 you decided 60 and above runs alone; this adds one case where it waits. | Yes, retry then wait for a click | Darzi | nothing | *Yes, retry then wait for a click // No, keep running it |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 209 | Settings parts: include them all now? | Base | The release now waits for all smart alerts (about 6 PM on 27/12). The remaining 'settings from Slack' parts need about 10 hours, so they fit before that: connect steps from Slack, stopping a post, corrections by link or picture, 'introduce yourself', taking back a lesson. Build them into this release? | Yes, include them | Base | nothing yet | *Yes, include them all // No, next release |
@@ -297,6 +296,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 9:38 PM | Darzi: ask three stores about unbooked transfers (question 211) | "I choose: Yes, ask them" | His answer on the page, sent to Darzi |
 | 26/12, 9:39 PM | Approver in store replies | "'stores do not need to know who approved it and when ... unless stores explicitly ask' (page, 26/12)" | Approver stays in the approvals and developers' channels only; base, and Darzi if it does the same. |
 | 26/12, 9:42 PM | Darzi posting from its server | "'2' (to Darzi, 26/12): option 2 of question 212" | Darzi may post from its server when he has said yes to a question for a store with no thread. |
+| 26/12, 10:10 PM | Darzi: may it pass the routing-failed stop (question 195) | "I choose: Yes, under those conditions" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -451,6 +451,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 9:39 PM | Base | No approver line to stores | Sent to Base: store replies must not say who approved or when, unless asked. Card added. |
 | 26/12, 9:39 PM | Darzi | How to send the three parcel questions | His yes to 211 reached Darzi; the stores have no thread, so posting from Darzi's server needs his word. Last two parcels were sent 16 Nov, not 13. |
 | 26/12, 9:42 PM | Darzi | 212 answered by message | He sent '2' to Darzi directly (page, landed in main): post from the server, now and next time he has said yes for a store with no thread. (Withdrawn: question 212.) |
+| 26/12, 10:10 PM | Darzi | 195 answered | Darzi may pass the routing-FAILED stop under the listed conditions; delivered to Darzi. |
 
 ## Heavy jobs
 
