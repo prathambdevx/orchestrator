@@ -371,12 +371,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Code, round 2: every earlier point is fixed; two short texts to people are wrong and need a change first",
+   "stageNote": "Saving: the findings of both second reviews are read.",
    "issues": [
     {
      "n": "new",
      "t": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "num": "new",
      "title": "Admins change client settings by saying it",
      "url": ""
@@ -386,13 +386,13 @@
    "reviews": [
     "Round 2"
    ],
-   "state": "review",
-   "note": "Code, round 2: every earlier point is fixed; two short texts to people are wrong and need a change first",
+   "state": "fixing",
+   "note": "Saving: the findings of both second reviews are read.",
    "round": "Round 2",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T15:15:00+05:30",
-   "step": 3,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "teach-without-learn",
