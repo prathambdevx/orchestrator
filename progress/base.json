@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Re-checking S3, S6, S8; fixing slice 1, maintenance; S7 fixed; S9 building",
+   "stageNote": "Maintenance signed off; re-checking S3, S8; fixing slice 1, S6; S7 fixed; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "signoff",
-   "note": "Re-checking S3, S6, S8; fixing slice 1, maintenance; S7 fixed; S9 building",
+   "note": "Maintenance signed off; re-checking S3, S8; fixing slice 1, S6; S7 fixed; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -622,8 +622,8 @@
      "note": "waits for: a free reviewer (10 faults fixed). About 27/12 4 AM"
     },
     "Maintenance from Slack": {
-     "s": "review",
-     "note": "Faults fixed; being re-checked. About 27/12 2:30 AM"
+     "s": "merged",
+     "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "review",
