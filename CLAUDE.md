@@ -196,6 +196,8 @@ Use `git worktree remove <path>` (never `--force`, unless the only untracked ite
 
 Sonnet builds; Opus reviews and plans. Only Pratham merges to prod, or a session does it on his explicit say-so. Enigma production-module and bsc-admin master merges deploy to prod by themselves.
 
+**The two build-loop-v2 copies stay in step (Pratham, 26/12).** Run `scripts/skill-sync.py` after any loop rule change and with the daily checks; have the owner of the stale copy update it.
+
 **Delegation.** Agents only for large, independent or noisy work. No agent may publish, apply, spend or write to prod without Pratham's yes. Subagents never run background watchers (`agent-bg-guard`).
 
 **Secrets.** Tokens are read from the macOS Keychain at call time. They are never printed, never written to a file (unless the file is deleted right after use), and never sent to another session.

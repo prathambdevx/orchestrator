@@ -59,3 +59,4 @@ EOF
 | `windows.py` | Closes or reopens a team session's window (the page button "Session windows" uses it). Refuses a session that is not idle. `python3 scripts/windows.py close "<name>"`. Open a closed session before you send to it. |
 | `relief.py` | Frees memory in an emergency (Pratham approved the order, 26/12): leftovers, idle windows, agent test runs, unused apps, Slack and VS Code, Chrome last. `python3 scripts/relief.py --dry-run` shows the list; without it, it watches and acts. |
 | `stage.py` | A session updates its own loop card: `python3 scripts/stage.py --list`, then `stage.py <id> <state> "<note>"`. |
+| `skill-sync.py` | Are the global build-loop-v2 and companyOS-base copy in step (level table and rule titles)? `python3 scripts/skill-sync.py` |
