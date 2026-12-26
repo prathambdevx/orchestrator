@@ -398,7 +398,7 @@
     "Connect states": {
      "id": "slack-connect",
      "s": "review",
-     "note": "Built and tested; waits for its reviewer (the Mac is full, no new agent for now)",
+     "note": "Its reviewer is checking the last fixes",
      "etaAt": "2026-12-27T02:15:00+05:30"
     },
     "Ask a new team": {
