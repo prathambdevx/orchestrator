@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:47 AM IST.
+Last update: 27/12/2026, 2:48 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -473,6 +473,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:42 AM | Base | #675 design from Base | Sheets part starts with the next free agent (about 6:30 AM); questions and procedures about 9:30 AM, in 0.3.45. Design sent to him. |
 | 27/12, 2:46 AM | Base | #675 no asking | Told Base: the agent decides on its own what becomes a procedure. |
 | 27/12, 2:47 AM | Base | Last approval wait in learning (#653) | #675 updated: the agent decides alone and asks nobody. One older wait remains in #653. |
+| 27/12, 2:48 AM | Base | #676 operations procedures | Own issue raised: #676, about 9:30 AM. #675 keeps the sheets, about 6:30 AM. #660 merged. |
 
 ## Heavy jobs
 
