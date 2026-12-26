@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 1:29 PM IST.
+Last update: 26/12/2026, 1:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -370,6 +370,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 1:25 PM | Base | 132: update client repos, then delete old releases | His answer never reached Base by the page; pointed Base to the record in answers.jsonl on his page message to the Orchestrator. Waiting for Base's reply. |
 | 26/12, 1:26 PM | Base | 132: PRs being prepared | Client update PRs being prepared (nothing merged). Merge and delete wait for his words in Base: 'merge the updates and delete the old releases'. #646/#647 about 3:30 PM. |
 | 26/12, 1:29 PM | Base | 132: AWS sign-ins needed | The update PRs need AWS logins for Mokobara, Eume/Comet and Sensory. Asked him; answer in Agents - Client. |
+| 26/12, 1:34 PM | Darzi | IND-473112 joggers lesson looks wrong | Learned at 11:35 AM (Procedure 1, line 3a). CMS hides Initiate Shipping for Eshopbox items; both joggers still Ready to ship at 1:35 PM, so probably not being sent. Darzi is asking him in its terminal. |
 
 ## Heavy jobs
 
