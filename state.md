@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 11:31 AM IST.
+Last update: 26/12/2026, 11:33 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1518,6 +1518,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 11:28 AM | Base | Base: refused action send-back | 11:30 AM: handed to Base: check all send-back paths (API and SQL), raise issues, fix. No release without his word. (Withdrawn: question 168.) |
 | 26/12, 11:30 AM | Darzi | Trees: usage cap lifted | 11:31 AM: convert the remaining 11 now. |
 | 26/12, 11:31 AM | Darzi | Trees: tree-only check, then remove Darzi Trees sessions | 11:34 AM: Darzi checks that new and edited procedures can only be tree format. After its yes and all 11 converted: team.py remove 'Darzi Trees' and 'Darzi Trees 2'. |
+| 26/12, 11:33 AM | Darzi | Tree format only: not yet | Answer NO: the code check accepts new prose procedures, prose added to a tree, and pushes, hand edits and undo are unchecked. Fix designed, starts when an agent is free; merge needs his yes. Both Trees sessions stay listed. Darzi runs 3 agents; 4 tree agents paused for memory. |
 
 ## Heavy jobs
 
