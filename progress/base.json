@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Saving gets its last small fixes; the part that reads the Slack message is being built",
+   "stageNote": "Reading: the plan and the list of cases are written.",
    "issues": [
     {
      "n": "new",
@@ -387,12 +387,12 @@
     "Saving round 2, reading started"
    ],
    "state": "building",
-   "note": "Saving gets its last small fixes; the part that reads the Slack message is being built",
+   "note": "Reading: the plan and the list of cases are written.",
    "round": "Saving round 2, reading started",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T19:30:00+05:30",
    "step": 1,
-   "stepState": "fixing"
+   "stepState": "building"
   },
   {
    "id": "teach-without-learn",
