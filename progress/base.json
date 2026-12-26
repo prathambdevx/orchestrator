@@ -991,6 +991,22 @@
    "stepState": "fixing",
    "round": "Round 2",
    "etaAt": "2026-12-26T23:00:00+05:30"
+  },
+  {
+   "id": "already-told",
+   "badge": "665",
+   "name": "\"Did you tell the store?\" gets a yes with the message (#665)",
+   "title": "\"Did you tell the store?\" gets a yes with the message (#665)",
+   "branch": "already-told",
+   "level": "L3",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "waits for: Darzi's reviewed commit; for 0.3.45",
+   "stageNote": "waits for: Darzi's reviewed commit; for 0.3.45",
+   "issues": [],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
