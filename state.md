@@ -293,6 +293,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 26/12, 4:12 PM | Darzi: put the security fix live (question 190) | "I choose: Yes, live once both pass" | His answer on the page, sent to Darzi |
 | 26/12, 4:14 PM | One release | "Told Base at 4:12 PM: release all current work together in the next release (as Base reported)" | No separate 0.3.44; wait for all parts in main, then his 'release'. |
 | 26/12, 4:22 PM | Opening sessions for speed | "'yes to finish work faster you are allowed to start another session, its job as orch to decide how to finish work faster' (page, 26/12)" | The Orchestrator may open a session when it speeds up work, within the Mac limits. |
+| 26/12, 8:51 PM | Parallel work | "'whenever any work can start parallely any slice can start do not wait' (page, 26/12; he had said it before)" | Every part that can start, starts; a wait needs a named dependency. I check this on each report. |
 
 Answers I gave (my reading, not his words):
 
@@ -436,6 +437,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 8:48 PM | Base | Test server back | He approved AWS; a real remote-test run passed at 8:48 PM. Base and Base Runs told. (Withdrawn: question 206.) |
 | 26/12, 8:50 PM | Base | 0.3.45 estimate ~4 AM without alerts | With smart alerts not before ~10 AM. 196 closed by Base and Darzi: 191 already says plain facts are learned alone. #660 is question 199. (Withdrawn: question 196.) |
 | 26/12, 8:51 PM | Base | Release estimate updated | With the two alert parts about 6 AM on 27/12 (if S3 passes at 2 AM); without about 4 AM. (Withdrawn: question 197.) |
+| 26/12, 8:51 PM | Base | Parallel rule | Sent to all running sessions and added to team rules and CLAUDE.md. |
 
 ## Heavy jobs
 
