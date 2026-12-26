@@ -699,7 +699,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Both reviews are in: 9 points are being fixed",
+   "stageNote": "All points of both reviews are fixed and tested; the last full check runs now.",
    "issues": [
     {
      "n": 640,
@@ -739,12 +739,12 @@
     "Round 1"
    ],
    "state": "fixing",
-   "note": "Both reviews are in: 9 points are being fixed",
+   "note": "All points of both reviews are fixed and tested; the last full check runs now.",
    "round": "Round 1",
    "title": "Refused and failed actions go back to diagnosis (#640-#643)",
    "etaAt": "2026-12-26T21:30:00+05:30",
    "badge": "640",
-   "step": 1,
+   "step": 2,
    "stepState": "fixing"
   },
   {
