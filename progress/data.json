@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 1:22 AM IST",
+ "updated": "27/12, 1:24 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -17,21 +17,21 @@
    "branch": "fix/check-crash-waits",
    "level": "L3",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Nine corrections in; last recheck",
-   "stageNote": "Nine corrections in; last recheck",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Recheck: two gaps when a card is moved during the check",
+   "stageNote": "Recheck: two gaps when a card is moved during the check",
    "issues": [
     {
      "n": 660,
      "t": "Retry the second check once, then wait for a click",
-     "s": "signoff",
+     "s": "fixing",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "etaAt": "2026-12-27T01:45:00+05:30"
+   "etaAt": "2026-12-27T02:10:00+05:30"
   },
   {
    "id": "exam-size",
