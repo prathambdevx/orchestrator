@@ -513,7 +513,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Plan and scenario list written.",
+   "stageNote": "Latest main joined; writing tests and code for the cause run.",
    "issues": [
     {
      "n": 636,
@@ -529,7 +529,7 @@
     "fix round 1"
    ],
    "state": "building",
-   "note": "Plan and scenario list written.",
+   "note": "Latest main joined; writing tests and code for the cause run.",
    "round": "fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T19:30:00+05:30",
@@ -576,7 +576,7 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 1,
+   "step": 2,
    "stepState": "building"
   },
   {
