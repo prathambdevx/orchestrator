@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 6:48 AM IST.
+Last update: 26/12/2026, 6:53 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1500,6 +1500,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 6:20 AM | Base | #636 first message approved | Approved text sent to Base word for word (26/12). |
 | 26/12, 6:22 AM | Base | #636 hello message: one line not fully true | Approved words are in; one question to him. |
 | 26/12, 6:48 AM | Base | TWT's 11 checks are on again | PR #3 merged 6:08 AM, loaded 6:15 AM; no refusal or error by 6:48 AM; no direct log line of a successful run. |
+| 26/12, 6:53 AM | Darzi | Trees: 86 of 109 live | 6:53 AM: all 30 finished trees live, 23 left (7 13 16 17 19 23 24 29 30 34 35 45 47 49 56 57 58 59 61 63 69 70 76). Second go not before 9:40 AM (5-hour usage above his 85%). |
 
 ## Heavy jobs
 
