@@ -571,7 +571,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fixing: slice 1, S3, S7, maintenance; S8 fixed; S6 re-check; S9 building",
+   "stageNote": "Fixing: slice 1, S3, S6, S7, maintenance; S8 fixed; S9 building",
    "issues": [
     {
      "n": 636,
@@ -587,7 +587,7 @@
     "6 agents running"
    ],
    "state": "fixing",
-   "note": "Fixing: slice 1, S3, S7, maintenance; S8 fixed; S6 re-check; S9 building",
+   "note": "Fixing: slice 1, S3, S6, S7, maintenance; S8 fixed; S9 building",
    "round": "6 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -614,8 +614,8 @@
      "note": "waits for: a free slot (re-check passed; sign-off next). About 27/12 2 AM"
     },
     "S6 Own checks without approval": {
-     "s": "review",
-     "note": "Faults fixed; being re-checked. About 27/12 3 AM"
+     "s": "fixing",
+     "note": "Re-check found 1 more fault; fixing. About 27/12 3 AM"
     },
     "S7 Early warnings and deploys": {
      "s": "fixing",
