@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 4:45 PM IST",
+ "updated": "26/12, 4:57 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -512,15 +512,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Latest main joined; writing tests and code for the cause run.",
+   "stage": "Review",
+   "stageNote": "Slice 1: fixes done and new main joined; reviewers are checking them.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "building",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -528,8 +528,8 @@
    "reviews": [
     "fix round 1"
    ],
-   "state": "building",
-   "note": "Latest main joined; writing tests and code for the cause run.",
+   "state": "fixing",
+   "note": "Slice 1: fixes done and new main joined; reviewers are checking them.",
    "round": "fix round 1",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-26T19:30:00+05:30",
@@ -576,8 +576,8 @@
      "note": "Merges after 0.3.44 is out"
     }
    },
-   "step": 2,
-   "stepState": "building"
+   "step": 3,
+   "stepState": "fixing"
   },
   {
    "id": "linux-check-two",
