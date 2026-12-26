@@ -778,8 +778,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The reviewer has read the changes and is now trying to break them",
-   "stageNote": "The reviewer has read the changes and is now trying to break them",
+   "note": "First probes ran: some failed work still shows as passed, and one normal wait shows as failed",
+   "stageNote": "First probes ran: some failed work still shows as passed, and one normal wait shows as failed",
    "issues": [],
    "reviews": [
     "Round 1"
