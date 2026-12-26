@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 26/12/2026, 2:45 PM IST.
+Last update: 26/12/2026, 2:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -388,6 +388,7 @@ Answers I gave (my reading, not his words):
 | 26/12, 2:27 PM | Darzi | Joggers plan ready | IND-473112: wrong lesson corrected (Procedure 1, line 3c is the live resend step). Plan waits for his approval. |
 | 26/12, 2:36 PM | Darzi | Standing approval given to Darzi | He told Darzi directly (page, landed in main) to watch tickets and approve the right ones itself. |
 | 26/12, 2:45 PM | Darzi | Tree-only: switch on | He told Darzi directly to switch it on and confirm base works the same way. (Withdrawn: question 184.) |
+| 26/12, 2:47 PM | Base | Sensory: catalogue and Claude token | Sent to Agents - Client on his page message: check the catalogue, and put Vinay's Claude token in Sensory's settings page (never printed or saved elsewhere). |
 
 ## Heavy jobs
 
