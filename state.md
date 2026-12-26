@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 2:48 AM IST.
+Last update: 27/12/2026, 2:50 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -305,6 +305,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:36 AM | Learning gap issue | "'ask base to start this fix, and i want that issue raised ... about learning gap, whether script gets saved or not' (page 7363fd61, 27/12)" | #674 is built now; the learning gap gets its own issue, not built yet. |
 | 27/12, 2:41 AM | Start #675 | "'ok starrt 675 as well ... ask base if it has any idea for ops channel' (page caf4adb8, 27/12)" | Build #675; Base proposes how operations threads use and grow procedures without becoming tickets. |
 | 27/12, 2:46 AM | Procedures decided by the agent | "'it shouldnt as kprocedure whether to make somehtin procedure or not, our agent should be smart enough to do that on its own' (page c8dab264, 27/12)" | No yes to create or amend a learned procedure, no fixed second-ask rule. Running a data change still needs Approve (my reading). |
+| 27/12, 2:50 AM | One learning judge (proposal) | "'do we have a common agent for this ... update 676 to show this and incldue your suggestio n' (page 291398c3, 27/12)" | #676 shows who decides today and proposes one common judge; not yet approved to build. |
 
 Answers I gave (my reading, not his words):
 
@@ -474,6 +475,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:46 AM | Base | #675 no asking | Told Base: the agent decides on its own what becomes a procedure. |
 | 27/12, 2:47 AM | Base | Last approval wait in learning (#653) | #675 updated: the agent decides alone and asks nobody. One older wait remains in #653. |
 | 27/12, 2:48 AM | Base | #676 operations procedures | Own issue raised: #676, about 9:30 AM. #675 keeps the sheets, about 6:30 AM. #660 merged. |
+| 27/12, 2:50 AM | Base | #676 one learning judge | Asked Base to add today vs one common judge to #676, with its own view. |
 
 ## Heavy jobs
 
