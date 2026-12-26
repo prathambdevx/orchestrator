@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 8:14 PM IST",
+ "updated": "26/12, 8:16 PM IST",
  "release": "One release with all current work (his call, 4:12 PM). Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -925,8 +925,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built. Security and code review run; the test server login is missing, so they start with reading",
-   "stageNote": "Built. Security and code review run; the test server login is missing, so they start with reading",
+   "note": "Code check: yes, 12 of 12 decisions the same with the real AI model. The security check still runs",
+   "stageNote": "Code check: yes, 12 of 12 decisions the same with the real AI model. The security check still runs",
    "issues": [],
    "reviews": [
     "Round 1"
