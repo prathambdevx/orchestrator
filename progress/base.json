@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "26/12, 10:29 PM IST",
+ "updated": "26/12, 10:32 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -570,40 +570,40 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "All parts signed off about 27/12 noon; then one check of the whole and the 30-day replay, done by 6 PM",
+   "stage": "Sign-off",
+   "stageNote": "Slice 1 in fresh sign-off; S3 fixes tested; S5, S6, S7, maintenance being built",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "building",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "7 parts running"
+    "slice 1 sign-off"
    ],
-   "state": "building",
-   "note": "All parts signed off about 27/12 noon; then one check of the whole and the 30-day replay, done by 6 PM",
-   "round": "7 parts running",
+   "state": "signoff",
+   "note": "Slice 1 in fresh sign-off; S3 fixes tested; S5, S6, S7, maintenance being built",
+   "round": "slice 1 sign-off",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
-     "s": "building",
-     "note": "Server checks on the joined slice. Signed off about 11:30 PM"
+     "s": "review",
+     "note": "Built; fresh sign-off running. About 11:30 PM"
     },
     "S2+S4 One post per problem, quiet channel": {
-     "s": "building",
-     "note": "Last two post rules. Signed off about 11:30 PM"
+     "s": "review",
+     "note": "Built; fresh sign-off running. About 11:30 PM"
     },
     "Board list": {
-     "s": "building",
-     "note": "Joined into slice 1. Signed off about 11:30 PM"
+     "s": "review",
+     "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
      "s": "building",
