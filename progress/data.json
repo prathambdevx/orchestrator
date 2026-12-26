@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 3:07 AM IST",
+ "updated": "27/12, 3:24 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -58,22 +58,21 @@
    "name": "Darzi refreshes a discount code on the till itself",
    "branch": "fix/coupon-refresh",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All three reviews OK; tests on the merged version",
-   "stageNote": "All three reviews OK; tests on the merged version",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 3:24 AM IST; teaching the procedures",
+   "stageNote": "Live 3:24 AM IST; teaching the procedures",
    "issues": [
     {
      "n": 1,
      "t": "Works from any store channel, waits for an Approve click, then checks the till",
-     "s": "signoff",
+     "s": "merged",
      "url": "#"
     }
    ],
    "confidence": [],
-   "reviews": [],
-   "etaAt": "2026-12-27T03:45:00+05:30"
+   "reviews": []
   },
   {
    "id": "already-told",
