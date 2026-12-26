@@ -446,11 +446,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "waiting",
-     "note": "Not started: waits for the code of 'corrections' (same files)",
-     "etaAt": "2026-12-27T08:00:00+05:30"
+     "note": "Waits for: a free agent; tonight's review findings go first",
+     "etaAt": "2026-12-27T09:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T09:00:00+05:30"
+   "etaAt": "2026-12-27T09:30:00+05:30"
   },
   {
    "id": "teach-without-learn",
