@@ -371,7 +371,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "All points of both reviews are fixed; both reviewers check only the fixes",
+   "stageNote": "Security, round 2: I have read all the fixes.",
    "issues": [
     {
      "n": "new",
@@ -387,12 +387,12 @@
     "Round 2"
    ],
    "state": "review",
-   "note": "All points of both reviews are fixed; both reviewers check only the fixes",
+   "note": "Security, round 2: I have read all the fixes.",
    "round": "Round 2",
    "title": "Settings changed by a Slack message",
    "etaAt": "2026-12-26T15:15:00+05:30",
-   "step": 3,
-   "stepState": "fixing"
+   "step": 1,
+   "stepState": "review"
   },
   {
    "id": "teach-without-learn",
