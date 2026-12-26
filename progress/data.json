@@ -19,8 +19,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "",
-   "stageNote": "",
+   "note": "Cause found: 3 whole files in one prompt; builder started",
+   "stageNote": "Cause found: 3 whole files in one prompt; builder started",
    "issues": [
     {
      "n": 1,
@@ -30,7 +30,8 @@
     }
    ],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "etaAt": "2026-12-27T01:45:00+05:30"
   },
   {
    "id": "coupon-refresh",
