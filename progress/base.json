@@ -841,19 +841,19 @@
    "branch": "tree-only",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Review findings fixed and committed; no real model run",
-   "stageNote": "Review findings fixed and committed; no real model run",
+   "stage": "Review",
+   "state": "review",
+   "note": "Both points fixed (174 tests pass). The reviewer checks the fixes and runs one lesson with the real AI model",
+   "stageNote": "Both points fixed (174 tests pass). The reviewer checks the fixes and runs one lesson with the real AI model",
    "issues": [],
    "reviews": [
-    "Round 1"
+    "Round 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-26T20:30:00+05:30",
    "step": 5,
    "stepState": "building",
-   "round": "Round 1"
+   "round": "Round 2"
   },
   {
    "id": "learn-talk",
