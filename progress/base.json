@@ -1304,22 +1304,22 @@
    "branch": "#712",
    "level": "L2",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "secret reads built, waits for its security review; the link fix comes from Darzi",
-   "stageNote": "secret reads built, waits for its security review; the link fix comes from Darzi",
+   "note": "security review in; fixes and the port of Darzi's fix run",
+   "stageNote": "security review in; fixes and the port of Darzi's fix run",
    "issues": [
     {
      "n": 712,
      "t": "Notice a dead link and reconnect",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "review 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T01:30:00+05:30",
+   "etaAt": "2026-12-28T02:00:00+05:30",
    "round": "review 1"
   }
  ],
