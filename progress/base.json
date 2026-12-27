@@ -1183,9 +1183,9 @@
   },
   {
    "id": "links-allowed",
-   "name": "Client's own links allowed in replies (#693)",
+   "name": "Client's own links allowed and opened (#693)",
    "branch": "#693",
-   "level": "L2",
+   "level": "L3",
    "active": false,
    "state": "planning",
    "stage": "Plan",
@@ -1194,7 +1194,7 @@
    "issues": [
     {
      "n": 693,
-     "t": "Links to connected systems and the website allowed by default",
+     "t": "Own links allowed in replies, and opened when sent",
      "s": "planning"
     }
    ],
