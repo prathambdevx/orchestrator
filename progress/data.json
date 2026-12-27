@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 7:05 AM IST",
+ "updated": "27/12, 12:46 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -598,6 +598,29 @@
    ],
    "confidence": [],
    "reviews": []
+  },
+  {
+   "id": "lost-answer",
+   "name": "A finished answer is never lost",
+   "branch": "fix/lost-answer",
+   "level": "L3",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "One Opus review runs",
+   "stageNote": "One Opus review runs",
+   "issues": [
+    {
+     "n": 685,
+     "t": "A run that ends without its last line keeps its answer",
+     "s": "review",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "later": [],
