@@ -892,8 +892,8 @@
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "In main 6:27 AM (da4ab600b)",
-   "stageNote": "In main 6:27 AM (da4ab600b)",
+   "note": "In main: da4ab600b",
+   "stageNote": "In main: da4ab600b",
    "issues": [],
    "reviews": [
     "last checks"
