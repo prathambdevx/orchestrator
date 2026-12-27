@@ -891,16 +891,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Running",
-   "stageNote": "Running",
+   "state": "review",
+   "note": "Fixed and joined with main; last checks run",
+   "stageNote": "Fixed and joined with main; last checks run",
    "issues": [],
    "reviews": [
-    "after the check"
+    "last checks"
    ],
    "confidence": [],
-   "round": "after the check",
-   "etaAt": "2026-12-27T06:45:00+05:30",
+   "round": "last checks",
+   "etaAt": "2026-12-27T07:15:00+05:30",
    "step": 3,
    "stepState": "signoff",
    "eta": "7:15 AM IST (estimate)"
