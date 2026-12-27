@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:58 AM IST",
+ "updated": "27/12, 9:04 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1092,18 +1092,17 @@
    "title": "The nightly exam reads only what it needs (#669)",
    "branch": "exam-size",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "One small gap fixed; last checks on the joined code run",
-   "stageNote": "One small gap fixed; last checks on the joined code run",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (8d527eeea)",
+   "stageNote": "In main (8d527eeea)",
    "issues": [],
    "reviews": [
-    "review done"
+    "signed off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T09:45:00+05:30",
-   "round": "review done",
+   "round": "signed off",
    "eta": "8:30 AM IST (estimate)"
   },
   {
