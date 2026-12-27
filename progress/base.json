@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 12:40 AM IST",
- "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); last estimate 8:00 AM IST on 28/12",
+ "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); estimate 9:00 AM IST on 28/12. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
   "Build",
@@ -1321,7 +1321,7 @@
    "round": "after review 1"
   }
  ],
- "eta": "About 8:00 AM on 28/12 (estimate), once you answer question 238",
+ "eta": "About 9:00 AM on 28/12 (estimate), with your answer to question 238",
  "released": [
   {
    "id": "578",
@@ -2044,7 +2044,7 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "etaAt": "2026-12-28T08:00:00+05:30",
+ "etaAt": "2026-12-28T09:00:00+05:30",
  "later": [
   {
    "id": "601",
