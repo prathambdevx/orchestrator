@@ -420,8 +420,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "fixing",
-     "note": "one small fix round, his answer A",
+     "s": "signoff",
+     "note": "Option A is built; the sign-off reviewer checks it, then one join with main",
      "etaAt": "2026-12-28T05:15:00+05:30"
     }
    },
