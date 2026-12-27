@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 7:02 AM IST.
+Last update: 27/12/2026, 7:04 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -533,6 +533,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:57 AM | Base | 224: build both money checks and the log-line offer | Sent to Base Alerts. Waiting for its ETA. (Withdrawn: question 224.) |
 | 27/12, 6:57 AM | Base | Money checks ETA | Both money checks and the log-line offer about 11:30 AM; alerts module stays 7 PM (estimate). |
 | 27/12, 7:02 AM | Base | Slowed down again | Caps: Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 0 (1 only if a store is hit). Total 3. Times will move; new ones asked. |
+| 27/12, 7:04 AM | Base | 0.3.45 about 2 AM on 28/12 | One agent each. Alerts 11 PM, #676 9 PM, then 2 h checks. Settings parts not ready by 11 PM (probably 7d1 and part 5) would move to the next release. |
 
 ## Heavy jobs
 
