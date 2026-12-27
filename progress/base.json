@@ -1129,8 +1129,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Part 1: last check of the two fixes; parts 2 and 3 finish their fixes",
-   "stageNote": "Part 1: last check of the two fixes; parts 2 and 3 finish their fixes",
+   "note": "Part 1 last check runs; about 1:10 AM",
+   "stageNote": "Part 1 last check runs; about 1:10 AM",
    "issues": [
     {
      "n": 676,
