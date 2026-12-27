@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:00 PM IST.
+Last update: 27/12/2026, 5:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 27/12/2026, 5:00 PM IST.
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
-| 232 | parked-order | Base | Base restarted with 1 agent. 0.3.45 also needs alerts (#636), learning (#676) and 7d2, which are parked. When should they run? A gives no release before 28/12 evening at the earliest (my estimate is not exact). | B: one more agent now, for the parked three, one at a time | Base | The release time | A: after Base's seven parts // *B: one more agent now, for the parked three, one at a time |
 | 233 | 701-when | Base | #701: the 'Waiting for you' list disappears when more than about 10 things wait. Into 0.3.45 (1-2 more hours, estimate) or the release after? | The release after | Base | #701 only | *The release after // Into 0.3.45 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -344,6 +343,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:03 PM | #694 formats | "'yes all the fromat shouldbe converrted and read' (27/12)" | Convert and read every image format, not only BMP/TIFF/AVIF. |
 | 27/12, 3:11 PM | #694 formats, newer | "'My suggestion for this release, ok i agree' (typed in Darzi window 3:10 PM 27/12; seen in its transcript)" | Replaces 'all the fromat': HEIC only in 0.3.45; other formats in #696. |
 | 27/12, 3:33 PM | base restart | "'after 10mins you can start base work as well slowly without cosnumign much usage' (page a62d9653, 27/12 3:33 PM)" | From about 3:43 PM: Base with 1 agent; Alerts, Keep, Runs stay parked. |
+| 27/12, 5:02 PM | base more agents | "'can you continue more agents for base to make this faster' (page 97d82d25, 27/12 about 5 PM)" | Parked parts run now too. Slow down again at 60% usage. |
 
 Answers I gave (my reading, not his words):
 
@@ -591,6 +591,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:44 PM | Base | Base: 7a running | Needs his AWS approval for the test server (code GHPH-LTGP, open in work Chrome). Base's seven parts about 4 PM 28/12. |
 | 27/12, 4:44 PM | Darzi | BSC platform build live 4:39 PM | Preparing 2 approval cards (IND-476554, IND-476828) in #bsc-devs; then old messages deleted, approver clicks. Courier fix next. |
 | 27/12, 5:00 PM | Base | #700 fixed in main, #701 open | #700 (Slack could refuse an approval card) ships with 0.3.45. 4b about 10 PM. |
+| 27/12, 5:02 PM | Base | Base faster: all four restarted | Caps: Base 3, Alerts 1, Keep 1, Runs 1, Darzi 1. Usage 23% at 5:01 PM. New times asked. (Withdrawn: question 232.) |
 
 ## Heavy jobs
 
