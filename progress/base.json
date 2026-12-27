@@ -416,8 +416,8 @@
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "fixing",
-     "note": "review found 4 faults; two simpler rules replace the weak parts",
-     "etaAt": "2026-12-28T05:15:00+05:30"
+     "note": "Fix round 2: one translation per send, nothing added back",
+     "etaAt": "2026-12-28T02:45:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -425,7 +425,7 @@
      "note": "Stopped: waits for your A, B or C (question 238)"
     }
    },
-   "etaAt": "2026-12-28T05:15:00+05:30"
+   "etaAt": "2026-12-28T04:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
