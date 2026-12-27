@@ -1174,22 +1174,22 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "last two harmful points and four small ones",
-   "stageNote": "last two harmful points and four small ones",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "two small points left, their fixes are already tested",
+   "stageNote": "two small points left, their fixes are already tested",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "after final check 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T02:10:00+05:30",
+   "etaAt": "2026-12-28T03:30:00+05:30",
    "stepState": "building",
    "round": "after final check 2",
    "step": 3
