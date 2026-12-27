@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:38 AM IST.
+Last update: 27/12/2026, 6:42 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -519,6 +519,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:29 AM | Base | Question 220 corrected | Base fixed one sentence. (Withdrawn: question 220.) |
 | 27/12, 6:38 AM | Base | 221 answered | A. Sent to Base. |
 | 27/12, 6:38 AM | Base | 219 answered | 0.3.45 waits for #676. Ready about 11 PM (estimate). |
+| 27/12, 6:42 AM | Darzi | Both fixes live | Extra lock for unchecked plans live 6:28 AM; database connection fix live 6:39 AM (Darzi's report). Base ports the database fix as #680. |
 
 ## Heavy jobs
 
