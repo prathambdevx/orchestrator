@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 7:37 PM IST",
+ "updated": "27/12, 7:45 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -672,15 +672,15 @@
    "branch": "feat/courier-status",
    "level": "L3",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Review: 7 blocking findings, fixes started. Not live yet",
-   "stageNote": "Review: 7 blocking findings, fixes started. Not live yet",
+   "note": "All 7 fixed. The reviewer checks the fixes now",
+   "stageNote": "All 7 fixed. The reviewer checks the fixes now",
    "issues": [
     {
      "n": 697,
      "t": "Down and working again only when our own logs prove it",
-     "s": "fixing",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/697"
     }
    ],
