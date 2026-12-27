@@ -1220,6 +1220,26 @@
    ],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "heic",
+   "name": "iPhone photos (HEIC) read on the server (#694)",
+   "branch": "#694",
+   "level": "L2",
+   "active": false,
+   "state": "planning",
+   "stage": "Plan",
+   "note": "Waiting: Base is parked. Restart order: 7th",
+   "stageNote": "Waiting: Base is parked. Restart order: 7th",
+   "issues": [
+    {
+     "n": 694,
+     "t": "HEIC photos cannot be read without a preview",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
