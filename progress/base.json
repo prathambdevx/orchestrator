@@ -1127,24 +1127,24 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "part 1 of 4 is in main; parts 2 to 4 are being built",
-   "stageNote": "part 1 of 4 is in main; parts 2 to 4 are being built",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Part 1 is in main; part 2 fixes the security point, part 3 finishes, part 4 is being built",
+   "stageNote": "Part 1 is in main; part 2 fixes the security point, part 3 finishes, part 4 is being built",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T05:00:00+05:30",
-   "step": 3,
-   "stepState": "signoff",
+   "etaAt": "2026-12-28T07:30:00+05:30",
+   "step": 2,
+   "stepState": "fixing",
    "round": "part 1 merged"
   },
   {
