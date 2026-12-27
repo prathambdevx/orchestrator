@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 5:03 PM IST",
- "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
+ "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
   "Build",
@@ -1208,8 +1208,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting: Base is parked. Restart order: 5th",
-   "stageNote": "Waiting: Base is parked. Restart order: 5th",
+   "note": "Waiting: starts after part 5",
+   "stageNote": "Waiting: starts after part 5",
    "issues": [
     {
      "n": 692,
@@ -1228,8 +1228,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting: Base is parked. Restart order: 7th",
-   "stageNote": "Waiting: Base is parked. Restart order: 7th",
+   "note": "Waiting: starts after part 5",
+   "stageNote": "Waiting: starts after part 5",
    "issues": [
     {
      "n": 694,
@@ -1241,7 +1241,7 @@
    "confidence": []
   }
  ],
- "eta": "No release time yet. Base's own seven parts: about 4:00 PM on 28/12 with 1 agent (estimate)",
+ "eta": "All in main about 4:00 AM, ready for your 'release' about 7:30 AM on 28/12 (estimate)",
  "released": [
   {
    "id": "578",
@@ -1963,5 +1963,6 @@
    "reviews": [],
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
- ]
+ ],
+ "etaAt": "2026-12-28T07:30:00+05:30"
 }
