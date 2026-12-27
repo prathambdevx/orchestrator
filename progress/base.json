@@ -566,15 +566,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Pairing rule fix + 30-day replay side by side. About 27/12 6 PM",
+   "stage": "Sign-off",
+   "stageNote": "Pairing fix and 30-day replay. About 6 PM",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -582,8 +582,8 @@
    "reviews": [
     "2 agents running"
    ],
-   "state": "fixing",
-   "note": "Pairing rule fix + 30-day replay side by side. About 27/12 6 PM",
+   "state": "signoff",
+   "note": "Pairing fix and 30-day replay. About 6 PM",
    "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
