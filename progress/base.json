@@ -996,17 +996,17 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Sign-off found 3 small faults; being fixed",
-   "stageNote": "Sign-off found 3 small faults; being fixed",
+   "note": "Three faults fixed; being joined with main",
+   "stageNote": "Three faults fixed; being joined with main",
    "issues": [],
    "reviews": [
-    "after the sign-off"
+    "after the final review"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-27T05:15:00+05:30",
-   "round": "after the sign-off"
+   "etaAt": "2026-12-27T06:45:00+05:30",
+   "round": "after the final review"
   },
   {
    "id": "no-approver-line",
