@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:22 PM IST",
+ "updated": "27/12, 8:23 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1243,20 +1243,23 @@
    "name": "'Waiting for you' list: 10 shown, rest in the thread (#701)",
    "branch": "#701",
    "level": "L2",
-   "active": false,
-   "state": "planning",
-   "stage": "Plan",
-   "note": "Waiting for a free place: first 10 shown, rest in the thread",
-   "stageNote": "Waiting for a free place: first 10 shown, rest in the thread",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Read the code; writing tests",
+   "stageNote": "Read the code; writing tests",
    "issues": [
     {
      "n": 701,
      "t": "List vanishes past about 10 items; rest goes in replies",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T00:00:00+05:30"
   }
  ],
  "eta": "Ready for your 'release' about 6:00 AM on 28/12 (estimate)",
