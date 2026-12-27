@@ -566,25 +566,25 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "1 agent. About 7 PM",
+   "stage": "Review",
+   "stageNote": "Parked (darzi first). Restarts at: last fix, re-check, replay",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "1 agent running"
+    "parked"
    ],
-   "state": "signoff",
-   "note": "1 agent. About 7 PM",
-   "round": "1 agent running",
+   "state": "fixing",
+   "note": "Parked (darzi first). Restarts at: last fix, re-check, replay",
+   "round": "parked",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T19:00:00+05:30",
    "badge": "636",
