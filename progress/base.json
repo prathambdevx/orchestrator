@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 9:03 PM IST",
+ "updated": "27/12, 9:23 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -421,8 +421,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "fixing",
-     "note": "Second review found more; part being simplified",
+     "s": "review",
+     "note": "Round 3 built (7f0f6f56a); code re-review and security re-check running",
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
