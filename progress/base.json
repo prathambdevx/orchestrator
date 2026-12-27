@@ -1,5 +1,5 @@
 {
- "title": "Base loops · progress",
+ "title": "Base loops \u00b7 progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 6:39 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
@@ -1167,6 +1167,24 @@
    "etaAt": "2026-12-27T21:00:00+05:30",
    "step": 3,
    "stepState": "building"
+  },
+  {
+   "id": "lost-db",
+   "name": "A lost database connection never says 'nothing changed' wrongly (#680)",
+   "branch": "#680",
+   "level": "L3",
+   "active": false,
+   "state": "building",
+   "stage": "Build",
+   "note": "Waiting for Darzi's fix, then top of Base's queue",
+   "stageNote": "Waiting for Darzi's fix, then top of Base's queue",
+   "issues": [
+    {
+     "n": 680,
+     "title": "Lost connection can save one ticket's changes while reporting none",
+     "s": "planning"
+    }
+   ]
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
