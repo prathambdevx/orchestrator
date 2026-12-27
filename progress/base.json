@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:03 PM IST",
+ "updated": "27/12, 5:05 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1187,8 +1187,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Being built",
-   "stageNote": "Being built",
+   "note": "The code is read; next the tests for the list of a client's own sites",
+   "stageNote": "The code is read; next the tests for the list of a client's own sites",
    "issues": [
     {
      "n": 693,
@@ -1198,7 +1198,9 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T03:00:00+05:30"
+   "etaAt": "2026-12-27T21:45:00+05:30",
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "card-question-calls",
