@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:17 AM IST.
+Last update: 27/12/2026, 6:18 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -511,6 +511,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:58 AM | Base | 210 answered | Sent to Base Runs: run what can run now. |
 | 27/12, 6:16 AM | Base | Agents cut to save usage | 18 agents were active. New caps: Base 3, Base Alerts 2, Base Keep 1, Base Runs 1, Darzi 1. The rest are queued, so estimates will move later. |
 | 27/12, 6:17 AM | Base | Learning (#676) now 9 PM | One agent only, so #676 moves from 5 PM to 9 PM (if restarted 10 AM). #675 10:00 AM. Nothing cut. |
+| 27/12, 6:18 AM | Base | Base queue | 3 agents: #665 7:15, #653 7:15, 3b 8:00. Queued: #669 8:30, #667 9:30, 7c 10:00, #674 11:30, 4b 12:30, 7a 1:30, missing system 2:30, how it talks 4:00 PM. Without #676 ready about 9 PM, with it about 11 PM. |
 
 ## Heavy jobs
 
