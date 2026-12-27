@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 10:05 PM IST.
+Last update: 27/12/2026, 11:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -630,6 +630,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 9:48 PM | Base | Page sends to closed windows | Live. One Opus review; 3 findings and the idle wait fixed. Not yet tried on a real closed window. |
 | 27/12, 10:03 PM | Base | 7d2 stopped, release 7-8 AM | Undo-by-date can report wrongly after committing. Waits for his B (fourth fix round) or A (release without it). |
 | 27/12, 10:05 PM | Base | 7d2: fourth fix round allowed | His page answer went to Base Runs. |
+| 27/12, 11:48 PM | Base | Alerts in main; AWS sign-in ended | #636 closed (b9141fd65). Tests wait for his approval (code LNNL-KFJK, ~10 min). Release about 8 AM if back by 12:15 AM. |
 
 ## Heavy jobs
 
