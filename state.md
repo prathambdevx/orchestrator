@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:57 AM IST.
+Last update: 27/12/2026, 7:02 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -324,6 +324,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:53 AM | 223 app error posts | "'yes add it now but i want too understand from where would be get this information that we missed' (page 5db4b262, 27/12)" | Smart alerts also posts money/order errors that a client's app posts to its own Slack channel; in 0.3.45. |
 | 27/12, 6:54 AM | app error source | "'my ques is from which source is that info coming from so our agent should use that source not channel so it works correctly for all clients' (page 9aaa9f14, 27/12)" | Do not build channel reading for this; use the source data. |
 | 27/12, 6:57 AM | 224 money checks | "'ok i agree with both' (page 16fe9f59, 27/12)" | 0.3.45 gets two standard money checks and the setup code-fix offer; no Slack channel reading. |
+| 27/12, 7:02 AM | agent cap | "'i want you to slow down more because of usage limits' (page 98a89eec, 27/12)" | Total 3 agents; release path only. |
 
 Answers I gave (my reading, not his words):
 
@@ -531,6 +532,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:55 AM | Base | Source of the missed cases found | Two cases can be found from the database; manual-order failures mostly leave no trace. Proposal: two money checks (3-4 h) plus setup offering a log line (about 1 h). Not built. |
 | 27/12, 6:57 AM | Base | 224: build both money checks and the log-line offer | Sent to Base Alerts. Waiting for its ETA. (Withdrawn: question 224.) |
 | 27/12, 6:57 AM | Base | Money checks ETA | Both money checks and the log-line offer about 11:30 AM; alerts module stays 7 PM (estimate). |
+| 27/12, 7:02 AM | Base | Slowed down again | Caps: Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 0 (1 only if a store is hit). Total 3. Times will move; new ones asked. |
 
 ## Heavy jobs
 
