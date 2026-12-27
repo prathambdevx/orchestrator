@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:52 AM IST.
+Last update: 27/12/2026, 6:53 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,7 +42,6 @@ Last update: 27/12/2026, 6:52 AM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 223 | app-posts-2 | Base | Apps that post their own failures to Slack: should smart alerts also post the money and order ones (no @channel)? We missed TWT's refund failures this way. Adding it now can move 'ready to release' from 11 PM to about midnight. | Yes, in this release: a failed refund is worth the extra hour | Base | Nothing until you answer | *Yes, in this release // Yes, next release // No change |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -322,6 +321,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:38 AM | 221 checkout tag | "'I choose: A: tag when orders drop' (page 57da4510, 27/12)" | Alert posts at once without a whole-channel tag; tag only when orders drop. |
 | 27/12, 6:38 AM | 676 (question 219) | "I choose: Wait for #676" | His answer on the page, sent to Base |
 | 27/12, 6:38 AM | 219 release and #676 | "'I choose: Wait for #676' (page 2604fdb9, 27/12)" | 0.3.45 includes #676; agent caps stay. |
+| 27/12, 6:53 AM | 223 app error posts | "'yes add it now but i want too understand from where would be get this information that we missed' (page 5db4b262, 27/12)" | Smart alerts also posts money/order errors that a client's app posts to its own Slack channel; in 0.3.45. |
 
 Answers I gave (my reading, not his words):
 
@@ -523,6 +523,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:42 AM | Darzi | Both fixes live | Extra lock for unchecked plans live 6:28 AM; database connection fix live 6:39 AM (Darzi's report). Base ports the database fix as #680. |
 | 27/12, 6:52 AM | Base | Missed refunds: cause found | TWT's app posts these straight to Slack with no error log. Small fix for all clients, about 2-3 h (estimate). Not built. |
 | 27/12, 6:52 AM | Base | Question 222 time corrected | Release time was wrong in 222; reposted. (Withdrawn: question 222.) |
+| 27/12, 6:53 AM | Base | 223: add the app-posts fix now | His yes came as a page message. Sent to Base Alerts. Release about midnight (estimate). (Withdrawn: question 223.) |
 
 ## Heavy jobs
 
