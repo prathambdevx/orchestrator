@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:56 PM IST",
+ "updated": "27/12, 8:58 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1229,8 +1229,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "The ready-made converter is added and tested on Linux",
-   "stageNote": "The ready-made converter is added and tested on Linux",
+   "note": "Converter and tests written; proving on a Linux server",
+   "stageNote": "Converter and tests written; proving on a Linux server",
    "issues": [
     {
      "n": 694,
@@ -1240,9 +1240,9 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-28T01:30:00+05:30"
+   "etaAt": "2026-12-27T22:00:00+05:30"
   },
   {
    "id": "waiting-list",
