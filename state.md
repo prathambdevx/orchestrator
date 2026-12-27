@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 8:11 PM IST.
+Last update: 27/12/2026, 8:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -349,6 +349,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 5:56 PM | #702 release | "'tell base this should be also fixed in this relaese itself since this seems like small change' (page c70bd36d, 27/12)" | #702 is in 0.3.45. |
 | 27/12, 7:21 PM | usage slowdown | "'if limit reaches 60% slow down again' (page 486d519d)" | Noticed late (81% at 7:21 PM). Restore caps at 8:40 PM. |
 | 27/12, 8:11 PM | more agents | "'start more agents i have usage now' (page 1b02d8e7, 27/12 8:11 PM)" | Caps raised until usage reaches 60% again. |
+| 27/12, 8:12 PM | agents no cap | "'start as many agents as u want' (page 0cd73ffb, 27/12 8:12 PM)" | Limit is now the Mac and independent parts. Weekly usage was 58%. |
 
 Answers I gave (my reading, not his words):
 
@@ -605,6 +606,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 7:21 PM | Base | Slowed again at 81% usage | One agent per Base session until 8:40 PM reset, then back to Base 3. |
 | 27/12, 7:22 PM | Base | 0.3.45 now about 8:30 AM | Usage pause, 25-min test server hang, review findings. AWS sign-in ends about 11:30 PM. |
 | 27/12, 8:11 PM | Base | More agents 8:11 PM | Caps: Base 5, Alerts 2, Keep 3, Runs 2, Darzi 3. 5-hour usage 0%, weekly 58%. |
+| 27/12, 8:12 PM | Base | Agent caps lifted | Base 6, Darzi 4, Keep 3, Runs 2, Alerts 1 (nothing more to split). Watch Mac: load 11.6, swap 4.1 of 5 GB. |
 
 ## Heavy jobs
 
