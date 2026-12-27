@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:37 PM IST",
+ "updated": "27/12, 8:41 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -548,7 +548,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Signed off. Handed to Base to merge. Example posts ready to look at",
+   "stageNote": "One last short check on the final small fix, then Base merges",
    "issues": [
     {
      "n": 636,
@@ -561,10 +561,10 @@
    ],
    "confidence": [],
    "reviews": [
-    "with Base"
+    "last sign-off"
    ],
    "state": "signoff",
-   "note": "Signed off. Handed to Base to merge. Example posts ready to look at",
+   "note": "One last short check on the final small fix, then Base merges",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
    "badge": "636",
@@ -616,7 +616,7 @@
    },
    "step": 3,
    "stepState": "building",
-   "round": "with Base"
+   "round": "last sign-off"
   },
   {
    "id": "linux-check-two",
