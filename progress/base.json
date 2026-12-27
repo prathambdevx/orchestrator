@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:45 AM IST",
+ "updated": "27/12, 8:46 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1072,18 +1072,17 @@
    "title": "A message Slack refuses is never lost (#667)",
    "branch": "slack-refused",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The last sign-off runs",
-   "stageNote": "The last sign-off runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (e775a4dc8)",
+   "stageNote": "In main (e775a4dc8)",
    "issues": [],
    "reviews": [
-    "fresh sign-off"
+    "signed off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T09:30:00+05:30",
-   "round": "fresh sign-off",
+   "round": "signed off",
    "eta": "9:30 AM IST (estimate)"
   },
   {
