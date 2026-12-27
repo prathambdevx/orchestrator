@@ -429,8 +429,8 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "building",
-     "note": "Code read; writing the waiting-request flow and tests",
-     "etaAt": "2026-12-27T14:30:00+05:30"
+     "note": "Paused: usage limit. Main code saved",
+     "etaAt": "2026-12-27T23:59:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T21:30:00+05:30",
+   "etaAt": "2026-12-27T23:59:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
