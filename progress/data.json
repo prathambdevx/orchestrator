@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 6:42 PM IST",
+ "updated": "27/12, 6:53 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -650,16 +650,16 @@
    "name": "One Approve changes a customer in Shopify and on the website",
    "branch": "feat/customer-sync",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Both faults fixed. Final reviewer checks the fixes",
-   "stageNote": "Both faults fixed. Final reviewer checks the fixes",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 27/12, 6:52 PM. First real change still to be watched",
+   "stageNote": "Live 27/12, 6:52 PM. First real change still to be watched",
    "issues": [
     {
      "n": 0,
      "t": "Shopify and the website's customer table stay the same",
-     "s": "signoff",
+     "s": "merged",
      "url": "#"
     }
    ],
