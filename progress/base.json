@@ -1093,16 +1093,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Two small faults are being fixed",
-   "stageNote": "Two small faults are being fixed",
+   "state": "review",
+   "note": "Faults fixed; its reviewer checks them",
+   "stageNote": "Faults fixed; its reviewer checks them",
    "issues": [],
    "reviews": [
-    "round 1"
+    "check of the fixes"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T07:15:00+05:30",
-   "round": "round 1"
+   "round": "check of the fixes"
   },
   {
    "id": "keep-folders",
