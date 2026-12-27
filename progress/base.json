@@ -419,8 +419,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "Being built",
-     "etaAt": "2026-12-27T09:00:00+05:30"
+     "note": "In the queue, work saved: fifth",
+     "etaAt": "2026-12-27T12:30:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
@@ -447,7 +447,7 @@
      "etaAt": "2026-12-27T08:33:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T10:00:00+05:30"
+   "etaAt": "2026-12-27T12:30:00+05:30"
   },
   {
    "id": "teach-without-learn",
