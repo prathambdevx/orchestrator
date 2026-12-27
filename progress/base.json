@@ -1199,30 +1199,33 @@
    "branch": "#692",
    "level": "L2",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "the kind of write on the card, the planned calls in answers, the result in the ticket's thread",
-   "stageNote": "the kind of write on the card, the planned calls in answers, the result in the ticket's thread",
+   "state": "review",
+   "stage": "Review",
+   "note": "built with 13 tests; review runs",
+   "stageNote": "built with 13 tests; review runs",
    "issues": [
     {
      "n": 692,
      "t": "Answer under a card includes the planned API calls",
-     "s": "building"
+     "s": "review"
     },
     {
      "n": 702,
      "t": "Card says what kind of action a click runs",
-     "s": "building"
+     "s": "review"
     },
     {
      "n": 713,
      "t": "Result of an approved plan goes in the ticket's thread",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "review 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-28T04:00:00+05:30"
+   "etaAt": "2026-12-28T04:15:00+05:30",
+   "round": "review 1"
   },
   {
    "id": "heic",
