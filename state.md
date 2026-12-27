@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:57 PM IST.
+Last update: 27/12/2026, 12:59 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,6 +42,7 @@ Last update: 27/12/2026, 12:57 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
+| 226 | bsc-unmask | Darzi | #bsc-devs is not only developers (13 people, incl. QA, AI Evaluation, Tech Performance). Still show customer email, name and phone unmasked on the cards there? | Mask on the card in #bsc-devs, full details behind 'See details' for the four approvers | Darzi | The card design | *Mask on card, full in See details // Unmasked, as I said // Use a developers-only channel |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -544,6 +545,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 12:49 PM | Darzi | BSC platform approval card in #bsc-devs | Sent to Darzi: who can say yes, whether a yes gives a PR, and a draft card. Nothing built or posted before he sees the draft. |
 | 27/12, 12:54 PM | Darzi | #bsc-devs approval card: draft ready | Yes from Pratham, Kartik, Mridul, Jinang gives a PR (never used yet on BSC platform). Darzi has no BSC platform database access, so no card. |
 | 27/12, 12:57 PM | Darzi | 225: build BSC platform approval cards | Sent to Darzi. New database logins still need his yes in the Darzi window. (Withdrawn: question 225.) |
+| 27/12, 12:59 PM | Darzi | #bsc-devs has non-developers | 13 people incl. QA, AI evaluation, performance. No existing messages to edit. Builder started; connection off until his yes in Darzi. |
 
 ## Heavy jobs
 
