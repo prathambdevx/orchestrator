@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:11 PM IST.
+Last update: 27/12/2026, 3:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -341,6 +341,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 2:41 PM | #693 and #695 | "Base reports he typed in the Darzi window that they are one issue (27/12)" | #695 closed; #693 holds both parts, in 0.3.45. |
 | 27/12, 3:03 PM | #694 formats | "'yes all the fromat shouldbe converrted and read' (27/12)" | Convert and read every image format, not only BMP/TIFF/AVIF. |
 | 27/12, 3:11 PM | #694 formats, newer | "'My suggestion for this release, ok i agree' (typed in Darzi window 3:10 PM 27/12; seen in its transcript)" | Replaces 'all the fromat': HEIC only in 0.3.45; other formats in #696. |
+| 27/12, 3:33 PM | base restart | "'after 10mins you can start base work as well slowly without cosnumign much usage' (page a62d9653, 27/12 3:33 PM)" | From about 3:43 PM: Base with 1 agent; Alerts, Keep, Runs stay parked. |
 
 Answers I gave (my reading, not his words):
 
@@ -583,6 +584,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:02 PM | Base | Image formats | Today: PNG, JPG, GIF, WebP. #694 adds HEIC. BMP, TIFF, AVIF would still fail without a preview. |
 | 27/12, 3:03 PM | Base | #694: every image format | HEIC, BMP, TIFF, AVIF, SVG, PSD, RAW, ICO. Parked; new estimate asked. (Withdrawn: question 231.) |
 | 27/12, 3:11 PM | Base | #694 HEIC only again | Other formats are #696, no release. About 24 h from restart with 1 agent (estimate). |
+| 27/12, 3:33 PM | Base | Base restarts about 3:43 PM | Slowly: main Base session only, 1 agent. Usage 96% at 3:33 PM, resets 3:40 PM. |
 
 ## Heavy jobs
 
