@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:44 PM IST.
+Last update: 27/12/2026, 4:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -588,6 +588,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:33 PM | Base | Base restarts about 3:43 PM | Slowly: main Base session only, 1 agent. Usage 96% at 3:33 PM, resets 3:40 PM. |
 | 27/12, 3:43 PM | Base | Base restarted 3:44 PM | 1 agent, main Base session only. Ready about 3:40 PM 28/12 (estimate). |
 | 27/12, 3:44 PM | Base | Base: 7a running | Needs his AWS approval for the test server (code GHPH-LTGP, open in work Chrome). Base's seven parts about 4 PM 28/12. |
+| 27/12, 4:44 PM | Darzi | BSC platform build live 4:39 PM | Preparing 2 approval cards (IND-476554, IND-476828) in #bsc-devs; then old messages deleted, approver clicks. Courier fix next. |
 
 ## Heavy jobs
 
