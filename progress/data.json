@@ -12,6 +12,30 @@
  ],
  "loops": [
   {
+   "id": "whole-plan",
+   "name": "The approval window shows the whole plan",
+   "branch": "fix/whole-plan",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Builder started (one agent at a time)",
+   "stageNote": "Builder started (one agent at a time)",
+   "issues": [
+    {
+     "n": 679,
+     "t": "Every SQL statement and call in full before Approve",
+     "s": "building",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-27T08:15:00+05:30"
+  },
+  {
    "id": "check-lock",
    "name": "A plan with no second check never runs by itself",
    "branch": "fix/check-lock",
