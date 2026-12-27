@@ -43,14 +43,14 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Builder started: reproduce the fault first",
-   "stageNote": "Builder started: reproduce the fault first",
+   "note": "Fault reproduced; goes on after the usage limit",
+   "stageNote": "Fault reproduced; goes on after the usage limit",
    "issues": [],
    "confidence": [],
    "reviews": [],
-   "step": 1,
+   "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-27T05:15:00+05:30"
+   "etaAt": "2026-12-27T07:15:00+05:30"
   },
   {
    "id": "check-crash",
