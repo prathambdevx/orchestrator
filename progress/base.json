@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:34 AM IST",
+ "updated": "28/12, 12:54 AM IST",
  "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); estimate 9:00 AM IST on 28/12. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -410,8 +410,8 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "fixing",
-     "note": "Re-plan of the waiting record: four rules",
-     "etaAt": "2026-12-27T23:20:00+05:30"
+     "note": "Four rules built and committed, checks run",
+     "etaAt": "2026-12-28T01:00:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
