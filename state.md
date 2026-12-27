@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:42 PM IST.
+Last update: 27/12/2026, 12:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -326,6 +326,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:57 AM | 224 money checks | "'ok i agree with both' (page 16fe9f59, 27/12)" | 0.3.45 gets two standard money checks and the setup code-fix offer; no Slack channel reading. |
 | 27/12, 7:02 AM | agent cap | "'i want you to slow down more because of usage limits' (page 98a89eec, 27/12)" | Total 3 agents; release path only. |
 | 27/12, 12:40 PM | agent cap | "'work faster with more agents , base loop is at 88% stuck' (page 1a5ff29a, 27/12)" | Total 11 agents; replaces the slow-down. |
+| 27/12, 12:43 PM | usage threshold | "'if limit reaches 60% slow down again' (page 486d519d, 27/12)" | When the 5-hour or weekly usage reaches 60%: Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 0. |
 
 Answers I gave (my reading, not his words):
 
@@ -538,6 +539,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 12:23 PM | Base | Sheets #675 times | #675 about 11:35 AM, #676 about 10:35 PM (estimates). Base Keep narrowed the one-customer data rule: only values known to be about a customer are always refused; other words are flagged once, then accepted. |
 | 27/12, 12:40 PM | Base | Faster again | Caps: Base 4, Base Alerts 2, Base Keep 2, Base Runs 2, Darzi 1. #675 and #687 are in main. |
 | 27/12, 12:42 PM | Base | 0.3.45 about 11:30 PM | All in main about 9 PM, ready for release about 11:30 PM (Base's estimate). No parts moved out. Renew AWS login about 8 PM. |
+| 27/12, 12:43 PM | Base | Slow down at 60% usage | Watching. At 12:43 PM: 5-hour limit 33% (resets about 3:40 PM), weekly 13%. At 60% the caps go back to 3 agents. |
 
 ## Heavy jobs
 
