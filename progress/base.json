@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:47 PM IST",
+ "updated": "27/12, 11:48 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -547,7 +547,7 @@
    "level": "L3",
    "active": false,
    "stage": "Merged",
-   "stageNote": "in main (b9141fd65), goes out with the release",
+   "stageNote": "In main (b9141fd65), issue closed",
    "issues": [
     {
      "n": 636,
@@ -563,7 +563,7 @@
     "review 2"
    ],
    "state": "merged",
-   "note": "in main (b9141fd65), goes out with the release",
+   "note": "In main (b9141fd65), issue closed",
    "title": "Smart alerts (#636)",
    "badge": "636",
    "tasks": {
