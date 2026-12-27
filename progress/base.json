@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 9:39 AM IST",
+ "updated": "27/12, 9:52 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1112,17 +1112,16 @@
    "title": "Sheet scripts are kept between runs (#674)",
    "branch": "keep-folders",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Security review's one fault fixed and proved on Linux; the fresh sign-off runs",
-   "stageNote": "Security review's one fault fixed and proved on Linux; the fresh sign-off runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main: a run finds its own files again; Python stays for after the release",
+   "stageNote": "In main: a run finds its own files again; Python stays for after the release",
    "issues": [],
    "reviews": [
     "sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T10:30:00+05:30",
    "round": "sign-off",
    "eta": "11:30 AM IST (estimate)"
   },
