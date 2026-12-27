@@ -569,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "S8 needs your choice on the channel tag; testing S9; fixing Base's review points; all about 7 PM",
+   "stageNote": "S9 signed off; joining the signed-off parts; fixing Base's review points; S8 needs your choice; all about 7 PM",
    "issues": [
     {
      "n": 636,
@@ -585,7 +585,7 @@
     "2 agents running"
    ],
    "state": "fixing",
-   "note": "S8 needs your choice on the channel tag; testing S9; fixing Base's review points; all about 7 PM",
+   "note": "S9 signed off; joining the signed-off parts; fixing Base's review points; S8 needs your choice; all about 7 PM",
    "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -628,8 +628,8 @@
      "note": "One fault; your decision on the channel tag (via Base)"
     },
     "S9 It corrects itself": {
-     "s": "fixing",
-     "note": "Fixed; testing now. About 27/12 6:45 AM"
+     "s": "merged",
+     "note": "Signed off; being joined"
     },
     "Line-count fix": {
      "s": "signed",
