@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 4:44 PM IST.
+Last update: 27/12/2026, 5:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,6 +44,7 @@ Last update: 27/12/2026, 4:44 PM IST.
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 232 | parked-order | Base | Base restarted with 1 agent. 0.3.45 also needs alerts (#636), learning (#676) and 7d2, which are parked. When should they run? A gives no release before 28/12 evening at the earliest (my estimate is not exact). | B: one more agent now, for the parked three, one at a time | Base | The release time | A: after Base's seven parts // *B: one more agent now, for the parked three, one at a time |
+| 233 | 701-when | Base | #701: the 'Waiting for you' list disappears when more than about 10 things wait. Into 0.3.45 (1-2 more hours, estimate) or the release after? | The release after | Base | #701 only | *The release after // Into 0.3.45 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -589,6 +590,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:43 PM | Base | Base restarted 3:44 PM | 1 agent, main Base session only. Ready about 3:40 PM 28/12 (estimate). |
 | 27/12, 3:44 PM | Base | Base: 7a running | Needs his AWS approval for the test server (code GHPH-LTGP, open in work Chrome). Base's seven parts about 4 PM 28/12. |
 | 27/12, 4:44 PM | Darzi | BSC platform build live 4:39 PM | Preparing 2 approval cards (IND-476554, IND-476828) in #bsc-devs; then old messages deleted, approver clicks. Courier fix next. |
+| 27/12, 5:00 PM | Base | #700 fixed in main, #701 open | #700 (Slack could refuse an approval card) ships with 0.3.45. 4b about 10 PM. |
 
 ## Heavy jobs
 
