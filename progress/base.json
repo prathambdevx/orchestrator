@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 7:46 AM IST",
+ "updated": "27/12, 7:57 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -569,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Money checks written, tests running",
+   "stageNote": "Money checks built and committed; scan hits wait for the lead",
    "issues": [
     {
      "n": 636,
@@ -585,7 +585,7 @@
     "1 agent running"
    ],
    "state": "building",
-   "note": "Money checks written, tests running",
+   "note": "Money checks built and committed; scan hits wait for the lead",
    "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -636,7 +636,7 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 3,
+   "step": 5,
    "stepState": "building",
    "eta": "7:00 PM IST (estimate)"
   },
