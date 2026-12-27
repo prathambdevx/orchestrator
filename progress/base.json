@@ -1074,15 +1074,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Review: five small faults",
-   "stageNote": "Review: five small faults",
+   "note": "In the queue, work saved: second",
+   "stageNote": "In the queue, work saved: second",
    "issues": [],
    "reviews": [
-    "round 1"
+    "in the queue"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T08:00:00+05:30",
-   "round": "round 1"
+   "etaAt": "2026-12-27T09:30:00+05:30",
+   "round": "in the queue"
   },
   {
    "id": "exam-size",
