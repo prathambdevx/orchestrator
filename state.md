@@ -561,6 +561,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:15 PM | Darzi | Darzi access complete | Strapi admin token made and stored; merges on. BSC cards about 5 PM (estimate), Strapi cards next build. No open questions. |
 | 27/12, 1:20 PM | Darzi | Resend as approval cards after build | Sent to Darzi: list before deleting; tag copies stay; only Mridul tagged, all four can approve. |
 | 27/12, 1:22 PM | Base | Usage 62%: slowed down | 1:21 PM: 5-hour 62%, weekly 15%. Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 1. New times asked. Limit resets about 3:40 PM. |
+| 27/12, 1:22 PM | Darzi | ETAs with fewer agents | Darzi approval cards about 4 PM; alerts module about 7 PM (estimates). |
 
 ## Heavy jobs
 
