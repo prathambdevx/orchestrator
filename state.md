@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:02 PM IST.
+Last update: 27/12/2026, 5:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -592,6 +592,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 4:44 PM | Darzi | BSC platform build live 4:39 PM | Preparing 2 approval cards (IND-476554, IND-476828) in #bsc-devs; then old messages deleted, approver clicks. Courier fix next. |
 | 27/12, 5:00 PM | Base | #700 fixed in main, #701 open | #700 (Slack could refuse an approval card) ships with 0.3.45. 4b about 10 PM. |
 | 27/12, 5:02 PM | Base | Base faster: all four restarted | Caps: Base 3, Alerts 1, Keep 1, Runs 1, Darzi 1. Usage 23% at 5:01 PM. New times asked. (Withdrawn: question 232.) |
+| 27/12, 5:03 PM | Base | 0.3.45 about 7:30 AM 28/12 | All in main about 4 AM. Test server AWS sign-in ends about 11:30 PM; he must renew before sleeping. |
 
 ## Heavy jobs
 
