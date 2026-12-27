@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:56 AM IST",
+ "updated": "27/12, 5:59 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "2 of 10 parts in main, 5 being worked on, 3 waiting",
-   "stageNote": "2 of 10 parts in main, 5 being worked on, 3 waiting",
+   "note": "2 of 10 parts in main, 6 being worked on, 2 waiting",
+   "stageNote": "2 of 10 parts in main, 6 being worked on, 2 waiting",
    "issues": [
     {
      "n": "new",
@@ -442,12 +442,12 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "waiting",
-     "note": "Waits for: a free agent; tonight's review findings go first",
-     "etaAt": "2026-12-27T09:30:00+05:30"
+     "s": "building",
+     "note": "Started in the Base Runs window: take back a rule, who taught it",
+     "etaAt": "2026-12-27T12:00:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T10:00:00+05:30"
+   "etaAt": "2026-12-27T12:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
@@ -624,7 +624,7 @@
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "fixing",
-     "note": "Last narrow fix. About 27/12 7:30 AM"
+     "note": "Fix in; waits for the test server login"
     },
     "S9 It corrects itself": {
      "s": "fixing",
