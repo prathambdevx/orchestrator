@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:44 AM IST",
+ "updated": "27/12, 5:46 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -890,15 +890,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "One gap left: a password that is a normal word",
-   "stageNote": "One gap left: a password that is a normal word",
+   "note": "Last gaps are being fixed",
+   "stageNote": "Last gaps are being fixed",
    "issues": [],
    "reviews": [
     "after the check"
    ],
    "confidence": [],
    "round": "after the check",
-   "etaAt": "2026-12-27T05:15:00+05:30",
+   "etaAt": "2026-12-27T06:45:00+05:30",
    "step": 3,
    "stepState": "signoff"
   },
