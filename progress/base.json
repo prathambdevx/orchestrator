@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:01 PM IST",
+ "updated": "27/12, 1:06 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1151,15 +1151,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Part 1 (learning from conversations) is in code review, its real-model measurement runs; part 2 (documents and teaching) is being built",
-   "stageNote": "Part 1 (learning from conversations) is in code review, its real-model measurement runs; part 2 (documents and teaching) is being built",
+   "state": "fixing",
+   "note": "Reading the five review findings and writing tests that fail first",
+   "stageNote": "Reading the five review findings and writing tests that fail first",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T19:30:00+05:30",
-   "step": 4,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "lost-db",
