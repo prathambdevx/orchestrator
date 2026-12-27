@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 1:07 PM IST",
+ "updated": "27/12, 1:49 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -628,15 +628,15 @@
    "branch": "feat/platform-db",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Database part first, then gift card and customer changes in Shopify",
-   "stageNote": "Database part first, then gift card and customer changes in Shopify",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built; code review runs",
+   "stageNote": "Built; code review runs",
    "issues": [
     {
      "n": 0,
      "t": "Darzi reads and, after a click, changes the BSC platform database",
-     "s": "building",
+     "s": "review",
      "url": "#"
     }
    ],
