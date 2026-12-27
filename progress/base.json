@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 9:32 PM IST",
+ "updated": "27/12, 9:33 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1250,22 +1250,25 @@
    "branch": "#701",
    "level": "L2",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Committed, ready for review",
-   "stageNote": "Committed, ready for review",
+   "state": "review",
+   "stage": "Review",
+   "note": "one Opus review runs",
+   "stageNote": "one Opus review runs",
    "issues": [
     {
      "n": 701,
      "t": "List vanishes past about 10 items; rest goes in replies",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "review 1"
+   ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-27T21:35:00+05:30"
+   "etaAt": "2026-12-27T21:35:00+05:30",
+   "round": "review 1"
   },
   {
    "id": "popup-length",
