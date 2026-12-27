@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:23 PM IST",
+ "updated": "27/12, 10:28 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -547,7 +547,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base's check found 3 harmful points; builder fixing. New head about 11:20 PM IST.",
+   "stageNote": "three points in the new titles and colours are being fixed",
    "issues": [
     {
      "n": 636,
@@ -560,12 +560,12 @@
    ],
    "confidence": [],
    "reviews": [
-    "Base check of e5e975bfc: 3 harmful"
+    "review 2"
    ],
    "state": "fixing",
-   "note": "Base's check found 3 harmful points; builder fixing. New head about 11:20 PM IST.",
+   "note": "three points in the new titles and colours are being fixed",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-27T23:30:00+05:30",
+   "etaAt": "2026-12-28T00:30:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
@@ -615,7 +615,7 @@
    },
    "step": 3,
    "stepState": "building",
-   "round": "Base check of e5e975bfc: 3 harmful"
+   "round": "review 2"
   },
   {
    "id": "linux-check-two",
