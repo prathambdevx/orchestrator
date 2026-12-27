@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:08 PM IST",
+ "updated": "27/12, 10:09 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1175,15 +1175,15 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "code check: 2 harmful left; the security check still runs",
-   "stageNote": "code check: 2 harmful left; the security check still runs",
+   "note": "3 harmful points are being fixed",
+   "stageNote": "3 harmful points are being fixed",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
