@@ -1129,8 +1129,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Part 1 last check runs; about 1:10 AM",
-   "stageNote": "Part 1 last check runs; about 1:10 AM",
+   "note": "both points of the final check fixed; the same reviewer checks the changes",
+   "stageNote": "both points of the final check fixed; the same reviewer checks the changes",
    "issues": [
     {
      "n": 676,
@@ -1139,13 +1139,13 @@
     }
    ],
    "reviews": [
-    "part 1, security"
+    "after final check"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T04:30:00+05:30",
+   "etaAt": "2026-12-28T01:45:00+05:30",
    "step": 1,
    "stepState": "signoff",
-   "round": "part 1, security"
+   "round": "after final check"
   },
   {
    "id": "lost-db",
