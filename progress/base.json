@@ -1200,8 +1200,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "final check found 5 points with one cause: the result is now saved once per run",
-   "stageNote": "final check found 5 points with one cause: the result is now saved once per run",
+   "note": "fix written, last checks run",
+   "stageNote": "fix written, last checks run",
    "issues": [
     {
      "n": 692,
