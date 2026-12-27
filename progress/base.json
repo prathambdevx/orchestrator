@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:44 AM IST",
+ "updated": "27/12, 10:51 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1133,16 +1133,16 @@
    "branch": "keep-sheets",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Fresh sign-off over the whole branch",
-   "stageNote": "Fresh sign-off over the whole branch",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Sign-off: one blocker where it meets #674; small fix, then the signed head",
+   "stageNote": "Sign-off: one blocker where it meets #674; small fix, then the signed head",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T11:15:00+05:30",
+   "etaAt": "2026-12-27T11:35:00+05:30",
    "step": 1,
-   "stepState": "signoff"
+   "stepState": "fixing"
   },
   {
    "id": "keep-answers",
