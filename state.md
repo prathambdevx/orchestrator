@@ -524,6 +524,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:52 AM | Base | Missed refunds: cause found | TWT's app posts these straight to Slack with no error log. Small fix for all clients, about 2-3 h (estimate). Not built. |
 | 27/12, 6:52 AM | Base | Question 222 time corrected | Release time was wrong in 222; reposted. (Withdrawn: question 222.) |
 | 27/12, 6:53 AM | Base | 223: add the app-posts fix now | His yes came as a page message. Sent to Base Alerts. Release about midnight (estimate). (Withdrawn: question 223.) |
+| 27/12, 6:53 AM | Base | App-posts fix timing | Done about 11 AM; module still about 7 PM; release still about 11 PM. At rollout: invite the bot to the app's error channel and set it to watched (TWT's watched list in the brain bundle is empty). |
 
 ## Heavy jobs
 
