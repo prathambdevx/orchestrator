@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:03 AM IST",
+ "updated": "27/12, 6:09 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1093,16 +1093,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Faults fixed; its reviewer checks them",
-   "stageNote": "Faults fixed; its reviewer checks them",
+   "state": "fixing",
+   "note": "One question that cannot be answered must not stop the whole nightly exam",
+   "stageNote": "One question that cannot be answered must not stop the whole nightly exam",
    "issues": [],
    "reviews": [
-    "check of the fixes"
+    "fixing, round 3"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T07:15:00+05:30",
-   "round": "check of the fixes"
+   "etaAt": "2026-12-27T08:00:00+05:30",
+   "round": "fixing, round 3"
   },
   {
    "id": "keep-folders",
