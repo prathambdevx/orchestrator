@@ -58,6 +58,8 @@ Pratham, 24/12: "can you make your session aware too so they can talk to each ot
 
 ## Finding a session
 
+**A closed window never blocks a handoff** (Pratham, 27/12: "even when a session window is closed and i give u work that belongs to that session u have to open that window andsend it the work"). If the session is NOT RUNNING, run `python3 scripts/windows.py open "<manager name>"`, wait until `resolve-session.py` prints a name, then send.
+
 **Before every SendMessage, run** `python3 ~/Desktop/Repos/orchestrator/scripts/resolve-session.py "<manager name>"` and send to the name it prints:
 - It maps the manager name, or an alias ("base session" → Base), to the live SendMessage name.
 - It checks that the pid is alive.
