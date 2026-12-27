@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 4:08 PM IST",
+ "updated": "27/12, 4:18 PM IST",
  "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
  "stages": [
   "Plan",
@@ -417,8 +417,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "Joined with the first message from main; types and lint run now",
-     "etaAt": "2026-12-27T17:15:00+05:30"
+     "note": "Tests of all changed files are right on the joined code; wide check and old against new run now",
+     "etaAt": "2026-12-27T17:00:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
