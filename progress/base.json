@@ -1153,12 +1153,12 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused to save usage; goes on after the sheets are finished",
-   "stageNote": "Paused to save usage; goes on after the sheets are finished",
+   "note": "Paused to save usage. About 9 PM if restarted at 10 AM",
+   "stageNote": "Paused to save usage. About 9 PM if restarted at 10 AM",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T17:00:00+05:30",
+   "etaAt": "2026-12-27T21:00:00+05:30",
    "step": 3,
    "stepState": "building"
   }
