@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 8:17 PM IST.
+Last update: 27/12/2026, 8:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -612,6 +612,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 8:13 PM | Base | #701 explained | He asked which list; explained. Waits for his choice. |
 | 27/12, 8:15 PM | Base | #701 example shown | Waits for his choice. |
 | 27/12, 8:17 PM | Base | #701 to be fixed, his design | First 10 in the message, rest as thread replies. In 0.3.45 (my reading). (Withdrawn: question 236.) |
+| 27/12, 8:20 PM | Darzi | Approve error fixed on both cards | Confirm box too long once Slack linked the e-mails. Nothing ran. He or Mridul can press Approve on the card (not in See details). Code fix after their clicks. |
 
 ## Heavy jobs
 
