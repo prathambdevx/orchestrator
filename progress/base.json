@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:57 AM IST",
+ "updated": "27/12, 7:02 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -569,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Added 2 money checks + log-line offer (your yes), queued; fixing review points; joining; all about 7 PM",
+   "stageNote": "1 agent now (usage limits): join, then S8, money checks, sign-off. About 27/12 11 PM",
    "issues": [
     {
      "n": 636,
@@ -582,11 +582,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "2 agents running"
+    "1 agent running"
    ],
    "state": "fixing",
-   "note": "Added 2 money checks + log-line offer (your yes), queued; fixing review points; joining; all about 7 PM",
-   "round": "2 agents running",
+   "note": "1 agent now (usage limits): join, then S8, money checks, sign-off. About 27/12 11 PM",
+   "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -625,7 +625,7 @@
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "fixing",
-     "note": "Channel tag fix queued. About 27/12 9:30 AM"
+     "note": "Waiting its turn (1 agent). Module about 27/12 11 PM"
     },
     "S9 It corrects itself": {
      "s": "merged",
