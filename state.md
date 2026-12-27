@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 9:48 PM IST.
+Last update: 27/12/2026, 10:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,6 +44,7 @@ Last update: 27/12/2026, 9:48 PM IST.
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
+| 237 | 7d2-round4 | Base | 7d2: after 'undo what you learned yesterday', the agent does the undo but can say 'Not finished'. Three review rounds are used up. Allow one more fix round, or release without undo by date (it becomes its own issue)? | Allow one more fix round | Base Runs | 7d2 and so the 0.3.45 release | *Allow one more fix round // Release without undo by date |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -626,6 +627,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 9:44 PM | Base | Eume removal ready | Commit 1ac90a7 on a branch. Waits for 'yes, push Eume' typed in the Agents - Client window. |
 | 27/12, 9:45 PM | Base | Eume removal pushed | 1ac90a7 on main 9:45 PM after his yes; waiting for the server to take it. Board send-to-closed-window change in review. |
 | 27/12, 9:48 PM | Base | Page sends to closed windows | Live. One Opus review; 3 findings and the idle wait fixed. Not yet tried on a real closed window. |
+| 27/12, 10:03 PM | Base | 7d2 stopped, release 7-8 AM | Undo-by-date can report wrongly after committing. Waits for his B (fourth fix round) or A (release without it). |
 
 ## Heavy jobs
 
