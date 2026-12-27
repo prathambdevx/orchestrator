@@ -372,8 +372,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
+   "stage": "Build",
+   "state": "building",
    "note": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "stageNote": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "building",
      "url": ""
     }
    ],
@@ -416,9 +416,9 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "fixing",
-     "note": "Review found 8 real points; they are being fixed",
-     "etaAt": "2026-12-27T22:00:00+05:30"
+     "s": "building",
+     "note": "Fixing the 13 points of review 1",
+     "etaAt": "2026-12-27T19:15:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
