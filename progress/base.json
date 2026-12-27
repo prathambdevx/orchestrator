@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 4:20 AM IST",
+ "updated": "28/12, 4:36 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -356,8 +356,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "8 of 10 parts in main, 2 being worked on, 0 waiting",
-   "stageNote": "8 of 10 parts in main, 2 being worked on, 0 waiting",
+   "note": "9 of 10 parts in main, 1 being worked on, 0 waiting",
+   "stageNote": "9 of 10 parts in main, 1 being worked on, 0 waiting",
    "issues": [
     {
      "n": "new",
@@ -414,9 +414,8 @@
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
-     "s": "signoff",
-     "note": "sign-off found one rare fault, it is fixed; the fix is being checked",
-     "etaAt": "2026-12-28T05:30:00+05:30"
+     "s": "merged",
+     "note": "in main"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
