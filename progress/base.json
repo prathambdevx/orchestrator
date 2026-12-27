@@ -565,15 +565,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Money check and error log now get two separate posts, so no case is hidden. Also fixing the two replay faults",
+   "stage": "Build",
+   "stageNote": "Building the written fallback: one post per source, and four smaller fixes",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -581,8 +581,8 @@
    "reviews": [
     "last fixes"
    ],
-   "state": "fixing",
-   "note": "Money check and error log now get two separate posts, so no case is hidden. Also fixing the two replay faults",
+   "state": "building",
+   "note": "Building the written fallback: one post per source, and four smaller fixes",
    "round": "last fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
@@ -633,7 +633,7 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 3,
+   "step": 1,
    "stepState": "building"
   },
   {
