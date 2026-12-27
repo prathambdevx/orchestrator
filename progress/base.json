@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:14 PM IST",
+ "updated": "27/12, 10:15 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -546,15 +546,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Fixes at e5e975bfc sent to Base for its check. Replay running; renders about 10:50 PM IST.",
+   "stage": "Review",
+   "stageNote": "last six points built; my checks run on the joined code",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "review",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -562,10 +562,10 @@
    "reviews": [
     "Base fixes: tests 2869/0, scan 5/0"
    ],
-   "state": "signoff",
-   "note": "Fixes at e5e975bfc sent to Base for its check. Replay running; renders about 10:50 PM IST.",
+   "state": "review",
+   "note": "last six points built; my checks run on the joined code",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-27T22:00:00+05:30",
+   "etaAt": "2026-12-27T23:30:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
