@@ -1,7 +1,7 @@
 {
- "title": "Base loops \u00b7 progress",
+ "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:18 AM IST",
+ "updated": "27/12, 6:20 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "3b running; other parts queued, last 4:00 PM",
-   "stageNote": "3b running; other parts queued, last 4:00 PM",
+   "note": "2 of 10 parts in main, 6 being worked on, 2 waiting",
+   "stageNote": "2 of 10 parts in main, 6 being worked on, 2 waiting",
    "issues": [
     {
      "n": "new",
@@ -443,11 +443,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "building",
-     "note": "45 cases listed; the builder writes the tests and the code",
-     "etaAt": "2026-12-27T08:33:00+05:30"
+     "note": "Paused to save usage; main code written and saved, tests of the new files pass",
+     "etaAt": "2026-12-27T14:00:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T13:30:00+05:30",
+   "etaAt": "2026-12-27T14:00:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
