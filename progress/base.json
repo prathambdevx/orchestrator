@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:53 AM IST",
+ "updated": "27/12, 5:54 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -568,7 +568,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Slices 1-3 are in main; fixing S8, S9 and Base's review points; all about 6 PM",
+   "stageNote": "Waiting for the test server login (aws sso login --profile bsc-dev-admin); builders work on meanwhile",
    "issues": [
     {
      "n": 636,
@@ -581,11 +581,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "3 agents running"
+    "2 agents running"
    ],
    "state": "fixing",
-   "note": "Slices 1-3 are in main; fixing S8, S9 and Base's review points; all about 6 PM",
-   "round": "3 agents running",
+   "note": "Waiting for the test server login (aws sso login --profile bsc-dev-admin); builders work on meanwhile",
+   "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
@@ -628,7 +628,7 @@
     },
     "S9 It corrects itself": {
      "s": "fixing",
-     "note": "One last fix. About 27/12 6:30 AM"
+     "note": "Fixed; waits for the test server login"
     },
     "Line-count fix": {
      "s": "signed",
