@@ -1150,13 +1150,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The queue of conversations is saved; it never loses one. The proof of each read passed its simulated run",
-   "stageNote": "The queue of conversations is saved; it never loses one. The proof of each read passed its simulated run",
+   "note": "The record of reads and the queue are committed; the common method is being tested",
+   "stageNote": "The record of reads and the queue are committed; the common method is being tested",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T16:00:00+05:30",
-   "step": 4,
+   "etaAt": "2026-12-27T17:00:00+05:30",
+   "step": 3,
    "stepState": "building"
   }
  ],
