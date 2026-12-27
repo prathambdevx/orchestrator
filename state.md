@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:20 PM IST.
+Last update: 27/12/2026, 1:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -560,6 +560,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:14 PM | Darzi | Strapi full-access token accepted | Sent to Darzi. |
 | 27/12, 1:15 PM | Darzi | Darzi access complete | Strapi admin token made and stored; merges on. BSC cards about 5 PM (estimate), Strapi cards next build. No open questions. |
 | 27/12, 1:20 PM | Darzi | Resend as approval cards after build | Sent to Darzi: list before deleting; tag copies stay; only Mridul tagged, all four can approve. |
+| 27/12, 1:22 PM | Base | Usage 62%: slowed down | 1:21 PM: 5-hour 62%, weekly 15%. Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 1. New times asked. Limit resets about 3:40 PM. |
 
 ## Heavy jobs
 
