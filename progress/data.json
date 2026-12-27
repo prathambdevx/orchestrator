@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:46 PM IST",
+ "updated": "27/12, 12:54 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -607,8 +607,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "One Opus review runs",
-   "stageNote": "One Opus review runs",
+   "note": "Paused on Pratham's word: ports wait for the Base loop",
+   "stageNote": "Paused on Pratham's word: ports wait for the Base loop",
    "issues": [
     {
      "n": 685,
