@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 10:13 PM IST",
+ "updated": "27/12, 10:31 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -695,15 +695,15 @@
    "name": "Darzi settles a merge conflict in its own code fix",
    "branch": "fix/merge-conflict",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "7 faults fixed; final review running",
-   "stageNote": "7 faults fixed; final review running",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Final review: 6 small faults, being fixed",
+   "stageNote": "Final review: 6 small faults, being fixed",
    "issues": [
     {
      "n": 698,
      "t": "Code fix stops on a merge conflict",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/698"
     }
    ],
