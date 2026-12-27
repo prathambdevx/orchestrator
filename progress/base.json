@@ -1131,8 +1131,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Part 1: the sign-off found two small faults, being fixed; parts 2 and 3 finish their review points",
-   "stageNote": "Part 1: the sign-off found two small faults, being fixed; parts 2 and 3 finish their review points",
+   "note": "Part 1 sign-off found 2 faults; about 12:15 AM",
+   "stageNote": "Part 1 sign-off found 2 faults; about 12:15 AM",
    "issues": [
     {
      "n": 676,
