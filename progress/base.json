@@ -1223,9 +1223,9 @@
   },
   {
    "id": "heic",
-   "name": "iPhone photos (HEIC) read on the server (#694)",
+   "name": "Every image format converted and read (#694)",
    "branch": "#694",
-   "level": "L2",
+   "level": "L3",
    "active": false,
    "state": "planning",
    "stage": "Plan",
@@ -1234,7 +1234,7 @@
    "issues": [
     {
      "n": 694,
-     "t": "HEIC photos cannot be read without a preview",
+     "t": "HEIC, BMP, TIFF, AVIF, SVG, PSD, RAW, ICO converted and read",
      "s": "planning"
     }
    ],
