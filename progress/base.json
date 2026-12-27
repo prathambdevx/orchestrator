@@ -354,8 +354,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
+   "stage": "Review",
+   "state": "fixing",
    "note": "8 of 10 parts in main, 2 being worked on, 0 waiting",
    "stageNote": "8 of 10 parts in main, 2 being worked on, 0 waiting",
    "issues": [
@@ -364,7 +364,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "signoff",
+     "s": "fixing",
      "url": ""
     }
    ],
@@ -414,9 +414,9 @@
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
-     "s": "signoff",
-     "note": "last check of the fix and the fresh sign-off run side by side",
-     "etaAt": "2026-12-28T05:15:00+05:30"
+     "s": "fixing",
+     "note": "one rare fault found by the check is being fixed; the fresh sign-off still reads",
+     "etaAt": "2026-12-28T05:45:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
