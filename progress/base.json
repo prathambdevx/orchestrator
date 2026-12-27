@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:39 AM IST",
+ "updated": "28/12, 1:40 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3, about 12:00 PM if part 4 is in (question 239). 7d2 also waits (238). AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1173,25 +1173,25 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "two small points left, their fixes are already tested",
-   "stageNote": "two small points left, their fixes are already tested",
+   "state": "building",
+   "stage": "Build",
+   "note": "last two harmful points and four small ones",
+   "stageNote": "last two harmful points and four small ones",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
     "after final check 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T03:30:00+05:30",
+   "etaAt": "2026-12-28T02:10:00+05:30",
    "stepState": "building",
    "round": "after final check 2",
-   "step": 5
+   "step": 3
   },
   {
    "id": "card-question-calls",
