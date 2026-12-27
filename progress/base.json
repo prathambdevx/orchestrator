@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:19 PM IST",
+ "updated": "27/12, 10:23 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -547,23 +547,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "last six points built; my checks run on the joined code",
+   "stageNote": "Base's check found 3 harmful points; builder fixing. New head about 11:20 PM IST.",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "review",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "Base fixes: tests 2869/0, scan 5/0"
+    "Base check of e5e975bfc: 3 harmful"
    ],
-   "state": "review",
-   "note": "last six points built; my checks run on the joined code",
+   "state": "fixing",
+   "note": "Base's check found 3 harmful points; builder fixing. New head about 11:20 PM IST.",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T23:30:00+05:30",
    "badge": "636",
@@ -615,7 +615,7 @@
    },
    "step": 3,
    "stepState": "building",
-   "round": "Base fixes: tests 2869/0, scan 5/0"
+   "round": "Base check of e5e975bfc: 3 harmful"
   },
   {
    "id": "linux-check-two",
