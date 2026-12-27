@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:14 AM IST",
+ "updated": "28/12, 1:16 AM IST",
  "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); estimate 9:00 AM IST on 28/12. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1127,25 +1127,25 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "signed; all checks run on the joined code, then the merge",
-   "stageNote": "signed; all checks run on the joined code, then the merge",
+   "stage": "Build",
+   "state": "building",
+   "note": "part 1 of 4 is in main; parts 2 to 4 are being built",
+   "stageNote": "part 1 of 4 is in main; parts 2 to 4 are being built",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "signoff"
+     "s": "building"
     }
    ],
    "reviews": [
-    "final check clean"
+    "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T01:45:00+05:30",
+   "etaAt": "2026-12-28T05:00:00+05:30",
    "step": 3,
    "stepState": "signoff",
-   "round": "final check clean"
+   "round": "part 1 merged"
   },
   {
    "id": "lost-db",
