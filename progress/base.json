@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 2:02 AM IST",
+ "updated": "28/12, 2:11 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with A on 238 and 239; answer 238 by about 5:30 AM. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -409,9 +409,9 @@
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "building",
-     "note": "rebuilt simpler: one note per thread, the agent reads the thread again itself",
-     "etaAt": "2026-12-28T04:00:00+05:30"
+     "s": "fixing",
+     "note": "One note per thread built and checked",
+     "etaAt": "2026-12-28T02:20:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
