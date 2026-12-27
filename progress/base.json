@@ -412,8 +412,8 @@
     "7c Corrections": {
      "id": "settings-7c",
      "s": "review",
-     "note": "The missing case is fixed; the same reviewer checks it",
-     "etaAt": "2026-12-27T14:45:00+05:30"
+     "note": "Code review clean; the security check runs",
+     "etaAt": "2026-12-27T14:00:00+05:30"
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
@@ -446,7 +446,7 @@
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T14:45:00+05:30",
+   "etaAt": "2026-12-27T14:00:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
