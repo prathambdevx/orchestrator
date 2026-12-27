@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:47 AM IST",
+ "updated": "27/12, 8:49 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1136,15 +1136,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Code check: 4 of 6 fixed fully, 2 need a small second fix; security check runs",
-   "stageNote": "Code check: 4 of 6 fixed fully, 2 need a small second fix; security check runs",
+   "state": "fixing",
+   "note": "Second fix round: one general rule for customer words, and a private channel stays private",
+   "stageNote": "Second fix round: one general rule for customer words, and a private channel stays private",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T10:45:00+05:30",
-   "step": 2,
-   "stepState": "review"
+   "step": 1,
+   "stepState": "fixing"
   },
   {
    "id": "keep-answers",
