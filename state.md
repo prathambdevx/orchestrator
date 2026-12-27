@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 11:48 PM IST.
+Last update: 28/12/2026, 12:31 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -356,6 +356,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 9:42 PM | eume developers | "'in eume can you remove my name from developers' (page ea3b1877, 27/12)" | Agents - Client removes only him; merge or deploy needs his yes. |
 | 27/12, 10:04 PM | 7d2-round4 (question 237) | "I choose: Allow one more fix round" | His answer on the page, sent to Base Runs |
 | 27/12, 10:05 PM | 7d2 round 4 | "'Allow one more fix round' (page answer to 237, 27/12, sent to Base Runs)" | Base Runs fixes H1; no cut. |
+| 28/12, 12:31 AM | continue all | "'contnue all agents and open aws i will login' (28/12 12:31 AM)" | All sessions continue despite the 60% rule. |
 
 Answers I gave (my reading, not his words):
 
@@ -631,6 +632,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 10:03 PM | Base | 7d2 stopped, release 7-8 AM | Undo-by-date can report wrongly after committing. Waits for his B (fourth fix round) or A (release without it). |
 | 27/12, 10:05 PM | Base | 7d2: fourth fix round allowed | His page answer went to Base Runs. |
 | 27/12, 11:48 PM | Base | Alerts in main; AWS sign-in ended | #636 closed (b9141fd65). Tests wait for his approval (code LNNL-KFJK, ~10 min). Release about 8 AM if back by 12:15 AM. |
+| 28/12, 12:31 AM | Base | Continue all agents, AWS page open | 12:31 AM. Usage 5-hour 100% until 1:10 AM, weekly 73%. |
 
 ## Heavy jobs
 
