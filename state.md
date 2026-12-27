@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:43 PM IST.
+Last update: 27/12/2026, 12:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -540,6 +540,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 12:40 PM | Base | Faster again | Caps: Base 4, Base Alerts 2, Base Keep 2, Base Runs 2, Darzi 1. #675 and #687 are in main. |
 | 27/12, 12:42 PM | Base | 0.3.45 about 11:30 PM | All in main about 9 PM, ready for release about 11:30 PM (Base's estimate). No parts moved out. Renew AWS login about 8 PM. |
 | 27/12, 12:43 PM | Base | Slow down at 60% usage | Watching. At 12:43 PM: 5-hour limit 33% (resets about 3:40 PM), weekly 13%. At 60% the caps go back to 3 agents. |
+| 27/12, 12:49 PM | Darzi | BSC platform approval card in #bsc-devs | Sent to Darzi: who can say yes, whether a yes gives a PR, and a draft card. Nothing built or posted before he sees the draft. |
 
 ## Heavy jobs
 
