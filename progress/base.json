@@ -1074,18 +1074,18 @@
    "title": "A message Slack refuses is never lost (#667)",
    "branch": "slack-refused",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Queued, 2nd",
-   "stageNote": "Queued, 2nd",
+   "note": "The builder works on the review list again",
+   "stageNote": "The builder works on the review list again",
    "issues": [],
    "reviews": [
-    "in the queue"
+    "fixing"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T09:30:00+05:30",
-   "round": "in the queue",
+   "round": "fixing",
    "eta": "9:30 AM IST (estimate)"
   },
   {
