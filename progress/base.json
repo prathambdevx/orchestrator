@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:48 PM IST",
+ "updated": "27/12, 11:53 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1130,8 +1130,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Part 1 sign-off found 2 faults; about 12:15 AM",
-   "stageNote": "Part 1 sign-off found 2 faults; about 12:15 AM",
+   "note": "Sign-off points 1 to 5 are built; the last server checks wait for the AWS sign-in",
+   "stageNote": "Sign-off points 1 to 5 are built; the last server checks wait for the AWS sign-in",
    "issues": [
     {
      "n": 676,
@@ -1144,7 +1144,7 @@
    ],
    "confidence": [],
    "etaAt": "2026-12-28T03:30:00+05:30",
-   "step": 5,
+   "step": 2,
    "stepState": "fixing",
    "round": "part 1, security"
   },
