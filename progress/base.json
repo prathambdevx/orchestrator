@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:09 AM IST",
+ "updated": "27/12, 6:16 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1153,8 +1153,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Self-learned procedures are being built; a second builder starts on teaching and notes",
-   "stageNote": "Self-learned procedures are being built; a second builder starts on teaching and notes",
+   "note": "Paused to save usage; goes on after the sheets are finished",
+   "stageNote": "Paused to save usage; goes on after the sheets are finished",
    "issues": [],
    "reviews": [],
    "confidence": [],
