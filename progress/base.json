@@ -1096,16 +1096,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Round 3 fixes done; its reviewer checks them",
-   "stageNote": "Round 3 fixes done; its reviewer checks them",
+   "state": "fixing",
+   "note": "New plan for a question without an answer; the builder works on it",
+   "stageNote": "New plan for a question without an answer; the builder works on it",
    "issues": [],
    "reviews": [
-    "check of round 3"
+    "round 4, new plan"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T08:30:00+05:30",
-   "round": "check of round 3",
+   "etaAt": "2026-12-27T09:45:00+05:30",
+   "round": "round 4, new plan",
    "eta": "8:30 AM IST (estimate)"
   },
   {
