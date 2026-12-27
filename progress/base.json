@@ -1127,15 +1127,15 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Part 1 signed and sent to Base; part 2 in security review, part 3 finishes its fixes",
-   "stageNote": "Part 1 signed and sent to Base; part 2 in security review, part 3 finishes its fixes",
+   "stage": "Review",
+   "state": "review",
+   "note": "Part 1 signed, merging; part 2 in security review",
+   "stageNote": "Part 1 signed, merging; part 2 in security review",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "signoff"
+     "s": "review"
     }
    ],
    "reviews": [
