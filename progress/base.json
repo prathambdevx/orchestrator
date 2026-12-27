@@ -372,8 +372,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
+   "stage": "Review",
+   "state": "review",
    "note": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "stageNote": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
@@ -416,8 +416,8 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "building",
-     "note": "Last tests: stop, move and start a regular post from Slack",
+     "s": "review",
+     "note": "Code, security review and sign-off",
      "etaAt": "2026-12-27T22:00:00+05:30"
     },
     "7a First message": {
