@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:21 AM IST",
+ "updated": "27/12, 6:25 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -443,7 +443,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "building",
-     "note": "Next in line for the one agent; goes into 0.3.45; main code written, 21 new tests pass",
+     "note": "The builder is at work again: missing tests, scenarios, client notes",
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
