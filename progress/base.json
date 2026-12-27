@@ -417,8 +417,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "Real model right in all runs; now all tests of the changed files",
-     "etaAt": "2026-12-27T17:00:00+05:30"
+     "note": "Last tests: stop, move and start a regular post from Slack",
+     "etaAt": "2026-12-27T22:00:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
