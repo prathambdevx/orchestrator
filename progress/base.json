@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:25 AM IST",
+ "updated": "27/12, 6:28 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -569,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "2 agents. About 7 PM",
+   "stageNote": "S8 needs your choice on the channel tag; testing S9; fixing Base's review points; all about 7 PM",
    "issues": [
     {
      "n": 636,
@@ -585,7 +585,7 @@
     "2 agents running"
    ],
    "state": "fixing",
-   "note": "2 agents. About 7 PM",
+   "note": "S8 needs your choice on the channel tag; testing S9; fixing Base's review points; all about 7 PM",
    "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -597,7 +597,7 @@
     },
     "S2+S4 One post per problem, quiet channel": {
      "s": "fixing",
-     "note": "Review fixes queued (2 agents at most). About 27/12 9 AM"
+     "note": "Fixing colour, double posts and titles. About 27/12 9 AM"
     },
     "Board list": {
      "s": "review",
@@ -625,7 +625,7 @@
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "fixing",
-     "note": "Fix in; testing, then one check. About 27/12 7:30 AM"
+     "note": "One fault; your decision on the channel tag (via Base)"
     },
     "S9 It corrects itself": {
      "s": "fixing",
