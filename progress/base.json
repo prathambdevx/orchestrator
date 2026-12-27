@@ -416,8 +416,8 @@
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "fixing",
-     "note": "five faults found; a translation now happens after all checks",
-     "etaAt": "2026-12-28T03:30:00+05:30"
+     "note": "fixing the 5 harmful and the small review points",
+     "etaAt": "2026-12-28T01:00:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -426,7 +426,7 @@
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T03:30:00+05:30"
+   "etaAt": "2026-12-28T01:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
