@@ -1094,14 +1094,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Review: two small faults",
-   "stageNote": "Review: two small faults",
+   "note": "Two small faults are being fixed",
+   "stageNote": "Two small faults are being fixed",
    "issues": [],
    "reviews": [
     "round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T05:30:00+05:30",
+   "etaAt": "2026-12-27T07:15:00+05:30",
    "round": "round 1"
   },
   {
