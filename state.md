@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:14 PM IST.
+Last update: 27/12/2026, 1:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -557,6 +557,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:07 PM | Darzi | BSC platform cards: scope and ETA | Four actions on cards; about 5 PM (estimate). Customer merge stays off until he says yes in Darzi (cannot be undone). No new Shopify token needed. |
 | 27/12, 1:09 PM | Darzi | Strapi and other card access | Sent to Darzi. Customer merge question still open in Darzi. |
 | 27/12, 1:14 PM | Darzi | Strapi full-access token accepted | Sent to Darzi. |
+| 27/12, 1:15 PM | Darzi | Darzi access complete | Strapi admin token made and stored; merges on. BSC cards about 5 PM (estimate), Strapi cards next build. No open questions. |
 
 ## Heavy jobs
 
