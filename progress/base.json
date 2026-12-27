@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "5 of 10 parts in main, 3 being worked on, 2 waiting",
-   "stageNote": "5 of 10 parts in main, 3 being worked on, 2 waiting",
+   "note": "5 of 10 parts in main, 4 being worked on, 1 waiting",
+   "stageNote": "5 of 10 parts in main, 4 being worked on, 1 waiting",
    "issues": [
     {
      "n": "new",
@@ -428,9 +428,9 @@
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "waiting",
-     "note": "Waits for: a free agent; tonight's review findings go first",
-     "etaAt": "2026-12-27T08:00:00+05:30"
+     "s": "building",
+     "note": "Started: reading the plan and the code",
+     "etaAt": "2026-12-27T17:00:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T15:15:00+05:30",
+   "etaAt": "2026-12-27T17:00:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
