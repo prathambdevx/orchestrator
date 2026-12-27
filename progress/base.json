@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:21 PM IST",
+ "updated": "27/12, 8:22 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 8:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -11,24 +11,6 @@
   "Merged"
  ],
  "loops": [
-  {
-   "id": "601",
-   "name": "Agent aware of tickets, threads and PRs",
-   "branch": "",
-   "level": "",
-   "active": false,
-   "stage": "Plan",
-   "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
-   "issues": [
-    {
-     "n": 601,
-     "t": "Keep the agent aware of tickets, threads and PRs",
-     "s": "planning"
-    }
-   ],
-   "confidence": [],
-   "reviews": []
-  },
   {
    "id": "pulse-token-panel",
    "name": "Pulse token only in the admin panel",
@@ -416,7 +398,7 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "building",
+     "s": "review",
      "note": "Last 4 points of the sign-off",
      "etaAt": "2026-12-27T21:15:00+05:30"
     },
@@ -429,14 +411,13 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "fixing",
-     "note": "Paused until 8:40 PM to save usage; then the 4 points are finished",
+     "note": "Running again since 8:11 PM; finishing 4 points",
      "etaAt": "2026-12-28T00:45:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "waiting",
-     "note": "Waiting for its turn after 7a",
-     "etaAt": "2026-12-27T21:30:00+05:30"
+     "note": "Waiting for 4b (same files)"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -566,7 +547,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "All five changes committed; next types, lint, tests and the shadow run",
+   "stageNote": "Last false-statement fix, then one short re-check. 1 agent",
    "issues": [
     {
      "n": 636,
@@ -582,7 +563,7 @@
     "last fixes"
    ],
    "state": "building",
-   "note": "All five changes committed; next types, lint, tests and the shadow run",
+   "note": "Last false-statement fix, then one short re-check. 1 agent",
    "round": "last fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
@@ -593,12 +574,12 @@
      "note": "Signed off and backed up; sent to Base"
     },
     "S2+S4 One post per problem, quiet channel": {
-     "s": "waiting",
-     "note": "Fixing colour, double posts and titles. About 27/12 9 AM"
+     "s": "fixing",
+     "note": "Joined into the last alerts change; ready about 9 PM"
     },
     "Board list": {
-     "s": "waiting",
-     "note": "In the fresh sign-off with slice 1. About 11:30 PM"
+     "s": "fixing",
+     "note": "Joined into the last alerts change; ready about 9 PM"
     },
     "S3 Effect and cause": {
      "s": "merged",
@@ -621,16 +602,16 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "waiting",
-     "note": "Channel tag fix building. Module about 27/12 11 PM"
+     "s": "fixing",
+     "note": "Joined into the last alerts change; ready about 9 PM"
     },
     "S9 It corrects itself": {
      "s": "merged",
      "note": "Signed off; being joined"
     },
     "Line-count fix": {
-     "s": "waiting",
-     "note": "In main since this afternoon"
+     "s": "fixing",
+     "note": "Joined into the last alerts change; ready about 9 PM"
     }
    },
    "step": 3,
@@ -1194,21 +1175,20 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Built; the reviews start at 8:42 PM",
-   "stageNote": "Built; the reviews start at 8:42 PM",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built; reviews running since about 8:15 PM",
+   "stageNote": "Built; reviews running since about 8:15 PM",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-28T01:30:00+05:30",
-   "step": 1,
    "stepState": "building"
   },
   {
@@ -1264,8 +1244,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting for a free place",
-   "stageNote": "Waiting for a free place",
+   "note": "Waiting for a free place: first 10 shown, rest in the thread",
+   "stageNote": "Waiting for a free place: first 10 shown, rest in the thread",
    "issues": [
     {
      "n": 701,
@@ -2000,5 +1980,25 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "etaAt": "2026-12-28T08:30:00+05:30"
+ "etaAt": "2026-12-28T08:30:00+05:30",
+ "later": [
+  {
+   "id": "601",
+   "name": "Agent aware of tickets, threads and PRs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Plan is ready; #600 is merged; starts when a slot is free, planned for the release after this one",
+   "issues": [
+    {
+     "n": 601,
+     "t": "Keep the agent aware of tickets, threads and PRs",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  }
+ ]
 }
