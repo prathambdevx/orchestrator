@@ -1128,8 +1128,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Part 4: last two fixes, final sign-off and the new way's runs go on (7 of 24 done)",
-   "stageNote": "Part 4: last two fixes, final sign-off and the new way's runs go on (7 of 24 done)",
+   "note": "Part 4 running again; signed about 8:45 AM if numbers pass",
+   "stageNote": "Part 4 running again; signed about 8:45 AM if numbers pass",
    "issues": [
     {
      "n": 676,
