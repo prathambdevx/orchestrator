@@ -421,8 +421,9 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "fixing",
-     "note": "Stopped: waits for your A, B or C (question 238)"
+     "s": "building",
+     "note": "option A is built now; only the merge waits for your answer (question 238)",
+     "etaAt": "2026-12-28T04:45:00+05:30"
     }
    },
    "etaAt": "2026-12-28T05:15:00+05:30"
