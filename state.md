@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 8:44 PM IST.
+Last update: 27/12/2026, 9:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -620,6 +620,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 8:37 PM | Darzi | Approve fix live 8:36 PM | Both cards can be approved, on the card or in See details. No more deploys until the clicks are through. |
 | 27/12, 8:41 PM | Base | #636 sign-off check | No recorded review verdict for the last changes (head 10feff0f3); asked Base Alerts. Not in main yet. |
 | 27/12, 8:44 PM | Darzi | Buttons work again 8:42 PM | Dead Slack link after the 8:36 update; restarted 8:41. Both cards can be approved. No approval run yet. Reconnect fix being built. |
+| 27/12, 9:03 PM | Base | Base 9:05 PM | 4b in main. #709 and #712 added to 0.3.45. Ready about 6-7 AM. AWS sign-in ends about 11:30 PM. |
 
 ## Heavy jobs
 
