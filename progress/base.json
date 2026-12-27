@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 3:56 AM IST",
+ "updated": "28/12, 4:00 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3 (question 239); with part 4, well after 10:30 AM. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1317,6 +1317,36 @@
    ],
    "confidence": [],
    "round": "final check clean"
+  },
+  {
+   "id": "tag-people",
+   "badge": "691",
+   "name": "People in a channel are always tagged right (#691, #706)",
+   "title": "People in a channel are always tagged right (#691, #706)",
+   "branch": "tag-people",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building: names are looked up among the people of the channel",
+   "stageNote": "building: names are looked up among the people of the channel",
+   "issues": [
+    {
+     "n": 691,
+     "t": "People in the channel are tagged, no id list needed",
+     "s": "building"
+    },
+    {
+     "n": 706,
+     "t": "A question by first name reaches that person",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T06:45:00+05:30"
   }
  ],
  "eta": "About 9:00 AM on 28/12 without part 4 (estimate)",
