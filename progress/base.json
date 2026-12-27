@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:05 PM IST",
+ "updated": "27/12, 11:18 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1200,31 +1200,31 @@
    "name": "Approval card: calls in answers (#692), kind of action shown (#702)",
    "branch": "#692",
    "level": "L2",
-   "active": false,
-   "state": "planning",
-   "stage": "Plan",
-   "note": "Starts after #676 part 1, about 11:15 PM",
-   "stageNote": "Starts after #676 part 1, about 11:15 PM",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "the kind of write on the card, the planned calls in answers, the result in the ticket's thread",
+   "stageNote": "the kind of write on the card, the planned calls in answers, the result in the ticket's thread",
    "issues": [
     {
      "n": 692,
      "t": "Answer under a card includes the planned API calls",
-     "s": "planning"
+     "s": "building"
     },
     {
      "n": 702,
      "t": "Card says what kind of action a click runs",
-     "s": "planning"
+     "s": "building"
     },
     {
      "n": 713,
      "t": "Result of an approved plan goes in the ticket's thread",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T03:30:00+05:30"
+   "etaAt": "2026-12-28T04:00:00+05:30"
   },
   {
    "id": "heic",
