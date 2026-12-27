@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:13 PM IST",
+ "updated": "27/12, 1:15 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -372,8 +372,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
+   "stage": "Review",
+   "state": "review",
    "note": "5 of 10 parts in main, 5 being worked on, 0 waiting",
    "stageNote": "5 of 10 parts in main, 5 being worked on, 0 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
@@ -422,8 +422,8 @@
     },
     "7a First message": {
      "id": "settings-7a",
-     "s": "building",
-     "note": "Built and tested, waits for the review",
+     "s": "review",
+     "note": "Built, 10 of 10 simulated cases pass; one review runs",
      "etaAt": "2026-12-27T14:30:00+05:30"
     },
     "5 System not connected": {
