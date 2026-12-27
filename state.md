@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:49 PM IST.
+Last update: 27/12/2026, 12:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,6 +42,7 @@ Last update: 27/12/2026, 12:49 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
+| 225 | bsc-card | Darzi | Build approval cards for BSC platform database changes in #bsc-devs? Needs new prod database access: a read login and a limited write login, plus a tunnel. Every change would wait for a click. | Yes, read access first; write login after you have seen it work | Darzi | The Darzi build | *Yes, read first // Yes, read and write now // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -541,6 +542,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 12:42 PM | Base | 0.3.45 about 11:30 PM | All in main about 9 PM, ready for release about 11:30 PM (Base's estimate). No parts moved out. Renew AWS login about 8 PM. |
 | 27/12, 12:43 PM | Base | Slow down at 60% usage | Watching. At 12:43 PM: 5-hour limit 33% (resets about 3:40 PM), weekly 13%. At 60% the caps go back to 3 agents. |
 | 27/12, 12:49 PM | Darzi | BSC platform approval card in #bsc-devs | Sent to Darzi: who can say yes, whether a yes gives a PR, and a draft card. Nothing built or posted before he sees the draft. |
+| 27/12, 12:54 PM | Darzi | #bsc-devs approval card: draft ready | Yes from Pratham, Kartik, Mridul, Jinang gives a PR (never used yet on BSC platform). Darzi has no BSC platform database access, so no card. |
 
 ## Heavy jobs
 
