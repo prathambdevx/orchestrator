@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:02 PM IST.
+Last update: 27/12/2026, 3:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 27/12/2026, 3:02 PM IST.
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
-| 231 | 694-formats | Base | Add BMP, TIFF and AVIF photos (converted to JPG) to #694, in 0.3.45? About 30 minutes more (estimate, not tested). | Yes, add them | Base | Scope of #694 | *Yes, add them // No, HEIC only |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -340,6 +339,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 1:33 PM | base parked | "'slow down more lets park all the base work and complete darzi first then start base later' (page 3bd14bcd to Darzi, 27/12)" | All base sessions parked. Restart only on his word. |
 | 27/12, 2:31 PM | #693 links | "'riase issue which will be fixedi n this release itself' (typed in Darzi window 2:28 PM 27/12, as Base reports it)" | #693 is in 0.3.45, built after Base restarts. |
 | 27/12, 2:41 PM | #693 and #695 | "Base reports he typed in the Darzi window that they are one issue (27/12)" | #695 closed; #693 holds both parts, in 0.3.45. |
+| 27/12, 3:03 PM | #694 formats | "'yes all the fromat shouldbe converrted and read' (27/12)" | Convert and read every image format, not only BMP/TIFF/AVIF. |
 
 Answers I gave (my reading, not his words):
 
@@ -580,6 +580,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 2:37 PM | Base | #694 added to 0.3.45, #695 raised | Base parked. About 19 h from restart with 1 agent (estimate). |
 | 27/12, 2:41 PM | Base | #695 folded into #693 | Both parts in 0.3.45. About 23 h from restart with 1 agent (estimate). Question 230 dropped. (Withdrawn: question 230.) |
 | 27/12, 3:02 PM | Base | Image formats | Today: PNG, JPG, GIF, WebP. #694 adds HEIC. BMP, TIFF, AVIF would still fail without a preview. |
+| 27/12, 3:03 PM | Base | #694: every image format | HEIC, BMP, TIFF, AVIF, SVG, PSD, RAW, ICO. Parked; new estimate asked. (Withdrawn: question 231.) |
 
 ## Heavy jobs
 
