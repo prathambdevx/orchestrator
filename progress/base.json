@@ -373,7 +373,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
+   "state": "fixing",
    "note": "5 of 10 parts in main, 5 being worked on, 0 waiting",
    "stageNote": "5 of 10 parts in main, 5 being worked on, 0 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "review",
+     "s": "fixing",
      "url": ""
     }
    ],
@@ -422,9 +422,9 @@
     },
     "7a First message": {
      "id": "settings-7a",
-     "s": "review",
-     "note": "Built, 10 of 10 simulated cases pass; one review runs",
-     "etaAt": "2026-12-27T14:30:00+05:30"
+     "s": "fixing",
+     "note": "Review 1: three points, two lines of the message were not exact",
+     "etaAt": "2026-12-27T14:45:00+05:30"
     },
     "5 System not connected": {
      "id": "settings-5",
