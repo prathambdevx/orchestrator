@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 4:00 PM IST",
+ "updated": "27/12, 4:02 PM IST",
  "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
  "stages": [
   "Plan",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "5 of 10 parts in main, 1 being worked on, 4 waiting",
-   "stageNote": "5 of 10 parts in main, 1 being worked on, 4 waiting",
+   "note": "5 of 10 parts in main, 2 being worked on, 3 waiting",
+   "stageNote": "5 of 10 parts in main, 2 being worked on, 3 waiting",
    "issues": [
     {
      "n": "new",
@@ -416,9 +416,9 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "waiting",
-     "note": "Waiting for its turn after 7a",
-     "etaAt": "2026-12-27T18:30:00+05:30"
+     "s": "building",
+     "note": "Going on: simulated run at the current head, then the real model, then all checks",
+     "etaAt": "2026-12-27T17:15:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
