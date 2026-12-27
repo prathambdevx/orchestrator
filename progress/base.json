@@ -1210,18 +1210,23 @@
   },
   {
    "id": "card-question-calls",
-   "name": "Questions under an approval card include the API calls (#692)",
+   "name": "Approval card: calls in answers (#692), kind of action shown (#702)",
    "branch": "#692",
    "level": "L2",
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting: starts after part 5",
-   "stageNote": "Waiting: starts after part 5",
+   "note": "Waiting: starts about 11 PM",
+   "stageNote": "Waiting: starts about 11 PM",
    "issues": [
     {
      "n": 692,
      "t": "Answer under a card includes the planned API calls",
+     "s": "planning"
+    },
+    {
+     "n": 702,
+     "t": "Card says what kind of action a click runs",
      "s": "planning"
     }
    ],
