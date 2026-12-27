@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 4:01 AM IST.
+Last update: 27/12/2026, 5:42 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -314,6 +314,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:01 AM | 217 shared channels | "'yes it should beacuse channel might be shared' (page 5bea145d, 27/12), after my recommendation" | #676 learns in shared channels from colleagues' words and the agent's own checks, never from outsiders. |
 | 27/12, 3:02 AM | One method for procedures | "'after that, the technique is the same. We read the entire conversation and other things around it ... (logs, database code), and then only we make a procedure' (page 77d0510c, 27/12)" | Every procedure write or edit, from any trigger, reads the whole conversation and needed evidence first, then records exact APIs and queries. |
 | 27/12, 3:03 AM | Save every export | "'whenever an Excel sheet is exported, that SQL query (...whatever the script is) should be saved' (page 6c781858, 27/12)" | No excluded kinds; store the query or script, never data; private names and links stay hidden (my safeguard). |
+| 27/12, 5:42 AM | Continue after the limit | "'continue eveyrthing at 5 45 am' and 'all sessiosn can continue' (27/12, this session)" | All sessions resume; earlier ETAs are stale until they report. |
 
 Answers I gave (my reading, not his words):
 
@@ -499,6 +500,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:03 AM | Base | #675 ETA | Every sheet saved; about 8:00 AM (estimate, no code yet). |
 | 27/12, 3:30 AM | Darzi | Two fixes live | Crashed second opinion retry (3:02 AM) and POS calls from any store channel (3:24 AM) are live. 25 of 25 signed off (Darzi's report). Refresh call not yet run from a real ticket. |
 | 27/12, 4:01 AM | Base | TWT alerts comparison page | Sent to Agents - Client: score TWT's error channels against our one-channel design, local HTML. |
+| 27/12, 5:42 AM | Base | Restart after the limit | 5:45 AM: told Base, Base Alerts, Base Runs, Base Keep, Darzi and Agents - Client to continue. New ETAs asked. |
 
 ## Heavy jobs
 
