@@ -1255,6 +1255,26 @@
    ],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "waiting-list",
+   "name": "'Waiting for you' list: 10 shown, rest in the thread (#701)",
+   "branch": "#701",
+   "level": "L2",
+   "active": false,
+   "state": "planning",
+   "stage": "Plan",
+   "note": "Waiting for a free place",
+   "stageNote": "Waiting for a free place",
+   "issues": [
+    {
+     "n": 701,
+     "t": "List vanishes past about 10 items; rest goes in replies",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "Ready for your 'release' about 8:30 AM on 28/12 (estimate)",
