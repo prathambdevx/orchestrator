@@ -373,7 +373,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
+   "state": "review",
    "note": "6 of 10 parts in main, 3 being worked on, 1 waiting",
    "stageNote": "6 of 10 parts in main, 3 being worked on, 1 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "review",
      "url": ""
     }
    ],
@@ -416,9 +416,9 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "fixing",
-     "note": "Security review: one real point and four small ones are being fixed",
-     "etaAt": "2026-12-27T22:00:00+05:30"
+     "s": "building",
+     "note": "Security round (6 points)",
+     "etaAt": "2026-12-27T20:15:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
