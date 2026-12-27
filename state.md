@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:16 AM IST.
+Last update: 28/12/2026, 1:40 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -359,6 +359,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 10:04 PM | 7d2-round4 (question 237) | "I choose: Allow one more fix round" | His answer on the page, sent to Base Runs |
 | 27/12, 10:05 PM | 7d2 round 4 | "'Allow one more fix round' (page answer to 237, 27/12, sent to Base Runs)" | Base Runs fixes H1; no cut. |
 | 28/12, 12:31 AM | continue all | "'contnue all agents and open aws i will login' (28/12 12:31 AM)" | All sessions continue despite the 60% rule. |
+| 28/12, 1:40 AM | speed | "'finish this faster without comprosming any feature or quality' (page, 28/12 1:29 AM)" | Run everything independent side by side; no scope or check is dropped. |
 
 Answers I gave (my reading, not his words):
 
@@ -637,6 +638,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:31 AM | Base | Continue all agents, AWS page open | 12:31 AM. Usage 5-hour 100% until 1:10 AM, weekly 73%. |
 | 28/12, 12:32 AM | Base | 7d2: needs his choice | Sign-off found a second fault: changing a section rule loses the new value. 7d2 stopped. |
 | 28/12, 1:16 AM | Base | #676 part 4: release without it? | Part 1 in main (bc4b46850). Part 2 ~3 AM, part 3 ~4:15, part 4 7:30 AM at the earliest. |
+| 28/12, 1:40 AM | Base | Finish faster, fresh ETAs | Sent to Base, Base Keep, Base Runs. All page ETAs are ahead of now at 1:40 AM. |
 
 ## Heavy jobs
 
