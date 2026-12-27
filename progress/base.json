@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:32 AM IST",
- "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
+ "updated": "28/12, 12:40 AM IST",
+ "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); last estimate 8:00 AM IST on 28/12",
  "stages": [
   "Plan",
   "Build",
@@ -422,8 +422,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "fixing",
-     "note": "Stopped: changing a section rule loses the new value. Waits for your choice",
-     "etaAt": "2026-12-27T22:30:00+05:30"
+     "note": "Stopped: waits for your A, B or C (question 238)"
     }
    },
    "etaAt": "2026-12-28T01:00:00+05:30"
@@ -1322,7 +1321,7 @@
    "round": "after review 1"
   }
  ],
- "eta": "Ready for your 'release' about 7:00-8:00 AM on 28/12 (estimate)",
+ "eta": "About 8:00 AM on 28/12 (estimate), once you answer question 238",
  "released": [
   {
    "id": "578",

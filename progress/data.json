@@ -1,8 +1,8 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 12:32 AM IST",
- "release": "Three fixes in work, everything else is live. End times are estimates",
+ "updated": "28/12, 12:40 AM IST",
+ "release": "No AWS login needed for Darzi. Waiting for you: one Approve click (gift card IND-476554), which also frees the restart",
  "stages": [
   "Plan",
   "Build",
@@ -604,11 +604,11 @@
    "name": "A finished answer is never lost",
    "branch": "fix/lost-answer",
    "level": "L3",
-   "active": true,
+   "active": false,
    "state": "review",
    "stage": "Review",
-   "note": "Paused on Pratham's word: ports wait for the Base loop",
-   "stageNote": "Paused on Pratham's word: ports wait for the Base loop",
+   "note": "Paused on your word: ports wait for the Base loop",
+   "stageNote": "Paused on your word: ports wait for the Base loop",
    "issues": [
     {
      "n": 685,
@@ -694,11 +694,11 @@
    "id": "merge-conflict",
    "name": "Darzi settles a merge conflict in its own code fix",
    "branch": "fix/merge-conflict",
-   "active": true,
+   "active": false,
    "state": "signoff",
    "stage": "Sign-off",
-   "note": "Passed. Goes live after tonight's exam",
-   "stageNote": "Passed. Goes live after tonight's exam",
+   "note": "Passed and tested, not live: needs a restart, held until the gift card approval is clicked",
+   "stageNote": "Passed and tested, not live: needs a restart, held until the gift card approval is clicked",
    "issues": [
     {
      "n": 698,
@@ -720,8 +720,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "Slack link fix live. Shorter start: review goes on 1:11 AM",
-   "stageNote": "Slack link fix live. Shorter start: review goes on 1:11 AM",
+   "note": "Slack link fix live. Shorter start: one fault found, review goes on 1:11 AM",
+   "stageNote": "Slack link fix live. Shorter start: one fault found, review goes on 1:11 AM",
    "issues": [],
    "step": 1,
    "stepState": "building"
