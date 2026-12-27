@@ -674,8 +674,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Final check found 3 small faults, being fixed",
-   "stageNote": "Final check found 3 small faults, being fixed",
+   "note": "All 5 points fixed, 420 tests pass; I check it, then live",
+   "stageNote": "All 5 points fixed, 420 tests pass; I check it, then live",
    "issues": [
     {
      "n": 697,
