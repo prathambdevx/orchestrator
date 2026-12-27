@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:24 PM IST.
+Last update: 27/12/2026, 5:56 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -345,6 +345,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:11 PM | #694 formats, newer | "'My suggestion for this release, ok i agree' (typed in Darzi window 3:10 PM 27/12; seen in its transcript)" | Replaces 'all the fromat': HEIC only in 0.3.45; other formats in #696. |
 | 27/12, 3:33 PM | base restart | "'after 10mins you can start base work as well slowly without cosnumign much usage' (page a62d9653, 27/12 3:33 PM)" | From about 3:43 PM: Base with 1 agent; Alerts, Keep, Runs stay parked. |
 | 27/12, 5:02 PM | base more agents | "'can you continue more agents for base to make this faster' (page 97d82d25, 27/12 about 5 PM)" | Parked parts run now too. Slow down again at 60% usage. |
+| 27/12, 5:56 PM | #702 | "'i hope base also in approval card shows, eg cms api call/ shopify write/ db write, just like darzi did here' (page a59faeca, 27/12). Release not named: orchestrator's reading is 0.3.45" | Added to #692. Move to the next release only if he says. |
 
 Answers I gave (my reading, not his words):
 
@@ -595,6 +596,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:02 PM | Base | Base faster: all four restarted | Caps: Base 3, Alerts 1, Keep 1, Runs 1, Darzi 1. Usage 23% at 5:01 PM. New times asked. (Withdrawn: question 232.) |
 | 27/12, 5:03 PM | Base | 0.3.45 about 7:30 AM 28/12 | All in main about 4 AM. Test server AWS sign-in ends about 11:30 PM; he must renew before sleeping. |
 | 27/12, 5:24 PM | Base | Alerts: two posts for one order | Alerts continues with two posts; about 9 PM. |
+| 27/12, 5:56 PM | Base | #702 card action kind | In 0.3.45 with #692, about 11 PM. Release time unchanged. |
 
 ## Heavy jobs
 
