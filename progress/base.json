@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:41 PM IST",
+ "updated": "27/12, 8:44 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1176,24 +1176,25 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Built and tested; code review and security review run side by side",
-   "stageNote": "Built and tested; code review and security review run side by side",
+   "state": "building",
+   "stage": "Build",
+   "note": "Fixing the 12 review points",
+   "stageNote": "Fixing the 12 review points",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "review"
+     "s": "building"
     }
    ],
    "reviews": [
     "round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T01:00:00+05:30",
+   "etaAt": "2026-12-27T23:40:00+05:30",
    "stepState": "building",
-   "round": "round 1"
+   "round": "round 1",
+   "step": 4
   },
   {
    "id": "card-question-calls",
