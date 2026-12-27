@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:23 PM IST.
+Last update: 27/12/2026, 12:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -325,6 +325,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:54 AM | app error source | "'my ques is from which source is that info coming from so our agent should use that source not channel so it works correctly for all clients' (page 9aaa9f14, 27/12)" | Do not build channel reading for this; use the source data. |
 | 27/12, 6:57 AM | 224 money checks | "'ok i agree with both' (page 16fe9f59, 27/12)" | 0.3.45 gets two standard money checks and the setup code-fix offer; no Slack channel reading. |
 | 27/12, 7:02 AM | agent cap | "'i want you to slow down more because of usage limits' (page 98a89eec, 27/12)" | Total 3 agents; release path only. |
+| 27/12, 12:40 PM | agent cap | "'work faster with more agents , base loop is at 88% stuck' (page 1a5ff29a, 27/12)" | Total 11 agents; replaces the slow-down. |
 
 Answers I gave (my reading, not his words):
 
@@ -535,6 +536,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 7:02 AM | Base | Slowed down again | Caps: Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 0 (1 only if a store is hit). Total 3. Times will move; new ones asked. |
 | 27/12, 7:04 AM | Base | 0.3.45 about 2 AM on 28/12 | One agent each. Alerts 11 PM, #676 9 PM, then 2 h checks. Settings parts not ready by 11 PM (probably 7d1 and part 5) would move to the next release. |
 | 27/12, 12:23 PM | Base | Sheets #675 times | #675 about 11:35 AM, #676 about 10:35 PM (estimates). Base Keep narrowed the one-customer data rule: only values known to be about a customer are always refused; other words are flagged once, then accepted. |
+| 27/12, 12:40 PM | Base | Faster again | Caps: Base 4, Base Alerts 2, Base Keep 2, Base Runs 2, Darzi 1. #675 and #687 are in main. |
 
 ## Heavy jobs
 
