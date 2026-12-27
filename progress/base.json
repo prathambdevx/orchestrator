@@ -1203,8 +1203,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting for #676 part 1 (same files); in main about 2 AM",
-   "stageNote": "Waiting for #676 part 1 (same files); in main about 2 AM",
+   "note": "Waiting for #676 part 1; in main about 2:45 AM",
+   "stageNote": "Waiting for #676 part 1; in main about 2:45 AM",
    "issues": [
     {
      "n": 692,
@@ -1219,7 +1219,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T02:00:00+05:30"
+   "etaAt": "2026-12-28T02:45:00+05:30"
   },
   {
    "id": "heic",
@@ -1266,6 +1266,46 @@
    "step": 4,
    "stepState": "building",
    "etaAt": "2026-12-27T21:05:00+05:30"
+  },
+  {
+   "id": "popup-length",
+   "name": "Approve pop-up never too long for Slack (#709)",
+   "branch": "#709",
+   "level": "L2",
+   "active": true,
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Last checks; in main about 9:20 PM",
+   "stageNote": "Last checks; in main about 9:20 PM",
+   "issues": [
+    {
+     "n": 709,
+     "t": "Links made the pop-up too long",
+     "s": "signoff"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
+  },
+  {
+   "id": "dead-link",
+   "name": "A dead Slack link no longer fails every button (#712)",
+   "branch": "#712",
+   "level": "L2",
+   "active": false,
+   "state": "planning",
+   "stage": "Plan",
+   "note": "Waiting for Darzi to build it first",
+   "stageNote": "Waiting for Darzi to build it first",
+   "issues": [
+    {
+     "n": 712,
+     "t": "Notice a dead link and reconnect",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "Ready for your 'release' about 6:00 AM on 28/12 (estimate)",
