@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 9:33 PM IST",
+ "updated": "27/12, 9:35 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1275,16 +1275,16 @@
    "name": "Approve pop-up never too long for Slack (#709)",
    "branch": "#709",
    "level": "L2",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Last checks; in main about 9:20 PM",
-   "stageNote": "Last checks; in main about 9:20 PM",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In main (0c79efe7a) at 9:25 PM",
+   "stageNote": "In main (0c79efe7a) at 9:25 PM",
    "issues": [
     {
      "n": 709,
      "t": "Links made the pop-up too long",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [],
