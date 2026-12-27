@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 1:33 PM IST",
+ "updated": "27/12, 1:34 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -429,7 +429,7 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "building",
-     "note": "Paused: usage limit. Main code saved",
+     "note": "Parked by Pratham; main code written, tests and reviews left",
      "etaAt": "2026-12-27T23:59:00+05:30"
     },
     "7d1 How it talks": {
