@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:26 PM IST.
+Last update: 27/12/2026, 1:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -566,6 +566,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:22 PM | Base | 0.3.45 about 8 AM on 28/12 | With 1 agent: all in main about 3 AM, ready for release about 8 AM (Base's estimate). After the 3:40 PM reset, caps go back up: Base 4, Alerts 2, Keep 2, Runs 2, Darzi 1. |
 | 27/12, 1:25 PM | Base | Mokobara Slack IDs; auto-add | Base Runs adds the missing IDs (Agents - Client is not responding). Base checks auto-adding and raises an issue. |
 | 27/12, 1:26 PM | Base | #691: why Nikhil was not tagged | His id is saved; base does not use that file for tags. Fix not built. |
+| 27/12, 1:27 PM | Base | Mokobara IDs checked | Nothing to add: the 3 Mokobara people already have ids. Nikhil was not notified at 1:19 PM; a person should tag them. #mokobara-csm not readable; two ids empty (Vanchitha, Somya). |
 
 ## Heavy jobs
 
