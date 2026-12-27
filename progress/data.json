@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 12:54 PM IST",
+ "updated": "27/12, 12:59 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -614,6 +614,29 @@
      "n": 685,
      "t": "A run that ends without its last line keeps its answer",
      "s": "review",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "platform-db",
+   "name": "BSC platform database and approval cards in #bsc-devs",
+   "branch": "feat/platform-db",
+   "level": "L3",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Building; the new login waits for a yes",
+   "stageNote": "Building; the new login waits for a yes",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Darzi reads and, after a click, changes the BSC platform database",
+     "s": "building",
      "url": "#"
     }
    ],
