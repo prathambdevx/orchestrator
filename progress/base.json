@@ -1301,23 +1301,23 @@
    "branch": "#712",
    "level": "L2",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "three small points from the review",
-   "stageNote": "three small points from the review",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "all points fixed; fresh final check runs the real server",
+   "stageNote": "all points fixed; fresh final check runs the real server",
    "issues": [
     {
      "n": 712,
      "t": "Notice a dead link and reconnect",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "after review 1"
+    "final check 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T03:45:00+05:30",
-   "round": "after review 1"
+   "etaAt": "2026-12-28T03:00:00+05:30",
+   "round": "final check 1"
   }
  ],
  "eta": "About 9:00 AM on 28/12 (estimate), with your answer to question 238",
