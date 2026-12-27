@@ -1129,15 +1129,15 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The second security check is fixed, main is joined and the round is tested.",
-   "stageNote": "The second security check is fixed, main is joined and the round is tested.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Part 1 is in its final sign-off; parts 2 and 3 fix their review points",
+   "stageNote": "Part 1 is in its final sign-off; parts 2 and 3 fix their review points",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -1145,8 +1145,8 @@
    ],
    "confidence": [],
    "etaAt": "2026-12-28T02:00:00+05:30",
-   "step": 3,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "signoff",
    "round": "part 1, security"
   },
   {
