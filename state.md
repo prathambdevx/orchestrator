@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 4:01 AM IST.
+Last update: 28/12/2026, 4:10 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,6 @@ Last update: 28/12/2026, 4:01 AM IST.
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
-| 239 | 676-part4 | Base | #676 part 4 (learning from finished tickets) cannot be ready before 7:30 AM: it must first be tested on 20 to 25 real past tickets. Release 0.3.45 with parts 1 to 3 (finished tickets keep learning as they do today) and let part 4 follow, or wait for part 4? | Release with parts 1 to 3; part 4 follows | Base Keep | the 0.3.45 release time | *Release with parts 1 to 3 // Wait for part 4 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -362,6 +361,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 3:06 AM | 7d2-section (question 238) | "I choose: A: one small fix round" | His answer on the page, sent to Base Runs |
 | 28/12, 3:07 AM | 7d2 section rules | "'A: one small fix round' (page answer to 238, 28/12, sent to Base Runs)" | Save the new value or change nothing; removing whole sections waits for the next release. |
 | 28/12, 3:58 AM | #691 build now | "'fix this bug, people in cahnnel should always be tagged corrently, and agent should automatically be able to read people in channel ... without someone having to manually give agent a list of slack ids' (page, 28/12)" | Base builds #691 now. Whether it is in 0.3.45 is still to be decided. |
+| 28/12, 4:10 AM | 676-part4 (question 239) | "I choose: Wait for part 4" | His answer on the page, sent to Base Keep |
+| 28/12, 4:10 AM | #676 part 4 in 0.3.45 | "'Wait for part 4' (page answer to 239, 28/12)" | 0.3.45 waits for part 4; release after 10:30 AM at the earliest. |
 
 Answers I gave (my reading, not his words):
 
@@ -644,6 +645,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:07 AM | Base | 7d2: option A chosen | Page answer 238 went to Base Runs at about 3:07 AM, well before 5:30. |
 | 28/12, 3:58 AM | Base | #691 tagging: build now | Sent to Base about 4 AM; estimate asked. Release not held unless he says. |
 | 28/12, 4:01 AM | Base | #691 estimate 6:45 AM | Built with #706 in one branch; in main about 6:45 AM. Release about 9 AM; not held for it. 693, part 5, card work, #676 part 3 merged. |
+| 28/12, 4:10 AM | Base | Release waits for #676 part 4 | His page answer went to Base Keep. Part 4 not before 10:30 AM; AWS sign-in ends 8:31 AM, so one more approval. |
 
 ## Heavy jobs
 
