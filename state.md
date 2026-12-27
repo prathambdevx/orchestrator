@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:33 PM IST.
+Last update: 27/12/2026, 1:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -572,6 +572,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:29 PM | Base | 228 answered | #691 (tags and auto-save) in the next release. Base Runs adds missing #mokobara-ops ids now. (Withdrawn: question 228.) |
 | 27/12, 1:31 PM | Base | Mokobara ids: PR 17 open | Karan Desai, Kaushal, Aparna Sen added. Waits for merge; merging goes live in about 10 minutes. |
 | 27/12, 1:33 PM | Base | All base work parked | Parked to save usage; Darzi finishes first. 0.3.45 release time is open until base restarts. |
+| 27/12, 1:34 PM | Base | Base parked 1:35 PM | Committed; restart order in release-next.md. About 16 h from restart with 1 agent to be ready for release (estimate). |
 
 ## Heavy jobs
 
