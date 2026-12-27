@@ -43,7 +43,7 @@ Last update: 27/12/2026, 6:29 AM IST.
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 219 | 676 | Base | With fewer agents, learning (#676) finishes about 9 PM, after the 6-7 PM code freeze. Should 0.3.45 go without it? | Release without it; #676 goes in the next release | Base | 0.3.45 release time | *Release without #676 // Wait for #676 // Give #676 a second agent |
-| 220 | checkout-tag | Base | Some checkouts fail (say 4 of 10). Side pages (receipt, coupon) can log errors that look like payment errors. Tag the whole channel at once? | A: post at once with counts, tag only when orders really drop (about 20 min) | Base | The last check of smart alerts | *A: tag when orders drop // B: try to tell them apart and tag at once (about 2 hours) |
+| 221 | checkout-tag-2 | Base | Some checkouts fail (say 4 of 10); side-page errors can look like payment errors. Tag the whole channel at once? With A, a small shop with too few orders to show a drop never gets the whole-channel tag for this. | A: post at once without a whole-channel tag, tag when orders really drop (about 20 min) | Base | The last check of smart alerts | *A: tag when orders drop // B: try to tell side pages apart, tag at once (about 2 hours) |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -514,6 +514,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:17 AM | Base | Learning (#676) now 9 PM | One agent only, so #676 moves from 5 PM to 9 PM (if restarted 10 AM). #675 10:00 AM. Nothing cut. |
 | 27/12, 6:18 AM | Base | Base queue | 3 agents: #665 7:15, #653 7:15, 3b 8:00. Queued: #669 8:30, #667 9:30, 7c 10:00, #674 11:30, 4b 12:30, 7a 1:30, missing system 2:30, how it talks 4:00 PM. Without #676 ready about 9 PM, with it about 11 PM. |
 | 27/12, 6:29 AM | Base | #653 merged; alerts tag question | #653 (whole conversation learning) is in main 6:27 AM. One alerts question waits. |
+| 27/12, 6:29 AM | Base | Question 220 corrected | Base fixed one sentence. (Withdrawn: question 220.) |
 
 ## Heavy jobs
 
