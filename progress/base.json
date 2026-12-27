@@ -567,15 +567,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "Three more review findings are fixed and re-run; three new scan hits wait for approval.",
+   "stage": "Build",
+   "stageNote": "Final join of the alert slices started",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -583,8 +583,8 @@
    "reviews": [
     "1 agent running"
    ],
-   "state": "fixing",
-   "note": "Three more review findings are fixed and re-run; three new scan hits wait for approval.",
+   "state": "building",
+   "note": "Final join of the alert slices started",
    "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -635,8 +635,8 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 3,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "building",
    "eta": "7:00 PM IST (estimate)"
   },
   {
