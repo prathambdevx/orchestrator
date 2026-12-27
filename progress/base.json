@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:01 AM IST",
+ "updated": "27/12, 6:03 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -443,11 +443,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "building",
-     "note": "Base Runs: worktree wt-setknown made from 49ea19264; the builder reads the code and writes the scenario matrix",
-     "etaAt": "2026-12-27T12:00:00+05:30"
+     "note": "45 cases listed; the builder writes the tests and the code",
+     "etaAt": "2026-12-27T08:33:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T12:00:00+05:30"
+   "etaAt": "2026-12-27T10:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
