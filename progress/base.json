@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:18 PM IST",
+ "updated": "27/12, 5:24 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -566,7 +566,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Restarted, re-check running; ready about 9 PM",
+   "stageNote": "Money check and error log now get two separate posts, so no case is hidden. Also fixing the two replay faults",
    "issues": [
     {
      "n": 636,
@@ -579,11 +579,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "re-check"
+    "last fixes"
    ],
    "state": "fixing",
-   "note": "Restarted, re-check running; ready about 9 PM",
-   "round": "re-check",
+   "note": "Money check and error log now get two separate posts, so no case is hidden. Also fixing the two replay faults",
+   "round": "last fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
    "badge": "636",
