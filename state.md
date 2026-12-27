@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 8:23 PM IST.
+Last update: 27/12/2026, 8:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -352,6 +352,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 8:13 PM | 701-when (question 233) | "which list ,the one in slack? oif it disappeears where would it show or how would it show" | His answer on the page, sent to Base |
 | 27/12, 8:14 PM | 701-when-2 (question 235) | "i dotn understand this ques wdym by waiting for u slack fixes, do u mean approval channel show msg example" | His answer on the page, sent to Base |
 | 27/12, 8:17 PM | #701 | "'ok the nfix this waiting for you bug , do one thign after 10+ show the next ones in reply instead of long list' (page b9844fd0, 27/12). Release not named: reading is 0.3.45" | Base fixes it in 0.3.45 with the rest in thread replies. |
+| 27/12, 8:34 PM | closed windows | "'even when a session window is closed and i give u work that belongs to that session u have to open that window andsend it the work' (page 9be5d5f0, 27/12)" | Use scripts/windows.py open, then send. |
 
 Answers I gave (my reading, not his words):
 
@@ -614,6 +615,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 8:17 PM | Base | #701 to be fixed, his design | First 10 in the message, rest as thread replies. In 0.3.45 (my reading). (Withdrawn: question 236.) |
 | 27/12, 8:20 PM | Darzi | Approve error fixed on both cards | Confirm box too long once Slack linked the e-mails. Nothing ran. He or Mridul can press Approve on the card (not in See details). Code fix after their clicks. |
 | 27/12, 8:23 PM | Base | 0.3.45 about 6 AM | 4b 10 PM, #701 12 AM, part 5 12:30, #676 12:30, #693 1 AM, #694 1:30, #692/#702 2, 7d1 2:30. AWS sign-in ends about 11:30 PM. |
+| 27/12, 8:34 PM | Base | Rule: open closed windows | Work for a closed session: open its window, then send. |
 
 ## Heavy jobs
 
