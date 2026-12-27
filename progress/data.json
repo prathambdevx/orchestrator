@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 4:32 PM IST",
+ "updated": "27/12, 4:44 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -627,16 +627,16 @@
    "name": "BSC platform database and approval cards in #bsc-devs",
    "branch": "feat/platform-db",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Four small fixes in (9d98f7ef); reviewer checks only those lines",
-   "stageNote": "Four small fixes in (9d98f7ef); reviewer checks only those lines",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 4:39 PM, database on 4:40 PM; posting the 2 cards now",
+   "stageNote": "Live 4:39 PM, database on 4:40 PM; posting the 2 cards now",
    "issues": [
     {
      "n": 0,
      "t": "Darzi reads and, after a click, changes the BSC platform database",
-     "s": "signoff",
+     "s": "merged",
      "url": "#"
     }
    ],
