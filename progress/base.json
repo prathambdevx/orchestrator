@@ -429,8 +429,8 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "fixing",
-     "note": "Review found 8 real points; they are being fixed",
-     "etaAt": "2026-12-27T23:00:00+05:30"
+     "note": "Fixing review 1: 8 harmful, 6 minor",
+     "etaAt": "2026-12-27T20:14:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T20:00:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T23:00:00+05:30"
+   "etaAt": "2026-12-27T22:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
