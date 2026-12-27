@@ -1227,22 +1227,25 @@
    "branch": "#694",
    "level": "L2",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Built and committed; waiting on a scan hit and comment approval",
-   "stageNote": "Built and committed; waiting on a scan hit and comment approval",
+   "state": "review",
+   "stage": "Review",
+   "note": "code review runs; security review next",
+   "stageNote": "code review runs; security review next",
    "issues": [
     {
      "n": 694,
      "t": "HEIC photos cannot be read without a preview",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "review 1"
+   ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-27T22:00:00+05:30"
+   "etaAt": "2026-12-27T22:00:00+05:30",
+   "round": "review 1"
   },
   {
    "id": "waiting-list",
