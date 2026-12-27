@@ -1304,8 +1304,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "review: no lost or doubled press; three small points are being fixed",
-   "stageNote": "review: no lost or doubled press; three small points are being fixed",
+   "note": "three small points from the review",
+   "stageNote": "three small points from the review",
    "issues": [
     {
      "n": 712,
@@ -1317,7 +1317,7 @@
     "after review 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T03:00:00+05:30",
+   "etaAt": "2026-12-28T03:45:00+05:30",
    "round": "after review 1"
   }
  ],
