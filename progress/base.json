@@ -569,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Plan for the two money checks",
+   "stageNote": "Money checks written, tests running",
    "issues": [
     {
      "n": 636,
@@ -585,7 +585,7 @@
     "1 agent running"
    ],
    "state": "building",
-   "note": "Plan for the two money checks",
+   "note": "Money checks written, tests running",
    "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -636,7 +636,7 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 1,
+   "step": 3,
    "stepState": "building",
    "eta": "7:00 PM IST (estimate)"
   },
