@@ -501,6 +501,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:30 AM | Darzi | Two fixes live | Crashed second opinion retry (3:02 AM) and POS calls from any store channel (3:24 AM) are live. 25 of 25 signed off (Darzi's report). Refresh call not yet run from a real ticket. |
 | 27/12, 4:01 AM | Base | TWT alerts comparison page | Sent to Agents - Client: score TWT's error channels against our one-channel design, local HTML. |
 | 27/12, 5:42 AM | Base | Restart after the limit | 5:45 AM: told Base, Base Alerts, Base Runs, Base Keep, Darzi and Agents - Client to continue. New ETAs asked. |
+| 27/12, 5:42 AM | Base | Alerts restart | Base Alerts restarted 5:45 AM, 3 builders. Whole alerts module about 6 PM (estimate, if the limit holds). |
 
 ## Heavy jobs
 
