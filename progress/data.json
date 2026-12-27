@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 9:09 PM IST",
+ "updated": "27/12, 9:23 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -671,16 +671,16 @@
    "name": "Darzi tells stores when a courier is down and when it works again",
    "branch": "feat/courier-status",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Ready. Goes live after the gift card click",
-   "stageNote": "Ready. Goes live after the gift card click",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 9:20 PM. Channel posts off until checked",
+   "stageNote": "Live 9:20 PM. Channel posts off until checked",
    "issues": [
     {
      "n": 697,
      "t": "Down and working again only when our own logs prove it",
-     "s": "signoff",
+     "s": "merged",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/697"
     }
    ],
