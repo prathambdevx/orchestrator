@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 7:21 PM IST",
+ "updated": "27/12, 7:22 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -429,8 +429,8 @@
     "5 System not connected": {
      "id": "settings-5",
      "s": "fixing",
-     "note": "Second check: 14 points solved, 4 new problems from the fixes are being fixed",
-     "etaAt": "2026-12-27T23:30:00+05:30"
+     "note": "Paused until 8:40 PM to save usage; then the 4 points are finished",
+     "etaAt": "2026-12-28T00:45:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T22:15:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T23:30:00+05:30"
+   "etaAt": "2026-12-28T00:45:00+05:30"
   },
   {
    "id": "teach-without-learn",
