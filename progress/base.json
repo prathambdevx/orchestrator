@@ -406,9 +406,9 @@
     },
     "3b Connect steps": {
      "id": "settings-3b",
-     "s": "signoff",
-     "note": "Last fixes in, joined with main; final review runs",
-     "etaAt": "2026-12-27T06:00:00+05:30"
+     "s": "fixing",
+     "note": "Final review: five faults, two came from the join with main",
+     "etaAt": "2026-12-27T07:45:00+05:30"
     },
     "7c Corrections": {
      "id": "settings-7c",
