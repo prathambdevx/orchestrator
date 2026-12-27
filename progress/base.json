@@ -568,7 +568,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Waiting for the test server login (aws sso login --profile bsc-dev-admin); builders work on meanwhile",
+   "stageNote": "Test server back 5:57 AM; testing S9 and S8; fixing Base's review points; all about 6 PM",
    "issues": [
     {
      "n": 636,
@@ -581,11 +581,11 @@
    ],
    "confidence": [],
    "reviews": [
-    "2 agents running"
+    "3 agents running"
    ],
    "state": "fixing",
-   "note": "Waiting for the test server login (aws sso login --profile bsc-dev-admin); builders work on meanwhile",
-   "round": "2 agents running",
+   "note": "Test server back 5:57 AM; testing S9 and S8; fixing Base's review points; all about 6 PM",
+   "round": "3 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
