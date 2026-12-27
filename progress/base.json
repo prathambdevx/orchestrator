@@ -435,8 +435,8 @@
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "building",
-     "note": "Code is written and its tests pass; next the simulated run",
-     "etaAt": "2026-12-27T14:45:00+05:30"
+     "note": "Paused: usage limit. Main code saved",
+     "etaAt": "2026-12-27T21:30:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T18:30:00+05:30",
+   "etaAt": "2026-12-27T21:30:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
