@@ -372,17 +372,17 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "4 of 10 parts in main, 4 being worked on, 2 waiting",
-   "stageNote": "4 of 10 parts in main, 4 being worked on, 2 waiting",
+   "stage": "Build",
+   "state": "building",
+   "note": "5 of 10 parts in main, 3 being worked on, 2 waiting",
+   "stageNote": "5 of 10 parts in main, 3 being worked on, 2 waiting",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "building",
      "url": ""
     }
    ],
@@ -391,8 +391,8 @@
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "fixing",
-     "note": "Connect round 4 committed: one verdict for test results"
+     "s": "merged",
+     "note": "In main: an admin changes settings by saying it"
     },
     "Connect states": {
      "id": "slack-connect",
