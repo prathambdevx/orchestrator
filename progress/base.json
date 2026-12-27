@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:33 AM IST",
+ "updated": "28/12, 12:34 AM IST",
  "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); estimate 9:00 AM IST on 28/12. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1127,24 +1127,24 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Sign-off points 1 to 5 are built; the last server checks wait for the AWS sign-in",
-   "stageNote": "Sign-off points 1 to 5 are built; the last server checks wait for the AWS sign-in",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Part 1: last check of the two fixes; parts 2 and 3 finish their fixes",
+   "stageNote": "Part 1: last check of the two fixes; parts 2 and 3 finish their fixes",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "part 1, security"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T03:30:00+05:30",
-   "step": 2,
-   "stepState": "fixing",
+   "etaAt": "2026-12-28T04:30:00+05:30",
+   "step": 1,
+   "stepState": "signoff",
    "round": "part 1, security"
   },
   {
