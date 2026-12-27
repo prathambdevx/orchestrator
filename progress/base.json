@@ -1226,20 +1226,23 @@
    "name": "iPhone photos (HEIC) read on the server (#694)",
    "branch": "#694",
    "level": "L2",
-   "active": false,
-   "state": "planning",
-   "stage": "Plan",
-   "note": "Waiting: starts after part 5",
-   "stageNote": "Waiting: starts after part 5",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "The ready-made converter is added and tested on Linux",
+   "stageNote": "The ready-made converter is added and tested on Linux",
    "issues": [
     {
      "n": 694,
      "t": "HEIC photos cannot be read without a preview",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T01:30:00+05:30"
   },
   {
    "id": "waiting-list",
