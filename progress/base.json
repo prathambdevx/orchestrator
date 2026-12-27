@@ -416,9 +416,9 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "fixing",
-     "note": "Final sign-off found 2 real points; the last fixes run, then I check and merge",
-     "etaAt": "2026-12-27T22:00:00+05:30"
+     "s": "building",
+     "note": "Last 4 points of the sign-off",
+     "etaAt": "2026-12-27T21:15:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
