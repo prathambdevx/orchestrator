@@ -410,9 +410,9 @@
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "fixing",
-     "note": "Running again since 8:11 PM; finishing 4 points",
-     "etaAt": "2026-12-28T00:45:00+05:30"
+     "s": "review",
+     "note": "All points of round 2 fixed; the same reviewer checks them (last round)",
+     "etaAt": "2026-12-28T00:30:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -427,7 +427,7 @@
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T00:45:00+05:30"
+   "etaAt": "2026-12-28T02:30:00+05:30"
   },
   {
    "id": "teach-without-learn",
