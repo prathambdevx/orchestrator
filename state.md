@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 12:40 PM IST.
+Last update: 27/12/2026, 12:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -537,6 +537,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 7:04 AM | Base | 0.3.45 about 2 AM on 28/12 | One agent each. Alerts 11 PM, #676 9 PM, then 2 h checks. Settings parts not ready by 11 PM (probably 7d1 and part 5) would move to the next release. |
 | 27/12, 12:23 PM | Base | Sheets #675 times | #675 about 11:35 AM, #676 about 10:35 PM (estimates). Base Keep narrowed the one-customer data rule: only values known to be about a customer are always refused; other words are flagged once, then accepted. |
 | 27/12, 12:40 PM | Base | Faster again | Caps: Base 4, Base Alerts 2, Base Keep 2, Base Runs 2, Darzi 1. #675 and #687 are in main. |
+| 27/12, 12:42 PM | Base | 0.3.45 about 11:30 PM | All in main about 9 PM, ready for release about 11:30 PM (Base's estimate). No parts moved out. Renew AWS login about 8 PM. |
 
 ## Heavy jobs
 
