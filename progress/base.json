@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:25 PM IST",
+ "updated": "27/12, 11:34 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1232,25 +1232,25 @@
    "branch": "#694",
    "level": "L2",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "both reviews in; the list of fixes goes to the builder in the next free slot",
-   "stageNote": "both reviews in; the list of fixes goes to the builder in the next free slot",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "all fixes built; fresh final check runs",
+   "stageNote": "all fixes built; fresh final check runs",
    "issues": [
     {
      "n": 694,
      "t": "HEIC photos cannot be read without a preview",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "review 1"
+    "final check 1"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T02:30:00+05:30",
-   "round": "review 1"
+   "etaAt": "2026-12-28T02:00:00+05:30",
+   "round": "final check 1"
   },
   {
    "id": "waiting-list",
