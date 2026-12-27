@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 4:39 PM IST",
+ "updated": "27/12, 4:40 PM IST",
  "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
  "stages": [
   "Plan",
@@ -372,8 +372,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
+   "stage": "Review",
+   "state": "review",
    "note": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "stageNote": "6 of 10 parts in main, 1 being worked on, 3 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "building",
+     "s": "review",
      "url": ""
     }
    ],
@@ -416,9 +416,9 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "building",
-     "note": "Built and proved on the joined code; waits for the review",
-     "etaAt": "2026-12-27T16:45:00+05:30"
+     "s": "review",
+     "note": "Built and tested; code review runs, then the security review",
+     "etaAt": "2026-12-27T22:00:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
