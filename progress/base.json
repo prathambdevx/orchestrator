@@ -1178,8 +1178,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "Built; reviews running since about 8:15 PM",
-   "stageNote": "Built; reviews running since about 8:15 PM",
+   "note": "Built and tested; code review and security review run side by side",
+   "stageNote": "Built and tested; code review and security review run side by side",
    "issues": [
     {
      "n": 693,
@@ -1187,10 +1187,13 @@
      "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "round 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-28T01:30:00+05:30",
-   "stepState": "building"
+   "etaAt": "2026-12-28T01:00:00+05:30",
+   "stepState": "building",
+   "round": "round 1"
   },
   {
    "id": "card-question-calls",
