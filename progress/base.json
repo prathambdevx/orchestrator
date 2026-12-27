@@ -1184,20 +1184,21 @@
    "name": "Client's own links allowed and opened (#693)",
    "branch": "#693",
    "level": "L3",
-   "active": false,
-   "state": "planning",
-   "stage": "Plan",
-   "note": "Waiting: Base is parked. Restart order: 6th",
-   "stageNote": "Waiting: Base is parked. Restart order: 6th",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "The client's own sites: links stay in replies and can be opened",
+   "stageNote": "The client's own sites: links stay in replies and can be opened",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-28T03:00:00+05:30"
   },
   {
    "id": "card-question-calls",
