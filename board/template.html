@@ -436,7 +436,8 @@ async function sendAnswer(id, text, yes) {
   if (sending) return toast("Still sending the last one. A closed window takes up to two minutes.");
   if (!asked || asked.id !== id || Date.now() < holdUntil) return;
   const from = openKey;
-  toast("Sending. A closed window is opened first, which takes up to two minutes.", 120000);
+  const closed = D.sessions.some((s) => s.name === asked.to && s.name !== "Orchestrator" && !s.live);
+  toast(closed ? "That window is closed. It is opened first, which takes up to two minutes." : "Sending…", 120000);
   if (!text.trim() && !pics().length) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
   let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
