@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 6:16 PM IST",
+ "updated": "27/12, 6:42 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -651,15 +651,15 @@
    "branch": "feat/customer-sync",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Final check found 2 rare faults (slow merge). Being fixed",
-   "stageNote": "Final check found 2 rare faults (slow merge). Being fixed",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Both faults fixed. Final reviewer checks the fixes",
+   "stageNote": "Both faults fixed. Final reviewer checks the fixes",
    "issues": [
     {
      "n": 0,
      "t": "Shopify and the website's customer table stay the same",
-     "s": "fixing",
+     "s": "signoff",
      "url": "#"
     }
    ],
