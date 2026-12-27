@@ -1097,14 +1097,14 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "New plan for a question without an answer; the builder works on it",
-   "stageNote": "New plan for a question without an answer; the builder works on it",
+   "note": "New plan half built and saved; waits for its turn",
+   "stageNote": "New plan half built and saved; waits for its turn",
    "issues": [],
    "reviews": [
     "round 4, new plan"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T09:45:00+05:30",
+   "etaAt": "2026-12-27T13:30:00+05:30",
    "round": "round 4, new plan",
    "eta": "8:30 AM IST (estimate)"
   },
