@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:12 AM IST",
+ "updated": "28/12, 1:14 AM IST",
  "release": "One release, after all of smart alerts. Waits on your 7d2 choice (question 238); estimate 9:00 AM IST on 28/12. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1173,25 +1173,25 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "three simple rules in place of the word lists; rule 1 done",
-   "stageNote": "three simple rules in place of the word lists; rule 1 done",
+   "state": "building",
+   "stage": "Build",
+   "note": "Three simple rules built and tested; ready for the check",
+   "stageNote": "Three simple rules built and tested; ready for the check",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
     "after final check 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T05:00:00+05:30",
+   "etaAt": "2026-12-28T01:30:00+05:30",
    "stepState": "building",
    "round": "after final check 1",
-   "step": 4
+   "step": 5
   },
   {
    "id": "card-question-calls",
