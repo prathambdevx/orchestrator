@@ -1139,13 +1139,13 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The simulated runs match the old version, and the real model reused the kept sheets.",
-   "stageNote": "The simulated runs match the old version, and the real model reused the kept sheets.",
+   "note": "Everything is committed; the report is ready.",
+   "stageNote": "Everything is committed; the report is ready.",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-27T10:00:00+05:30",
-   "step": 4,
+   "step": 5,
    "stepState": "building"
   },
   {
