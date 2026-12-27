@@ -1255,8 +1255,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "fixes built; all checks run on the joined code",
-   "stageNote": "fixes built; all checks run on the joined code",
+   "note": "fixes built; checks run on the joined code; merges after #676 part 1",
+   "stageNote": "fixes built; checks run on the joined code; merges after #676 part 1",
    "issues": [
     {
      "n": 701,
@@ -1270,7 +1270,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-27T21:35:00+05:30",
+   "etaAt": "2026-12-27T23:45:00+05:30",
    "round": "review 2"
   },
   {
