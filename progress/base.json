@@ -996,19 +996,19 @@
    "branch": "already-told",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Last fixes done; its reviewer checks them",
-   "stageNote": "Last fixes done; its reviewer checks them",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Signed off; last checks on the joined code run",
+   "stageNote": "Signed off; last checks on the joined code run",
    "issues": [],
    "reviews": [
-    "check of the fixes"
+    "signed off"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-27T07:15:00+05:30",
-   "round": "check of the fixes",
+   "etaAt": "2026-12-27T07:00:00+05:30",
+   "round": "signed off",
    "eta": "7:15 AM IST (estimate)"
   },
   {
