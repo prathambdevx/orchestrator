@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:45 PM IST",
+ "updated": "27/12, 11:47 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -1303,23 +1303,23 @@
    "branch": "#712",
    "level": "L2",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "both steps built and joined; review of the new link code runs",
-   "stageNote": "both steps built and joined; review of the new link code runs",
+   "note": "review: no lost or doubled press; three small points are being fixed",
+   "stageNote": "review: no lost or doubled press; three small points are being fixed",
    "issues": [
     {
      "n": 712,
      "t": "Notice a dead link and reconnect",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "review 1"
+    "after review 1"
    ],
    "confidence": [],
    "etaAt": "2026-12-28T03:00:00+05:30",
-   "round": "review 1"
+   "round": "after review 1"
   }
  ],
  "eta": "Ready for your 'release' about 7:00-8:00 AM on 28/12 (estimate)",
