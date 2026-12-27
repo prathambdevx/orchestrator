@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 3:33 PM IST.
+Last update: 27/12/2026, 3:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -585,6 +585,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 3:03 PM | Base | #694: every image format | HEIC, BMP, TIFF, AVIF, SVG, PSD, RAW, ICO. Parked; new estimate asked. (Withdrawn: question 231.) |
 | 27/12, 3:11 PM | Base | #694 HEIC only again | Other formats are #696, no release. About 24 h from restart with 1 agent (estimate). |
 | 27/12, 3:33 PM | Base | Base restarts about 3:43 PM | Slowly: main Base session only, 1 agent. Usage 96% at 3:33 PM, resets 3:40 PM. |
+| 27/12, 3:43 PM | Base | Base restarted 3:44 PM | 1 agent, main Base session only. Ready about 3:40 PM 28/12 (estimate). |
 
 ## Heavy jobs
 
