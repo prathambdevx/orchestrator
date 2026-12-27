@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 4:17 PM IST",
+ "updated": "27/12, 4:22 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -628,15 +628,15 @@
    "branch": "feat/platform-db",
    "level": "L3",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All fixes in (18e42003); final reviewer checks only the new changes",
-   "stageNote": "All fixes in (18e42003); final reviewer checks only the new changes",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Reviewer found the board's Approve would refuse clicks; small fix running",
+   "stageNote": "Reviewer found the board's Approve would refuse clicks; small fix running",
    "issues": [
     {
      "n": 0,
      "t": "Darzi reads and, after a click, changes the BSC platform database",
-     "s": "signoff",
+     "s": "fixing",
      "url": "#"
     }
    ],
