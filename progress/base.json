@@ -1114,12 +1114,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Folders stay with the conversation; the prompt names the script languages. For 0.3.45",
-   "stageNote": "Folders stay with the conversation; the prompt names the script languages. For 0.3.45",
+   "note": "Built; last comparison runs",
+   "stageNote": "Built; last comparison runs",
    "issues": [],
-   "reviews": [],
+   "reviews": [
+    "building"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-27T05:45:00+05:30"
+   "etaAt": "2026-12-27T09:30:00+05:30",
+   "round": "building"
   },
   {
    "id": "keep-sheets",
