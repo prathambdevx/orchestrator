@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:42 AM IST.
+Last update: 27/12/2026, 5:43 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -502,6 +502,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 4:01 AM | Base | TWT alerts comparison page | Sent to Agents - Client: score TWT's error channels against our one-channel design, local HTML. |
 | 27/12, 5:42 AM | Base | Restart after the limit | 5:45 AM: told Base, Base Alerts, Base Runs, Base Keep, Darzi and Agents - Client to continue. New ETAs asked. |
 | 27/12, 5:42 AM | Base | Alerts restart | Base Alerts restarted 5:45 AM, 3 builders. Whole alerts module about 6 PM (estimate, if the limit holds). |
+| 27/12, 5:43 AM | Base | #675 #676 restart | #675 9:30 AM, #676 5 PM (estimates). #676 is close to the 6 PM line. |
 
 ## Heavy jobs
 
