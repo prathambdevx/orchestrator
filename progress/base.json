@@ -1180,6 +1180,46 @@
    ],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "links-allowed",
+   "name": "Client's own links allowed in replies (#693)",
+   "branch": "#693",
+   "level": "L2",
+   "active": false,
+   "state": "planning",
+   "stage": "Plan",
+   "note": "Waiting: Base is parked. Restart order: 6th",
+   "stageNote": "Waiting: Base is parked. Restart order: 6th",
+   "issues": [
+    {
+     "n": 693,
+     "t": "Links to connected systems and the website allowed by default",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
+  },
+  {
+   "id": "card-question-calls",
+   "name": "Questions under an approval card include the API calls (#692)",
+   "branch": "#692",
+   "level": "L2",
+   "active": false,
+   "state": "planning",
+   "stage": "Plan",
+   "note": "Waiting: Base is parked. Restart order: 5th",
+   "stageNote": "Waiting: Base is parked. Restart order: 5th",
+   "issues": [
+    {
+     "n": 692,
+     "t": "Answer under a card includes the planned API calls",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
