@@ -1177,8 +1177,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "fixes built; the same reviewers check them next",
-   "stageNote": "fixes built; the same reviewers check them next",
+   "note": "same reviewers check the fixes",
+   "stageNote": "same reviewers check the fixes",
    "issues": [
     {
      "n": 693,
@@ -1190,7 +1190,7 @@
     "review 2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T22:20:00+05:30",
+   "etaAt": "2026-12-28T01:15:00+05:30",
    "stepState": "review",
    "round": "review 2",
    "step": 5
