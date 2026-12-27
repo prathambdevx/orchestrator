@@ -530,6 +530,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:54 AM | Base | App-posts fix on hold | He wants the agent to use the underlying source, not the Slack channel. Base Alerts is finding the source. |
 | 27/12, 6:55 AM | Base | Source of the missed cases found | Two cases can be found from the database; manual-order failures mostly leave no trace. Proposal: two money checks (3-4 h) plus setup offering a log line (about 1 h). Not built. |
 | 27/12, 6:57 AM | Base | 224: build both money checks and the log-line offer | Sent to Base Alerts. Waiting for its ETA. (Withdrawn: question 224.) |
+| 27/12, 6:57 AM | Base | Money checks ETA | Both money checks and the log-line offer about 11:30 AM; alerts module stays 7 PM (estimate). |
 
 ## Heavy jobs
 
