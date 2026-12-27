@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:36 PM IST",
+ "updated": "27/12, 5:39 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -417,8 +417,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "The 13 points are coded and tested; checking the reading with the real model",
-     "etaAt": "2026-12-27T18:15:00+05:30"
+     "note": "Review 1: all 13 points fixed and checked; waiting for the lead",
+     "etaAt": "2026-12-27T18:00:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
