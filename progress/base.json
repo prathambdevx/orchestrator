@@ -547,7 +547,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base's last check: order problems must show red, plus 5 small fixes. New version about 10 PM",
+   "stageNote": "Base check: safe, but colour differs from approved page; fixing",
    "issues": [
     {
      "n": 636,
@@ -563,9 +563,9 @@
     "Base check"
    ],
    "state": "fixing",
-   "note": "Base's last check: order problems must show red, plus 5 small fixes. New version about 10 PM",
+   "note": "Base check: safe, but colour differs from approved page; fixing",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-27T21:00:00+05:30",
+   "etaAt": "2026-12-27T22:00:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
