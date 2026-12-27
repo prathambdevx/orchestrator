@@ -1174,25 +1174,25 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Final check found points; rules made simpler",
-   "stageNote": "Final check found points; rules made simpler",
+   "state": "building",
+   "stage": "Build",
+   "note": "Three simple rules replace the word lists; built, now testing on the server",
+   "stageNote": "Three simple rules replace the word lists; built, now testing on the server",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "review"
+     "s": "building"
     }
    ],
    "reviews": [
     "after final check 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T04:00:00+05:30",
-   "stepState": "review",
+   "etaAt": "2026-12-28T01:15:00+05:30",
+   "stepState": "building",
    "round": "after final check 1",
-   "step": 5
+   "step": 4
   },
   {
    "id": "card-question-calls",
