@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 3:30 AM IST",
+ "updated": "27/12, 5:43 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -19,8 +19,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Builder started",
-   "stageNote": "Builder started",
+   "note": "Goes on after the usage limit",
+   "stageNote": "Goes on after the usage limit",
    "issues": [
     {
      "n": 660,
@@ -31,9 +31,9 @@
    ],
    "confidence": [],
    "reviews": [],
-   "step": 1,
+   "step": 3,
    "stepState": "building",
-   "etaAt": "2026-12-27T05:00:00+05:30"
+   "etaAt": "2026-12-27T07:15:00+05:30"
   },
   {
    "id": "pool-heal",
