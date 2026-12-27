@@ -566,7 +566,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Building the written fallback: one post per source, and four smaller fixes",
+   "stageNote": "One post per source is committed; next the case ids, names in titles and the jump message",
    "issues": [
     {
      "n": 636,
@@ -582,7 +582,7 @@
     "last fixes"
    ],
    "state": "building",
-   "note": "Building the written fallback: one post per source, and four smaller fixes",
+   "note": "One post per source is committed; next the case ids, names in titles and the jump message",
    "round": "last fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
@@ -633,7 +633,7 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 1,
+   "step": 2,
    "stepState": "building"
   },
   {
