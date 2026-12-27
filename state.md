@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:22 PM IST.
+Last update: 27/12/2026, 1:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -563,6 +563,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:22 PM | Base | Usage 62%: slowed down | 1:21 PM: 5-hour 62%, weekly 15%. Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 1. New times asked. Limit resets about 3:40 PM. |
 | 27/12, 1:22 PM | Darzi | ETAs with fewer agents | Darzi approval cards about 4 PM; alerts module about 7 PM (estimates). |
 | 27/12, 1:22 PM | Base | 0.3.45 about 8 AM on 28/12 | With 1 agent: all in main about 3 AM, ready for release about 8 AM (Base's estimate). After the 3:40 PM reset, caps go back up: Base 4, Alerts 2, Keep 2, Runs 2, Darzi 1. |
+| 27/12, 1:25 PM | Base | Mokobara Slack IDs; auto-add | Base Runs adds the missing IDs (Agents - Client is not responding). Base checks auto-adding and raises an issue. |
 
 ## Heavy jobs
 
