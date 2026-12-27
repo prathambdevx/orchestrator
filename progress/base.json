@@ -568,7 +568,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Restarted after usage limit 5:45 AM; fixing S8, S9 and Base's review points; all about 6 PM",
+   "stageNote": "Slices 1-3 are in main; fixing S8, S9 and Base's review points; all about 6 PM",
    "issues": [
     {
      "n": 636,
@@ -584,7 +584,7 @@
     "3 agents running"
    ],
    "state": "fixing",
-   "note": "Restarted after usage limit 5:45 AM; fixing S8, S9 and Base's review points; all about 6 PM",
+   "note": "Slices 1-3 are in main; fixing S8, S9 and Base's review points; all about 6 PM",
    "round": "3 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
