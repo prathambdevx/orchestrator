@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:56 PM IST.
+Last update: 27/12/2026, 6:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -599,6 +599,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:24 PM | Base | Alerts: two posts for one order | Alerts continues with two posts; about 9 PM. |
 | 27/12, 5:56 PM | Base | #702 card action kind | In 0.3.45 with #692, about 11 PM. Release time unchanged. |
 | 27/12, 5:56 PM | Base | #702 confirmed for 0.3.45 | His word. |
+| 27/12, 6:54 PM | Darzi | Customer sync live 6:52 PM | One Approve changes a customer in Shopify and website DB; no real run yet. Courier up/down fix started, merge conflict fix next. |
 
 ## Heavy jobs
 
