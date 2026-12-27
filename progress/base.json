@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 6:17 AM IST",
+ "updated": "27/12, 6:18 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1094,15 +1094,15 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "One question that cannot be answered must not stop the whole nightly exam",
-   "stageNote": "One question that cannot be answered must not stop the whole nightly exam",
+   "note": "In the queue, work saved: next free agent",
+   "stageNote": "In the queue, work saved: next free agent",
    "issues": [],
    "reviews": [
-    "fixing, round 3"
+    "in the queue"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T08:00:00+05:30",
-   "round": "fixing, round 3"
+   "etaAt": "2026-12-27T08:30:00+05:30",
+   "round": "in the queue"
   },
   {
    "id": "keep-folders",
