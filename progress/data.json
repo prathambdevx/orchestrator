@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 8:37 PM IST",
+ "updated": "27/12, 8:44 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -718,10 +718,10 @@
    "name": "Slack clicks are not lost while Darzi restarts",
    "branch": "fix/restart-gap",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built. Slack is connected in seconds after a restart; review running",
-   "stageNote": "Built. Slack is connected in seconds after a restart; review running",
+   "note": "Also a Slack link that dies but looks alive; being fixed",
+   "stageNote": "Also a Slack link that dies but looks alive; being fixed",
    "issues": [],
    "step": 1,
    "stepState": "building"
