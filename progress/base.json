@@ -996,17 +996,17 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Three faults fixed; being joined with main",
-   "stageNote": "Three faults fixed; being joined with main",
+   "note": "Two last rare cases: the fix news went to a second person of the store",
+   "stageNote": "Two last rare cases: the fix news went to a second person of the store",
    "issues": [],
    "reviews": [
-    "after the final review"
+    "fixing after the sign-off"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-27T06:45:00+05:30",
-   "round": "after the final review"
+   "etaAt": "2026-12-27T07:15:00+05:30",
+   "round": "fixing after the sign-off"
   },
   {
    "id": "no-approver-line",
