@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:41 PM IST",
+ "updated": "27/12, 11:45 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -545,16 +545,16 @@
    "name": "Smart alerts (#636)",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "three points in the new titles and colours are being fixed",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "in main (b9141fd65), goes out with the release",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "merged",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -562,10 +562,9 @@
    "reviews": [
     "review 2"
    ],
-   "state": "fixing",
-   "note": "three points in the new titles and colours are being fixed",
+   "state": "merged",
+   "note": "in main (b9141fd65), goes out with the release",
    "title": "Smart alerts (#636)",
-   "etaAt": "2026-12-28T00:30:00+05:30",
    "badge": "636",
    "tasks": {
     "S1 Shop or server down": {
