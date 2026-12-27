@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:31 PM IST.
+Last update: 27/12/2026, 1:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -336,6 +336,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 1:14 PM | Darzi Strapi token | "'yes its fine since nothing gets auto deleted or written without approval card' (page 4b5f0c9a, 27/12)" | Full-access Strapi token accepted; every Strapi write or delete goes through an approval card, never automatic. |
 | 27/12, 1:20 PM | Darzi card resend | "'once its done ask it to delete the existing msgs without approval cards and send the correct msgs again with approval card , note: for this only mridul should be tagged...' (page 3b30c64d, 27/12)" | After the build: replace card-less problem messages with cards; keep tag copies; Darzi lists deletions first. |
 | 27/12, 1:29 PM | 228 tagging fix | "'all in next realease fix the tag bug and auto saving id as well, for now add whoever salck id is missing from mokobara ops channel ... add in his client repo and push' (page 83f9a182, 27/12)" | #691 not in 0.3.45. Mokobara ids added to the client repo and pushed; no deploy without his yes. |
+| 27/12, 1:33 PM | base parked | "'slow down more lets park all the base work and complete darzi first then start base later' (page 3bd14bcd to Darzi, 27/12)" | All base sessions parked. Restart only on his word. |
 
 Answers I gave (my reading, not his words):
 
@@ -570,6 +571,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:27 PM | Base | Mokobara IDs checked | Nothing to add: the 3 Mokobara people already have ids. Nikhil was not notified at 1:19 PM; a person should tag them. #mokobara-csm not readable; two ids empty (Vanchitha, Somya). |
 | 27/12, 1:29 PM | Base | 228 answered | #691 (tags and auto-save) in the next release. Base Runs adds missing #mokobara-ops ids now. (Withdrawn: question 228.) |
 | 27/12, 1:31 PM | Base | Mokobara ids: PR 17 open | Karan Desai, Kaushal, Aparna Sen added. Waits for merge; merging goes live in about 10 minutes. |
+| 27/12, 1:33 PM | Base | All base work parked | Parked to save usage; Darzi finishes first. 0.3.45 release time is open until base restarts. |
 
 ## Heavy jobs
 
