@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:08 AM IST",
+ "updated": "27/12, 8:18 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1073,17 +1073,17 @@
    "branch": "slack-refused",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "All review points done and saved; waits for its sign-off",
-   "stageNote": "All review points done and saved; waits for its sign-off",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The last sign-off runs",
+   "stageNote": "The last sign-off runs",
    "issues": [],
    "reviews": [
-    "before the sign-off"
+    "fresh sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T11:30:00+05:30",
-   "round": "before the sign-off",
+   "etaAt": "2026-12-27T09:30:00+05:30",
+   "round": "fresh sign-off",
    "eta": "9:30 AM IST (estimate)"
   },
   {
