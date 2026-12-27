@@ -1129,8 +1129,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Parts 1 and 2 are in main; part 3 is signed and with Base; part 4 fixes the findings of both reviews, then its comparison",
-   "stageNote": "Parts 1 and 2 are in main; part 3 is signed and with Base; part 4 fixes the findings of both reviews, then its comparison",
+   "note": "Parts 1-3 signed; part 4 fixing review points, not before 10:30 AM",
+   "stageNote": "Parts 1-3 signed; part 4 fixing review points, not before 10:30 AM",
    "issues": [
     {
      "n": 676,
