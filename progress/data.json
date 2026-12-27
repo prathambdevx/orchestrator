@@ -672,15 +672,15 @@
    "branch": "feat/courier-status",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "All 5 points fixed, 420 tests pass; I check it, then live",
-   "stageNote": "All 5 points fixed, 420 tests pass; I check it, then live",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Ready. Goes live after the gift card click",
+   "stageNote": "Ready. Goes live after the gift card click",
    "issues": [
     {
      "n": 697,
      "t": "Down and working again only when our own logs prove it",
-     "s": "fixing",
+     "s": "signoff",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/697"
     }
    ],
