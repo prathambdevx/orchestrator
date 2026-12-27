@@ -1148,15 +1148,15 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Three agents: part 1 finishes its security fixes, part 2 (teaching) and part 3 (notes) are built beside it",
-   "stageNote": "Three agents: part 1 finishes its security fixes, part 2 (teaching) and part 3 (notes) are built beside it",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "3 agents; part 1 about 9:30 PM",
+   "stageNote": "3 agents; part 1 about 9:30 PM",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [
