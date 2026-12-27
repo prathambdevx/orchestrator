@@ -1114,15 +1114,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Built; last comparison runs",
-   "stageNote": "Built; last comparison runs",
+   "note": "In the queue, work saved: built, last comparison and reviews left",
+   "stageNote": "In the queue, work saved: built, last comparison and reviews left",
    "issues": [],
    "reviews": [
-    "building"
+    "in the queue"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T09:30:00+05:30",
-   "round": "building"
+   "etaAt": "2026-12-27T11:30:00+05:30",
+   "round": "in the queue"
   },
   {
    "id": "keep-sheets",
