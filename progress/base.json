@@ -422,7 +422,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "fixing",
-     "note": "Pratham allowed one more round: only the false answer after undo by date is fixed, then proof, check and sign-off",
+     "note": "Fourth fix round allowed; fixing undo by date",
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
