@@ -346,6 +346,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:33 PM | base restart | "'after 10mins you can start base work as well slowly without cosnumign much usage' (page a62d9653, 27/12 3:33 PM)" | From about 3:43 PM: Base with 1 agent; Alerts, Keep, Runs stay parked. |
 | 27/12, 5:02 PM | base more agents | "'can you continue more agents for base to make this faster' (page 97d82d25, 27/12 about 5 PM)" | Parked parts run now too. Slow down again at 60% usage. |
 | 27/12, 5:56 PM | #702 | "'i hope base also in approval card shows, eg cms api call/ shopify write/ db write, just like darzi did here' (page a59faeca, 27/12). Release not named: orchestrator's reading is 0.3.45" | Added to #692. Move to the next release only if he says. |
+| 27/12, 5:56 PM | #702 release | "'tell base this should be also fixed in this relaese itself since this seems like small change' (page c70bd36d, 27/12)" | #702 is in 0.3.45. |
 
 Answers I gave (my reading, not his words):
 
@@ -597,6 +598,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:03 PM | Base | 0.3.45 about 7:30 AM 28/12 | All in main about 4 AM. Test server AWS sign-in ends about 11:30 PM; he must renew before sleeping. |
 | 27/12, 5:24 PM | Base | Alerts: two posts for one order | Alerts continues with two posts; about 9 PM. |
 | 27/12, 5:56 PM | Base | #702 card action kind | In 0.3.45 with #692, about 11 PM. Release time unchanged. |
+| 27/12, 5:56 PM | Base | #702 confirmed for 0.3.45 | His word. |
 
 ## Heavy jobs
 
