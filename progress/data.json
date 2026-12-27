@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 5:49 AM IST",
+ "updated": "27/12, 6:19 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -17,15 +17,15 @@
    "branch": "fix/check-lock",
    "level": "L3",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Review and sign-off run side by side",
-   "stageNote": "Review and sign-off run side by side",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "One gap found and fixed; last tests run",
+   "stageNote": "One gap found and fixed; last tests run",
    "issues": [
     {
      "n": 660,
      "t": "Refuse an automatic run without a finished check",
-     "s": "review",
+     "s": "signoff",
      "url": "#"
     }
    ],
