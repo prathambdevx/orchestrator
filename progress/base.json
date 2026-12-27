@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 7:18 AM IST",
+ "updated": "27/12, 7:20 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -568,15 +568,15 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "1 agent now (usage limits): join, then S8, money checks, sign-off. About 27/12 11 PM",
+   "stage": "Build",
+   "stageNote": "Plan for the two money checks",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "fixing",
+     "s": "building",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
@@ -584,8 +584,8 @@
    "reviews": [
     "1 agent running"
    ],
-   "state": "fixing",
-   "note": "1 agent now (usage limits): join, then S8, money checks, sign-off. About 27/12 11 PM",
+   "state": "building",
+   "note": "Plan for the two money checks",
    "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -636,8 +636,8 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 3,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "building",
    "eta": "7:00 PM IST (estimate)"
   },
   {
