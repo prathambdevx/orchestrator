@@ -356,8 +356,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "7 of 10 parts in main, 3 being worked on, 0 waiting",
-   "stageNote": "7 of 10 parts in main, 3 being worked on, 0 waiting",
+   "note": "7 of 10 parts in main, 2 being fixed, 1 (7d2) waits for your answer to 238",
+   "stageNote": "7 of 10 parts in main, 2 being fixed, 1 (7d2) waits for your answer to 238",
    "issues": [
     {
      "n": "new",
@@ -421,9 +421,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "fixing",
-     "note": "stopped until you answer question 238; tests and checks are being prepared; in main about 2 hours after a yes to A",
-     "etaAt": "2026-12-28T04:45:00+05:30"
+     "s": "waiting",
+     "note": "Stopped: waits for your A, B or C (question 238)"
     }
    },
    "etaAt": "2026-12-28T05:15:00+05:30"
