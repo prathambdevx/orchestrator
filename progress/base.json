@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 3:44 PM IST",
- "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
+ "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
  "stages": [
   "Plan",
   "Build",
@@ -416,37 +416,37 @@
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
-     "s": "building",
-     "note": "Parked by Pratham; code written, last checks and reviews left",
+     "s": "waiting",
+     "note": "Waiting for its turn after 7a",
      "etaAt": "2026-12-27T18:30:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
      "s": "fixing",
-     "note": "Started again: real-model check now, then the last tests on the server",
-     "etaAt": "2026-12-27T18:00:00+05:30"
+     "note": "Restarted 3:44 PM, 1 agent",
+     "etaAt": "2026-12-27T18:00:00+05:30",
+     "eta": "6:00 PM IST 27/12 (estimate; needs the AWS approval)"
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "building",
-     "note": "Parked by Pratham; main code written, tests and reviews left",
+     "s": "waiting",
+     "note": "Waiting for its turn after 7a",
      "etaAt": "2026-12-27T23:59:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
-     "s": "building",
-     "note": "Parked by Pratham; main code written, real-model test and reviews left",
+     "s": "waiting",
+     "note": "Waiting for its turn after 7a",
      "etaAt": "2026-12-27T21:30:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "building",
-     "note": "Parked: Darzi first, base later",
+     "s": "waiting",
+     "note": "Parked: waits for its place in the order",
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T23:59:00+05:30",
-   "eta": "4:00 PM IST (estimate)"
+   "etaAt": "2026-12-27T23:59:00+05:30"
   },
   {
    "id": "teach-without-learn",
@@ -594,11 +594,11 @@
      "note": "Signed off and backed up; sent to Base"
     },
     "S2+S4 One post per problem, quiet channel": {
-     "s": "fixing",
+     "s": "waiting",
      "note": "Fixing colour, double posts and titles. About 27/12 9 AM"
     },
     "Board list": {
-     "s": "review",
+     "s": "waiting",
      "note": "In the fresh sign-off with slice 1. About 11:30 PM"
     },
     "S3 Effect and cause": {
@@ -622,7 +622,7 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "fixing",
+     "s": "waiting",
      "note": "Channel tag fix building. Module about 27/12 11 PM"
     },
     "S9 It corrects itself": {
@@ -630,13 +630,12 @@
      "note": "Signed off; being joined"
     },
     "Line-count fix": {
-     "s": "signed",
+     "s": "waiting",
      "note": "In main since this afternoon"
     }
    },
    "step": 3,
-   "stepState": "building",
-   "eta": "7:00 PM IST (estimate)"
+   "stepState": "building"
   },
   {
    "id": "linux-check-two",
@@ -1242,8 +1241,7 @@
    "confidence": []
   }
  ],
- "eta": "All in about 6:00 PM, ready for your 'release' about 8:00 PM IST on 27/12 after the full test run (estimate)",
- "etaAt": "2026-12-27T20:00:00+05:30",
+ "eta": "No release time yet. Base's own seven parts: about 4:00 PM on 28/12 with 1 agent (estimate)",
  "released": [
   {
    "id": "578",
