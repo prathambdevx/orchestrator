@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 3:59 PM IST",
+ "updated": "27/12, 4:00 PM IST",
  "release": "One release, after all of smart alerts. No release time yet: alerts, learning (#676) and 7d2 are parked.",
  "stages": [
   "Plan",
@@ -373,7 +373,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
+   "state": "review",
    "note": "5 of 10 parts in main, 1 being worked on, 4 waiting",
    "stageNote": "5 of 10 parts in main, 1 being worked on, 4 waiting",
    "issues": [
@@ -382,7 +382,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "review",
      "url": ""
     }
    ],
@@ -422,9 +422,9 @@
     },
     "7a First message": {
      "id": "settings-7a",
-     "s": "fixing",
-     "note": "All seven review points are fixed and committed (6676ef2c3). Tests, 12 scenarios, types, lint and wide pass. Waits for the lead's read.",
-     "etaAt": "2026-12-27T16:00:00+05:30",
+     "s": "review",
+     "note": "Fixes are done; the reviewer checks them now",
+     "etaAt": "2026-12-27T18:00:00+05:30",
      "eta": "6:00 PM IST 27/12 (estimate; needs the AWS approval)"
     },
     "5 System not connected": {
