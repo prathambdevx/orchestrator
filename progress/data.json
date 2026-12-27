@@ -40,16 +40,23 @@
    "branch": "fix/pool-heal",
    "level": "L3",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Review found 2 real faults; both being fixed",
-   "stageNote": "Review found 2 real faults; both being fixed",
-   "issues": [],
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Both faults fixed; last tests run",
+   "stageNote": "Both faults fixed; last tests run",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Replace a broken connection, own connection per write",
+     "s": "signoff",
+     "url": "#"
+    }
+   ],
    "confidence": [],
    "reviews": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-27T07:30:00+05:30"
+   "etaAt": "2026-12-27T07:15:00+05:30"
   },
   {
    "id": "check-crash",
