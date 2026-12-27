@@ -1,5 +1,5 @@
 {
- "title": "Base loops · progress",
+ "title": "Base loops \u00b7 progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 6:18 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "2 of 10 parts in main, 6 being worked on, 2 waiting",
-   "stageNote": "2 of 10 parts in main, 6 being worked on, 2 waiting",
+   "note": "3b running; other parts queued, last 4:00 PM",
+   "stageNote": "3b running; other parts queued, last 4:00 PM",
    "issues": [
     {
      "n": "new",
@@ -447,7 +447,8 @@
      "etaAt": "2026-12-27T08:33:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T13:30:00+05:30"
+   "etaAt": "2026-12-27T13:30:00+05:30",
+   "eta": "4:00 PM IST (estimate)"
   },
   {
    "id": "teach-without-learn",
@@ -568,7 +569,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "2 agents at most (usage); testing S9 and S8, review fixes queued; all about 7 PM",
+   "stageNote": "2 agents. About 7 PM",
    "issues": [
     {
      "n": 636,
@@ -584,7 +585,7 @@
     "2 agents running"
    ],
    "state": "fixing",
-   "note": "2 agents at most (usage); testing S9 and S8, review fixes queued; all about 7 PM",
+   "note": "2 agents. About 7 PM",
    "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -636,7 +637,8 @@
     }
    },
    "step": 3,
-   "stepState": "fixing"
+   "stepState": "fixing",
+   "eta": "7:00 PM IST (estimate)"
   },
   {
    "id": "linux-check-two",
@@ -890,8 +892,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Last gaps are being fixed",
-   "stageNote": "Last gaps are being fixed",
+   "note": "Running",
+   "stageNote": "Running",
    "issues": [],
    "reviews": [
     "after the check"
@@ -900,7 +902,8 @@
    "round": "after the check",
    "etaAt": "2026-12-27T06:45:00+05:30",
    "step": 3,
-   "stepState": "signoff"
+   "stepState": "signoff",
+   "eta": "7:15 AM IST (estimate)"
   },
   {
    "id": "catalogue-reads",
@@ -996,8 +999,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Two last rare cases: the fix news went to a second person of the store",
-   "stageNote": "Two last rare cases: the fix news went to a second person of the store",
+   "note": "Running",
+   "stageNote": "Running",
    "issues": [],
    "reviews": [
     "fixing after the sign-off"
@@ -1006,7 +1009,8 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-27T07:15:00+05:30",
-   "round": "fixing after the sign-off"
+   "round": "fixing after the sign-off",
+   "eta": "7:15 AM IST (estimate)"
   },
   {
    "id": "no-approver-line",
@@ -1071,18 +1075,19 @@
    "title": "A message Slack refuses is never lost (#667)",
    "branch": "slack-refused",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "In the queue, work saved: second",
-   "stageNote": "In the queue, work saved: second",
+   "note": "Queued, 2nd",
+   "stageNote": "Queued, 2nd",
    "issues": [],
    "reviews": [
     "in the queue"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T09:30:00+05:30",
-   "round": "in the queue"
+   "round": "in the queue",
+   "eta": "9:30 AM IST (estimate)"
   },
   {
    "id": "exam-size",
@@ -1091,18 +1096,19 @@
    "title": "The nightly exam reads only what it needs (#669)",
    "branch": "exam-size",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "In the queue, work saved: next free agent",
-   "stageNote": "In the queue, work saved: next free agent",
+   "note": "Queued, 1st",
+   "stageNote": "Queued, 1st",
    "issues": [],
    "reviews": [
     "in the queue"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T08:30:00+05:30",
-   "round": "in the queue"
+   "round": "in the queue",
+   "eta": "8:30 AM IST (estimate)"
   },
   {
    "id": "keep-folders",
@@ -1111,18 +1117,19 @@
    "title": "Sheet scripts are kept between runs (#674)",
    "branch": "keep-folders",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "In the queue, work saved: built, last comparison and reviews left",
-   "stageNote": "In the queue, work saved: built, last comparison and reviews left",
+   "note": "Queued, 4th",
+   "stageNote": "Queued, 4th",
    "issues": [],
    "reviews": [
     "in the queue"
    ],
    "confidence": [],
    "etaAt": "2026-12-27T11:30:00+05:30",
-   "round": "in the queue"
+   "round": "in the queue",
+   "eta": "11:30 AM IST (estimate)"
   },
   {
    "id": "keep-sheets",
