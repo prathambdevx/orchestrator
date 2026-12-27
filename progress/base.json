@@ -1232,8 +1232,8 @@
    "active": true,
    "state": "signoff",
    "stage": "Sign-off",
-   "note": "all fixes built; fresh final check runs",
-   "stageNote": "all fixes built; fresh final check runs",
+   "note": "final check clean, 0 harmful; all checks run on the joined code, then the merge",
+   "stageNote": "final check clean, 0 harmful; all checks run on the joined code, then the merge",
    "issues": [
     {
      "n": 694,
@@ -1242,13 +1242,13 @@
     }
    ],
    "reviews": [
-    "final check 1"
+    "final check 1 clean"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T02:00:00+05:30",
-   "round": "final check 1"
+   "etaAt": "2026-12-28T01:00:00+05:30",
+   "round": "final check 1 clean"
   },
   {
    "id": "waiting-list",
