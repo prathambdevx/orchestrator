@@ -1181,7 +1181,7 @@
    "issues": [
     {
      "n": 680,
-     "title": "Lost connection can save one ticket's changes while reporting none",
+     "t": "A lost connection can save changes while saying none",
      "s": "planning"
     }
    ],
