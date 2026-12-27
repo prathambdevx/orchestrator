@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 3:18 AM IST",
+ "updated": "28/12, 3:28 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3 (question 239). AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -356,8 +356,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "7 of 10 parts in main, 3 being fixed",
-   "stageNote": "7 of 10 parts in main, 3 being fixed",
+   "note": "8 of 10 parts in main, 2 being worked on, 0 waiting",
+   "stageNote": "8 of 10 parts in main, 2 being worked on, 0 waiting",
    "issues": [
     {
      "n": "new",
@@ -409,9 +409,8 @@
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "signoff",
-     "note": "all findings fixed; joined with main, the final checks run",
-     "etaAt": "2026-12-28T04:15:00+05:30"
+     "s": "merged",
+     "note": "in main"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
