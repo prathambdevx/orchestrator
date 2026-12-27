@@ -1075,16 +1075,16 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "The builder works on the review list again",
-   "stageNote": "The builder works on the review list again",
+   "state": "review",
+   "note": "All review points done and saved; waits for its sign-off",
+   "stageNote": "All review points done and saved; waits for its sign-off",
    "issues": [],
    "reviews": [
-    "fixing"
+    "before the sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-27T09:30:00+05:30",
-   "round": "fixing",
+   "etaAt": "2026-12-27T11:30:00+05:30",
+   "round": "before the sign-off",
    "eta": "9:30 AM IST (estimate)"
   },
   {
