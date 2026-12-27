@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 10:03 PM IST",
- "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
+ "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
   "Build",
@@ -1203,8 +1203,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting for #676 part 1; in main about 2:45 AM",
-   "stageNote": "Waiting for #676 part 1; in main about 2:45 AM",
+   "note": "Starts after #676 part 1, about 11:15 PM",
+   "stageNote": "Starts after #676 part 1, about 11:15 PM",
    "issues": [
     {
      "n": 692,
@@ -1215,11 +1215,16 @@
      "n": 702,
      "t": "Card says what kind of action a click runs",
      "s": "planning"
+    },
+    {
+     "n": 713,
+     "t": "Result of an approved plan goes in the ticket's thread",
+     "s": "planning"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T02:45:00+05:30"
+   "etaAt": "2026-12-28T03:30:00+05:30"
   },
   {
    "id": "heic",
@@ -1314,7 +1319,7 @@
    "confidence": []
   }
  ],
- "eta": "Ready for your 'release' about 6:00 AM on 28/12 (estimate)",
+ "eta": "Ready for your 'release' about 7:00-8:00 AM on 28/12 (estimate)",
  "released": [
   {
    "id": "578",
@@ -2037,7 +2042,7 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "etaAt": "2026-12-28T06:00:00+05:30",
+ "etaAt": "2026-12-28T08:00:00+05:30",
  "later": [
   {
    "id": "601",
