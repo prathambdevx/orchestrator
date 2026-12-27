@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:35 AM IST",
+ "updated": "28/12, 1:38 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3, about 12:00 PM if part 4 is in (question 239). 7d2 also waits (238). AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -415,9 +415,9 @@
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
-     "s": "review",
-     "note": "fixes built and joined with main; the reviewer checks them",
-     "etaAt": "2026-12-28T05:00:00+05:30"
+     "s": "fixing",
+     "note": "review found 4 faults; two simpler rules replace the weak parts",
+     "etaAt": "2026-12-28T05:15:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -425,7 +425,7 @@
      "note": "Stopped: waits for your A, B or C (question 238)"
     }
    },
-   "etaAt": "2026-12-28T05:00:00+05:30"
+   "etaAt": "2026-12-28T05:15:00+05:30"
   },
   {
    "id": "teach-without-learn",
