@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:54 PM IST.
+Last update: 27/12/2026, 7:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -347,6 +347,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 5:02 PM | base more agents | "'can you continue more agents for base to make this faster' (page 97d82d25, 27/12 about 5 PM)" | Parked parts run now too. Slow down again at 60% usage. |
 | 27/12, 5:56 PM | #702 | "'i hope base also in approval card shows, eg cms api call/ shopify write/ db write, just like darzi did here' (page a59faeca, 27/12). Release not named: orchestrator's reading is 0.3.45" | Added to #692. Move to the next release only if he says. |
 | 27/12, 5:56 PM | #702 release | "'tell base this should be also fixed in this relaese itself since this seems like small change' (page c70bd36d, 27/12)" | #702 is in 0.3.45. |
+| 27/12, 7:21 PM | usage slowdown | "'if limit reaches 60% slow down again' (page 486d519d)" | Noticed late (81% at 7:21 PM). Restore caps at 8:40 PM. |
 
 Answers I gave (my reading, not his words):
 
@@ -600,6 +601,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:56 PM | Base | #702 card action kind | In 0.3.45 with #692, about 11 PM. Release time unchanged. |
 | 27/12, 5:56 PM | Base | #702 confirmed for 0.3.45 | His word. |
 | 27/12, 6:54 PM | Darzi | Customer sync live 6:52 PM | One Approve changes a customer in Shopify and website DB; no real run yet. Courier up/down fix started, merge conflict fix next. |
+| 27/12, 7:21 PM | Base | Slowed again at 81% usage | One agent per Base session until 8:40 PM reset, then back to Base 3. |
 
 ## Heavy jobs
 
