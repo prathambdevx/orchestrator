@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 7:21 PM IST.
+Last update: 27/12/2026, 7:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -602,6 +602,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:56 PM | Base | #702 confirmed for 0.3.45 | His word. |
 | 27/12, 6:54 PM | Darzi | Customer sync live 6:52 PM | One Approve changes a customer in Shopify and website DB; no real run yet. Courier up/down fix started, merge conflict fix next. |
 | 27/12, 7:21 PM | Base | Slowed again at 81% usage | One agent per Base session until 8:40 PM reset, then back to Base 3. |
+| 27/12, 7:22 PM | Base | 0.3.45 now about 8:30 AM | Usage pause, 25-min test server hang, review findings. AWS sign-in ends about 11:30 PM. |
 
 ## Heavy jobs
 
