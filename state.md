@@ -552,6 +552,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:04 PM | Darzi | Card preview; 0 existing messages become cards | Gift card and customer merge are Shopify changes. Read login to BSC platform made and tested (his yes in Darzi). Old 3-star review alert ticket still not applied. |
 | 27/12, 1:05 PM | Darzi | 227: Shopify changes get cards too | Sent to Darzi. Shopify write access still needs his yes in the Darzi window. (Withdrawn: question 227.) |
 | 27/12, 1:07 PM | Darzi | Shopify access for BSC platform | Confirmed: build now. |
+| 27/12, 1:07 PM | Darzi | BSC platform cards: scope and ETA | Four actions on cards; about 5 PM (estimate). Customer merge stays off until he says yes in Darzi (cannot be undone). No new Shopify token needed. |
 
 ## Heavy jobs
 
