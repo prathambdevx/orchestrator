@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 8:13 PM IST.
+Last update: 27/12/2026, 8:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,7 @@ Last update: 27/12/2026, 8:13 PM IST.
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
-| 235 | 701-when-2 | Base | #701: the agent's 'Waiting for you' message in the Slack fixes channel. With more than about 10 items, Slack refuses it, and the agent has already deleted the old one, so no list shows at all. Fix in 0.3.45 (1-2 hours, estimate) or the release after? | The release after | Base | #701 only | *The release after // Into 0.3.45 |
+| 236 | 701-when-3 | Base | #701: in the approval channel the agent keeps one summary message, 'Waiting for you (N)', linking everything that needs a click. Past about 10 items it vanishes. The approval cards stay. Fix in 0.3.45 (1-2 hours, estimate) or the release after? | The release after | Base | #701 only | *The release after // Into 0.3.45 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -351,6 +351,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 8:11 PM | more agents | "'start more agents i have usage now' (page 1b02d8e7, 27/12 8:11 PM)" | Caps raised until usage reaches 60% again. |
 | 27/12, 8:12 PM | agents no cap | "'start as many agents as u want' (page 0cd73ffb, 27/12 8:12 PM)" | Limit is now the Mac and independent parts. Weekly usage was 58%. |
 | 27/12, 8:13 PM | 701-when (question 233) | "which list ,the one in slack? oif it disappeears where would it show or how would it show" | His answer on the page, sent to Base |
+| 27/12, 8:14 PM | 701-when-2 (question 235) | "i dotn understand this ques wdym by waiting for u slack fixes, do u mean approval channel show msg example" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -609,6 +610,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 8:11 PM | Base | More agents 8:11 PM | Caps: Base 5, Alerts 2, Keep 3, Runs 2, Darzi 3. 5-hour usage 0%, weekly 58%. |
 | 27/12, 8:12 PM | Base | Agent caps lifted | Base 6, Darzi 4, Keep 3, Runs 2, Alerts 1 (nothing more to split). Watch Mac: load 11.6, swap 4.1 of 5 GB. |
 | 27/12, 8:13 PM | Base | #701 explained | He asked which list; explained. Waits for his choice. |
+| 27/12, 8:15 PM | Base | #701 example shown | Waits for his choice. |
 
 ## Heavy jobs
 
