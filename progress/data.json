@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 6:58 AM IST",
+ "updated": "27/12, 7:05 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -16,24 +16,23 @@
    "name": "The approval window shows the whole plan",
    "branch": "fix/whole-plan",
    "level": "L3",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Review: two parts still missing from the window; being fixed",
-   "stageNote": "Review: two parts still missing from the window; being fixed",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live",
+   "stageNote": "Live",
    "issues": [
     {
      "n": 679,
      "t": "Every SQL statement and call in full before Approve",
-     "s": "fixing",
+     "s": "merged",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2026-12-27T08:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "check-lock",
