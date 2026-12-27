@@ -1234,8 +1234,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "code review runs; security review next",
-   "stageNote": "code review runs; security review next",
+   "note": "code and security review run",
+   "stageNote": "code and security review run",
    "issues": [
     {
      "n": 694,
@@ -1249,7 +1249,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-27T22:00:00+05:30",
+   "etaAt": "2026-12-28T01:30:00+05:30",
    "round": "review 1"
   },
   {
