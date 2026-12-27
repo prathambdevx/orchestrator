@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:49 AM IST.
+Last update: 27/12/2026, 5:57 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 27/12/2026, 5:49 AM IST.
 | 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 218 | AWS login for the test server | Base | The bsc-dev-admin sign-in expired at 4:46 AM, so no server test can run. Approve the AWS page in your work Chrome? | Yes, now. It lasts about 8 hours; renew once more before 2 PM. | Base | All server tests: #675, #674, #676, alerts and the release | *Done, I approved it // Later |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -505,6 +504,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:42 AM | Base | Alerts restart | Base Alerts restarted 5:45 AM, 3 builders. Whole alerts module about 6 PM (estimate, if the limit holds). |
 | 27/12, 5:43 AM | Base | #675 #676 restart | #675 9:30 AM, #676 5 PM (estimates). #676 is close to the 6 PM line. |
 | 27/12, 5:49 AM | Base | Test server login expired | Expired 4:46 AM; server tests stopped for all sessions. Base Runs held for Mac load. |
+| 27/12, 5:57 AM | Base | Test server login back | Login works since 5:57 AM; all Base sessions told. Renew before about 2 PM. (Withdrawn: question 218.) |
 
 ## Heavy jobs
 
