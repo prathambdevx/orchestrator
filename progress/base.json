@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 10:52 PM IST",
+ "updated": "27/12, 10:54 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -421,8 +421,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "review",
-     "note": "Undo by date is fixed; full proof and the check of the fix run side by side, then the sign-off",
+     "s": "signoff",
+     "note": "Fix checked and passed; a new reviewer does the final sign-off on 59fda9486",
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
