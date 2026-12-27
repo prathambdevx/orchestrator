@@ -409,9 +409,9 @@
     },
     "5 System not connected": {
      "id": "settings-5",
-     "s": "fixing",
-     "note": "Security fixes done, adc14d8f6; ready for sign-off",
-     "etaAt": "2026-12-27T22:19:00+05:30"
+     "s": "signoff",
+     "note": "all security points fixed; fresh final check and my checks run",
+     "etaAt": "2026-12-28T00:45:00+05:30"
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
@@ -426,7 +426,7 @@
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T22:40:00+05:30"
+   "etaAt": "2026-12-28T00:45:00+05:30"
   },
   {
    "id": "teach-without-learn",
