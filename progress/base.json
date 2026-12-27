@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 8:49 PM IST",
+ "updated": "27/12, 8:56 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -546,24 +546,24 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "One last short check on the final small fix, then Base merges",
+   "stage": "Review",
+   "stageNote": "Base's last check: order problems must show red, plus 5 small fixes. New version about 10 PM",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "last sign-off"
+    "Base check"
    ],
-   "state": "signoff",
-   "note": "One last short check on the final small fix, then Base merges",
+   "state": "fixing",
+   "note": "Base's last check: order problems must show red, plus 5 small fixes. New version about 10 PM",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
    "badge": "636",
@@ -615,7 +615,7 @@
    },
    "step": 3,
    "stepState": "building",
-   "round": "last sign-off"
+   "round": "Base check"
   },
   {
    "id": "linux-check-two",
