@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:58 AM IST.
+Last update: 27/12/2026, 6:16 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -316,6 +316,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 5:42 AM | Continue after the limit | "'continue eveyrthing at 5 45 am' and 'all sessiosn can continue' (27/12, this session)" | All sessions resume; earlier ETAs are stale until they report. |
 | 27/12, 5:58 AM | Base Runs: allow 6 agents (answer in its window) (question 210) | "whatever can run now right now run it" | His answer on the page, sent to Base Runs |
 | 27/12, 5:58 AM | 210 agent limit | "'whatever can run now right now run it' (page answer 9931c899, 27/12)" | Base Runs runs every part that can run now; 6 agents is my reading. |
+| 27/12, 6:16 AM | agent cap | "'ok can you put some of the agents in queue because usage limits are being used too fast' (page 80234661, 27/12)" | Total 8 agents; replaces 'run whatever can run now'. Alerts module (#636) first in the queue. |
 
 Answers I gave (my reading, not his words):
 
@@ -507,6 +508,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:49 AM | Base | Test server login expired | Expired 4:46 AM; server tests stopped for all sessions. Base Runs held for Mac load. |
 | 27/12, 5:57 AM | Base | Test server login back | Login works since 5:57 AM; all Base sessions told. Renew before about 2 PM. (Withdrawn: question 218.) |
 | 27/12, 5:58 AM | Base | 210 answered | Sent to Base Runs: run what can run now. |
+| 27/12, 6:16 AM | Base | Agents cut to save usage | 18 agents were active. New caps: Base 3, Base Alerts 2, Base Keep 1, Base Runs 1, Darzi 1. The rest are queued, so estimates will move later. |
 
 ## Heavy jobs
 
