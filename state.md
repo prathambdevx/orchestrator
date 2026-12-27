@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:25 PM IST.
+Last update: 27/12/2026, 1:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,6 +42,7 @@ Last update: 27/12/2026, 1:25 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
+| 228 | tags-691 | Base | Fix Slack tagging (#691) in 0.3.45? Tags only moves ready-to-release from about 8 AM to 9:30 AM on 28/12; tags plus auto-saving ids, about 10:30 AM (one agent). | Tags in 0.3.45, auto-saving in the next release | Base | Nothing until you answer | *Tags only in 0.3.45 // Both in 0.3.45 // All next release |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -564,6 +565,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:22 PM | Darzi | ETAs with fewer agents | Darzi approval cards about 4 PM; alerts module about 7 PM (estimates). |
 | 27/12, 1:22 PM | Base | 0.3.45 about 8 AM on 28/12 | With 1 agent: all in main about 3 AM, ready for release about 8 AM (Base's estimate). After the 3:40 PM reset, caps go back up: Base 4, Alerts 2, Keep 2, Runs 2, Darzi 1. |
 | 27/12, 1:25 PM | Base | Mokobara Slack IDs; auto-add | Base Runs adds the missing IDs (Agents - Client is not responding). Base checks auto-adding and raises an issue. |
+| 27/12, 1:26 PM | Base | #691: why Nikhil was not tagged | His id is saved; base does not use that file for tags. Fix not built. |
 
 ## Heavy jobs
 
