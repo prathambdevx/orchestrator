@@ -1200,33 +1200,33 @@
    "branch": "#692",
    "level": "L2",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "all review points fixed and joined with main; fresh final check runs",
-   "stageNote": "all review points fixed and joined with main; fresh final check runs",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "final check found 5 points with one cause: the result is now saved once per run",
+   "stageNote": "final check found 5 points with one cause: the result is now saved once per run",
    "issues": [
     {
      "n": 692,
      "t": "Answer under a card includes the planned API calls",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 702,
      "t": "Card says what kind of action a click runs",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 713,
      "t": "Result of an approved plan goes in the ticket's thread",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "final check 1"
+    "final check 1 done"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T03:45:00+05:30",
-   "round": "final check 1"
+   "etaAt": "2026-12-28T04:15:00+05:30",
+   "round": "final check 1 done"
   },
   {
    "id": "heic",
