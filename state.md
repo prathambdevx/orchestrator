@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:07 PM IST.
+Last update: 27/12/2026, 1:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -331,6 +331,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 1:00 PM | 226 unmasked in #bsc-devs | "'even if soemone isnt a developer in that channel its fine because its our internal team so dont worry about it' (page a9a547d2, 27/12)" | Approval cards in #bsc-devs show customer details unmasked. |
 | 27/12, 1:05 PM | 227 Shopify approval cards | "'even if something is shopify work it should send an approval card, just like it does for enigma, bsc platform should also be connected to shoify' (page 7dc1b1f9, 27/12)" | Darzi builds Shopify actions with approval cards. |
 | 27/12, 1:07 PM | Darzi Shopify access | "'yes it should , our goal is to make work for developer faster, so dariz should get wahtever shopify access/api it needs for bsc platform' (page 27db2cc3, 27/12)" | Darzi gets the Shopify access it needs for BSC platform; each write through an approval card. |
+| 27/12, 1:09 PM | Darzi card access | "'yes it should get every access it needs for approval cards' (page 5dd806fb, 27/12)" | Darzi adds the access its approval cards need, Strapi included; new prod logins confirmed in the Darzi window; merge yes is separate. |
 
 Answers I gave (my reading, not his words):
 
@@ -553,6 +554,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:05 PM | Darzi | 227: Shopify changes get cards too | Sent to Darzi. Shopify write access still needs his yes in the Darzi window. (Withdrawn: question 227.) |
 | 27/12, 1:07 PM | Darzi | Shopify access for BSC platform | Confirmed: build now. |
 | 27/12, 1:07 PM | Darzi | BSC platform cards: scope and ETA | Four actions on cards; about 5 PM (estimate). Customer merge stays off until he says yes in Darzi (cannot be undone). No new Shopify token needed. |
+| 27/12, 1:09 PM | Darzi | Strapi and other card access | Sent to Darzi. Customer merge question still open in Darzi. |
 
 ## Heavy jobs
 
