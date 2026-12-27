@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:42 AM IST.
+Last update: 27/12/2026, 6:52 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,6 +42,7 @@ Last update: 27/12/2026, 6:42 AM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
+| 222 | app-posts | Base | Apps that post their own failures to Slack: should smart alerts also post the money and order ones (no @channel)? We missed TWT's refund failures this way. | Yes, in this release: about 2-3 hours, fits before 11 PM | Base | Nothing until you answer | *Yes, in this release // Yes, next release // No change |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -520,6 +521,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:38 AM | Base | 221 answered | A. Sent to Base. |
 | 27/12, 6:38 AM | Base | 219 answered | 0.3.45 waits for #676. Ready about 11 PM (estimate). |
 | 27/12, 6:42 AM | Darzi | Both fixes live | Extra lock for unchecked plans live 6:28 AM; database connection fix live 6:39 AM (Darzi's report). Base ports the database fix as #680. |
+| 27/12, 6:52 AM | Base | Missed refunds: cause found | TWT's app posts these straight to Slack with no error log. Small fix for all clients, about 2-3 h (estimate). Not built. |
 
 ## Heavy jobs
 
