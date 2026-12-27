@@ -41,16 +41,16 @@
    "branch": "fix/pool-heal",
    "level": "L3",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Fault reproduced; goes on after the usage limit",
-   "stageNote": "Fault reproduced; goes on after the usage limit",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built and tested; one review",
+   "stageNote": "Built and tested; one review",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-27T07:15:00+05:30"
+   "etaAt": "2026-12-27T07:30:00+05:30"
   },
   {
    "id": "check-crash",
