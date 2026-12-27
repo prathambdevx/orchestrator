@@ -720,9 +720,11 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Building",
-   "stageNote": "Building",
-   "issues": []
+   "note": "Builder at work",
+   "stageNote": "Builder at work",
+   "issues": [],
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "later": [],
