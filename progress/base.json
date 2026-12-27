@@ -1127,15 +1127,15 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Part 1 is in main; part 2 fixes the security point, part 3 finishes, part 4 is being built",
-   "stageNote": "Part 1 is in main; part 2 fixes the security point, part 3 finishes, part 4 is being built",
+   "stage": "Build",
+   "state": "building",
+   "note": "Part 1 in main; part 2 about 3:00, part 3 about 4:15, part 4 7:30 AM at earliest",
+   "stageNote": "Part 1 in main; part 2 about 3:00, part 3 about 4:15, part 4 7:30 AM at earliest",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
