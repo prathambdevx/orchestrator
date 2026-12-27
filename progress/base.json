@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 3:52 AM IST",
+ "updated": "28/12, 3:53 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3 (question 239). AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1129,8 +1129,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Part 3: sign-off yes; one privacy rule becomes simpler and stricter, then to Base; part 4 fixes the findings of both reviews",
-   "stageNote": "Part 3: sign-off yes; one privacy rule becomes simpler and stricter, then to Base; part 4 fixes the findings of both reviews",
+   "note": "Parts 1 and 2 are in main; part 3 is signed and with Base; part 4 fixes the findings of both reviews, then its comparison",
+   "stageNote": "Parts 1 and 2 are in main; part 3 is signed and with Base; part 4 fixes the findings of both reviews, then its comparison",
    "issues": [
     {
      "n": 676,
@@ -1143,7 +1143,7 @@
    ],
    "confidence": [],
    "etaAt": "2026-12-28T10:30:00+05:30",
-   "step": 3,
+   "step": 4,
    "stepState": "fixing",
    "round": "part 1 merged"
   },
