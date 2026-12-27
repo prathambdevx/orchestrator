@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 4:09 AM IST",
- "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3 (question 239); with part 4, well after 10:30 AM. AWS sign-in ends 8:31 AM",
+ "release": "One release, after all of smart alerts and all of #676 (your choice). Not before 10:30 AM IST on 28/12. AWS sign-in ends 8:31 AM and needs your approval again",
  "stages": [
   "Plan",
   "Build",
@@ -1349,7 +1349,7 @@
    "etaAt": "2026-12-28T05:00:00+05:30"
   }
  ],
- "eta": "About 9:00 AM on 28/12 without part 4 (estimate)",
+ "eta": "Not before 10:30 AM on 28/12: waits for #676 part 4 (new time coming from Base)",
  "released": [
   {
    "id": "578",
@@ -2072,7 +2072,7 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "etaAt": "2026-12-28T09:00:00+05:30",
+ "etaAt": "2026-12-28T11:00:00+05:30",
  "later": [
   {
    "id": "601",
