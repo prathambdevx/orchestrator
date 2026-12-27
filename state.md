@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:27 PM IST.
+Last update: 27/12/2026, 1:29 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,7 +42,6 @@ Last update: 27/12/2026, 1:27 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 228 | tags-691 | Base | Fix Slack tagging (#691) in 0.3.45? Tags only moves ready-to-release from about 8 AM to 9:30 AM on 28/12; tags plus auto-saving ids, about 10:30 AM (one agent). | Tags in 0.3.45, auto-saving in the next release | Base | Nothing until you answer | *Tags only in 0.3.45 // Both in 0.3.45 // All next release |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -335,6 +334,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 1:09 PM | Darzi card access | "'yes it should get every access it needs for approval cards' (page 5dd806fb, 27/12)" | Darzi adds the access its approval cards need, Strapi included; new prod logins confirmed in the Darzi window; merge yes is separate. |
 | 27/12, 1:14 PM | Darzi Strapi token | "'yes its fine since nothing gets auto deleted or written without approval card' (page 4b5f0c9a, 27/12)" | Full-access Strapi token accepted; every Strapi write or delete goes through an approval card, never automatic. |
 | 27/12, 1:20 PM | Darzi card resend | "'once its done ask it to delete the existing msgs without approval cards and send the correct msgs again with approval card , note: for this only mridul should be tagged...' (page 3b30c64d, 27/12)" | After the build: replace card-less problem messages with cards; keep tag copies; Darzi lists deletions first. |
+| 27/12, 1:29 PM | 228 tagging fix | "'all in next realease fix the tag bug and auto saving id as well, for now add whoever salck id is missing from mokobara ops channel ... add in his client repo and push' (page 83f9a182, 27/12)" | #691 not in 0.3.45. Mokobara ids added to the client repo and pushed; no deploy without his yes. |
 
 Answers I gave (my reading, not his words):
 
@@ -567,6 +567,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:25 PM | Base | Mokobara Slack IDs; auto-add | Base Runs adds the missing IDs (Agents - Client is not responding). Base checks auto-adding and raises an issue. |
 | 27/12, 1:26 PM | Base | #691: why Nikhil was not tagged | His id is saved; base does not use that file for tags. Fix not built. |
 | 27/12, 1:27 PM | Base | Mokobara IDs checked | Nothing to add: the 3 Mokobara people already have ids. Nikhil was not notified at 1:19 PM; a person should tag them. #mokobara-csm not readable; two ids empty (Vanchitha, Somya). |
+| 27/12, 1:29 PM | Base | 228 answered | #691 (tags and auto-save) in the next release. Base Runs adds missing #mokobara-ops ids now. (Withdrawn: question 228.) |
 
 ## Heavy jobs
 
