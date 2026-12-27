@@ -1150,8 +1150,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Part 1: the security review found 3 problems; the rule for when a plan waits for a click is built anew",
-   "stageNote": "Part 1: the security review found 3 problems; the rule for when a plan waits for a click is built anew",
+   "note": "Rebuilding one rule after a security finding; part 1 about 9:30 PM",
+   "stageNote": "Rebuilding one rule after a security finding; part 1 about 9:30 PM",
    "issues": [
     {
      "n": 676,
