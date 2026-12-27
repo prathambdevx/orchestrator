@@ -356,8 +356,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "7 of 10 parts in main, 2 being worked on, 1 waiting",
-   "stageNote": "7 of 10 parts in main, 2 being worked on, 1 waiting",
+   "note": "7 of 10 parts in main, 3 being worked on, 0 waiting",
+   "stageNote": "7 of 10 parts in main, 3 being worked on, 0 waiting",
    "issues": [
     {
      "n": "new",
@@ -415,8 +415,8 @@
     },
     "7d1 How it talks": {
      "id": "settings-7d1",
-     "s": "waiting",
-     "note": "Waiting for 4b; starts about 10 PM",
+     "s": "building",
+     "note": "Building since 9 PM on top of 4b",
      "etaAt": "2026-12-28T02:30:00+05:30"
     },
     "7d2 Take back a lesson": {
