@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 11:53 PM IST",
+ "updated": "28/12, 12:32 AM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:00 to 8:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -422,7 +422,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "fixing",
-     "note": "Sign-off refused: a new value for a rule written as a section removes the old rule and drops the new value. Waits for Pratham's choice",
+     "note": "Stopped: changing a section rule loses the new value. Waits for your choice",
      "etaAt": "2026-12-27T22:30:00+05:30"
     }
    },
