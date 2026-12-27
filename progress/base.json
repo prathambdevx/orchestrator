@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 4:11 AM IST",
+ "updated": "28/12, 4:20 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -1347,6 +1347,31 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-28T07:15:00+05:30"
+  },
+  {
+   "id": "draft-ran",
+   "badge": "730",
+   "name": "Only words of a plan that ran go out (#730)",
+   "title": "Only words of a plan that ran go out (#730)",
+   "branch": "draft-ran",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building: an automatic step sends only the reply it checked",
+   "stageNote": "building: an automatic step sends only the reply it checked",
+   "issues": [
+    {
+     "n": 730,
+     "t": "A newer plan never speaks before its approval",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T07:00:00+05:30"
   }
  ],
  "eta": "About 11:30 AM on 28/12 (estimate)",
