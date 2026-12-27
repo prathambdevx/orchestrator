@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:15 PM IST.
+Last update: 27/12/2026, 1:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -333,6 +333,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 1:07 PM | Darzi Shopify access | "'yes it should , our goal is to make work for developer faster, so dariz should get wahtever shopify access/api it needs for bsc platform' (page 27db2cc3, 27/12)" | Darzi gets the Shopify access it needs for BSC platform; each write through an approval card. |
 | 27/12, 1:09 PM | Darzi card access | "'yes it should get every access it needs for approval cards' (page 5dd806fb, 27/12)" | Darzi adds the access its approval cards need, Strapi included; new prod logins confirmed in the Darzi window; merge yes is separate. |
 | 27/12, 1:14 PM | Darzi Strapi token | "'yes its fine since nothing gets auto deleted or written without approval card' (page 4b5f0c9a, 27/12)" | Full-access Strapi token accepted; every Strapi write or delete goes through an approval card, never automatic. |
+| 27/12, 1:20 PM | Darzi card resend | "'once its done ask it to delete the existing msgs without approval cards and send the correct msgs again with approval card , note: for this only mridul should be tagged...' (page 3b30c64d, 27/12)" | After the build: replace card-less problem messages with cards; keep tag copies; Darzi lists deletions first. |
 
 Answers I gave (my reading, not his words):
 
@@ -558,6 +559,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 1:09 PM | Darzi | Strapi and other card access | Sent to Darzi. Customer merge question still open in Darzi. |
 | 27/12, 1:14 PM | Darzi | Strapi full-access token accepted | Sent to Darzi. |
 | 27/12, 1:15 PM | Darzi | Darzi access complete | Strapi admin token made and stored; merges on. BSC cards about 5 PM (estimate), Strapi cards next build. No open questions. |
+| 27/12, 1:20 PM | Darzi | Resend as approval cards after build | Sent to Darzi: list before deleting; tag copies stay; only Mridul tagged, all four can approve. |
 
 ## Heavy jobs
 
