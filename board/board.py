@@ -340,6 +340,28 @@ def terminal(to):
     return (tty, d["sessionId"]), None
 
 
+READY_AFTER, OPEN_WAIT = 10, 90  # a resumed window must stay idle this long before it takes typed text
+
+
+def reach(to):
+    """terminal(to), after opening the window of a session that is not running."""
+    place, problem = terminal(to)
+    if to == "Orchestrator" or problem != f"The {to} session is not running":
+        return place, problem
+    ok, why = windows.act("open", NAMES.get(to, to))
+    if not ok:
+        return None, f"{problem}, and its window did not open. {why}"
+    end, since = time.time() + OPEN_WAIT, None
+    while time.time() < end:
+        place, problem = terminal(to)
+        d = common.live_sessions(common.processes())[0].get(session_id(to)) or {}
+        since = (since or time.time()) if place and d.get("status") == "idle" else None
+        if since and time.time() - since >= READY_AFTER:
+            return place, None
+        time.sleep(1 if READY_AFTER else 0)
+    return None, problem or f"The {to} window opened but is not ready. Look at it, then send again."
+
+
 def post(place, to, lines, images, tag, log, entry):
     """Types the lines into the terminal, checks who got them, and logs that. Returns (code, message)."""
     (tty, sid), ref = place, secrets.token_hex(4)
@@ -381,7 +403,7 @@ def message(body):
         return 400, str(e)
     if not said and not images:
         return 400, "Type a message first"
-    place, problem = terminal(to)
+    place, problem = reach(to)
     if problem:
         return 409, problem
     return post(place, to, ["My message, sent from the Orchestrator page:", said or "See the attached image."], images, "msg", MESSAGES,
@@ -422,6 +444,20 @@ def open_page(body):
     return (200, "Opened in Chrome") if pages.show(body["path"]) else (500, "Chrome did not open the file")
 
 
+def asked(body):
+    """(question row, draft, "") if it is still the one he saw, else (None, "", why not)."""
+    state = read("state.md")
+    q = next((r for r in table(section(state, "Questions held for Pratham")) if r["#"] == str(body.get("id"))), None)
+    if not q or q["Question"] != body.get("question"):
+        return None, "", "This question changed. Read it again, then answer."
+    n, draft = draft_of(q, drafts(state))
+    if q["Recommended"] != body.get("recommended") or q["Yes in"] != body.get("to") or draft != (body.get("draft") or "") or q.get("Options", "") != (body.get("options") or ""):
+        return None, "", "This question changed. Read it again, then answer."
+    if n and not draft:
+        return None, "", f"Draft {n} is missing. Ask the Orchestrator."
+    return q, draft, ""
+
+
 def answer(body):
     """Checks the question is still the one he saw, then types his answer into the session that asked."""
     said = send.clean(str(body.get("answer") or ""))[:4000]
@@ -433,17 +469,14 @@ def answer(body):
         said = "See the attached image."
     if not said:
         return 400, "Type an answer first"
-    state = read("state.md")
-    q = next((r for r in table(section(state, "Questions held for Pratham")) if r["#"] == str(body.get("id"))), None)
-    if not q or q["Question"] != body.get("question"):
-        return 409, "This question changed. Read it again, then answer."
-    n, draft = draft_of(q, drafts(state))
-    if q["Recommended"] != body.get("recommended") or q["Yes in"] != body.get("to") or draft != (body.get("draft") or "") or q.get("Options", "") != (body.get("options") or ""):
-        return 409, "This question changed. Read it again, then answer."
-    if n and not draft:
-        return 409, f"Draft {n} is missing. Ask the Orchestrator."
+    q, draft, problem = asked(body)
+    if problem:
+        return 409, problem
     to = q["Yes in"]
-    place, problem = terminal(to)
+    place, problem = reach(to)
+    if problem:
+        return 409, problem
+    q, draft, problem = asked(body)  # opening a window takes time: the question may have changed
     if problem:
         return 409, problem
     lines = [f"My answer to question {q['#']}, sent from the Orchestrator page on {common.ist(time.time())}.", "Question: " + q["Question"]]
@@ -469,7 +502,7 @@ def refresh_page(body):
         return 404, "That loop page does not exist"
     if time.time() - ASKED.get(name, 0) < ASK_EVERY:
         return 429, "Already asked. Wait two minutes."
-    place, problem = terminal(name)
+    place, problem = reach(name)
     if problem:
         return 409, problem
     ask = (f"Update your loop progress page now, so it is not stale: {page}. Use skill loops-progress. "

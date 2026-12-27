@@ -324,7 +324,7 @@ function content(key) {
       (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") + files(s) +
       s.summary.filter((x) => !/^Waits for Pratham/.test(x.k)).map((x) => field(esc(plain(x.k)), x.v)).join("") +
       (mine.length ? `<p class="lbl">Waits for you</p>${mine.map((q) => row("q:" + q["#"], q["#"], q["Short name"] || plain(q["Question"]).slice(0, 60), urgent(q) ? "Urgent" : "Open", urgent(q) ? "r" : "a")).join("")}` : "") +
-      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}`, foot: s.live ? reply("s:" + s.name, "Message " + s.name, s.name) : "" };
+      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}`, foot: s.live || s.name !== "Orchestrator" ? reply("s:" + s.name, s.live ? "Message " + s.name : "Message " + s.name + " (its window opens first)", s.name) : "" };
   }
   if (k === "q") {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
@@ -433,7 +433,10 @@ async function openFile(session, path) {
   if (!ok) toast(message);
 }
 async function sendAnswer(id, text, yes) {
-  if (!asked || asked.id !== id || sending || Date.now() < holdUntil) return;
+  if (sending) return toast("Still sending the last one. A closed window takes up to two minutes.");
+  if (!asked || asked.id !== id || Date.now() < holdUntil) return;
+  const from = openKey;
+  toast("Sending. A closed window is opened first, which takes up to two minutes.", 120000);
   if (!text.trim() && !pics().length) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
   let ok = false, message = "Not sent. The page cannot reach the Orchestrator.";
@@ -442,9 +445,9 @@ async function sendAnswer(id, text, yes) {
     ok = r.ok; message = (await r.json()).message || message;
   } catch (e) {}
   sending = false; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = false));
-  if (ok) { delete typed[id]; delete picked[id]; delete images[id]; $("say").value = ""; }
+  if (ok) { delete typed[id]; delete picked[id]; delete images[id]; if (openKey === from && $("say")) $("say").value = ""; }
   const y = scrollY; toast(message, ok ? 5000 : 15000); await load();
-  if (ok) close();
+  if (ok && openKey === from) close();
   scrollTo({ top: y, behavior: "instant" });
 }
 document.addEventListener("click", (e) => {

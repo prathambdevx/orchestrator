@@ -327,5 +327,53 @@ class Board(unittest.TestCase):
             srv.server_close()
 
 
+class ClosedWindow(unittest.TestCase):
+    """A message for a session whose window is closed opens the window, then sends."""
+    def setUp(self):
+        Board.setUp(self)
+        self.base, self.opened = {}, []
+        running = board.common.live_sessions
+        board.common.live_sessions = lambda p: ({**running(p)[0], **self.base}, {}, [])
+        def act(do, name):
+            self.opened.append((do, name))
+            self.base = {"id-Base": {"pid": 6, "status": "idle", "sessionId": "id-Base"}}
+            return True, "opened"
+        self.act, board.windows.act, board.READY_AFTER = board.windows.act, act, 0
+        board.deliver = lambda tty, text: (self.sent.append((tty, text)), write("id-Base", typed(text)))
+
+    def tearDown(self):
+        board.windows.act = self.act
+
+    def test_opens_then_sends(self):
+        code, text = board.message({"to": "Base", "text": "do this"})
+        self.assertEqual((code, self.opened, self.sent[0][0]), (200, [("open", "Base")], "/dev/ttys6"), text)
+
+    def test_short_name_opens_the_team_session(self):
+        board.windows.act = lambda do, name: (self.opened.append((do, name)), (False, "no"))[1]
+        running = board.common.live_sessions
+        board.common.live_sessions = lambda p: ({k: v for k, v in running(p)[0].items() if k != "id-Eshopbox Inventory"}, {}, [])
+        board.reach("Inventory")
+        self.assertEqual(self.opened, [("open", "Eshopbox Inventory")])
+
+    def test_answer_is_dropped_if_the_question_changes_while_the_window_opens(self):
+        opening = board.windows.act
+
+        def act(do, name):
+            with open(os.path.join(TMP, "state.md"), "w") as f:
+                f.write(STATE.replace("Do it?", "Do it now?"))
+            return opening(do, name)
+        board.windows.act = act
+        with open(os.path.join(TMP, "state.md"), "w") as f:
+            f.write(STATE.replace("| Yes, do it | Darzi |", "| Yes, do it | Base |"))
+        code, text = board.answer({"id": "1", "question": "Do it?", "recommended": "Yes, do it", "to": "Base", "answer": "yes"})
+        self.assertEqual((code, self.sent), (409, []), text)
+
+    def test_says_why_when_it_cannot_open(self):
+        board.windows.act = lambda do, name: (False, "Base: the session manager did not do it")
+        code, text = board.message({"to": "Base", "text": "do this"})
+        self.assertEqual((code, self.sent), (409, []))
+        self.assertIn("session manager", text)
+
+
 if __name__ == "__main__":
     unittest.main()
