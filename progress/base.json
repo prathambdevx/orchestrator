@@ -1252,8 +1252,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Read the code; writing tests",
-   "stageNote": "Read the code; writing tests",
+   "note": "First 10 in the message, the rest as replies",
+   "stageNote": "First 10 in the message, the rest as replies",
    "issues": [
     {
      "n": 701,
