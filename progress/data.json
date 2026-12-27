@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 6:29 AM IST",
+ "updated": "27/12, 6:41 AM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -39,24 +39,23 @@
    "name": "A dropped database connection heals by itself",
    "branch": "fix/pool-heal",
    "level": "L3",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Both faults fixed; last tests run",
-   "stageNote": "Both faults fixed; last tests run",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 6:39 AM IST",
+   "stageNote": "Live 6:39 AM IST",
    "issues": [
     {
      "n": 1,
      "t": "Replace a broken connection, own connection per write",
-     "s": "signoff",
+     "s": "merged",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
    "step": 4,
-   "stepState": "building",
-   "etaAt": "2026-12-27T07:15:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "check-crash",
