@@ -568,7 +568,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Seven review findings are fixed and re-run; four new scan hits wait for approval.",
+   "stageNote": "Three more review findings are fixed and re-run; three new scan hits wait for approval.",
    "issues": [
     {
      "n": 636,
@@ -584,7 +584,7 @@
     "1 agent running"
    ],
    "state": "fixing",
-   "note": "Seven review findings are fixed and re-run; four new scan hits wait for approval.",
+   "note": "Three more review findings are fixed and re-run; three new scan hits wait for approval.",
    "round": "1 agent running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
