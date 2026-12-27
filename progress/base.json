@@ -548,7 +548,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "All fixes reviewed and pushed. Running the month replay and example posts, then handing to Base. Ready about 9 PM",
+   "stageNote": "Reviews done; replay and example posts, then merge",
    "issues": [
     {
      "n": 636,
@@ -564,8 +564,7 @@
     "replay"
    ],
    "state": "signoff",
-   "note": "All fixes reviewed and pushed. Running the month replay and example posts, then handing to Base. Ready about 9 PM",
-   "round": "replay",
+   "note": "Reviews done; replay and example posts, then merge",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
    "badge": "636",
@@ -575,12 +574,12 @@
      "note": "Signed off and backed up; sent to Base"
     },
     "S2+S4 One post per problem, quiet channel": {
-     "s": "fixing",
-     "note": "Joined into the last alerts change; ready about 9 PM"
+     "s": "signoff",
+     "note": "In the release branch; merges about 9 PM"
     },
     "Board list": {
-     "s": "fixing",
-     "note": "Joined into the last alerts change; ready about 9 PM"
+     "s": "signoff",
+     "note": "In the release branch; merges about 9 PM"
     },
     "S3 Effect and cause": {
      "s": "merged",
@@ -603,16 +602,16 @@
      "note": "Signed off; waits for the final join"
     },
     "S8 Routes, shared accounts, other bots": {
-     "s": "fixing",
-     "note": "Joined into the last alerts change; ready about 9 PM"
+     "s": "signoff",
+     "note": "In the release branch; merges about 9 PM"
     },
     "S9 It corrects itself": {
      "s": "merged",
      "note": "Signed off; being joined"
     },
     "Line-count fix": {
-     "s": "fixing",
-     "note": "Joined into the last alerts change; ready about 9 PM"
+     "s": "merged",
+     "note": "In main"
     }
    },
    "step": 3,
