@@ -42,7 +42,6 @@ Last update: 27/12/2026, 6:38 AM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 219 | 676 | Base | With fewer agents, learning (#676) finishes about 9 PM, after the 6-7 PM code freeze. Should 0.3.45 go without it? | Release without it; #676 goes in the next release | Base | 0.3.45 release time | *Release without #676 // Wait for #676 // Give #676 a second agent |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -320,6 +319,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:16 AM | agent cap | "'ok can you put some of the agents in queue because usage limits are being used too fast' (page 80234661, 27/12)" | Total 8 agents; replaces 'run whatever can run now'. Alerts module (#636) first in the queue. |
 | 27/12, 6:38 AM | checkout-tag-2 (question 221) | "I choose: A: tag when orders drop" | His answer on the page, sent to Base |
 | 27/12, 6:38 AM | 221 checkout tag | "'I choose: A: tag when orders drop' (page 57da4510, 27/12)" | Alert posts at once without a whole-channel tag; tag only when orders drop. |
+| 27/12, 6:38 AM | 676 (question 219) | "I choose: Wait for #676" | His answer on the page, sent to Base |
+| 27/12, 6:38 AM | 219 release and #676 | "'I choose: Wait for #676' (page 2604fdb9, 27/12)" | 0.3.45 includes #676; agent caps stay. |
 
 Answers I gave (my reading, not his words):
 
@@ -517,6 +518,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:29 AM | Base | #653 merged; alerts tag question | #653 (whole conversation learning) is in main 6:27 AM. One alerts question waits. |
 | 27/12, 6:29 AM | Base | Question 220 corrected | Base fixed one sentence. (Withdrawn: question 220.) |
 | 27/12, 6:38 AM | Base | 221 answered | A. Sent to Base. |
+| 27/12, 6:38 AM | Base | 219 answered | 0.3.45 waits for #676. Ready about 11 PM (estimate). |
 
 ## Heavy jobs
 
