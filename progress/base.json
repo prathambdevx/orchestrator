@@ -1303,20 +1303,21 @@
    "name": "A dead Slack link no longer fails every button (#712)",
    "branch": "#712",
    "level": "L2",
-   "active": false,
-   "state": "planning",
-   "stage": "Plan",
-   "note": "Waiting for Darzi to build it first",
-   "stageNote": "Waiting for Darzi to build it first",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "the secret reads are being fixed; the link fix comes from Darzi",
+   "stageNote": "the secret reads are being fixed; the link fix comes from Darzi",
    "issues": [
     {
      "n": 712,
      "t": "Notice a dead link and reconnect",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-28T01:30:00+05:30"
   }
  ],
  "eta": "Ready for your 'release' about 7:00-8:00 AM on 28/12 (estimate)",
