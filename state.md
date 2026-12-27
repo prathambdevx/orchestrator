@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:07 AM IST.
+Last update: 28/12/2026, 3:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -361,6 +361,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:40 AM | speed | "'finish this faster without comprosming any feature or quality' (page, 28/12 1:29 AM)" | Run everything independent side by side; no scope or check is dropped. |
 | 28/12, 3:06 AM | 7d2-section (question 238) | "I choose: A: one small fix round" | His answer on the page, sent to Base Runs |
 | 28/12, 3:07 AM | 7d2 section rules | "'A: one small fix round' (page answer to 238, 28/12, sent to Base Runs)" | Save the new value or change nothing; removing whole sections waits for the next release. |
+| 28/12, 3:58 AM | #691 build now | "'fix this bug, people in cahnnel should always be tagged corrently, and agent should automatically be able to read people in channel ... without someone having to manually give agent a list of slack ids' (page, 28/12)" | Base builds #691 now. Whether it is in 0.3.45 is still to be decided. |
 
 Answers I gave (my reading, not his words):
 
@@ -641,6 +642,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:16 AM | Base | #676 part 4: release without it? | Part 1 in main (bc4b46850). Part 2 ~3 AM, part 3 ~4:15, part 4 7:30 AM at the earliest. |
 | 28/12, 1:40 AM | Base | Finish faster, fresh ETAs | Sent to Base, Base Keep, Base Runs. All page ETAs are ahead of now at 1:40 AM. |
 | 28/12, 3:07 AM | Base | 7d2: option A chosen | Page answer 238 went to Base Runs at about 3:07 AM, well before 5:30. |
+| 28/12, 3:58 AM | Base | #691 tagging: build now | Sent to Base about 4 AM; estimate asked. Release not held unless he says. |
 
 ## Heavy jobs
 
