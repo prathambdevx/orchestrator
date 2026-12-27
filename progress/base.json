@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "27/12, 8:22 PM IST",
- "release": "One release, after all of smart alerts. Ready for your 'release' about 8:30 AM IST on 28/12 (estimate).",
+ "release": "One release, after all of smart alerts. Ready for your 'release' about 6:00 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
   "Build",
@@ -417,7 +417,8 @@
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "waiting",
-     "note": "Waiting for 4b (same files)"
+     "note": "Waiting for 4b; starts about 10 PM",
+     "etaAt": "2026-12-28T02:30:00+05:30"
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
@@ -1199,8 +1200,8 @@
    "active": false,
    "state": "planning",
    "stage": "Plan",
-   "note": "Waiting: starts about 11 PM",
-   "stageNote": "Waiting: starts about 11 PM",
+   "note": "Waiting for #676 part 1 (same files); in main about 2 AM",
+   "stageNote": "Waiting for #676 part 1 (same files); in main about 2 AM",
    "issues": [
     {
      "n": 692,
@@ -1214,7 +1215,8 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-28T02:00:00+05:30"
   },
   {
    "id": "heic",
@@ -1257,7 +1259,7 @@
    "confidence": []
   }
  ],
- "eta": "Ready for your 'release' about 8:30 AM on 28/12 (estimate)",
+ "eta": "Ready for your 'release' about 6:00 AM on 28/12 (estimate)",
  "released": [
   {
    "id": "578",
@@ -1980,7 +1982,7 @@
    "etaAt": "2026-12-25T06:30:00+05:30"
   }
  ],
- "etaAt": "2026-12-28T08:30:00+05:30",
+ "etaAt": "2026-12-28T06:00:00+05:30",
  "later": [
   {
    "id": "601",
