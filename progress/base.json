@@ -1148,24 +1148,24 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Security review: a plan could lose its approval click; that rule is rebuilt. Part 1 of 4 at about 9:30 PM",
-   "stageNote": "Security review: a plan could lose its approval click; that rule is rebuilt. Part 1 of 4 at about 9:30 PM",
+   "stage": "Build",
+   "state": "building",
+   "note": "Three agents: part 1 finishes its security fixes, part 2 (teaching) and part 3 (notes) are built beside it",
+   "stageNote": "Three agents: part 1 finishes its security fixes, part 2 (teaching) and part 3 (notes) are built beside it",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
     "part 1, security"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T02:30:00+05:30",
-   "step": 5,
-   "stepState": "fixing",
+   "etaAt": "2026-12-28T00:30:00+05:30",
+   "step": 3,
+   "stepState": "building",
    "round": "part 1, security"
   },
   {
