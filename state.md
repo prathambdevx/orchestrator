@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 4:10 AM IST.
+Last update: 28/12/2026, 4:21 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -646,6 +646,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:58 AM | Base | #691 tagging: build now | Sent to Base about 4 AM; estimate asked. Release not held unless he says. |
 | 28/12, 4:01 AM | Base | #691 estimate 6:45 AM | Built with #706 in one branch; in main about 6:45 AM. Release about 9 AM; not held for it. 693, part 5, card work, #676 part 3 merged. |
 | 28/12, 4:10 AM | Base | Release waits for #676 part 4 | His page answer went to Base Keep. Part 4 not before 10:30 AM; AWS sign-in ends 8:31 AM, so one more approval. |
+| 28/12, 4:21 AM | Base | 7d1 merging; new high bug #730 | #730 (older than this release): words of an unapproved newer plan can be sent. Fix started, in main ~7 AM. Release still ~11:30 AM. |
 
 ## Heavy jobs
 
