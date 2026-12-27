@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:42 AM IST",
+ "updated": "27/12, 5:43 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -1131,12 +1131,12 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Sent sheets are saved and run again; now joining the newest main",
-   "stageNote": "Sent sheets are saved and run again; now joining the newest main",
+   "note": "The code is committed, older sheets included; the simulated run is next",
+   "stageNote": "The code is committed, older sheets included; the simulated run is next",
    "issues": [],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-27T08:00:00+05:30",
+   "etaAt": "2026-12-27T09:30:00+05:30",
    "step": 3,
    "stepState": "building"
   },
