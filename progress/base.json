@@ -1174,15 +1174,15 @@
    "branch": "#693",
    "level": "L3",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "final check found 6 points; now three simple rules in place of the word lists",
-   "stageNote": "final check found 6 points; now three simple rules in place of the word lists",
+   "note": "Final check found points; rules made simpler",
+   "stageNote": "Final check found points; rules made simpler",
    "issues": [
     {
      "n": 693,
      "t": "Own links allowed in replies, and opened when sent",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
