@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 5:40 PM IST",
+ "updated": "27/12, 5:42 PM IST",
  "release": "One release, after all of smart alerts. Ready for your 'release' about 7:30 AM IST on 28/12 (estimate).",
  "stages": [
   "Plan",
@@ -566,7 +566,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "One post per source is committed; next the case ids, names in titles and the jump message",
+   "stageNote": "Case ids done; now titles that quote log text, and the jump message",
    "issues": [
     {
      "n": 636,
@@ -582,7 +582,7 @@
     "last fixes"
    ],
    "state": "building",
-   "note": "One post per source is committed; next the case ids, names in titles and the jump message",
+   "note": "Case ids done; now titles that quote log text, and the jump message",
    "round": "last fixes",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T21:00:00+05:30",
@@ -633,7 +633,7 @@
      "note": "In main since this afternoon"
     }
    },
-   "step": 2,
+   "step": 3,
    "stepState": "building"
   },
   {
