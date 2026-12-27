@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:38 PM IST",
+ "updated": "27/12, 12:41 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -566,25 +566,25 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Everything joined; one fresh review of the whole module. About 27/12 11 PM",
+   "stage": "Review",
+   "stageNote": "Pairing rule fix + 30-day replay side by side. About 27/12 6 PM",
    "issues": [
     {
      "n": 636,
      "num": 636,
      "t": "Smart alerts (#636)",
      "title": "Smart alerts (#636)",
-     "s": "signoff",
+     "s": "fixing",
      "url": "https://github.com/devx-commerce/companyOS-base/issues/636"
     }
    ],
    "confidence": [],
    "reviews": [
-    "1 agent running"
+    "2 agents running"
    ],
-   "state": "signoff",
-   "note": "Everything joined; one fresh review of the whole module. About 27/12 11 PM",
-   "round": "1 agent running",
+   "state": "fixing",
+   "note": "Pairing rule fix + 30-day replay side by side. About 27/12 6 PM",
+   "round": "2 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
    "badge": "636",
