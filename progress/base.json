@@ -1150,8 +1150,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Rebuilding one rule after a security finding; part 1 about 9:30 PM",
-   "stageNote": "Rebuilding one rule after a security finding; part 1 about 9:30 PM",
+   "note": "Security review: a plan could lose its approval click; that rule is rebuilt. Part 1 of 4 at about 9:30 PM",
+   "stageNote": "Security review: a plan could lose its approval click; that rule is rebuilt. Part 1 of 4 at about 9:30 PM",
    "issues": [
     {
      "n": 676,
@@ -1159,11 +1159,14 @@
      "s": "fixing"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "part 1, security"
+   ],
    "confidence": [],
    "etaAt": "2026-12-28T02:30:00+05:30",
    "step": 5,
-   "stepState": "fixing"
+   "stepState": "fixing",
+   "round": "part 1, security"
   },
   {
    "id": "lost-db",
