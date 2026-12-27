@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:32 AM IST.
+Last update: 28/12/2026, 1:16 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,6 +45,7 @@ Last update: 28/12/2026, 12:32 AM IST.
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 238 | 7d2-section | Base | 7d2: for a rule written as a section, 'that rule is wrong, it is 7 days now' removes the old rule and loses the 7 days. A: one small fix, save the new value or change nothing (removing whole sections waits for the next release). B: full section support now, much longer. C: leave 7d2 out. | A: one small fix round | Base Runs | 7d2 and so the release | *A: one small fix round // B: full section support // C: leave 7d2 out |
+| 239 | 676-part4 | Base | #676 part 4 (learning from finished tickets) cannot be ready before 7:30 AM: it must first be tested on 20 to 25 real past tickets. Release 0.3.45 with parts 1 to 3 (finished tickets keep learning as they do today) and let part 4 follow, or wait for part 4? | Release with parts 1 to 3; part 4 follows | Base Keep | the 0.3.45 release time | *Release with parts 1 to 3 // Wait for part 4 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -635,6 +636,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 11:48 PM | Base | Alerts in main; AWS sign-in ended | #636 closed (b9141fd65). Tests wait for his approval (code LNNL-KFJK, ~10 min). Release about 8 AM if back by 12:15 AM. |
 | 28/12, 12:31 AM | Base | Continue all agents, AWS page open | 12:31 AM. Usage 5-hour 100% until 1:10 AM, weekly 73%. |
 | 28/12, 12:32 AM | Base | 7d2: needs his choice | Sign-off found a second fault: changing a section rule loses the new value. 7d2 stopped. |
+| 28/12, 1:16 AM | Base | #676 part 4: release without it? | Part 1 in main (bc4b46850). Part 2 ~3 AM, part 3 ~4:15, part 4 7:30 AM at the earliest. |
 
 ## Heavy jobs
 
