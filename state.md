@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 6:53 AM IST.
+Last update: 27/12/2026, 6:54 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -322,6 +322,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 6:38 AM | 676 (question 219) | "I choose: Wait for #676" | His answer on the page, sent to Base |
 | 27/12, 6:38 AM | 219 release and #676 | "'I choose: Wait for #676' (page 2604fdb9, 27/12)" | 0.3.45 includes #676; agent caps stay. |
 | 27/12, 6:53 AM | 223 app error posts | "'yes add it now but i want too understand from where would be get this information that we missed' (page 5db4b262, 27/12)" | Smart alerts also posts money/order errors that a client's app posts to its own Slack channel; in 0.3.45. |
+| 27/12, 6:54 AM | app error source | "'my ques is from which source is that info coming from so our agent should use that source not channel so it works correctly for all clients' (page 9aaa9f14, 27/12)" | Do not build channel reading for this; use the source data. |
 
 Answers I gave (my reading, not his words):
 
@@ -525,6 +526,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 6:52 AM | Base | Question 222 time corrected | Release time was wrong in 222; reposted. (Withdrawn: question 222.) |
 | 27/12, 6:53 AM | Base | 223: add the app-posts fix now | His yes came as a page message. Sent to Base Alerts. Release about midnight (estimate). (Withdrawn: question 223.) |
 | 27/12, 6:53 AM | Base | App-posts fix timing | Done about 11 AM; module still about 7 PM; release still about 11 PM. At rollout: invite the bot to the app's error channel and set it to watched (TWT's watched list in the brain bundle is empty). |
+| 27/12, 6:54 AM | Base | App-posts fix on hold | He wants the agent to use the underlying source, not the Slack channel. Base Alerts is finding the source. |
 
 ## Heavy jobs
 
