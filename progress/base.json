@@ -1187,8 +1187,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "The client's own sites: links stay in replies and can be opened",
-   "stageNote": "The client's own sites: links stay in replies and can be opened",
+   "note": "Being built",
+   "stageNote": "Being built",
    "issues": [
     {
      "n": 693,
