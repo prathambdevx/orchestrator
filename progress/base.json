@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 3:53 AM IST",
+ "updated": "28/12, 3:55 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3 (question 239); with part 4, well after 10:30 AM. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -421,11 +421,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "signoff",
-     "note": "Option A is signed off; one small gap is closed and the newest main is joined",
-     "etaAt": "2026-12-28T05:15:00+05:30"
+     "note": "signed off; now the join with main and its check",
+     "etaAt": "2026-12-28T05:45:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T05:15:00+05:30"
+   "etaAt": "2026-12-28T05:45:00+05:30"
   },
   {
    "id": "teach-without-learn",
