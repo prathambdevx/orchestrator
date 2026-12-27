@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "27/12, 4:44 PM IST",
+ "updated": "27/12, 4:59 PM IST",
  "release": "Three fixes in work, everything else is live. End times are estimates",
  "stages": [
   "Plan",
@@ -630,8 +630,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "Live 4:39 PM, database on 4:40 PM; posting the 2 cards now",
-   "stageNote": "Live 4:39 PM, database on 4:40 PM; posting the 2 cards now",
+   "note": "Live. Both approval cards are in #bsc-devs, old messages deleted",
+   "stageNote": "Live. Both approval cards are in #bsc-devs, old messages deleted",
    "issues": [
     {
      "n": 0,
