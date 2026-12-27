@@ -435,7 +435,7 @@
     "7d1 How it talks": {
      "id": "settings-7d1",
      "s": "building",
-     "note": "Code is read; writing the scenarios and tests",
+     "note": "Code is written and its tests pass; next the simulated run",
      "etaAt": "2026-12-27T14:45:00+05:30"
     },
     "7d2 Take back a lesson": {
