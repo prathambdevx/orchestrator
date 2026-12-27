@@ -1328,8 +1328,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Tags first, in main about 5:45 AM; first-name fix follows",
-   "stageNote": "Tags first, in main about 5:45 AM; first-name fix follows",
+   "note": "Step 1 (tag everyone) about 5:45; step 2 (save ids, #706) about 7:15",
+   "stageNote": "Step 1 (tag everyone) about 5:45; step 2 (save ids, #706) about 7:15",
    "issues": [
     {
      "n": 691,
@@ -1346,7 +1346,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T05:45:00+05:30"
+   "etaAt": "2026-12-28T07:15:00+05:30"
   }
  ],
  "eta": "About 11:30 AM on 28/12 (estimate)",
