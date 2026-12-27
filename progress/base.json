@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:56 PM IST",
+ "updated": "27/12, 1:01 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -417,7 +417,7 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "Stop, start and move work in the simulated run; adding forward and screenshot",
+     "note": "All ways to point at a post pass the simulated run; checking the reading with the real model",
      "etaAt": "2026-12-27T15:00:00+05:30"
     },
     "7a First message": {
