@@ -1129,8 +1129,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Parts 1 to 3 are in main; the release waits for part 4: last fixes, then 24 real tickets the new way",
-   "stageNote": "Parts 1 to 3 are in main; the release waits for part 4: last fixes, then 24 real tickets the new way",
+   "note": "parts 1 to 3 are in main; part 4 joins this release after its comparison",
+   "stageNote": "parts 1 to 3 are in main; part 4 joins this release after its comparison",
    "issues": [
     {
      "n": 676,
@@ -1142,7 +1142,7 @@
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T08:30:00+05:30",
+   "etaAt": "2026-12-28T09:00:00+05:30",
    "step": 4,
    "stepState": "fixing",
    "round": "part 1 merged"
