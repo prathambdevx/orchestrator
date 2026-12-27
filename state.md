@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 1:04 PM IST.
+Last update: 27/12/2026, 1:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -42,7 +42,6 @@ Last update: 27/12/2026, 1:04 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 227 | shopify-actions | Darzi | Should Darzi also get two Shopify actions (change a gift card's recipient, merge two customers), so those requests get approval cards too? | Later: finish the database cards first | Darzi | Nothing until you answer | *Later // Yes, build now // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -330,6 +329,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 12:43 PM | usage threshold | "'if limit reaches 60% slow down again' (page 486d519d, 27/12)" | When the 5-hour or weekly usage reaches 60%: Base 1, Base Alerts 1, Base Keep 1, Base Runs 0, Darzi 0. |
 | 27/12, 12:57 PM | 225 BSC platform cards | "page d89edee2, 27/12: no masking; same card as the approval channel; edit existing card-less messages in #bsc-devs; read and read-write logins 'just like we do for enigma'" | Darzi builds; prod access is confirmed in the Darzi window. |
 | 27/12, 1:00 PM | 226 unmasked in #bsc-devs | "'even if soemone isnt a developer in that channel its fine because its our internal team so dont worry about it' (page a9a547d2, 27/12)" | Approval cards in #bsc-devs show customer details unmasked. |
+| 27/12, 1:05 PM | 227 Shopify approval cards | "'even if something is shopify work it should send an approval card, just like it does for enigma, bsc platform should also be connected to shoify' (page 7dc1b1f9, 27/12)" | Darzi builds Shopify actions with approval cards. |
 
 Answers I gave (my reading, not his words):
 
@@ -549,6 +549,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 12:59 PM | Darzi | #bsc-devs has non-developers | 13 people incl. QA, AI evaluation, performance. No existing messages to edit. Builder started; connection off until his yes in Darzi. |
 | 27/12, 1:00 PM | Darzi | 226: cards stay unmasked | Sent to Darzi. (Withdrawn: question 226.) |
 | 27/12, 1:04 PM | Darzi | Card preview; 0 existing messages become cards | Gift card and customer merge are Shopify changes. Read login to BSC platform made and tested (his yes in Darzi). Old 3-star review alert ticket still not applied. |
+| 27/12, 1:05 PM | Darzi | 227: Shopify changes get cards too | Sent to Darzi. Shopify write access still needs his yes in the Darzi window. (Withdrawn: question 227.) |
 
 ## Heavy jobs
 
