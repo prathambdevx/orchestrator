@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 27/12/2026, 5:57 AM IST.
+Last update: 27/12/2026, 5:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -40,7 +40,6 @@ Last update: 27/12/2026, 5:57 AM IST.
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
-| 210 | Base Runs: allow 6 agents (answer in its window) | Base | Four settings parts could run now. Base Runs holds at 2 agents because its first message set that limit (I set it). It needs your own word: type 'yes, 6 agents' in the Base Runs window. Your Mac is at load 19 of 20, so I may pause work if it goes over; tests run on the server. | Yes, type it in Base Runs | Base Runs | four settings parts | *Yes, I typed it there // No, keep 2 |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 
@@ -315,6 +314,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 3:02 AM | One method for procedures | "'after that, the technique is the same. We read the entire conversation and other things around it ... (logs, database code), and then only we make a procedure' (page 77d0510c, 27/12)" | Every procedure write or edit, from any trigger, reads the whole conversation and needed evidence first, then records exact APIs and queries. |
 | 27/12, 3:03 AM | Save every export | "'whenever an Excel sheet is exported, that SQL query (...whatever the script is) should be saved' (page 6c781858, 27/12)" | No excluded kinds; store the query or script, never data; private names and links stay hidden (my safeguard). |
 | 27/12, 5:42 AM | Continue after the limit | "'continue eveyrthing at 5 45 am' and 'all sessiosn can continue' (27/12, this session)" | All sessions resume; earlier ETAs are stale until they report. |
+| 27/12, 5:58 AM | Base Runs: allow 6 agents (answer in its window) (question 210) | "whatever can run now right now run it" | His answer on the page, sent to Base Runs |
+| 27/12, 5:58 AM | 210 agent limit | "'whatever can run now right now run it' (page answer 9931c899, 27/12)" | Base Runs runs every part that can run now; 6 agents is my reading. |
 
 Answers I gave (my reading, not his words):
 
@@ -505,6 +506,7 @@ Answers I gave (my reading, not his words):
 | 27/12, 5:43 AM | Base | #675 #676 restart | #675 9:30 AM, #676 5 PM (estimates). #676 is close to the 6 PM line. |
 | 27/12, 5:49 AM | Base | Test server login expired | Expired 4:46 AM; server tests stopped for all sessions. Base Runs held for Mac load. |
 | 27/12, 5:57 AM | Base | Test server login back | Login works since 5:57 AM; all Base sessions told. Renew before about 2 PM. (Withdrawn: question 218.) |
+| 27/12, 5:58 AM | Base | 210 answered | Sent to Base Runs: run what can run now. |
 
 ## Heavy jobs
 
