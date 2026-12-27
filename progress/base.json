@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 3:53 AM IST",
+ "updated": "27/12, 5:42 AM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -568,7 +568,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base reviewing slices 1-3; fixing its post colour, double posts and titles; fixing S8 and S9",
+   "stageNote": "Restarted after usage limit 5:45 AM; fixing S8, S9 and Base's review points; all about 6 PM",
    "issues": [
     {
      "n": 636,
@@ -584,7 +584,7 @@
     "3 agents running"
    ],
    "state": "fixing",
-   "note": "Base reviewing slices 1-3; fixing its post colour, double posts and titles; fixing S8 and S9",
+   "note": "Restarted after usage limit 5:45 AM; fixing S8, S9 and Base's review points; all about 6 PM",
    "round": "3 agents running",
    "title": "Smart alerts (#636)",
    "etaAt": "2026-12-27T18:00:00+05:30",
@@ -596,7 +596,7 @@
     },
     "S2+S4 One post per problem, quiet channel": {
      "s": "fixing",
-     "note": "Fixing colour, double posts and titles. About 27/12 7:30 AM"
+     "note": "Fixing colour, double posts and titles. About 27/12 8 AM"
     },
     "Board list": {
      "s": "review",
@@ -624,11 +624,11 @@
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "fixing",
-     "note": "Review found false channel tags; one last fix. About 27/12 6 AM"
+     "note": "Last narrow fix. About 27/12 7:30 AM"
     },
     "S9 It corrects itself": {
-     "s": "signoff",
-     "note": "Fixed; final sign-off. About 27/12 4:30 AM"
+     "s": "fixing",
+     "note": "One last fix. About 27/12 6:30 AM"
     },
     "Line-count fix": {
      "s": "signed",
