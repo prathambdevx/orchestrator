@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "27/12, 12:13 PM IST",
+ "updated": "27/12, 12:19 PM IST",
  "release": "One release, after all of smart alerts is done (his call): about 6 PM on 27/12. Your 'release' word comes once everything is in main. Times are estimates.",
  "stages": [
   "Plan",
@@ -374,8 +374,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "3 of 10 parts in main, 5 being worked on, 2 waiting",
-   "stageNote": "3 of 10 parts in main, 5 being worked on, 2 waiting",
+   "note": "4 of 10 parts in main, 4 being worked on, 2 waiting",
+   "stageNote": "4 of 10 parts in main, 4 being worked on, 2 waiting",
    "issues": [
     {
      "n": "new",
@@ -411,9 +411,8 @@
     },
     "7c Corrections": {
      "id": "settings-7c",
-     "s": "signoff",
-     "note": "Sign-off found one fault (a post that asked two people); fixed, the fix is being checked",
-     "etaAt": "2026-12-27T13:00:00+05:30"
+     "s": "merged",
+     "note": "In main: show the agent its own message and say what was wrong"
     },
     "4b Stop or move a post": {
      "id": "settings-4b",
