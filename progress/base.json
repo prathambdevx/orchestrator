@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:16 AM IST",
+ "updated": "28/12, 1:21 AM IST",
  "release": "One release, after all of smart alerts. About 9:00 AM with #676 parts 1 to 3, about 12:00 PM if part 4 is in (question 239). 7d2 also waits (238). AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
@@ -1257,16 +1257,16 @@
    "name": "'Waiting for you' list: 10 shown, rest in the thread (#701)",
    "branch": "#701",
    "level": "L2",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "review clean; all checks run on the joined code, then the merge",
-   "stageNote": "review clean; all checks run on the joined code, then the merge",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "in main; #701 closed",
+   "stageNote": "in main; #701 closed",
    "issues": [
     {
      "n": 701,
      "t": "List vanishes past about 10 items; rest goes in replies",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1275,7 +1275,6 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T01:45:00+05:30",
    "round": "review clean"
   },
   {
