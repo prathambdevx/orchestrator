@@ -443,7 +443,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "building",
-     "note": "Started in the Base Runs window: take back a rule, who taught it",
+     "note": "Base Runs: worktree wt-setknown made from 49ea19264; the builder reads the code and writes the scenario matrix",
      "etaAt": "2026-12-27T12:00:00+05:30"
     }
    },
@@ -624,11 +624,11 @@
     },
     "S8 Routes, shared accounts, other bots": {
      "s": "fixing",
-     "note": "Fix in; waits for the test server login"
+     "note": "Fix in; testing, then one check. About 27/12 7:30 AM"
     },
     "S9 It corrects itself": {
      "s": "fixing",
-     "note": "Fixed; waits for the test server login"
+     "note": "Fixed; testing now. About 27/12 6:45 AM"
     },
     "Line-count fix": {
      "s": "signed",
