@@ -417,8 +417,8 @@
     "4b Stop or move a post": {
      "id": "settings-4b",
      "s": "building",
-     "note": "All ways to point at a post pass the simulated run; checking the reading with the real model",
-     "etaAt": "2026-12-27T15:00:00+05:30"
+     "note": "Paused: usage limit. Code and simulated cases done, last checks next",
+     "etaAt": "2026-12-27T18:30:00+05:30"
     },
     "7a First message": {
      "id": "settings-7a",
@@ -445,7 +445,7 @@
      "etaAt": "2026-12-27T11:30:00+05:30"
     }
    },
-   "etaAt": "2026-12-27T15:00:00+05:30",
+   "etaAt": "2026-12-27T18:30:00+05:30",
    "eta": "4:00 PM IST (estimate)"
   },
   {
