@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 4:56 AM IST",
+ "updated": "28/12, 11:01 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -722,6 +722,38 @@
    "stage": "Merged",
    "note": "Both fixes live; shorter restart since 1:37 AM",
    "stageNote": "Both fixes live; shorter restart since 1:37 AM",
+   "issues": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "strapi",
+   "name": "Website CMS (Strapi) changes with an approval card",
+   "branch": "feat/strapi",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Plan review and a local test copy of Strapi are running",
+   "stageNote": "Plan review and a local test copy of Strapi are running",
+   "issues": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "newer-plan-reply",
+   "name": "Darzi sends only the reply of the plan it ran",
+   "branch": "fix/newer-plan-reply",
+   "active": true,
+   "state": "building",
+   "stage": "Building",
+   "note": "",
+   "stageNote": "",
    "issues": [],
    "step": 1,
    "stepState": "building"
