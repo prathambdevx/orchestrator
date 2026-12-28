@@ -1449,25 +1449,25 @@
    "branch": "pulse-program",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "review 1 runs",
-   "stageNote": "review 1 runs",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "the last check runs",
+   "stageNote": "the last check runs",
    "issues": [
     {
      "n": 738,
      "t": "The released program never starts when Pulse is on",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "step": 3,
-   "stepState": "review",
+   "step": 4,
+   "stepState": "signoff",
    "round": "1",
-   "etaAt": "2026-12-28T14:15:00+05:30"
+   "etaAt": "2026-12-28T14:00:00+05:30"
   },
   {
    "id": "update-reason",
