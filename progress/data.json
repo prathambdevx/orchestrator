@@ -749,7 +749,7 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Fix check: 4 harmful (rare)"
+    "Sign-off fixes"
    ],
    "id": "newer-plan-reply",
    "name": "Darzi sends only the reply of the plan it ran",
@@ -757,12 +757,12 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Fix check: 4 rare faults in the new wait, being fixed; the fresh final check goes on",
-   "stageNote": "Fix check: 4 rare faults in the new wait, being fixed; the fresh final check goes on",
+   "note": "Sign-off: 2 harmful, rare; builder fixes them with the dragged-card case",
+   "stageNote": "Sign-off: 2 harmful, rare; builder fixes them with the dragged-card case",
    "issues": [],
    "step": 1,
    "stepState": "building",
-   "round": "Fix check: 4 harmful (rare)"
+   "round": "Sign-off fixes"
   }
  ],
  "later": [],
