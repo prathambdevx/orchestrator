@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:03 PM IST.
+Last update: 28/12/2026, 1:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -52,6 +52,8 @@ Last update: 28/12/2026, 1:03 PM IST.
 | 270 | disk-td-test | Darzi | The Mac disk is 96% full (9.4 GB free) and some test runs were refused today. 2,382 leftover test folders named td-test-* are older than 6 hours (about 48 GB together with newer ones, measured by a reviewer). Delete the old ones that no process has open? They hold only test data (3 were opened and checked). This cannot be undone. | Delete them | Darzi | test runs | *Delete td-test-* older than 6 hours, not open // Leave them |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 272 | port-test-cleanup | Darzi | Darzi's tests leave temp folders behind, which filled the disk. Base already fixed this in one test file. Copy that into Darzi now? You said to stop porting everything, so it has not started. One test-only file, one review, no Darzi restart. Without it the folders come back with every test run. | Copy it now | Darzi | the disk filling again | *Copy it now // Leave it on the port list |
+| 274 | post-issue-restock | Eshopbox | Post the restock dropdown issue to devx-commerce/BSC (draft 50)? With 'in progress' and a 'Picking this up.' comment; it tags @kartikjetani. | Post it | Eshopbox | the example issue | *Post it // Don't post |
+| 275 | post-issue-pickup | Eshopbox | Post the failed pickup issue to devx-commerce/BSC (draft 51)? As open; it tags @prathambdevx. | Post it | Eshopbox | the example issue | *Post it // Don't post |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -191,6 +193,150 @@ Last update: 28/12/2026, 1:03 PM IST.
 >
 > Jinang: you have read access to the Enigma repos here: https://bitbucket.org/bsctech/workspace/repositories/
 > Raj: please accept the Bitbucket invite in your e-mail first, then the same link works for you.
+
+### Draft 50, post-issue-restock (NOT sent)
+
+> **Title:** Refund and Exchange: stores cannot restock a delivered Eshopbox item at their own store
+>
+> **Labels:** `bug`, `severity: medium`
+>
+> ---
+>
+> Related: none.
+>
+> **In short:** A customer brings back an item that Eshopbox delivered, and the store raises a refund or an exchange in the CMS. The Restock list shows only Eshopbox, so the store cannot restock the garment in its own store, and the Factory is not offered either. The fix: for a delivered Eshopbox item with reverse pickup off, the Restock list shows the user's own stores, Factory and Eshopbox, with nothing preselected.
+>
+> ## Before
+> ```mermaid
+> flowchart LR
+>   A["Customer returns an Eshopbox item at the store"] --> B["Store opens Cancel/Refund or Exchange"]
+>   B --> C["Restock list: Eshopbox only"]
+>   C --> D["Store cannot restock it at its own store"]
+>   style D fill:#f8d7d5,stroke:#b3261e,color:#1f1e1b
+> ```
+>
+> ## After (suggested design)
+> ```mermaid
+> flowchart LR
+>   A["Customer returns an Eshopbox item at the store"] --> B["Store opens Cancel/Refund or Exchange<br/>reverse pickup off"]
+>   B --> C["Restock list: own stores, Factory, Eshopbox<br/>nothing preselected"]
+>   C --> D["Store restocks it in its own bin"]
+>   style D fill:#d8f0d8,stroke:#3f7a36,color:#1f1e1b
+> ```
+>
+> ## Before and after
+> **Before:** The backend already sends the user's own stores and the Factory as restock choices (`production-module` `services/ExchnageService.java:870-880`). For an Eshopbox line, the CMS replaces that list with the Eshopbox store only and preselects it (`bsc-admin` `logistics-module/modal/initiate-refund-modal/initiate-refund-modal.component.ts:107-111`, `logistics-module/modal/initiate-exchange-modal/initiate-exchange-modal.component.ts:137-141`, helper `fcRestockStore` in `all-order-module-new/fc-events-drawer/fc-events.util.ts:634`). A delivered Eshopbox refund with reverse pickup off also accepts only the reason "Garment at store", not "Garment at Factory" (`fcRefundReasonValid`, same helper file).
+>
+> **After:** For a delivered Eshopbox item (DELIVERED, DELIVERED_TO_STORE, AT_STORE) with reverse pickup off, both forms list the user's own stores, Factory and Eshopbox, with nothing preselected. With reverse pickup on, Eshopbox collects from the customer, so Eshopbox stays the only choice. Items at RTO, lost or any other status keep Eshopbox only, because the parcel is back at Eshopbox. "Garment at Factory" is accepted too. Items not shipped by Eshopbox, and shoes, do not change. The backend needs no change.
+>
+> ## Evidence
+> Steps to see it:
+> 1. Open a delivered item that Eshopbox shipped, in the CMS (all orders).
+> 2. Actions → Initiate Cancel / Refund, then turn reverse pickup off.
+> 3. The Restock list shows only "BSC ESHOPBOX". The Exchange form shows the same.
+>
+> - Raised by Nagendra on 28/12/2026 (#enigma-team, 9:42 AM IST, and a call at 12:07 PM IST). Mittal confirmed that stores cannot restock at their end.
+> - Week of 21/12 to 27/12/2026: 19 Eshopbox items returned at 11 stores went to Eshopbox, because Eshopbox was the only restock choice.
+>
+> ## Design
+> - `bsc-admin` `initiate-refund-modal.component.ts` and `initiate-exchange-modal.component.ts`: keep the backend list and add Eshopbox, only for a delivered Eshopbox line with reverse pickup off. With pickup on, or any other status, Eshopbox only, preselected.
+> - `fc-events.util.ts`: `fcRefundReasonValid` also accepts AT_FACTORY. `refundRestockByRule` applies the reason rules to Eshopbox lines, and keeps Eshopbox only for "Garment at store".
+> - Exchange: choosing Factory says the store ships the item to the Factory. A re-save of an exchange that already has a store keeps that store only, so the line cannot get stuck.
+> - Tests: 232 specs in the 3 files. 24 fail on the old code (20 of them are new tests for this change) and pass on the fix, except 4 that also fail on master today.
+>
+> ## Results
+> | Case | Before: correct % | After: correct % |
+> |---|---|---|
+> | Delivered Eshopbox item, pickup off: own stores and Factory offered | 0% | 100% (specs) |
+> | Pickup on, or RTO/LOST item: Eshopbox only | 100% | 100% (specs) |
+> | Items not shipped by Eshopbox: unchanged | 100% | 100% (specs) |
+>
+> ## Status of the fix
+> - Branch `fix/fc-restock-own-store` (bsc-admin): one Opus review, the fixes for its findings, and a fresh sign-off, CLEAN.
+> - Staging: PR #3923, merged 28/12/2026 at 12:49 PM IST. The UAT CMS build with the change is live.
+> - UAT click-through test: pending.
+> - Prod: after the UAT test passes.
+>
+> ## Not verified
+> - A real backend save on UAT of an Eshopbox refund and exchange restocked at an own store (the UAT test above).
+> - RECEIVED_AT_STORE items still show Eshopbox only.
+>
+> ## Open questions
+> | Question | Who decides | Suggestion |
+> |---|---|---|
+> | A delivered Eshopbox item still opens with reverse pickup on. Should it open with pickup off when the store raises it? | Pratham, Nagendra | Keep pickup on for now. Staff switch it off when the customer is at the store. |
+>
+> cc @kartikjetani
+
+### Draft 51, post-issue-pickup (NOT sent)
+
+> **Title:** Restock: a failed Eshopbox return pickup blocks the store and Factory restock for good
+>
+> **Labels:** `bug`, `severity: medium`
+>
+> ---
+>
+> Related: #<first issue> (same area: restock of Eshopbox items), or none.
+>
+> **In short:** A customer returns an item that Eshopbox shipped, and Enigma books an Eshopbox return pickup. When that pickup fails, the garment often reaches a BSC store or the Factory another way. But Enigma still treats the failed pickup as live, so it refuses every restock of that item, and the refund waits. The fix: when the latest Eshopbox update for the pickup is "pickup failed", let the restock go through, and cancel the pickup at Eshopbox first.
+>
+> ## Before
+> ```mermaid
+> flowchart LR
+>   A["Eshopbox return pickup booked"] --> B["Eshopbox: pickup failed<br/>Enigma only logs it"]
+>   B --> C["Garment reaches the Factory or a store"]
+>   C --> D["Staff press Restock"]
+>   D --> E["Refused: This return goes to Eshopbox<br/>refund stuck"]
+>   style E fill:#f8d7d5,stroke:#b3261e,color:#1f1e1b
+> ```
+>
+> ## After (suggested design)
+> ```mermaid
+> flowchart LR
+>   A["Eshopbox return pickup booked"] --> B["Eshopbox: pickup failed"]
+>   B --> C["Garment reaches the Factory or a store"]
+>   C --> D["Staff press Restock"]
+>   D --> E["Enigma cancels the failed pickup at Eshopbox"]
+>   E --> F["Restock done<br/>refund starts"]
+>   style F fill:#d8f0d8,stroke:#3f7a36,color:#1f1e1b
+> ```
+>
+> ## Before and after
+> **Before:** Eshopbox sends `pickup_failed` as a return update. Enigma only logs it (`production-module` `fulfilment/events/ReturnEventHandler.java:1138-1152`, "Return status … logged only"). The shipment stays `CREATED`. The restock check `eshopboxReturnOf` treats any reverse Eshopbox shipment as live unless its status is `CANCELLED`, `REBOOKED` or `PICKUP_FAILED`, or the courier says RTO or lost (`services/ShipheroService.java:946-978`). So `doManualRestock` refuses with "This return goes to Eshopbox (AWB …)" or "Eshopbox collects this garment from the store" (`services/ShipheroService.java:1052-1061`). Nothing ever closes the failed pickup, so the item can never be restocked.
+>
+> **After:** When staff restock an item whose Eshopbox pickup's latest update is "pickup failed", Enigma first cancels that pickup at Eshopbox (the same call as the CMS "Cancel pickup" button), then restocks. If Eshopbox refuses the cancel, Enigma keeps refusing the restock and shows Eshopbox's reason. A pickup that is still on its way (out for pickup, picked up, in transit) keeps blocking the restock, as today.
+>
+> ## Evidence
+> Steps to see it:
+> 1. Raise a refund with a return pickup on an item that Eshopbox shipped.
+> 2. Eshopbox fails the pickup, for example because the customer is not reachable. The garment then reaches the Factory.
+> 3. Factory staff restock it on the Restock page. Enigma refuses with "This return goes to Eshopbox (AWB …)".
+>
+> Prod, week of 21/12 to 27/12/2026 (prod logs and DB, read only):
+> - 7 items were refused at restock. In 6 of them the Eshopbox pickup had failed, from 1 to 5 times, and the garment was already at the Factory. All 6 restock tries were made in Factory bins.
+> - The pickups were booked between 03/12 and 26/12. Two items had been stuck for more than 2 weeks: IND-467464 and IND-467995.
+> - On 28/12/2026 (12:00 PM IST) 5 of the 6 pickups were cancelled by hand through the CMS "Cancel pickup" call, so they can be restocked now.
+> - Eshopbox refused the 6th cancel (IND-473345) with "Cannot locate recovery method". It stays blocked until Eshopbox cancels it on their side.
+>
+> ## Design
+> - `production-module` `services/ShipheroService.java` (`doManualRestock`, `eshopboxReturnOf`): treat a pickup whose latest Eshopbox return update is `PICKUP_FAILED` as cancellable. Cancel it at Eshopbox with the existing cancel path (`LogisticsServiceV2.cancelAwb`), then restock. If Eshopbox refuses, keep today's refusal and add Eshopbox's reason to it.
+> - Do not mark the shipment dead on the first `pickup_failed` event. Eshopbox retries the pickup (out for pickup comes again after a failure), so only the restock should trigger the cancel.
+> - Tests:
+>   1. A restock with the latest update `PICKUP_FAILED` cancels the pickup and restocks. This fails on today's code.
+>   2. A restock while the parcel is out for pickup or in transit is still refused.
+>   3. If Eshopbox refuses the cancel, the restock is refused with Eshopbox's reason.
+>
+> ## Not verified
+> - How often Eshopbox picks up later, after a failed pickup, when the garment is already with BSC. If that happens, it could lead to a double handover.
+> - Why Eshopbox refuses some cancels ("Cannot locate recovery method").
+>
+> ## Open questions
+> | Question | Who decides | Suggestion |
+> |---|---|---|
+> | Should the store or Factory see the "pickup failed" state before they restock? | Pratham | Yes: show it in the restock row so staff know why the pickup is cancelled. |
+> | After how many failed pickups should Enigma stop waiting for Eshopbox? | Pratham with Eshopbox | Only cancel on a restock; no timer for now. |
+>
+> cc @prathambdevx
 
 ## Decisions log
 
@@ -837,6 +983,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:54 PM | Darzi | Stop test folders piling up | Base already fixed it (#105); Darzi lacks the fix. |
 | 28/12, 1:03 PM | Darzi | Skill: requirements added | Skill and file updated; DM copy not yet. |
 | 28/12, 1:03 PM | Darzi | DM update: yes | Darzi replaces the file. (Withdrawn: question 273.) |
+| 28/12, 1:06 PM | Eshopbox | Two example issues drafted | Not posted. Both checked against prod code by Eshopbox. |
 
 ## Heavy jobs
 
