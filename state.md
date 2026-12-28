@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 2:20 PM IST.
+Last update: 28/12/2026, 2:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -674,6 +674,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 2:13 PM | GitHub issue flow: requirement | "it should never built directly it should build a plan, show the plan in comment itself then when someone says yes it should go ahead" | Darzi never builds a requirement directly: plan in the issue comment first, build after a yes. |
 | 28/12, 2:13 PM | GitHub issue flow: staging merge | "I choose: A person merges" | In the issue flow a person merges the Enigma staging PR; the Slack flow is unchanged. |
 | 28/12, 2:13 PM | GitHub issue flow: which issues | "I choose: New issues; old ones only when asked" | Darzi acts on every new issue; an old one only when somebody asks Darzi on it. |
+| 28/12, 2:21 PM | GitHub issue flow: where the yes is taken | "wait if bot can accept plan in github then it should take yes there as well not just slack, but only by lsited deveopers of that repo" | A yes counts on the GitHub issue or in the Slack thread, only from the listed developers of that system. |
 
 Answers I gave (my reading, not his words):
 
@@ -1049,6 +1050,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:13 PM | Darzi | 286: new issues | All three answered. |
 | 28/12, 2:15 PM | Darzi | 289: Raj POS access | He said yes in Orchestrator; needs one click for Darzi. |
 | 28/12, 2:20 PM | Base | Release ETA moved to 7:00 PM | #744 is the longest part. |
+| 28/12, 2:21 PM | Darzi | Issue flow: yes on GitHub too | Changed; dark mockup ready. |
 
 ## Heavy jobs
 
