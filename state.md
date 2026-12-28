@@ -672,6 +672,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:58 PM | GitHub issue flow | "for this flow it should not ask should i build it? ... it. should just do codefix and send PR for staging, only if code fix is required" | In the issue flow Darzi goes straight to the fix and the staging PR when a code fix is needed. |
 | 28/12, 2:13 PM | GitHub issue flow: requirement | "it should never built directly it should build a plan, show the plan in comment itself then when someone says yes it should go ahead" | Darzi never builds a requirement directly: plan in the issue comment first, build after a yes. |
 | 28/12, 2:13 PM | GitHub issue flow: staging merge | "I choose: A person merges" | In the issue flow a person merges the Enigma staging PR; the Slack flow is unchanged. |
+| 28/12, 2:13 PM | GitHub issue flow: which issues | "I choose: New issues; old ones only when asked" | Darzi acts on every new issue; an old one only when somebody asks Darzi on it. |
 
 Answers I gave (my reading, not his words):
 
@@ -1044,6 +1045,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:13 PM | Darzi | 287: plan first | Where the yes is taken: suggested Slack. |
 | 28/12, 2:13 PM | Darzi | 285: a person merges | Sent to Darzi. |
 | 28/12, 2:13 PM | Darzi | Issue flow: channels known | #desk-devs (Enigma), #pos-darzi-devs (POS). |
+| 28/12, 2:13 PM | Darzi | 286: new issues | All three answered. |
 
 ## Heavy jobs
 
