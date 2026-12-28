@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:16 PM IST.
+Last update: 28/12/2026, 12:19 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -48,7 +48,6 @@ Last update: 28/12/2026, 12:16 PM IST.
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
-| 262 | restock-dropdown-build | Eshopbox | Eshopbox: build Nagendra's ask? For an item Eshopbox delivered, the Restock dropdown (Cancel/Refund and Exchange) shows your own stores, Factory and Eshopbox, with nothing preselected. Store or Factory only when reverse pickup is off; a customer pickup still goes to Eshopbox only. CMS change, one UAT test on the full path. | Yes, build it | Eshopbox | the dropdown change | *Yes, build it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -469,6 +468,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:16 PM | incident-row-numbers (question 255) | "I choose: Yes, correct them" | His answer on the page, sent to Darzi |
 | 28/12, 12:16 PM | moko-pr17-how (question 261) | "I choose: A: merge with admin rights" | His answer on the page, sent to Base Runs |
 | 28/12, 12:16 PM | eshopbox-qa-mail-3 (question 260) | "I choose: Send it" | His answer on the page, sent to Eshopbox |
+| 28/12, 12:19 PM | restock-dropdown-build (question 262) | "u have understood right acl , stores see only their store name mention and factory apart from eshopbox for exchange as well as inititae cancel/refund when it shwos restock" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -787,6 +787,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:16 PM | Darzi | Row numbers | Yes, went to Darzi. |
 | 28/12, 12:16 PM | Base | PR 17 merged | Merged after your answer A. |
 | 28/12, 12:16 PM | Eshopbox | Shivani mail sent; Restock dropdown plan | Mail sent 12:16 PM. Nagendra's ask planned, waits for your yes. |
+| 28/12, 12:19 PM | Eshopbox | 262: access rule | You added: each store sees only its own store, plus Factory and Eshopbox. Sent to Eshopbox. |
 
 ## Heavy jobs
 
