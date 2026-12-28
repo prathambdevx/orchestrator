@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:21 AM IST.
+Last update: 29/12/2026, 12:22 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1310,6 +1310,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:20 AM | Base | 0.3.46 ready for your word | Say release in Base, approve npm, click rollout in the admin panel. 3 known test faults. Rollback: pause automatic runs first. |
 | 29/12, 12:21 AM | Base | Owner removal: base #771, 0.3.47 | Waits for 325 (Mokobara). Agent will speak as itself; before/after shown before merge. |
 | 29/12, 12:21 AM | Base | One Teachers concept, no lessons-from settings | Sent to Base for the next release. |
+| 29/12, 12:22 AM | Base | One Teachers line: base #772, 0.3.47 | Newly read for lessons: TWT 10 people, Mokobara 3, others none. One branch with #771 and #765. |
 
 ## Heavy jobs
 
