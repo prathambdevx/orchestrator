@@ -1926,22 +1926,22 @@
    "branch": "fix/say-csm",
    "level": "L2",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "one review: the words, and the real model old against new",
-   "stageNote": "one review: the words, and the real model old against new",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "review clean, small texts fixed, last tests run",
+   "stageNote": "review clean, small texts fixed, last tests run",
    "issues": [
     {
      "n": 768,
      "t": "Say CSM, not project manager, in every text a person reads",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T03:15:00+05:30",
+   "etaAt": "2026-12-29T03:30:00+05:30",
    "round": "round 1"
   },
   {
