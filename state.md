@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 2:04 PM IST.
+Last update: 28/12/2026, 2:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1037,6 +1037,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:59 PM | Darzi | GitHub issue flow: plan ready | Needs a GitHub permission and 3 answers. |
 | 28/12, 2:03 PM | Eshopbox | Restock fix live in prod | Live 1:57 PM; #390 closed. Draft to Nagendra. |
 | 28/12, 2:04 PM | Eshopbox | 288: send it | He said so; with Eshopbox. (Withdrawn: question 288.) |
+| 28/12, 2:10 PM | Darzi | Bot Issues permission active | Verified: devx-companyos-bot has issues write on devx-commerce. |
 
 ## Heavy jobs
 
