@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:01 PM IST.
+Last update: 28/12/2026, 3:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,7 +45,6 @@ Last update: 28/12/2026, 3:01 PM IST.
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
-| 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
@@ -1059,6 +1058,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:56 PM | Base | #744: add auto-update design | Sent to Base. |
 | 28/12, 2:57 PM | Base | Auto-update: plan ready | 3 questions; after this release. |
 | 28/12, 3:01 PM | Darzi | Stop daily stuck-orders post | Sent to Darzi. |
+| 28/12, 3:16 PM | Darzi | Darzi release live 3:13 PM | Imran done; 247 answered in Darzi. (Withdrawn: question 247.) |
 
 ## Heavy jobs
 
