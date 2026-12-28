@@ -1030,13 +1030,13 @@
    "name": "A database change that cannot start ends with a clear error",
    "branch": "fix/write-begin-in-time",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built; Opus review runs",
-   "stageNote": "Built; Opus review runs",
+   "note": "Main promise held in 248 runs; three small fixes",
+   "stageNote": "Main promise held in 248 runs; three small fixes",
    "issues": [],
-   "step": 1,
-   "stepState": "review",
+   "step": 2,
+   "stepState": "fixing",
    "round": ""
   },
   {
