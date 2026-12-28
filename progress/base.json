@@ -1685,20 +1685,23 @@
    "branch": "reports-private",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "building, for the release after tonight's",
-   "stageNote": "building, for the release after tonight's",
+   "stage": "Review",
+   "state": "review",
+   "note": "security review, for the release after tonight's",
+   "stageNote": "security review, for the release after tonight's",
    "issues": [
     {
      "n": 683,
      "t": "The Scheduled tab shows titles of private channels",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-28T21:00:00+05:30"
+   "etaAt": "2026-12-28T21:30:00+05:30",
+   "round": "1"
   },
   {
    "id": "run-files",
