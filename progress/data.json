@@ -1021,6 +1021,23 @@
    "step": 0,
    "stepState": "active",
    "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "write-hang",
+   "name": "A database change that cannot start ends with a clear error",
+   "branch": "fix/write-begin-in-time",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Port of base #681 started",
+   "stageNote": "Port of base #681 started",
+   "issues": [],
+   "step": 0,
+   "stepState": "active",
+   "round": ""
   }
  ],
  "later": [],
