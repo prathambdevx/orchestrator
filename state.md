@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:23 PM IST.
+Last update: 28/12/2026, 3:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1063,6 +1063,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:16 PM | Darzi | Darzi release live 3:13 PM | Imran done; 247 answered in Darzi. (Withdrawn: question 247.) |
 | 28/12, 3:22 PM | Darzi | Short waiting line on tags | Sent to Darzi; Base ports. |
 | 28/12, 3:23 PM | Base | Waiting line: Base plan | One question. |
+| 28/12, 3:26 PM | Base | Review PR #745 (Kaushal) | Sent to Base. |
 
 ## Heavy jobs
 
