@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 11:37 AM IST",
+ "updated": "28/12, 11:50 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -730,20 +730,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Round 1"
+    "Round 1: 12 harmful"
    ],
    "id": "strapi",
    "name": "Website CMS (Strapi) changes with an approval card",
    "branch": "feat/strapi",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Both parts built. Code review and security review are running",
-   "stageNote": "Both parts built. Code review and security review are running",
+   "note": "Both reviews done: no write without a click possible; 12 faults in the details are being fixed",
+   "stageNote": "Both reviews done: no write without a click possible; 12 faults in the details are being fixed",
    "issues": [],
    "step": 3,
    "stepState": "building",
-   "round": "Round 1"
+   "round": "Round 1: 12 harmful"
   },
   {
    "level": "L3",
