@@ -51,6 +51,7 @@ Last update: 28/12/2026, 12:54 PM IST.
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 270 | disk-td-test | Darzi | The Mac disk is 96% full (9.4 GB free) and some test runs were refused today. 2,382 leftover test folders named td-test-* are older than 6 hours (about 48 GB together with newer ones, measured by a reviewer). Delete the old ones that no process has open? They hold only test data (3 were opened and checked). This cannot be undone. | Delete them | Darzi | test runs | *Delete td-test-* older than 6 hours, not open // Leave them |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
+| 272 | port-test-cleanup | Darzi | Darzi's tests leave temp folders behind, which filled the disk. Base already fixed this in one test file. Copy that into Darzi now? You said to stop porting everything, so it has not started. One test-only file, one review, no Darzi restart. Without it the folders come back with every test run. | Copy it now | Darzi | the disk filling again | *Copy it now // Leave it on the port list |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -833,6 +834,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:48 PM | Darzi | 267 closed | Replaced by 269. |
 | 28/12, 12:49 PM | Darzi | 269: send it | Darzi sends the message. |
 | 28/12, 12:54 PM | Darzi | Disk 96% full | 9.4 GB free. Old test folders are the main find; nothing deleted. |
+| 28/12, 12:54 PM | Darzi | Stop test folders piling up | Base already fixed it (#105); Darzi lacks the fix. |
 
 ## Heavy jobs
 
