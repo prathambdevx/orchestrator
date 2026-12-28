@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:57 PM IST.
+Last update: 28/12/2026, 11:58 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1289,6 +1289,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:54 PM | Base | Mokobara admin line | Needs your click to push. |
 | 28/12, 11:55 PM | Base | Admin rights: base #763, building | In main about 3:30 AM (estimate), release 0.3.47. 320 and 322 answered Yes. |
 | 28/12, 11:57 PM | Darzi | Store not told the fix waits for approval | Sent to Darzi (fix) and Base (check and fix). |
+| 28/12, 11:58 PM | Base | You are admin in TWT, Comet, Mokobara and Eume | On main 11:58 PM. Developers lists unchanged until 0.3.47. |
 
 ## Heavy jobs
 
