@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 9:54 PM IST",
+ "updated": "28/12, 9:55 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -806,20 +806,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Security review 1"
+    "Opus code review: 4 harmful, 8 minor"
    ],
    "id": "issue-plan",
    "name": "GitHub issues: Darzi reads, plans and answers",
    "branch": "feat/issue-plan",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Opus code review runs",
-   "stageNote": "Opus code review runs",
+   "note": "4 points to fix before switch-on",
+   "stageNote": "4 points to fix before switch-on",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
-   "round": "Security review 1"
+   "round": "Opus code review: 4 harmful, 8 minor"
   },
   {
    "level": "L3",
