@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 3:17 AM IST",
+ "updated": "29/12, 3:20 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1013,13 +1013,13 @@
    "name": "Shorter PR messages in Slack, tag only who must act",
    "branch": "feat/short-pr-posts",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Builder started; stands on 'read before you merge'",
-   "stageNote": "Builder started; stands on 'read before you merge'",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built: 2 tags instead of 5 on a normal fix; Opus review runs",
+   "stageNote": "Built: 2 tags instead of 5 on a normal fix; Opus review runs",
    "issues": [],
-   "step": 0,
-   "stepState": "active",
+   "step": 1,
+   "stepState": "review",
    "round": ""
   },
   {
