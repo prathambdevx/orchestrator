@@ -49,7 +49,6 @@ Last update: 28/12/2026, 12:16 PM IST.
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 260 | eshopbox-qa-mail-3 | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 46)? QA testing points only. | Send it | Eshopbox | the QA testing with Eshopbox | *Send it // Don't send |
-| 261 | moko-pr17-how | Base | Mokobara PR 17 (one sentence: three DevX people are not escalation contacts) needs a review approval before it can merge. How? A: merge without the review, with admin rights (the last five PRs there, 12 to 16, were also merged without one, per Base Runs). B: ask rachitshah-devx for the review, with this PR comment: 'Please review: one sentence in who-to-tag.json that names three DevX people as not escalation contacts. No other change.' https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | A: merge with admin rights | Base Runs | PR 17 | *A: merge with admin rights // B: ask for a review first |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -468,6 +467,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:12 PM | PR 17 and server logs | "'yes 258 merge, 256 we dont ave aws acccess' (28/12, typed to the Orchestrator)" | Merge PR 17. Base finds the update fault without the server logs. |
 | 28/12, 12:13 PM | 7d2 start | "'257 much later' (28/12, typed to the Orchestrator)" | Do not start the 7d2 fix until he names a time. |
 | 28/12, 12:16 PM | incident-row-numbers (question 255) | "I choose: Yes, correct them" | His answer on the page, sent to Darzi |
+| 28/12, 12:16 PM | moko-pr17-how (question 261) | "I choose: A: merge with admin rights" | His answer on the page, sent to Base Runs |
 
 Answers I gave (my reading, not his words):
 
@@ -784,6 +784,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:15 PM | Eshopbox | Shivani mail: QA version | Production points removed; QA needs added. |
 | 28/12, 12:15 PM | Base | PR 17 needs a review | Blocked only by the missing approval. (Withdrawn: question 258.) |
 | 28/12, 12:16 PM | Darzi | Row numbers | Yes, went to Darzi. |
+| 28/12, 12:16 PM | Base | PR 17 merged | Merged after your answer A. |
 
 ## Heavy jobs
 
