@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:43 AM IST.
+Last update: 29/12/2026, 12:47 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1313,6 +1313,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:21 AM | Base | One Teachers concept, no lessons-from settings | Sent to Base for the next release. |
 | 29/12, 12:22 AM | Base | One Teachers line: base #772, 0.3.47 | Newly read for lessons: TWT 10 people, Mokobara 3, others none. One branch with #771 and #765. |
 | 29/12, 12:43 AM | Base | Missing primitives: issues raised by themselves | Mockup approved; sent to Base (#573). Also the not-found click. |
+| 29/12, 12:47 AM | Base | Missing primitives raised: base #773, #774 | Do not click Raise on the panel rows. Click fix on a branch, goes with #573 in 0.3.47. |
 
 ## Heavy jobs
 
