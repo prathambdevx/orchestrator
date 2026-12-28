@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:26 PM IST.
+Last update: 28/12/2026, 3:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,7 +59,6 @@ Last update: 28/12/2026, 3:26 PM IST.
 | 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
 | 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
-| 294 | promise-line | Base | Waiting line: after "A developer needs to approve before this runs.", may the agent also keep "I will tell you here when it is live"? Without it the person does not know they will hear back. The channel name is removed. | Keep it | Base | the new waiting line | *Keep it // Only the first line |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -680,6 +679,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 2:21 PM | GitHub issue flow: where the yes is taken | "wait if bot can accept plan in github then it should take yes there as well not just slack, but only by lsited deveopers of that repo" | A yes counts on the GitHub issue or in the Slack thread, only from the listed developers of that system. |
 | 28/12, 3:01 PM | Daily stuck-orders post | "adna skd arzi to stop desnding this daily mss for order udpates now that we have order issues page so no need" | Darzi stops the daily stuck-orders Slack post; the Order Issues page replaces it. |
 | 28/12, 3:22 PM | Waiting line to the person who asked | "Whenever someone tags Darzi and something needs to be approved, the message should say, A developer needs to approve before this runs ... if it is a fix ... Developer is checking it now." | Darzi and Base show one plain line: approval pending, or developer is checking. |
+| 28/12, 3:28 PM | Waiting line | "keep ur reconmedndatoon" | The line stays two sentences: A developer needs to approve before this runs. I will tell you here when it is live. |
 
 Answers I gave (my reading, not his words):
 
@@ -1064,6 +1064,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:22 PM | Darzi | Short waiting line on tags | Sent to Darzi; Base ports. |
 | 28/12, 3:23 PM | Base | Waiting line: Base plan | One question. |
 | 28/12, 3:26 PM | Base | Review PR #745 (Kaushal) | Sent to Base. |
+| 28/12, 3:28 PM | Base | 294: keep the promise line | Sent to Darzi and Base. (Withdrawn: question 294.) |
 
 ## Heavy jobs
 
