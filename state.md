@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:06 AM IST.
+Last update: 28/12/2026, 6:07 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -44,7 +44,6 @@ Last update: 28/12/2026, 6:06 AM IST.
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
-| 240 | 7d2-putback | Base | 7d2: after 'put it back, but it is 7 days now', the agent asks for the new rule; you type it, and it often saves the OLD rule again and says 'Learned and kept' (22 of 50 real-model runs). A: one sentence in a prompt plus a test (the reviewer tried it: 30 of 30 new rules right), about 40 minutes. B: release 7d2 without 'put it back'. C: leave 7d2 out. | A: one sentence and a test | Base Runs | 7d2 and so the release | *A: one sentence and a test // B: release without 'put it back' // C: leave 7d2 out |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -366,6 +365,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 4:10 AM | 676-part4 (question 239) | "I choose: Wait for part 4" | His answer on the page, sent to Base Keep |
 | 28/12, 4:10 AM | #676 part 4 in 0.3.45 | "'Wait for part 4' (page answer to 239, 28/12)" | 0.3.45 waits for part 4; release after 10:30 AM at the earliest. |
 | 28/12, 6:05 AM | #676 part 4 | "'ok then park part 4 for later' (typed to Orchestrator, 28/12)" | Ship with the code off (question 241 option A); repair in the next release. |
+| 28/12, 6:07 AM | 7d2-putback (question 240) | "I choose: A: one sentence and a test" | His answer on the page, sent to Base Runs |
+| 28/12, 6:07 AM | 7d2 put it back | "'A: one sentence and a test' (page answer to 240, 28/12)" | One prompt sentence plus a test; then 7d2 goes to Base. |
 
 Answers I gave (my reading, not his words):
 
@@ -654,6 +655,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 5:45 AM | Base | #676 part 4 missed the bar | 17 past tickets, blind judge: right lessons old 88, new 37. New way stays off. Waits for A or B. |
 | 28/12, 6:05 AM | Base | #676 part 4 parked | 0.3.45 ships with it switched off. He decided it here; Base Keep and Base told. (Withdrawn: question 241.) |
 | 28/12, 6:06 AM | Base | Release ~11:30; 240 by 6:30 | Base: 7d2 and #691 about 8:15, then 2-3 h of final checks. #724 asked too. |
+| 28/12, 6:07 AM | Base | 7d2: option A chosen | Page answer 240 went to Base Runs in time for 11:30 AM. |
 
 ## Heavy jobs
 
