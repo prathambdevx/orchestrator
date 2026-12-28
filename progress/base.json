@@ -1398,8 +1398,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "review: 1 harmful, 9 minor; being fixed",
-   "stageNote": "review: 1 harmful, 9 minor; being fixed",
+   "note": "Pull request 745 goes in for the lesson part; the test channel part is being finished",
+   "stageNote": "Pull request 745 goes in for the lesson part; the test channel part is being finished",
    "issues": [
     {
      "n": 735,
@@ -1418,7 +1418,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T16:45:00+05:30",
+   "etaAt": "2026-12-28T17:45:00+05:30",
    "round": "Review 1"
   },
   {
