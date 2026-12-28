@@ -686,6 +686,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 3:52 PM | dependency-cruiser in base | "ask base for its opinion and tell it decide onits own and do it if it wants to" | Base decides alone whether to add it. |
 | 28/12, 6:31 PM | Test server cost | "yes u do this" | Test server stops after 15 idle minutes and starts when a run needs it. |
 | 28/12, 6:33 PM | Base bug picking | "if there ar emore bugs it can pick pimportatn ones then it should" | Base keeps picking the important open bugs without moving the release. |
+| 28/12, 6:34 PM | Vendor names in inventory automation | "it should just confirm once; several matches give options 1 2" | Darzi matches near vendor names, confirms once, offers numbered options. |
 
 Answers I gave (my reading, not his words):
 
@@ -1082,6 +1083,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:31 PM | Base | Test server: stop when idle | Sent to Test Server; on after tonight's full test. |
 | 28/12, 6:33 PM | Base | Pick more important bugs | 134 open, 9 in progress; sent to Base. |
 | 28/12, 6:34 PM | Base | Six more bugs picked; 242 covered | #724 goes after tonight's release (my reading of pick important ones). (Withdrawn: question 242.) |
+| 28/12, 6:34 PM | Inventory | Janak vendor stock: name matching and other problems | Inventory window opened; sent. |
 
 ## Heavy jobs
 
