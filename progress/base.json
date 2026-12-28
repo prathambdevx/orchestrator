@@ -1541,8 +1541,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for #733: same files; the lost-lesson part is built",
-   "stageNote": "waits for #733: same files; the lost-lesson part is built",
+   "note": "waits for #733 and #735: same files; the lost-lesson part is built",
+   "stageNote": "waits for #733 and #735: same files; the lost-lesson part is built",
    "issues": [
     {
      "n": 740,
@@ -1552,7 +1552,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T17:45:00+05:30"
+   "etaAt": "2026-12-28T18:30:00+05:30"
   },
   {
    "id": "pages-asked",
