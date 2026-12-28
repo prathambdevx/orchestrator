@@ -1484,25 +1484,25 @@
    "branch": "update-reason",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "the reviewer checks the fixes",
-   "stageNote": "the reviewer checks the fixes",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Second review clean; a fresh check of the whole change runs",
+   "stageNote": "Second review clean; a fresh check of the whole change runs",
    "issues": [
     {
      "n": 368,
      "t": "The exact reason of a failed update, and a post about it",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "Review 2"
+    "Final check"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T16:45:00+05:30",
-   "round": "Review 2"
+   "etaAt": "2026-12-28T17:20:00+05:30",
+   "round": "Final check"
   },
   {
    "id": "brain-copies",
