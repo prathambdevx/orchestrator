@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 4:56 AM IST",
+ "updated": "29/12, 4:59 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -2084,27 +2084,27 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "3 points of the review",
-   "stageNote": "3 points of the review",
+   "state": "review",
+   "note": "fixes are being checked",
+   "stageNote": "fixes are being checked",
    "issues": [
     {
      "n": 756,
      "t": "Side effects on money, data or access are shown first",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 757,
      "t": "A list of effects that are never minor",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "round 1: 3 harmful, 5 minor"
+    "round 1: 3 harmful, 5 minor, all fixed"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T09:00:00+05:30",
-   "round": "round 1: 3 harmful, 5 minor"
+   "etaAt": "2026-12-29T08:30:00+05:30",
+   "round": "round 1: 3 harmful, 5 minor, all fixed"
   },
   {
    "id": "bb-relay",
