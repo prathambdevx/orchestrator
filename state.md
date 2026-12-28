@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:16 PM IST.
+Last update: 28/12/2026, 3:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -678,6 +678,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 2:13 PM | GitHub issue flow: which issues | "I choose: New issues; old ones only when asked" | Darzi acts on every new issue; an old one only when somebody asks Darzi on it. |
 | 28/12, 2:21 PM | GitHub issue flow: where the yes is taken | "wait if bot can accept plan in github then it should take yes there as well not just slack, but only by lsited deveopers of that repo" | A yes counts on the GitHub issue or in the Slack thread, only from the listed developers of that system. |
 | 28/12, 3:01 PM | Daily stuck-orders post | "adna skd arzi to stop desnding this daily mss for order udpates now that we have order issues page so no need" | Darzi stops the daily stuck-orders Slack post; the Order Issues page replaces it. |
+| 28/12, 3:22 PM | Waiting line to the person who asked | "Whenever someone tags Darzi and something needs to be approved, the message should say, A developer needs to approve before this runs ... if it is a fix ... Developer is checking it now." | Darzi and Base show one plain line: approval pending, or developer is checking. |
 
 Answers I gave (my reading, not his words):
 
@@ -1059,6 +1060,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:57 PM | Base | Auto-update: plan ready | 3 questions; after this release. |
 | 28/12, 3:01 PM | Darzi | Stop daily stuck-orders post | Sent to Darzi. |
 | 28/12, 3:16 PM | Darzi | Darzi release live 3:13 PM | Imran done; 247 answered in Darzi. (Withdrawn: question 247.) |
+| 28/12, 3:22 PM | Darzi | Short waiting line on tags | Sent to Darzi; Base ports. |
 
 ## Heavy jobs
 
