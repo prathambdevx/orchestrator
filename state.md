@@ -849,6 +849,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:55 AM | Incident message style | "it should not be in caps" | Write the siren lines in normal sentence case. |
 | 29/12, 2:57 AM | Alert tags | "nothign should tag developers by name , only @channel should in case of incident" | Alert posts tag nobody by name; only a server incident tags the channel. |
 | 29/12, 2:58 AM | Siren placement | "ok do this" | Siren on both sides of the headline only, with the channel tag, sentence case. |
+| 29/12, 2:58 AM | When the siren rings | "yes this" | Siren and channel tag only when something is down or requests are failing. |
 
 Answers I gave (my reading, not his words):
 
@@ -1360,6 +1361,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:55 AM | Base | Server incident messages: siren + channel tag, normal case | Mockup not approved yet; Base checking what is detected. |
 | 29/12, 2:57 AM | Base | Alerts: no developer tags, channel tag only on incidents | Sent to Base for the mockup. |
 | 29/12, 2:58 AM | Base | Siren headline approved | Sent to Base for the mockup; which incidents ring is still open. |
+| 29/12, 2:58 AM | Base | Siren rule decided | Sent to Base for the mockup; checkout/billing tag still open. |
 
 ## Heavy jobs
 
