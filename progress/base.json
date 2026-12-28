@@ -1428,26 +1428,26 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "built and joined with main, review 1 runs",
-   "stageNote": "built and joined with main, review 1 runs",
+   "state": "fixing",
+   "note": "review 1: 4 points, builder fixes them",
+   "stageNote": "review 1: 4 points, builder fixes them",
    "issues": [
     {
      "n": 734,
      "t": "An answer with no sheet must not wait for ever",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 739,
      "t": "No Done goes out when nothing ran",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T19:30:00+05:30",
+   "etaAt": "2026-12-28T20:10:00+05:30",
    "round": "1"
   },
   {
