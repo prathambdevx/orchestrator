@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:13 PM IST.
+Last update: 28/12/2026, 1:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -649,6 +649,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:08 PM | post-issue-pickup (question 275) | "I choose: Post it" | His answer on the page, sent to Eshopbox |
 | 28/12, 1:08 PM | disk-td-test (question 270) | "I choose: Delete td-test-* older than 6 hours, not open" | His answer on the page, sent to Darzi |
 | 28/12, 1:08 PM | port-test-cleanup (question 272) | "I choose: Copy it now" | His answer on the page, sent to Darzi |
+| 28/12, 1:15 PM | #741 in the next release | "ok ask base to solve it and new issues too eg 736 and some imp bugs for next release" | Orchestrator reading: a medium disk-growth fault found before the release counts. He was told and can say no. |
 
 Answers I gave (my reading, not his words):
 
@@ -994,6 +995,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:10 PM | Base | 'in progress' label after close | GitHub workflow removed (no runner). Base's merge script clears it at each merge. |
 | 28/12, 1:12 PM | Darzi | Disk: 48 GB brain copies | 270 done (39 GB of old folders); disk still 95% full. |
 | 28/12, 1:13 PM | Eshopbox | Restock dropdown: UAT test not possible | UAT has no delivered Eshopbox line. |
+| 28/12, 1:15 PM | Base | #741 brain copies fill the disk | In the next release. |
 
 ## Heavy jobs
 
