@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:13 PM IST.
+Last update: 28/12/2026, 8:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1110,6 +1110,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:07 PM | Base | Deck built locally (104 slides) | Opened for him; Base fact check before publishing. |
 | 28/12, 8:11 PM | Darzi | Prod DB password readable in stock-transfer repo | Darzi waits for your choice; nothing changed. |
 | 28/12, 8:13 PM | Base | Deck artifact updated; link sent to him on Slack | Base fact check still open. |
+| 28/12, 8:15 PM | Base | Deck updated with Base's 7 corrections | Live on the same artifact link. |
 
 ## Heavy jobs
 
