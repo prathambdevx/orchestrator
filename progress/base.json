@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:27 PM IST",
+ "updated": "28/12, 6:37 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1650,6 +1650,29 @@
    ],
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "write-hang",
+   "badge": "681",
+   "name": "A database write that never ends stops with a true message (#681, next release)",
+   "title": "A database write that never ends stops with a true message (#681, next release)",
+   "branch": "write-hang",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building, for the release after tonight's",
+   "stageNote": "building, for the release after tonight's",
+   "issues": [
+    {
+     "n": 681,
+     "t": "A write hangs when the far end closes before the login",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-28T20:30:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
