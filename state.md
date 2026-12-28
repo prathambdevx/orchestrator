@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:57 AM IST.
+Last update: 29/12/2026, 2:58 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -848,6 +848,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:42 AM | #753 several changes | "ok i agree with A" | Name every change before the yes, then take the whole PR. |
 | 29/12, 2:55 AM | Incident message style | "it should not be in caps" | Write the siren lines in normal sentence case. |
 | 29/12, 2:57 AM | Alert tags | "nothign should tag developers by name , only @channel should in case of incident" | Alert posts tag nobody by name; only a server incident tags the channel. |
+| 29/12, 2:58 AM | Siren placement | "ok do this" | Siren on both sides of the headline only, with the channel tag, sentence case. |
 
 Answers I gave (my reading, not his words):
 
@@ -1358,6 +1359,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:48 AM | Base | Knya layout changed in Agents - Client | Internal as business/ops, plus devs, approvals, test. Not confirmed by you yet. (Withdrawn: question 333.) |
 | 29/12, 2:55 AM | Base | Server incident messages: siren + channel tag, normal case | Mockup not approved yet; Base checking what is detected. |
 | 29/12, 2:57 AM | Base | Alerts: no developer tags, channel tag only on incidents | Sent to Base for the mockup. |
+| 29/12, 2:58 AM | Base | Siren headline approved | Sent to Base for the mockup; which incidents ring is still open. |
 
 ## Heavy jobs
 
