@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 2:40 PM IST",
+ "updated": "28/12, 2:48 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1397,26 +1397,29 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "one review runs",
-   "stageNote": "one review runs",
+   "state": "fixing",
+   "note": "review: 1 harmful, 9 minor; being fixed",
+   "stageNote": "review: 1 harmful, 9 minor; being fixed",
    "issues": [
     {
      "n": 735,
      "t": "The test channel says it does not learn",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 736,
      "t": "A refused lesson says why, in a whole sentence",
-     "s": "review"
+     "s": "fixing"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "Review 1"
+   ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T16:15:00+05:30"
+   "etaAt": "2026-12-28T16:45:00+05:30",
+   "round": "Review 1"
   },
   {
    "id": "answer-export",
