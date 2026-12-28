@@ -62,6 +62,7 @@ Last update: 29/12/2026, 3:16 AM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
+| 339 | AWS sign-in before 10:16 AM | Base | Sign in to AWS again before 10:16 AM if 0.3.46 is not released by then. Without it, new test runs cannot reach the test server and it cannot go back to half size. Will you sign in when you wake? | Yes, open the page when I am up | Test Server | Test runs after 10:16 AM | *Yes, open the sign-in page now // I will do it later |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1385,6 +1386,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:16 AM | Base | You are asleep (3:16 AM): work goes on | All sessions told to finish what needs no yes; release waits for your click and sign-ins. |
 | 29/12, 3:16 AM | Base | Release yes for 0.3.46 given | Eume first then all; reached Base from your page click. |
 | 29/12, 3:16 AM | Base | Morning list (3:17 AM) | In main about 10 AM, release about noon. Needs you: DevX AWS sign-in, npm key, maybe test server sign-in; go for the Darzi release (restart about 1 min), which also unblocks the Inventory UAT test; yes to commit the test file. |
+| 29/12, 3:16 AM | Base | Test server AWS sign-in ends 10:16 AM | Sign in to AWS again before 10:16 AM if 0.3.46 is not released by then. Without it, new test runs cannot reach the server and it cannot be switched back to half size. |
 
 ## Heavy jobs
 
