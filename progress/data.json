@@ -962,13 +962,13 @@
    "name": "PRs: \"Please read before you merge\" and the never-minor list",
    "branch": "feat/pr-read-first",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All points fixed; last check and fresh sign-off running",
-   "stageNote": "All points fixed; last check and fresh sign-off running",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Sign-off: 2 small faults, both on GitHub PR texts",
+   "stageNote": "Sign-off: 2 small faults, both on GitHub PR texts",
    "issues": [],
    "step": 3,
-   "stepState": "signoff",
+   "stepState": "fixing",
    "round": "Review 1: 8 harmful, 7 minor"
   },
   {
