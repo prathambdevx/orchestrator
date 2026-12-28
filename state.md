@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:22 PM IST.
+Last update: 28/12/2026, 12:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -49,6 +49,7 @@ Last update: 28/12/2026, 12:22 PM IST.
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
+| 264 | sensory-csm-merge | Base | Sensory: merge the PR that adds Aparna as the Pulse CSM, once it is open and checked? This change only. If the repo asks for a review approval, merge with admin rights (as you chose for Mokobara PR 17). The server takes it in about 10 minutes. | Yes, merge it | Agents - Client | the Sensory CSM change | *Yes, merge it // No, show me the PR first |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -790,6 +791,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:16 PM | Eshopbox | Shivani mail sent; Restock dropdown plan | Mail sent 12:16 PM. Nagendra's ask planned, waits for your yes. |
 | 28/12, 12:19 PM | Eshopbox | 262: access rule | You added: each store sees only its own store, plus Factory and Eshopbox. Sent to Eshopbox. |
 | 28/12, 12:22 PM | Eshopbox | Restock dropdown: prod after UAT | One click now, so it does not ask later. |
+| 28/12, 12:26 PM | Base | Sensory: Aparna as Pulse CSM | Client session opens the PR; one click to merge. |
 
 ## Heavy jobs
 
