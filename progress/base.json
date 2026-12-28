@@ -1939,8 +1939,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "started 11:50 PM; reads the change on our server, joins #759 when that is ready",
-   "stageNote": "started 11:50 PM; reads the change on our server, joins #759 when that is ready",
+   "note": "started 11:50 PM; joins #759 when that is final",
+   "stageNote": "started 11:50 PM; joins #759 when that is final",
    "issues": [
     {
      "n": 760,
@@ -1950,7 +1950,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T04:00:00+05:30"
+   "etaAt": "2026-12-29T05:00:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
