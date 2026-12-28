@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 12:00 AM IST",
+ "updated": "29/12, 12:04 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -774,13 +774,13 @@
    "name": "Darzi reads your email from any channel when you ask",
    "branch": "feat/email-any-channel",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "New small design: one separate run reads the mail and posts the answer; nothing of the mail is saved",
-   "stageNote": "New small design: one separate run reads the mail and posts the answer; nothing of the mail is saved",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built; code review and privacy review running",
+   "stageNote": "Built; code review and privacy review running",
    "issues": [],
    "step": 1,
-   "stepState": "fixing",
+   "stepState": "review",
    "round": "Review 4: 10 harmful, 7 minor; design replaced"
   },
   {
