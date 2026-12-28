@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 1:59 PM IST",
+ "updated": "28/12, 2:09 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -444,9 +444,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "In main (ca3617ac4), part of the next release",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Lost lesson fix proven; plan key part waits for files owned by another task",
    "issues": [
     {
      "n": "new",
@@ -461,12 +461,12 @@
    "reviews": [
     "Passed"
    ],
-   "state": "merged",
-   "note": "In main (ca3617ac4), part of the next release",
+   "state": "building",
+   "note": "Lost lesson fix proven; plan key part waits for files owned by another task",
    "round": "Passed",
    "title": "\"Build this\" in a thread",
-   "step": 3,
-   "stepState": "signoff"
+   "step": 4,
+   "stepState": "building"
   },
   {
    "id": "test-full-command",
