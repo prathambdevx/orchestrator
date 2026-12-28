@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:09 AM IST.
+Last update: 29/12/2026, 3:10 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -853,6 +853,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:58 AM | When the siren rings | "yes this" | Siren and channel tag only when something is down or requests are failing. |
 | 29/12, 2:59 AM | Checkout and billing tag | "no only server iincident should tag entire channel tahts it" | Only server incidents tag the channel; replaces the earlier choice to tag when customers cannot pay. |
 | 29/12, 3:04 AM | Siren mockup | "yes build whatever is missing os all incident are caught" | Base builds all parts incl. database down and CPU checks, in 0.3.46. |
+| 29/12, 3:10 AM | Brain Word file sharing | "sent in dev os internal channel once i approve it and prachi should be tagged asking her to get veified with csm" | The skill drafts, waits for yes, then posts and tags Prachi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1372,6 +1373,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:06 AM | Base | client-go-live skill written | Done, page opened. Tried on paper scenarios only, no real go-live. Knya AWS sign-in worked. |
 | 29/12, 3:06 AM | Base | #782 siren and new checks: started | Base Alerts building for 0.3.46. #768 in main. |
 | 29/12, 3:09 AM | Base | After #782: update test file and go-live skill only if needed | Given to Agents - Client; waits for #782 in main. |
+| 29/12, 3:10 AM | Base | Go-live skill: share brain Word file in DevX OS channel | Sent to Agents - Client. |
 
 ## Heavy jobs
 
