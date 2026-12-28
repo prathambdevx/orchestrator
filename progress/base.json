@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:15 AM IST",
+ "updated": "29/12, 12:25 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1672,8 +1672,7 @@
     }
    ],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2026-12-28T23:59:00+05:30"
+   "confidence": []
   },
   {
    "id": "reports-private",
@@ -1698,7 +1697,6 @@
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T23:30:00+05:30",
    "round": "1"
   },
   {
@@ -1721,8 +1719,7 @@
     }
    ],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2026-12-29T01:00:00+05:30"
+   "confidence": []
   },
   {
    "id": "secret-scan",
@@ -1747,8 +1744,7 @@
     "1"
    ],
    "confidence": [],
-   "round": "1",
-   "etaAt": "2026-12-29T00:50:00+05:30"
+   "round": "1"
   },
   {
    "id": "port-conflict",
@@ -1821,6 +1817,38 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-29T03:30:00+05:30"
+  },
+  {
+   "id": "no-owner",
+   "badge": "OWN",
+   "name": "Only admins and teachers, no owner",
+   "title": "Only admins and teachers, no owner (#771, #772, #765, next release)",
+   "branch": "feat/no-owner",
+   "level": "L3",
+   "active": false,
+   "stage": "Plan",
+   "state": "planning",
+   "note": "the plan comes first, then it is built on top of the admin rights",
+   "stageNote": "the plan comes first, then it is built on top of the admin rights",
+   "issues": [
+    {
+     "n": 771,
+     "t": "Remove the owner: only admins, and the setup person is always one",
+     "s": "planning"
+    },
+    {
+     "n": 772,
+     "t": "One idea: teachers, no settings for messages and documents",
+     "s": "planning"
+    },
+    {
+     "n": 765,
+     "t": "Settings answers: names in the refusal, no \"a new entry\"",
+     "s": "planning"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   },
   {
    "id": "asked-waiting",
