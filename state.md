@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:58 AM IST.
+Last update: 28/12/2026, 11:09 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -670,6 +670,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:56 AM | Base | 7d2: your question | Answered: it is an undo for learnings. Still A or B. |
 | 28/12, 10:57 AM | Base | 7d2 parked | Release goes without the learnings undo. (Withdrawn: question 249.) |
 | 28/12, 10:58 AM | Base | 0.3.45 release started | Full suite and release with Base; npm login when it asks. |
+| 28/12, 11:09 AM | Base | 0.3.45 released | Out at 11:09 AM: GitHub, npm, admin panel. No client server updated. 7d2 next release. |
 
 ## Heavy jobs
 
