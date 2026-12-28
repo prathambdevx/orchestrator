@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:26 PM IST.
+Last update: 28/12/2026, 12:35 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -792,6 +792,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:22 PM | Eshopbox | Restock dropdown: prod after UAT | One click now, so it does not ask later. |
 | 28/12, 12:26 PM | Base | Sensory: Aparna as Pulse CSM | Client session opens the PR; one click to merge. |
 | 28/12, 12:26 PM | Base | Sensory CSM already set | Aparna is already the Pulse CSM since 25/12. No PR. (Withdrawn: question 264.) |
+| 28/12, 12:35 PM | Darzi | Raj and Jinang: repo access and issue setup | With Darzi: access list first, then issue setup on devx-commerce/BSC and the MD file. |
 
 ## Heavy jobs
 
