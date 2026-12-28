@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:39 AM IST",
+ "updated": "29/12, 3:41 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -2065,6 +2065,88 @@
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T08:00:00+05:30",
+   "round": ""
+  },
+  {
+   "id": "read-first",
+   "badge": "PR1",
+   "name": "What to read before a merge",
+   "title": "A PR says first what a developer must read before the merge (#756, #757)",
+   "branch": "fix/read-first",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Base Keep starts it",
+   "stageNote": "Base Keep starts it",
+   "issues": [
+    {
+     "n": 756,
+     "t": "Side effects on money, data or access are shown first",
+     "s": "building"
+    },
+    {
+     "n": 757,
+     "t": "A list of effects that are never minor",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T08:45:00+05:30",
+   "round": ""
+  },
+  {
+   "id": "bb-relay",
+   "badge": "BB",
+   "name": "Bitbucket changes and hidden secrets",
+   "title": "A run can read a PR on Bitbucket, and secret files stay hidden (#775, #779)",
+   "branch": "fix/bb-relay",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "",
+   "stageNote": "",
+   "issues": [
+    {
+     "n": 775,
+     "t": "Read the changes of a PR; hide secret files",
+     "s": "building"
+    },
+    {
+     "n": 779,
+     "t": "Know every Atlassian and Bitbucket token",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T08:00:00+05:30",
+   "round": ""
+  },
+  {
+   "id": "mail-store",
+   "badge": "MAIL",
+   "name": "Emails only for store messages",
+   "title": "Email text is added only to messages in store channels (#770)",
+   "branch": "fix/mail-store-only",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "",
+   "stageNote": "",
+   "issues": [
+    {
+     "n": 770,
+     "t": "Email text only in store channels",
      "s": "building"
     }
    ],
