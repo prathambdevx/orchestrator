@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:31 PM IST.
+Last update: 28/12/2026, 7:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1100,6 +1100,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:06 PM | Eshopbox | Eshopbox prod invites ready | Waits for your yes; lands in the Eshopbox window. |
 | 28/12, 7:27 PM | Darzi | Prod PR for #394 blocked by conflict | Darzi fixes and raises it; Base checks its own. |
 | 28/12, 7:31 PM | Base | #753: Darzi builds, Base ports | Sent to both. |
+| 28/12, 7:44 PM | Darzi | #394 prod PR in review; one more agent allowed | Darzi password scan never worked on Linux (Base too); safety fix queued for review. |
 
 ## Heavy jobs
 
