@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:21 AM IST",
+ "updated": "28/12, 6:26 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -1128,8 +1128,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "All four parts in main (new way for tickets off, #731); last proof runs: five real corrections",
-   "stageNote": "All four parts in main (new way for tickets off, #731); last proof runs: five real corrections",
+   "note": "All four parts in main (new way for tickets off, #731); last proof 5 of 5; nothing open for 0.3.45",
+   "stageNote": "All four parts in main (new way for tickets off, #731); last proof 5 of 5; nothing open for 0.3.45",
    "issues": [
     {
      "n": 676,
