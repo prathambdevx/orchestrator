@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:34 PM IST.
+Last update: 28/12/2026, 3:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -682,6 +682,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 3:28 PM | Waiting line | "keep ur reconmedndatoon" | The line stays two sentences: A developer needs to approve before this runs. I will tell you here when it is live. |
 | 28/12, 3:29 PM | companyOS-base PR template | "if they are raising a PR for company base, they must be using a build of v2, which has the simulated matrix as well" | Every companyOS-base PR uses build-loop-v2 and one repo template with the scenario matrix and simulated run. |
 | 28/12, 3:34 PM | Approval waiting line | "The full line is: Found the cause. A developer has to approve the fix before it runs. I will update you here when it is done., this line is better" | This line replaces the newer one for a plan waiting for approval. |
+| 28/12, 3:44 PM | PR template hook on this Mac | "ok update our hook just" | pr-review-gate.py also checks companyOS-base PR bodies for Fixes, In short, What changed, Tests. |
 
 Answers I gave (my reading, not his words):
 
@@ -1069,6 +1070,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:28 PM | Base | 294: keep the promise line | Sent to Darzi and Base. (Withdrawn: question 294.) |
 | 28/12, 3:29 PM | Base | Base PR template with build-loop-v2 proof | Sent to Base. |
 | 28/12, 3:34 PM | Darzi | Approval line: old wording preferred | Sent to Darzi and Base. |
+| 28/12, 3:44 PM | Base | Global PR hook checks base template | Done, 11 of 11 tests. |
 
 ## Heavy jobs
 
