@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 4:39 AM IST",
+ "updated": "29/12, 4:40 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1054,6 +1054,23 @@
    "issues": [],
    "step": 2,
    "stepState": "review",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "build-box",
+   "name": "Test builds of code fixes run in a closed box",
+   "branch": "fix/build-box",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Port from Base; started 4:45 AM",
+   "stageNote": "Port from Base; started 4:45 AM",
+   "issues": [],
+   "step": 1,
+   "stepState": "building",
    "round": ""
   }
  ],
