@@ -52,7 +52,6 @@ Last update: 28/12/2026, 1:46 PM IST.
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
-| 279 | darzi-brain-cleanup-release | Darzi | Darzi's server keeps a copy of the brain from every learning run (about 2,640 folders, 4.6 GB; 8.8 GB free). The fix is built and reviewed: each run deletes its own copy, and the restart deletes every copy made before it, so all of about 2,640. That cannot be undone. The real brain is not touched. OK to release it like this? It goes live in the same restart as the Strapi build and the newer-request fix. | Yes, release it | Darzi | the clean-up fix | *Yes, release it // No, keep the old copies |
 | 281 | moko-public-website-pr | Base | Let Moko open pages of the public Mokobara website (mokobara.com), read only, no login? It could also link to it, including in channels with Mokobara's own people. Their repo has the older settings format, so a pull request comes first (the /update to v0.3.45 plus the website), with a separate merge question. Nothing goes live from this click. | Yes, add it | Agents - Client | Moko reading storefront pages | *Yes, add it // No, leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -654,6 +653,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:28 PM | New issues and porting | "whatever new issues u findbase has to start fixing it let base know about this, and darzi and base has to port i hope they both remmber" | Standing: Base starts fixing new issues as they are found; Darzi and Base each port what the other fixed. |
 | 28/12, 1:45 PM | POS or Enigma routing | "i mean if darzi is able to identify whehter request is for new pos or for enigma it should work regardless of channel and for approval it should send in apporval cahnnel and tag jianng like we intended" | Darzi decides POS or Enigma from the request itself; POS approvals go to the approval channel and tag Jinang. |
 | 28/12, 1:46 PM | pos-staff-mail-change (question 282) | "I choose: Yes, teach it and prepare Imran's card jinang should be tagged i already told darzi about thsi once darzi makes thi. s code fix or whatver u can teach darzi and then send approval card" | His answer on the page, sent to Darzi |
+| 28/12, 1:46 PM | darzi-brain-cleanup-release (question 279) | "I choose: Yes, release it" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1010,6 +1010,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:44 PM | Darzi | Staff mail ID wrong in the new POS | Darzi searched only Enigma/CMS; fix being built. |
 | 28/12, 1:45 PM | Darzi | Darzi: route by the request, not the channel | Sent to Darzi. |
 | 28/12, 1:46 PM | Darzi | 282: yes, teach it | Darzi prepares the card; Jinang tagged. |
+| 28/12, 1:46 PM | Darzi | 279: release it | Goes live with the next Darzi restart. |
 
 ## Heavy jobs
 
