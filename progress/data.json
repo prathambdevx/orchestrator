@@ -736,8 +736,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Test copy works; two builders on it: reading and writing",
-   "stageNote": "Test copy works; two builders on it: reading and writing",
+   "note": "Reading part built and in security review; writing part being built",
+   "stageNote": "Reading part built and in security review; writing part being built",
    "issues": [],
    "step": 3,
    "stepState": "building"
