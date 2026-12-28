@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 7:05 PM IST",
+ "updated": "28/12, 7:09 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -795,10 +795,10 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Fixing the 5 findings of the security review",
-   "stageNote": "Fixing the 5 findings of the security review",
+   "note": "Review findings fixed; now merging the live code into it, then a last check",
+   "stageNote": "Review findings fixed; now merging the live code into it, then a last check",
    "issues": [],
-   "step": 2,
+   "step": 3,
    "stepState": "fixing",
    "round": "Security review 1"
   },
