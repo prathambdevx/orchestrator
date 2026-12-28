@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:58 AM IST.
+Last update: 29/12/2026, 2:59 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -850,6 +850,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:57 AM | Alert tags | "nothign should tag developers by name , only @channel should in case of incident" | Alert posts tag nobody by name; only a server incident tags the channel. |
 | 29/12, 2:58 AM | Siren placement | "ok do this" | Siren on both sides of the headline only, with the channel tag, sentence case. |
 | 29/12, 2:58 AM | When the siren rings | "yes this" | Siren and channel tag only when something is down or requests are failing. |
+| 29/12, 2:59 AM | Checkout and billing tag | "no only server iincident should tag entire channel tahts it" | Only server incidents tag the channel; replaces the earlier choice to tag when customers cannot pay. |
 
 Answers I gave (my reading, not his words):
 
@@ -1362,6 +1363,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:57 AM | Base | Alerts: no developer tags, channel tag only on incidents | Sent to Base for the mockup. |
 | 29/12, 2:58 AM | Base | Siren headline approved | Sent to Base for the mockup; which incidents ring is still open. |
 | 29/12, 2:58 AM | Base | Siren rule decided | Sent to Base for the mockup; checkout/billing tag still open. |
+| 29/12, 2:59 AM | Base | Channel tag: server incidents only | Checkout and billing lose the tag; Base finishing the mockup. |
 
 ## Heavy jobs
 
