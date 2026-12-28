@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:40 AM IST.
+Last update: 28/12/2026, 10:46 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,11 +45,11 @@ Last update: 28/12/2026, 10:40 AM IST.
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
-| 243 | 7d2-settings-order | Base | 7d2: your fix works, but a second fault: when an admin writes 'put it back please' after a forget, the agent can undo the last SETTINGS change instead, and the rule stays out. A: fix the order (in that thread, take back reads the reply first), test many wordings, about 1 hour; if the next check finds another serious problem, 7d2 leaves this release without asking you. B: leave 7d2 out now; it comes in the next release. | A: fix the order | Base Runs | 7d2; with A it may move the release | *A: fix the order, about 1 hour // B: leave 7d2 out of this release |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
 | 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
 | 246 | strapi-next | Darzi | Darzi: should the Strapi build start next? | Yes | Darzi | the Strapi build | *Yes, start it // Not now |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
+| 248 | 7d2-settings-order-2 | Base | 7d2 (replaces 243): 'put it back' often goes wrong (13 of 27 test wordings; some undo a settings change instead). The fix is bigger than first said. A: fix it for this release, 2 to 2.5 hours (before: 1 hour) plus a new full test run, about 60% sure one round is enough; if one more serious problem turns up, 7d2 leaves this release. B: release without 7d2; the same fix is made right after, for the next release. | B: release without 7d2 (advice changed from A) | Base Runs | 7d2; with A the release moves later | A: fix it for this release // *B: release without 7d2 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -664,6 +664,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:51 AM | Base | 7d2: second put-back fault | 'put it back please' can undo the last settings change instead. Waits for A or B. |
 | 28/12, 10:27 AM | Darzi | Three Darzi questions | Cancellation routing (Mittal vs your 25/12 rule), a wrong-reply fix, and Strapi. |
 | 28/12, 10:40 AM | Darzi | POS correction approvers | Mittal asked for two more approvers for cash-to-card/UPI corrections. The four bills are already corrected (26/12). |
+| 28/12, 10:46 AM | Base | 7d2: question changed | Fix is bigger than first said; Base Runs now advises B. (Withdrawn: question 243.) |
 
 ## Heavy jobs
 
