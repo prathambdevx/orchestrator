@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 4:57 AM IST",
+ "updated": "28/12, 5:36 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -1357,8 +1357,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "code done, simulated runs old against new",
-   "stageNote": "code done, simulated runs old against new",
+   "note": "committed; lead: comment approval and a scan hit in the new scenario file",
+   "stageNote": "committed; lead: comment approval and a scan hit in the new scenario file",
    "issues": [
     {
      "n": 730,
