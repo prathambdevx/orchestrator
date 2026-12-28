@@ -49,7 +49,6 @@ Last update: 28/12/2026, 12:48 PM IST.
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
-| 267 | dm-use-skill | Darzi | Send this to the 4-person DM, under the skill file (draft 47)? Darzi sends it only after it has confirmed the access. | Send it | Darzi | telling Raj and Jinang | *Send it // Don't send |
 | 269 | dm-use-skill-2 | Darzi | Send this to the 4-person DM, under the skill file (draft 49)? It replaces 267, because Raj's invite is still pending. | Send it | Darzi | telling Raj and Jinang | *Send it // Wait until Raj accepts, then send the first text |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -497,6 +496,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:19 PM | restock-dropdown-build (question 262) | "u have understood right acl , stores see only their store name mention and factory apart from eshopbox for exchange as well as inititae cancel/refund when it shwos restock" | His answer on the page, sent to Eshopbox |
 | 28/12, 12:44 PM | raj-jinang-access (question 265) | "I choose: A: both read only, 4 repos left out" | His answer on the page, sent to Darzi |
 | 28/12, 12:47 PM | moko-learn-4 (question 268) | "I choose: Yes, send the 4 messages" | His answer on the page, sent to Agents - Client |
+| 28/12, 12:48 PM | dm-use-skill (question 267) | "I choose: Send it" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -828,6 +828,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:47 PM | Base | Moko learn did not save | v0.3.43 took it as a question. Moko now on v0.3.45. |
 | 28/12, 12:48 PM | Base | Moko learn: yes | Client session sends the 4 messages. |
 | 28/12, 12:48 PM | Darzi | DM message: Raj must accept first | Skill file replaced in the DM. Access granted; Raj's invite pending. |
+| 28/12, 12:48 PM | Darzi | 267 closed | Replaced by 269. |
 
 ## Heavy jobs
 
