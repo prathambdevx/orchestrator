@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 10:23 PM IST",
+ "updated": "28/12, 10:30 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -825,20 +825,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Review 3: 3 harmful, 3 minor"
+    "Review 4: 0 harmful, 3 minor"
    ],
    "id": "issue-merge",
    "name": "GitHub issues: a person merges the staging PR",
    "branch": "feat/issue-merge",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Scope cut (6740c61d); matches real Bitbucket replies; reviewer checks the cut",
-   "stageNote": "Scope cut (6740c61d); matches real Bitbucket replies; reviewer checks the cut",
+   "note": "Clean review; three wrong sentences to correct",
+   "stageNote": "Clean review; three wrong sentences to correct",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
-   "round": "Review 3: 3 harmful, 3 minor"
+   "round": "Review 4: 0 harmful, 3 minor"
   },
   {
    "level": "L3",
