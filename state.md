@@ -56,7 +56,7 @@ Last update: 28/12/2026, 11:33 PM IST.
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
-| 317 | mittal-update | Eshopbox | Reply-all to Mittal with this correction and update? draft 59 | Send it | Eshopbox | correcting the wrong line | *Send it // Change it first // Don't send |
+| 318 | mittal-update-short | Eshopbox | Reply-all to Mittal with this shorter mail? draft 60 | Send it | Eshopbox | correcting the wrong line | *Send it // Change it first // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -425,6 +425,23 @@ Last update: 28/12/2026, 11:33 PM IST.
 > 3. Store filter: live on Store Restock and Factory Restock. People who can see many stores can now pick one or more of their stores.
 >
 > Both are live on prod from tonight. Rows from online orders with no store still show on Factory Restock, as before.
+>
+> Regards,
+> Pratham
+
+### Draft 60, mittal-update-short (NOT sent)
+
+> Hi Mittal,
+>
+> A correction to point 3 of my last mail, and an update.
+>
+> 1. Before: a store could see some restock requests that belonged to other stores. I had written that each store sees only its own, which was wrong.
+>
+> 2. Now fixed: each store sees only its own restock requests.
+>
+> 3. People with access to many stores can now filter by store, on Store Restock and Factory Restock.
+>
+> This is live from tonight.
 >
 > Regards,
 > Pratham
@@ -1244,6 +1261,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:30 PM | Eshopbox | Restock fix and Store filter live on prod (11:28 PM) | New mail to Mittal waits for your yes. |
 | 28/12, 11:31 PM | Darzi | #395 merged to prod with the agent change only; #397 closed | A repeat of the same payment on one sale is no longer refused on prod. |
 | 28/12, 11:33 PM | Darzi | Darzi to read any PR of its repos, and its code | With Darzi; Base checks the same gap. |
+| 28/12, 11:33 PM | Eshopbox | Mittal draft shortened | Waits for your yes. (Withdrawn: question 317.) |
 
 ## Heavy jobs
 
