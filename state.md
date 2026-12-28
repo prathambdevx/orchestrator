@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:07 PM IST.
+Last update: 28/12/2026, 8:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 28/12/2026, 8:07 PM IST.
 | 297 | release-739 | Base | If only #739 (a store reads a false Done) is left when everything else is ready, should the release wait for it? | Wait, if under an hour | Base | the release time | *Wait, if under an hour // Release without it |
 | 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 | 299 | waiting-line-change | Base | When someone only asks for a change (nothing is broken), the waiting line still says Found the cause. Use this instead: A developer has to approve this before it runs. I will update you here when it is done.? | Yes, use it | Base | the waiting line for change requests | *Yes, use it // Keep Found the cause |
+| 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1107,6 +1108,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:49 PM | Inventory | Test vendor stock in its channel after UAT merge | Sent to Inventory. |
 | 28/12, 7:59 PM | Darzi | Prod PR #395 open for #394 | Waits for a person to merge. https://github.com/devx-commerce/BSC/pull/395 |
 | 28/12, 8:07 PM | Base | Deck built locally (104 slides) | Opened for him; Base fact check before publishing. |
+| 28/12, 8:11 PM | Darzi | Prod DB password readable in stock-transfer repo | Darzi waits for your choice; nothing changed. |
 
 ## Heavy jobs
 
