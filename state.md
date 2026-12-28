@@ -60,7 +60,6 @@ Last update: 29/12/2026, 1:07 AM IST.
 | 322 | moko-admin | Base | Add you as admin in the Mokobara client repo, beside Rachit, and push to main? It reaches the live agent. You can then change settings from Slack, teach it, and get sheets without approval. You stay a developer. | Yes, push it | Agents - Client | Mokobara admin | *Yes, push it // No |
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 325 | moko-setup | Base | Mokobara settings name Rachit as the setup person, and Rachit was removed from its admins today. With the new rule the setup person is always admin. What should happen at Mokobara? | Make you the setup person | Base | owner removal at Mokobara | *Make me the setup person // Let Rachit be admin again |
-| 326 | release-346 | Base | Release 0.3.46? Base reports a clean server start, all five client repos load, and 24,521 tests pass; the failures left are test faults, some also in 0.3.45. You then approve npm in the browser and click the rollout in the admin panel. | Release | Base | release 0.3.46 | *Release // Wait |
 | 327 | 753 several changes | Base | A developer says yes and the staging PR holds more than one change. What should the agent take to production? (A person still merges the production PR.) | A: all of the PR, with every change named before the yes | Base | #753 | *A: take the whole PR, name every change first // B: take only PRs with one change, else a developer raises it by hand |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -835,6 +834,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:50 AM | Gap type | "is it even a primitive or is it just a bug? add the label properly (bug, new primitive, or enhancement)" | can_do no: set the type and matching labels; show the type in the panel. |
 | 29/12, 12:54 AM | #774 | "ok i approve 774" | Build the narrowed #774 with #573. |
 | 29/12, 1:02 AM | #774 design list | "ok done i approve 774 but what would that design file look liek show that too in 774" | Approved; add an example of the list to the issue. |
+| 29/12, 1:07 AM | Which release | "all the current work we do go in next relase which is .46" | Put all current base work in 0.3.46. Do not ask him which version a piece goes in. |
 
 Answers I gave (my reading, not his words):
 
@@ -1323,6 +1323,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:54 AM | Base | #774 approved | Sent to Base; built with #573. |
 | 29/12, 1:02 AM | Base | #774 approved; example list being added to the issue | Sent to Base. |
 | 29/12, 1:07 AM | Base | #753 staging to production: your choice needed | Base stopped fixing after 3 rounds; 4 serious points left. Nothing is live. Not in 0.3.46. |
+| 29/12, 1:07 AM | Base | All current work goes into 0.3.46 | 0.3.46 is held until all of it is in main and tested. Sent to Base. (Withdrawn: question 326.) |
 
 ## Heavy jobs
 
