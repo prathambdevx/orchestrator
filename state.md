@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:41 PM IST.
+Last update: 28/12/2026, 1:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -54,6 +54,7 @@ Last update: 28/12/2026, 1:41 PM IST.
 | 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
 | 279 | darzi-brain-cleanup-release | Darzi | Darzi's server keeps a copy of the brain from every learning run (about 2,640 folders, 4.6 GB; 8.8 GB free). The fix is built and reviewed: each run deletes its own copy, and the restart deletes every copy made before it, so all of about 2,640. That cannot be undone. The real brain is not touched. OK to release it like this? It goes live in the same restart as the Strapi build and the newer-request fix. | Yes, release it | Darzi | the clean-up fix | *Yes, release it // No, keep the old copies |
 | 281 | moko-public-website-pr | Base | Let Moko open pages of the public Mokobara website (mokobara.com), read only, no login? It could also link to it, including in channels with Mokobara's own people. Their repo has the older settings format, so a pull request comes first (the /update to v0.3.45 plus the website), with a separate merge question. Nothing goes live from this click. | Yes, add it | Agents - Client | Moko reading storefront pages | *Yes, add it // No, leave it |
+| 282 | pos-staff-mail-change | Darzi | Imran Shaikh is in the new POS with a wrong mail ID (it holds another person's number) and never activated the account. The POS screen cannot change a mail ID, so Darzi's procedure says 'cannot be changed'. May Darzi change a staff member's mail ID and employee ID in the POS database, always after an Approve click, only while the account is not activated? Imran's card: new mail Imran-Shaikh-T20674, employee ID T20674, then a new invite. Not verified: that the new mailbox exists. | Yes, teach it and prepare the card | Darzi | Arokia's request | *Yes, teach it and prepare Imran's card // Only Imran, this once // No, keep 'cannot be changed' |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1005,6 +1006,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:39 PM | Base | Moko: public website not listed | Storefront pages do not open. |
 | 28/12, 1:41 PM | Base | Moko public website: new question | A PR first; nothing goes live from the click. |
 | 28/12, 1:41 PM | Base | 280 replaced | The newer question covers it. (Withdrawn: question 280.) |
+| 28/12, 1:44 PM | Darzi | Staff mail ID wrong in the new POS | Darzi searched only Enigma/CMS; fix being built. |
 
 ## Heavy jobs
 
