@@ -1760,15 +1760,15 @@
    "branch": "port-conflict",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "building; goes in after tonight's release",
-   "stageNote": "building; goes in after tonight's release",
+   "stage": "Review",
+   "state": "review",
+   "note": "built; the review runs; goes in after tonight's release",
+   "stageNote": "built; the review runs; goes in after tonight's release",
    "issues": [
     {
      "n": 753,
      "t": "A conflict leaves no production PR",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
