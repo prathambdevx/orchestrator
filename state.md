@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:50 PM IST.
+Last update: 28/12/2026, 11:52 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,6 +56,7 @@ Last update: 28/12/2026, 11:50 PM IST.
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
+| 320 | admin-add | Base | Add you as admin in TWT, Comet, Mokobara and Eume, beside today's admin? You can then change settings from Slack, teach the agent and get sheets without approval; in Comet, Eume and Mokobara it also reads your normal messages for new rules. You stay a developer until admins can approve. Sensory waits for a release. | Yes, add and merge | Agents - Client | settings changes from Slack | *Yes, add and merge // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1279,6 +1280,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:46 PM | Base | #759 and #760 approved | Sent to Base and Darzi. |
 | 28/12, 11:47 PM | Darzi | PR reading (Darzi half) | Building since 11:34 PM. Code about 12:30 AM, sign-off about 1:15 AM (estimates). |
 | 28/12, 11:50 PM | Base | You as admin, not developer, in all agents | Sent to Agents - Client, Base and Darzi. Removal only after admin can approve. |
+| 28/12, 11:52 PM | Base | Add you as admin in 4 client agents | Nothing pushed. Admins cannot approve yet; base change asked. |
 
 ## Heavy jobs
 
