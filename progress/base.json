@@ -1613,23 +1613,23 @@
    "branch": "older-settings",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "fixes checked, one fresh final check runs",
-   "stageNote": "fixes checked, one fresh final check runs",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "final review: 3 misleading texts, being fixed by the lead",
+   "stageNote": "final review: 3 misleading texts, being fixed by the lead",
    "issues": [
     {
      "n": 744,
      "t": "/update converts the older files; behaviour stays the same",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "Review 1"
+    "sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T18:50:00+05:30",
-   "round": "Review 1"
+   "etaAt": "2026-12-28T19:20:00+05:30",
+   "round": "sign-off"
   },
   {
    "id": "plan-layout",
