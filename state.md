@@ -46,8 +46,6 @@ Last update: 28/12/2026, 12:13 PM IST.
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
-| 250 | raj-design-pending | Eshopbox | Send this Slack DM to Raj (draft 41)? | Send it | Eshopbox | the reply to Raj | *Send it // Don't send |
-| 251 | eshopbox-qa-mail | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 42, Gmail draft r-6841674602675683224)? | Send it | Eshopbox | the filePath recheck | *Send it // Don't send |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
@@ -757,6 +755,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:08 PM | Base | 229 replaced by 258 | Re-asked with the three names. |
 | 28/12, 12:12 PM | Base | 258 and 256 | PR 17: merge. Server logs: no AWS access. (Withdrawn: question 256.) |
 | 28/12, 12:13 PM | Eshopbox | Shivani mail: two points added | Checklist found 2 more items. Raj reply sent 12:12 PM. |
+| 28/12, 12:13 PM | Eshopbox | 250 sent, 251 replaced | Raj reply sent 12:12 PM. (Withdrawn: question 250.) (Withdrawn: question 251.) |
 
 ## Heavy jobs
 
