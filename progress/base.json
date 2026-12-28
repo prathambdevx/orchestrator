@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 10:55 AM IST",
- "release": "Not released. Everything for 0.3.45 is in main and tested; 7d2 (learnings undo) is parked for the next release. Waits for your 'release' and the npm approval",
+ "release": "0.3.45 released at 11:09 AM IST on 28/12 (GitHub, npm, admin panel). No client server is updated yet. 7d2 goes in the next release",
  "stages": [
   "Plan",
   "Build",
@@ -1361,7 +1361,7 @@
    "round": "round 2"
   }
  ],
- "eta": "Ready now, on your 'release'",
+ "eta": "Released at 11:09 AM",
  "released": [
   {
    "id": "578",
