@@ -420,7 +420,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "fixing",
-     "note": "The chosen fix works. New: a tagged 'put it back please' can undo a settings change instead. Waits for Pratham: fix (about 1 hour) or leave 7d2 out",
+     "note": "Second fault: 'put it back' can undo a settings change. Waits for your A or B",
      "etaAt": "2026-12-28T07:30:00+05:30"
     }
    },
