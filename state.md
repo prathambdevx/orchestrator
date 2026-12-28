@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:42 PM IST.
+Last update: 28/12/2026, 8:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -54,8 +54,6 @@ Last update: 28/12/2026, 8:42 PM IST.
 | 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
-| 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
-| 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
@@ -730,6 +728,9 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 8:39 PM | waiting-line-change (question 299) | "I choose: Yes, use it wasnt it already decided" | His answer on the page, sent to Base |
 | 28/12, 8:41 PM | au-merge (question 293) | "I choose: Yes" | His answer on the page, sent to Base |
 | 28/12, 8:41 PM | issues-token (question 295) | "i dotn udnerstand this ques , are u saying we need separate toke njust to raise iggthub issue? or token to allow bot to raise PRs in POS and bsc platform i think this si laready given" | His answer on the page, sent to Base |
+| 28/12, 8:42 PM | au-rollout (question 291) | "I choose: Yes, one client first ok lets go ahead with one client twt to observe this au feature, since we have as access for its erver" | His answer on the page, sent to Base |
+| 28/12, 8:42 PM | au-first (question 292) | "all should get this update with no manual step, and this needs a change in base right? not ainvidiaul client repos" | His answer on the page, sent to Base |
+| 28/12, 8:43 PM | Auto-update rollout | "all should get this update with no manual step" | All clients get a new version with no manual step; one client first, the rest after 2 healthy hours. |
 
 Answers I gave (my reading, not his words):
 
@@ -1152,6 +1153,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:41 PM | Eshopbox | Mail to Mittal approved; Jubilee bug approved | Eshopbox sends and opens it. |
 | 28/12, 8:41 PM | Inventory | Bulk template build started | Staging deploy about 12:30 AM. |
 | 28/12, 8:42 PM | Base | 299 and 293 answered; 295 asked again | Release about 11 PM (estimate). |
+| 28/12, 8:43 PM | Base | Auto-update: all clients, no manual step | On #744; built after tonight. One client first, the rest after 2 healthy hours, unless you say all at once. |
 
 ## Heavy jobs
 
