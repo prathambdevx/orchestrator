@@ -1,6 +1,6 @@
 #!/bin/bash
 # Stops the server after IDLE_MIN minutes with no job (systemd timer, every 2 minutes).
-IDLE_MIN=${IDLE_MIN:-20}
+IDLE_MIN=${IDLE_MIN:-15}
 STATE=/var/lib/remote-test
 pgrep -u runner -f /opt/remote-test/job.sh >/dev/null && exit 0   # a job is running
 pgrep -f 'apt-get|dpkg|cloud-init' >/dev/null && exit 0 # setup still running

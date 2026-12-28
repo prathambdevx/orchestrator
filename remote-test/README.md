@@ -20,7 +20,7 @@ owned by root. Unverified whether all are Linux-only or partly caused by the cop
 
 ```bash
 test-where server   # Base heavy runs go to the test server (default)
-test-where mac      # everything on the Mac; the server gets no jobs and stops itself after 20 minutes
+test-where mac      # everything on the Mac; the server gets no jobs and stops itself after 15 minutes
 test-where status
 ```
 Server mode: the full suite runs in 8 parallel groups (`shard_test.py`), `bun test` with a folder or 3+ files goes too; 1-2 files,
@@ -39,7 +39,7 @@ cd <any folder in a git repo>
 - The command runs with `bash -c` in the same sub-folder of a fresh copy of the repo. Output streams live; the exit code is the command's.
 - Exit 75: the server could not be used (no config, AWS login expired, server not online). Nothing ran remotely.
 - Up to 3 jobs run at once; the others wait for a slot. `--timeout` (default 7200 s, max 14400 s) stops a job.
-- The server starts itself when stopped (1-2 minutes) and stops itself after 20 minutes with no job.
+- The server starts itself when stopped (1-2 minutes) and stops itself after 15 minutes with no job.
 
 ## What is copied
 
@@ -68,7 +68,7 @@ Config on the Mac: `~/.config/remote-test/config.json` (`profile`, `region`, `in
 | `remote-test` | wrapper linked from `~/.local/bin`; makes the boto3 venv in `~/.local/share/remote-test/venv` on first use |
 | `remote_test.py` | the Mac client: file picking, server start, SSH over SSM, fallback |
 | `server/job.sh` | one job on the server (user `runner`) |
-| `server/idle-stop.sh` | systemd timer: stop after 20 idle minutes |
+| `server/idle-stop.sh` | systemd timer: stop after 15 idle minutes |
 | `server/bootstrap.sh` | EC2 user-data: tools, user, sshd, iptables, timers |
 | `infra/infra.py` | `create` / `status` / `update-scripts` (pushes job.sh and idle-stop.sh to the running server) |
 | `tests/` | `~/.local/share/remote-test/venv/bin/python -m unittest discover -s tests` |
