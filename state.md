@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:30 PM IST.
+Last update: 28/12/2026, 8:31 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -54,17 +54,16 @@ Last update: 28/12/2026, 8:30 PM IST.
 | 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
-| 290 | release-744 | Base | Should the base release wait for #744 (older client settings files can then convert)? With it, full test about 7:00 PM. Without it, about 6:30 PM, and TWT, Comet, Eume and Mokobara still cannot change most settings from Slack. | Wait for #744 | Base | the release time | *Wait for #744 // Release without it |
 | 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
 | 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
 | 295 | issues-token | Base | May Base build the new token right for Darzi's GitHub issue flow (read and write issues, one named repo only)? It gets a security review, and you or DevOps run its deploy. Not for this release. | Yes, build it | Base | the GitHub issue flow | *Yes, build it // Not now |
 | 296 | bulk-columns | Inventory | Janak's bulk create sheet skips fields marked inactive; the single fabric form shows them. Which columns should the sheet show? Option 1 also adds Softness, Sheen, Coverage, Fabric line and GSM (cells may stay empty). | Same as the single fabric form | Inventory | the bulk create fix | *Same as the single fabric form // Only the 5 fields Janak named |
-| 297 | release-739 | Base | If only #739 (a store reads a false Done) is left when everything else is ready, should the release wait for it? | Wait, if under an hour | Base | the release time | *Wait, if under an hour // Release without it |
 | 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 | 299 | waiting-line-change | Base | When someone only asks for a change (nothing is broken), the waiting line still says Found the cause. Use this instead: A developer has to approve this before it runs. I will update you here when it is done.? | Yes, use it | Base | the waiting line for change requests | *Yes, use it // Keep Found the cause |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
+| 302 | release-false-done | Base | Release tonight with the false-Done fix at about 11 PM, or without it at about 10:15 PM? The review found 7 real faults in the fix, now being fixed. Without it, clients keep today's behaviour: a store can be told Done when nothing ran. | Wait for it (about 11 PM) | Base | tonight's release | *Wait for it (about 11 PM) // Release without it (about 10:15 PM) |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1116,6 +1115,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:23 PM | Base | Never-minor list for code review | Sent to Base and Darzi; after tonight. |
 | 28/12, 8:23 PM | Eshopbox | Mittal mail: Eshopbox issues | Eshopbox reads and checks; draft reply to follow. |
 | 28/12, 8:30 PM | Darzi | #395 double payment on one sale | Waits for your choice before #395 is merged. |
+| 28/12, 8:31 PM | Base | 0.3.46: about 11 PM with the false-Done fix | About 10:15 PM without it (estimates). (Withdrawn: question 290.) (Withdrawn: question 297.) |
 
 ## Heavy jobs
 
