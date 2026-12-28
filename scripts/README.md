@@ -62,3 +62,5 @@ EOF
 | `skill-sync.py` | Are the global build-loop-v2 and companyOS-base copy in step (level table and rule titles)? `python3 scripts/skill-sync.py` |
 | `parallel_check.py` | Parts on the loop page that wait without a named dependency (`python3 scripts/parallel_check.py`; `guard.py` runs it every 10 min). |
 | `temp-clean.py` | **Deletes** leftover test folders in the macOS temp folder that are over 6 h old and not open: `td-test-*`, Darzi brain copies, empty `no-brain*` (Pratham, 28/12). Dry run unless `--apply`. |
+
+`temp-clean.py` runs daily at 9:00 AM from `~/Library/LaunchAgents/local.orchestrator.temp-clean.plist` (log `~/Library/Logs/temp-clean.log`). It runs a **copy** in `~/Library/Application Support/orchestrator/`, because macOS blocks such jobs from the Desktop folder: copy the file there again after a change.
