@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 5:42 PM IST.
+Last update: 28/12/2026, 6:09 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,6 +59,7 @@ Last update: 28/12/2026, 5:42 PM IST.
 | 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
 | 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
+| 295 | issues-token | Base | May Base build the new token right for Darzi's GitHub issue flow (read and write issues, one named repo only)? It gets a security review, and you or DevOps run its deploy. Not for this release. | Yes, build it | Base | the GitHub issue flow | *Yes, build it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1075,6 +1076,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:52 PM | Base | dependency-cruiser: Base decides | Sent to Base. |
 | 28/12, 4:44 PM | Base | PR template, skill, hook in main | c21193f8f. #745 goes in for #736. dependency-cruiser: no. AWS sign-in needed about 6:15 PM. |
 | 28/12, 5:42 PM | Base | #733 and #368 part 1 in main; panel updated | Panel update live, pushed past the PR rule. Full test about 7:30 PM. AWS sign-in about 6:15 PM. |
+| 28/12, 6:09 PM | Base | AWS sign-in open; ETA about 8:15 PM | Approve code GDPK-RJQQ before 6:39 PM. |
 
 ## Heavy jobs
 
