@@ -51,6 +51,7 @@ Last update: 28/12/2026, 1:49 PM IST.
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
+| 283 | moko-aws-access | Base | To make mokobara.com readable now, someone needs a login to Mokobara's AWS account (248108944482), which this Mac does not have. A: ask Rachit to add it in the server's live settings. B: wait for the Base fix (#744) in the next release, then add it from the repo. | B: wait for the Base fix | Agents - Client | Moko reading mokobara.com | *B: wait for the Base fix // A: ask Rachit to add it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1014,6 +1015,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:46 PM | Darzi | 279: release it | Goes live with the next Darzi restart. |
 | 28/12, 1:48 PM | Base | 281: yes, but blocked by #744 | The website cannot be added until the settings can convert (#744) and someone with a server login edits the server file. |
 | 28/12, 1:49 PM | Eshopbox | 278: release the restock fix | Eshopbox releases and checks in prod. Skill tone-check created. |
+| 28/12, 1:49 PM | Base | Moko website: needs server access | Blocked by #744 or an AWS login. |
 
 ## Heavy jobs
 
