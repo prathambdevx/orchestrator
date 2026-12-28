@@ -61,7 +61,6 @@ Last update: 28/12/2026, 10:23 PM IST.
 | 309 | au-channel | Base | Automatic updates: in which Slack channel should we be told when an update starts, fails or finishes? Recommended: one internal DevX channel. Someone creates a Slack webhook there (a link that can only post to that channel) and it is stored in the admin panel. No client sees these posts. | One internal DevX channel | Base | automatic updates (#744), not tonight's release | *One internal DevX channel // Another way |
 | 310 | au-sign | Base | Automatic updates: may every release get our digital signature, so a server can prove the files really come from us? It would use the key we already use for the server scripts. Without it, a person must still click Merge on each client repo's update PR. | Yes | Base | automatic updates (#744), not tonight's release | *Yes // No, a person keeps merging |
 | 311 | au-two-repos | Base | Comet and Mokobara do not let our bot change their main branch without a person. Keep it so? Then the agent prepares the update PR, posts the link, and an admin of that repo merges it. | Yes, keep it | Base | automatic updates (#744), not tonight's release | *Yes, keep it // No, ask them to allow the bot |
-| 312 | au-others | Base | When do the other clients get automatic updates? Recommended: their servers after one good release on TWT, and their repos after one good update PR on TWT. | After one good round on TWT | Base | automatic updates (#744), not tonight's release | *After one good round on TWT // All from the start |
 | 314 | vendor-stock-layout | Inventory | Build the new layout for both vendor stock messages? Before approval: totals on top, short rows (item, now to after, difference), rows that need you listed first, the approve line at the end. After approval: green tick only after Darzi reads every fabric back; no tick if only part saved. About 4 hours with review. | Yes, build both | Inventory | the new message layout | *Yes, build both // Change the layout first // Not now |
 | 315 | janak-reply | Inventory | Send this reply to Janak in his thread? draft 57 | Send it | Inventory | Janak's retest | *Send it // Change it first // Don't send |
 
@@ -767,6 +766,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 8:45 PM | issues-token-3 (question 306) | "I choose: Yes" | His answer on the page, sent to Base |
 | 28/12, 10:08 PM | Test server size and idle stop | "use the half size right now nd also switch on idle stop" | c7i.2xlarge with a 15-minute idle stop, first priority; never cut a running test. |
 | 28/12, 10:23 PM | darzi-brain-copies (question 313) | "I choose: Yes" | His answer on the page, sent to Darzi |
+| 28/12, 10:23 PM | au-others (question 312) | "I choose: All from the start" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1202,6 +1202,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:10 PM | Inventory | Vendor stock messages: new layout proposed | Before and after approval; nothing built. |
 | 28/12, 10:17 PM | Inventory | Janak's fixes live on UAT; reply drafted | Bulk create full run not tested yet. |
 | 28/12, 10:23 PM | Darzi | Darzi may delete old brain copies | Older than 6 hours and not in use. |
+| 28/12, 10:23 PM | Base | Auto-update: all clients from the start | TWT first, then one at a time; stops at first failure. 0.3.46 still needs the panel click. |
 
 ## Heavy jobs
 
