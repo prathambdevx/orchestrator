@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:27 AM IST.
+Last update: 29/12/2026, 2:31 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -843,6 +843,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:15 AM | Comet /update | "for now can you update commet repo /update so i can use thi settings changes feature from slack" | Update the Comet repo now; keep rights as today. |
 | 29/12, 2:25 AM | Regular posts list | "If they are just settings which are never used, make sure this regular post message that our agent sends doesnt mention it." | Hide posts that cannot happen for that client. |
 | 29/12, 2:27 AM | Regular posts defaults | "question about how thigns work should be off by default ... show this ... dont show screenshot trial taht should be on by default" | Doubts post: off by default, still listed. Screenshot trials: on by default, never listed. |
+| 29/12, 2:31 AM | Doubts wording | "yes use this wording" | Off: My doubts ... I do not post them. Should I? Say post your doubts. On: My doubts, questions for you to answer, once a day. |
 
 Answers I gave (my reading, not his words):
 
@@ -1343,6 +1344,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:15 AM | Base | Comet repo update for Slack settings | Sent to Agents - Client. |
 | 29/12, 2:25 AM | Base | Regular posts list: hide posts that never happen | Sent to Base for 0.3.46; Agents - Client checks Mokobara history. |
 | 29/12, 2:27 AM | Base | #780: doubts post off by default, screenshot trials not listed | Sent to Base. |
+| 29/12, 2:31 AM | Base | Doubts post wording approved | Sent to Base (#780). |
 
 ## Heavy jobs
 
