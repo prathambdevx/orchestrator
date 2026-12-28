@@ -831,6 +831,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:17 AM | Owner removed | "remove the concept of owner completely, and just keep admin; the setup person is admin and only they can remove themself; client repos have no owners" | Base change; client files move after the release. |
 | 29/12, 12:21 AM | Teachers | "any teacher is always by default going to be allowed to teach from messages as well as documents; only one concept: teachers; CSM name" | Remove lessons from messages/documents; fix the duplicate Teachers line. |
 | 29/12, 12:43 AM | Missing primitives page | "ok i approve ur propsosal" | Build #573 with the panel page as in the mockup; no click needed. |
+| 29/12, 12:50 AM | Gap type | "is it even a primitive or is it just a bug? add the label properly (bug, new primitive, or enhancement)" | can_do no: set the type and matching labels; show the type in the panel. |
 
 Answers I gave (my reading, not his words):
 
@@ -1315,6 +1316,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:43 AM | Base | Missing primitives: issues raised by themselves | Mockup approved; sent to Base (#573). Also the not-found click. |
 | 29/12, 12:47 AM | Base | Missing primitives raised: base #773, #774 | Do not click Raise on the panel rows. Click fix on a branch, goes with #573 in 0.3.47. |
 | 29/12, 12:50 AM | Base | #573 and #774 building since 12:51 AM | Main about 5:30 AM. #759 3:30 AM, #760 5:00 AM. 0.3.46 needs your release word and a new AWS sign-in for DevX. |
+| 29/12, 12:50 AM | Base | #573: classify each gap as bug, primitive or enhancement | Sent to Base; also relabel #773 and #774. |
 
 ## Heavy jobs
 
