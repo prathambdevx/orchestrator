@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 8:52 PM IST",
+ "updated": "28/12, 8:53 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -871,8 +871,8 @@
    "active": true,
    "state": "review",
    "stage": "Review",
-   "note": "Fixed; a count on the server found 6 files, all right. Security review runs.",
-   "stageNote": "Fixed; a count on the server found 6 files, all right. Security review runs.",
+   "note": "Security re-check passed. One small addition, tests queued.",
+   "stageNote": "Security re-check passed. One small addition, tests queued.",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
