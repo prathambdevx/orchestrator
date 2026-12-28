@@ -751,9 +751,9 @@
    "branch": "fix/newer-plan-reply",
    "active": true,
    "state": "building",
-   "stage": "Building",
-   "note": "",
-   "stageNote": "",
+   "stage": "Build",
+   "note": "Fix is being built since 11 AM",
+   "stageNote": "Fix is being built since 11 AM",
    "issues": [],
    "step": 1,
    "stepState": "building"
