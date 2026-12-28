@@ -1113,6 +1113,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:13 PM | Base | Deck artifact updated; link sent to him on Slack | Base fact check still open. |
 | 28/12, 8:15 PM | Base | Deck updated with Base's 7 corrections | Live on the same artifact link. |
 | 28/12, 8:23 PM | Base | Never-minor list for code review | Sent to Base and Darzi; after tonight. |
+| 28/12, 8:23 PM | Eshopbox | Mittal mail: Eshopbox issues | Eshopbox reads and checks; draft reply to follow. |
 
 ## Heavy jobs
 
