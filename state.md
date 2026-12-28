@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:33 PM IST.
+Last update: 28/12/2026, 8:41 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,7 +63,6 @@ Last update: 28/12/2026, 8:33 PM IST.
 | 299 | waiting-line-change | Base | When someone only asks for a change (nothing is broken), the waiting line still says Found the cause. Use this instead: A developer has to approve this before it runs. I will update you here when it is done.? | Yes, use it | Base | the waiting line for change requests | *Yes, use it // Keep Found the cause |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
-| 302 | release-false-done | Base | Release tonight with the false-Done fix at about 11 PM, or without it at about 10:15 PM? The review found 7 real faults in the fix, now being fixed. Without it, clients keep today's behaviour: a store can be told Done when nothing ran. | Wait for it (about 11 PM) | Base | tonight's release | *Wait for it (about 11 PM) // Release without it (about 10:15 PM) |
 | 303 | mittal-reply | Eshopbox | Reply-all to Mittal's mail "Eshopbox issues"? Point 3 promises a Store filter on Store Restock, so sending it also approves that small CMS build. Draft: draft 55 | Send and start the Store filter | Eshopbox | the reply to Mittal | *Send and start the Store filter // Send without the filter promise // Change the draft |
 | 304 | jubilee-bug | Eshopbox | Open a GitHub bug (Enigma) for the Jubilee Hills orders: 10 orders were booked to the customer's address, then show as ship to store? No fix is built yet. | Yes, open it | Eshopbox | finding what changes the ship-to | *Yes, open it // Not now |
 
@@ -728,6 +727,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 7:31 PM | Conflict fix (#753) | "ok sstart sovling 753 eihter by darzi or base , other can port" | Darzi builds first, Base ports; not in tonight's release. |
 | 28/12, 7:49 PM | Vendor stock test posts | "test it in vendor stock channel itself u can use my profiel" | Inventory may post test messages there as him, after the UAT merge. |
 | 28/12, 8:23 PM | Never minor in code review | "ok add new lsit in that file ... never consider minor espcially for ... ecommerce/ retail pos clients" | 19-point list in its own file, used by code-fix writer and review; matching findings block and are fixed. |
+| 28/12, 8:38 PM | release-false-done (question 302) | "we wil release when everything is done" | His answer on the page, sent to Base |
+| 28/12, 8:41 PM | 0.3.46 release | "we wil release when everything is done" | Release after #734, #739 and #740 are in and the full test passes. |
 
 Answers I gave (my reading, not his words):
 
@@ -1146,6 +1147,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:30 PM | Darzi | #395 double payment on one sale | Waits for your choice before #395 is merged. |
 | 28/12, 8:31 PM | Base | 0.3.46: about 11 PM with the false-Done fix | About 10:15 PM without it (estimates). (Withdrawn: question 290.) (Withdrawn: question 297.) |
 | 28/12, 8:33 PM | Eshopbox | Mittal's Eshopbox mail checked | Draft reply waits for your choice; nothing sent. |
+| 28/12, 8:41 PM | Base | Release waits for all three fixes; full test about 11 PM | 302 answered. |
 
 ## Heavy jobs
 
