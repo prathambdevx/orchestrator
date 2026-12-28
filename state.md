@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:05 PM IST.
+Last update: 28/12/2026, 7:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,6 +61,7 @@ Last update: 28/12/2026, 7:05 PM IST.
 | 295 | issues-token | Base | May Base build the new token right for Darzi's GitHub issue flow (read and write issues, one named repo only)? It gets a security review, and you or DevOps run its deploy. Not for this release. | Yes, build it | Base | the GitHub issue flow | *Yes, build it // Not now |
 | 296 | bulk-columns | Inventory | Janak's bulk create sheet skips fields marked inactive; the single fabric form shows them. Which columns should the sheet show? Option 1 also adds Softness, Sheen, Coverage, Fabric line and GSM (cells may stay empty). | Same as the single fabric form | Inventory | the bulk create fix | *Same as the single fabric form // Only the 5 fields Janak named |
 | 297 | release-739 | Base | If only #739 (a store reads a false Done) is left when everything else is ready, should the release wait for it? | Wait, if under an hour | Base | the release time | *Wait, if under an hour // Release without it |
+| 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -352,6 +353,10 @@ Last update: 28/12/2026, 7:05 PM IST.
 ### Draft 53, nagendra-restock-done (NOT sent)
 
 > @Nagendra The restock fix is live. For an Eshopbox item that's been delivered, turn reverse pickup off in refund or exchange and you can restock it to your own store or Factory.
+
+### Draft 54, esb-access (NOT sent)
+
+> Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace with the role I chose.
 
 ## Decisions log
 
@@ -1091,6 +1096,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:47 PM | Inventory | Bulk create dropdowns: which columns | Waits for your choice; about 3 h after it, staging only. |
 | 28/12, 7:04 PM | Eshopbox | Eshopbox dashboard access: Jinang, Khushi (prod) | Eshopbox checks which dashboard and role; change waits for his yes. |
 | 28/12, 7:05 PM | Base | 0.3.46: ready about 9:35 PM | Full test about 9:00 PM (estimate). |
+| 28/12, 7:06 PM | Eshopbox | Eshopbox prod invites ready | Waits for your yes; lands in the Eshopbox window. |
 
 ## Heavy jobs
 
