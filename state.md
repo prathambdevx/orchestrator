@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:48 AM IST.
+Last update: 29/12/2026, 2:55 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -846,6 +846,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:40 AM | Resize test server (question 328) | "this ques is laraedy done ask test server" | His answer on the page, sent to Test Server |
 | 29/12, 2:40 AM | 753 several changes (question 327) | "i dont understand ur ques explain simply when this case can occur and what is ur recommdanation" | His answer on the page, sent to Base |
 | 29/12, 2:42 AM | #753 several changes | "ok i agree with A" | Name every change before the yes, then take the whole PR. |
+| 29/12, 2:55 AM | Incident message style | "it should not be in caps" | Write the siren lines in normal sentence case. |
 
 Answers I gave (my reading, not his words):
 
@@ -1354,6 +1355,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:45 AM | Base | Knya setup advice (devs only) | Sent to Agents - Client: doc, channel, AWS sign-in, channel layout. |
 | 29/12, 2:47 AM | Base | Knya channel layout | Advice in. Client has not agreed to the agent yet (answer expected after New Year). |
 | 29/12, 2:48 AM | Base | Knya layout changed in Agents - Client | Internal as business/ops, plus devs, approvals, test. Not confirmed by you yet. (Withdrawn: question 333.) |
+| 29/12, 2:55 AM | Base | Server incident messages: siren + channel tag, normal case | Mockup not approved yet; Base checking what is detected. |
 
 ## Heavy jobs
 
