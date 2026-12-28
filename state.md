@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:48 PM IST.
+Last update: 28/12/2026, 1:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -51,7 +51,6 @@ Last update: 28/12/2026, 1:48 PM IST.
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
-| 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -654,6 +653,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:46 PM | pos-staff-mail-change (question 282) | "I choose: Yes, teach it and prepare Imran's card jinang should be tagged i already told darzi about thsi once darzi makes thi. s code fix or whatver u can teach darzi and then send approval card" | His answer on the page, sent to Darzi |
 | 28/12, 1:46 PM | darzi-brain-cleanup-release (question 279) | "I choose: Yes, release it" | His answer on the page, sent to Darzi |
 | 28/12, 1:46 PM | moko-public-website-pr (question 281) | "I choose: Yes, add it" | His answer on the page, sent to Agents - Client |
+| 28/12, 1:47 PM | restock-release-without-uat (question 278) | "I choose: A: release now and check in prod" | His answer on the page, sent to Eshopbox |
+| 28/12, 1:49 PM | Email and Slack tone | "the way you are sendign emails to shivani for eshopbox its good, pls save that tone to send emails this way in global skill or wherever is best sutied" | Global skill tone-check; every email or Slack message written as him follows it. |
 
 Answers I gave (my reading, not his words):
 
@@ -1012,6 +1013,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:46 PM | Darzi | 282: yes, teach it | Darzi prepares the card; Jinang tagged. |
 | 28/12, 1:46 PM | Darzi | 279: release it | Goes live with the next Darzi restart. |
 | 28/12, 1:48 PM | Base | 281: yes, but blocked by #744 | The website cannot be added until the settings can convert (#744) and someone with a server login edits the server file. |
+| 28/12, 1:49 PM | Eshopbox | 278: release the restock fix | Eshopbox releases and checks in prod. Skill tone-check created. |
 
 ## Heavy jobs
 
