@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:33 PM IST.
+Last update: 28/12/2026, 6:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -43,7 +43,6 @@ Last update: 28/12/2026, 6:33 PM IST.
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
-| 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
@@ -1082,6 +1081,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:13 PM | Darzi | Darzi release live 6:10 PM | Waiting line, no false Done, go-ahead names, short plans. Merge card in #bsc-devs waits. |
 | 28/12, 6:31 PM | Base | Test server: stop when idle | Sent to Test Server; on after tonight's full test. |
 | 28/12, 6:33 PM | Base | Pick more important bugs | 134 open, 9 in progress; sent to Base. |
+| 28/12, 6:34 PM | Base | Six more bugs picked; 242 covered | #724 goes after tonight's release (my reading of pick important ones). (Withdrawn: question 242.) |
 
 ## Heavy jobs
 
