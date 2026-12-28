@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:59 PM IST",
+ "updated": "28/12, 7:04 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1539,20 +1539,23 @@
    "branch": "held-plan-key",
    "level": "L2",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Plan key, restart words and the new waiting line",
-   "stageNote": "Plan key, restart words and the new waiting line",
+   "stage": "Review",
+   "state": "review",
+   "note": "built and joined, review 1 runs",
+   "stageNote": "built and joined, review 1 runs",
    "issues": [
     {
      "n": 740,
      "t": "Each plan has its own key; a lost lesson is told",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-28T19:15:00+05:30"
+   "etaAt": "2026-12-28T20:15:00+05:30",
+   "round": "1"
   },
   {
    "id": "pages-asked",
