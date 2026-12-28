@@ -50,6 +50,7 @@ Last update: 28/12/2026, 12:48 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 267 | dm-use-skill | Darzi | Send this to the 4-person DM, under the skill file (draft 47)? Darzi sends it only after it has confirmed the access. | Send it | Darzi | telling Raj and Jinang | *Send it // Don't send |
+| 269 | dm-use-skill-2 | Darzi | Send this to the 4-person DM, under the skill file (draft 49)? It replaces 267, because Raj's invite is still pending. | Send it | Darzi | telling Raj and Jinang | *Send it // Wait until Raj accepts, then send the first text |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -182,6 +183,13 @@ Last update: 28/12/2026, 12:48 PM IST.
 > 3) @Moko Bot learn: In Procedure 8, line 13, replace "see Provenance 01/12/2026" with: the same employee gets the staged scans back after entering their PIN, for up to 12 hours. Change nothing else.
 >
 > 4) @Moko Bot learn: In Procedure 16, move the line "Only reads are retried" out of Provenance and into Facts as a trap: after a temporary Unicommerce error only reads are retried, writes such as order creation are never retried.
+
+### Draft 49, dm-use-skill-2 (NOT sent)
+
+> @Kartik @Jinang @Raj please use the skill above to raise and work on issues across the POS and Enigma repos.
+>
+> Jinang: you have read access to the Enigma repos here: https://bitbucket.org/bsctech/workspace/repositories/
+> Raj: please accept the Bitbucket invite in your e-mail first, then the same link works for you.
 
 ## Decisions log
 
@@ -819,6 +827,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:47 PM | Darzi | Message under the skill file | Draft; send only after access is confirmed. |
 | 28/12, 12:47 PM | Base | Moko learn did not save | v0.3.43 took it as a question. Moko now on v0.3.45. |
 | 28/12, 12:48 PM | Base | Moko learn: yes | Client session sends the 4 messages. |
+| 28/12, 12:48 PM | Darzi | DM message: Raj must accept first | Skill file replaced in the DM. Access granted; Raj's invite pending. |
 
 ## Heavy jobs
 
