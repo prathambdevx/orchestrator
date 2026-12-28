@@ -670,6 +670,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:56 PM | PR template for Enigma | "and also our enigma PRs should also use the same PR template that we do for POS,webstie/ Base" | Every Enigma PR follows the Rachit format used for POS, website and base. |
 | 28/12, 1:58 PM | GitHub issue flow | "for this flow it should not ask should i build it? ... it. should just do codefix and send PR for staging, only if code fix is required" | In the issue flow Darzi goes straight to the fix and the staging PR when a code fix is needed. |
 | 28/12, 2:13 PM | GitHub issue flow: requirement | "it should never built directly it should build a plan, show the plan in comment itself then when someone says yes it should go ahead" | Darzi never builds a requirement directly: plan in the issue comment first, build after a yes. |
+| 28/12, 2:13 PM | GitHub issue flow: staging merge | "I choose: A person merges" | In the issue flow a person merges the Enigma staging PR; the Slack flow is unchanged. |
 
 Answers I gave (my reading, not his words):
 
@@ -1040,6 +1041,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:04 PM | Eshopbox | 288: send it | He said so; with Eshopbox. (Withdrawn: question 288.) |
 | 28/12, 2:10 PM | Darzi | Bot Issues permission active | Verified: devx-companyos-bot has issues write on devx-commerce. |
 | 28/12, 2:13 PM | Darzi | 287: plan first | Where the yes is taken: suggested Slack. |
+| 28/12, 2:13 PM | Darzi | 285: a person merges | Sent to Darzi. |
 
 ## Heavy jobs
 
