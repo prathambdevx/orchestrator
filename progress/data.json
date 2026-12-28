@@ -825,20 +825,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Review 3: 3 harmful, 3 minor"
    ],
    "id": "issue-merge",
    "name": "GitHub issues: a person merges the staging PR",
    "branch": "feat/issue-merge",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Round 2 fixes done (de335b77); reviewer checks them",
-   "stageNote": "Round 2 fixes done (de335b77); reviewer checks them",
+   "note": "Scope cut: after a merge a person finishes by hand; no automatic revert check",
+   "stageNote": "Scope cut: after a merge a person finishes by hand; no automatic revert check",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
-   "round": "Review round 1"
+   "round": "Review 3: 3 harmful, 3 minor"
   },
   {
    "level": "L3",
