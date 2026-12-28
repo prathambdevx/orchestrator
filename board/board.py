@@ -75,6 +75,42 @@ def questions(state, errors):
     return rows
 
 
+TIMES = {}
+
+
+def row_times(log):
+    """{question number: (first asked, last changed)} from `git log --reverse -p --format=@%ct -- state.md`."""
+    out, last, at = {}, {}, 0
+    for line in log.splitlines():
+        if line.startswith("@") and line[1:].isdigit():
+            at = int(line[1:])
+            continue
+        m = re.match(r"\+\| (\d+) \| (.*)", line)
+        if m:
+            n, text = m.group(1), m.group(2)
+            if n not in out:
+                out[n] = (at, at)
+            elif last[n] != text:
+                out[n] = (out[n][0], at)
+            last[n] = text
+    return out
+
+
+def with_times(rows):
+    path = os.path.join(ROOT, "state.md")
+    stamp = os.path.getmtime(path)
+    if TIMES.get("stamp") != stamp:
+        log = subprocess.run(["git", "-C", ROOT, "log", "--reverse", "-p", "-U0", "--format=@%ct", "--", "state.md"], capture_output=True, text=True, errors="replace", timeout=30).stdout
+        TIMES.update(stamp=stamp, rows=row_times(log))
+    for q in rows:
+        first, changed = TIMES["rows"].get(q["#"], (None, None))
+        if first:
+            q["Asked"] = common.ist(first)
+            if changed != first:
+                q["Updated"] = common.ist(changed)
+    return rows
+
+
 def drafts(state):
     return {m.group(1): m.group(2).strip() for m in re.finditer(r"(?ms)^### Draft (\d+)\b[^\n]*\n(.*?)(?=^##+ |\Z)", state)}
 
@@ -182,6 +218,11 @@ def collect():
         state = ""
         errors.append("state.md: not readable")
     part("questions", lambda: questions(state, errors), [])
+    if data["questions"]:
+        try:
+            with_times(data["questions"])
+        except Exception as e:
+            errors.append(f"question times: {type(e).__name__}")
     part("drafts", lambda: drafts(state), {})
     part("decisions", lambda: table(section(state, "Decisions log")), [])
     part("activity", lambda: table(section(state, "Routing log"))[::-1], [])

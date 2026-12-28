@@ -24,6 +24,12 @@ STATE = """## Questions held for Pratham
 ## Decisions log
 """
 
+class QuestionTimes(unittest.TestCase):
+    def test_first_asked_and_last_changed(self):
+        log = "@100\n+| 1 | One |\n+| 2 | Two |\n@200\n-| 1 | One |\n+| 1 | One, new |\n@300\n+| 2 | Two |\n"
+        self.assertEqual(board.row_times(log), {"1": (100, 200), "2": (100, 100)})
+
+
 TTY_OF = send.tty_of
 
 

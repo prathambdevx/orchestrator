@@ -113,6 +113,7 @@ let D = null, filter = "All", openKey = null, lastFocus = null;
 
 const count = (n, one) => `${n} ${one}${n === 1 ? "" : "s"}`;
 const ago = (t) => { const s = Math.max(0, Date.now() / 1000 - t); return s < 60 ? `${Math.round(s)} s` : s < 3600 ? `${Math.round(s / 60)} min` : s < 86400 ? `${Math.round(s / 3600)} h` : `${Math.round(s / 86400)} d`; };
+const when = (q) => q["Updated"] ? ` · re-asked ${q["Updated"]}` : q["Asked"] ? ` · asked ${q["Asked"]}` : "";
 const title = (q) => q["Short name"] || plain(q["Question"]).slice(0, 60);
 const group = (q) => sent(q) ? "Answered" : urgent(q) ? "Urgent" : /^nothing|^disk/i.test(q["Blocks"]) ? "Not blocking" : "Blocks work";
 const urgent = (q) => /urgent/i.test(q["Question"]) && !/not urgent/i.test(q["Question"]);
@@ -160,7 +161,7 @@ function draw() {
     groups.map(([g, c, list]) => { const done = g === "Answered", pill = `<span class="lp ${{ r: "red", a: "amber", g: "green" }[c] || ""}">${g}</span>`, n = `<span class="age">${count(list.length, "question")}</span>`;
       return (done ? `<h3 class="ghead"><button class="gtog" data-done aria-expanded="${showDone}"><span class="chev" aria-hidden="true">${showDone ? "▾" : "▸"}</span>${pill}${n}</button></h3>` : `<h3 class="ghead">${pill}${n}</h3>`) +
       `<div class="rows"${done && !showDone ? " hidden" : ""}>` +
-      list.map((q) => row("q:" + q["#"], q["#"], title(q), lost("q", q["Question"]) ? "Not delivered" : q["Session"], lost("q", q["Question"]) ? "r" : "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
+      list.map((q) => row("q:" + q["#"], q["#"], title(q), lost("q", q["Question"]) ? "Not delivered" : q["Session"] + when(q), lost("q", q["Question"]) ? "r" : "", sent(q) ? `${ago(sent(q).at)} ago` : "")).join("") + `</div>`; }).join("")));
 
   part("Mac health", () => drawMac(D.mac, team, D.usage));
 
@@ -330,7 +331,7 @@ function content(key) {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
     const dn = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
     return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: lostNote(lost("q", q["Question"])) + (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
-      field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
+      (q["Asked"] ? field("Asked", q["Asked"]) : "") + (q["Updated"] ? field("Re-asked (text changed)", q["Updated"]) : "") + field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
       (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
       foot: reply(id, choices(q).length ? "Or type your own answer" : "Type an answer", q["Yes in"]) };
   }
