@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:56 AM IST.
+Last update: 28/12/2026, 10:57 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -49,7 +49,6 @@ Last update: 28/12/2026, 10:56 AM IST.
 | 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
 | 246 | strapi-next | Darzi | Darzi: should the Strapi build start next? | Yes | Darzi | the Strapi build | *Yes, start it // Not now |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
-| 249 | 7d2-settings-order-3 | Base | 7d2: your question answered. It is an undo for LEARNINGS (rules people taught the agent). Settings already have their own undo, and that works. The fault is that the two get mixed up: 'put it back' after a forgotten rule sometimes undoes a settings change instead. A: fix it now, 2 to 2.5 hours. B: release without the learnings undo; fix it for the next release. | B: release without 7d2 | Base Runs | 7d2; with A the release moves later | A: fix it for this release // *B: release without 7d2 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -373,6 +372,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 6:07 AM | 7d2-putback (question 240) | "I choose: A: one sentence and a test" | His answer on the page, sent to Base Runs |
 | 28/12, 6:07 AM | 7d2 put it back | "'A: one sentence and a test' (page answer to 240, 28/12)" | One prompt sentence plus a test; then 7d2 goes to Base. |
 | 28/12, 10:56 AM | 7d2-settings-order-2 (question 248) | "is this basically a learnings undo for settings? or ettings undo?" | His answer on the page, sent to Base Runs |
+| 28/12, 10:57 AM | 7d2 | "'part it for later we will release without undo' (28/12, typed to the Orchestrator)" | B: release without 7d2; fix it for the next release. Not by itself the word to release. |
 
 Answers I gave (my reading, not his words):
 
@@ -667,6 +667,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:40 AM | Darzi | POS correction approvers | Mittal asked for two more approvers for cash-to-card/UPI corrections. The four bills are already corrected (26/12). |
 | 28/12, 10:46 AM | Base | 7d2: question changed | Fix is bigger than first said; Base Runs now advises B. (Withdrawn: question 243.) |
 | 28/12, 10:56 AM | Base | 7d2: your question | Answered: it is an undo for learnings. Still A or B. |
+| 28/12, 10:57 AM | Base | 7d2 parked | Release goes without the learnings undo. (Withdrawn: question 249.) |
 
 ## Heavy jobs
 
