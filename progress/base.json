@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:07 AM IST",
+ "updated": "28/12, 6:08 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -1125,23 +1125,22 @@
    "title": "The agent learns from every channel (#676)",
    "branch": "keep-answers",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Part 4 signed with the new way off, waits for Base's merge; new way parked, see #731",
-   "stageNote": "Part 4 signed with the new way off, waits for Base's merge; new way parked, see #731",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main, switched off; the new way is repaired later (#731)",
+   "stageNote": "in main, switched off; the new way is repaired later (#731)",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T06:45:00+05:30",
    "step": 4,
    "stepState": "signoff",
    "round": "part 1 merged"
