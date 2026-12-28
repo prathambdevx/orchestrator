@@ -247,5 +247,6 @@ When a session's context gets long, tell it to update its loop doc and handoff f
 - Plain English, short sentences, the answer first. Give all times in IST, 12-hour.
 - No customer names or phone numbers in reports.
 - Draft first: nothing is sent as Pratham without showing him the text, unless he says send.
+- **He never has to type in another session's window** (28/12). Put every yes on his page with `yes_in` = that session (with the full text in `draft` for any message or email), so his click lands there as his own input. Never type or forward a "yes" yourself. Drafts are shown to him first.
 - Every prod write needs his yes in that turn. Prod AWS writes need two confirmations.
 - When he is asleep or says "don't ask me": hold questions for him, let the work go on, and put the open questions in one list for when he is back.
