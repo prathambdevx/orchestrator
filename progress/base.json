@@ -1664,8 +1664,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "building, for the release after tonight's",
-   "stageNote": "building, for the release after tonight's",
+   "note": "in its last checks, for the release after tonight's",
+   "stageNote": "in its last checks, for the release after tonight's",
    "issues": [
     {
      "n": 681,
@@ -1675,7 +1675,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T20:30:00+05:30"
+   "etaAt": "2026-12-28T21:30:00+05:30"
   },
   {
    "id": "reports-private",
