@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:45 AM IST.
+Last update: 29/12/2026, 2:47 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,6 +61,7 @@ Last update: 29/12/2026, 2:45 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
+| 333 | Knya channels | Base | Which channel layout for Knya (developers only, no store, no ops)? | A: internal channel as developers, plus new private approvals and test channels | Agents - Client | Knya setup | *A: internal as developers, plus new approvals and test // B: everything in internal, plus a test channel |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1352,6 +1353,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:40 AM | Base | #753 asked again in simple words | Explained in chat. |
 | 29/12, 2:42 AM | Base | #753: A chosen | Sent to Base for 0.3.46. (Withdrawn: question 332.) |
 | 29/12, 2:45 AM | Base | Knya setup advice (devs only) | Sent to Agents - Client: doc, channel, AWS sign-in, channel layout. |
+| 29/12, 2:47 AM | Base | Knya channel layout | Advice in. Client has not agreed to the agent yet (answer expected after New Year). |
 
 ## Heavy jobs
 
