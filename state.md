@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:09 AM IST.
+Last update: 29/12/2026, 1:14 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -837,6 +837,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 1:07 AM | Which release | "all the current work we do go in next relase which is .46" | Put all current base work in 0.3.46. Do not ask him which version a piece goes in. |
 | 29/12, 1:08 AM | #773 Shopify admin screenshot | "lets part 773 for later" | Parked; keep the issue open, do not build now. |
 | 29/12, 1:09 AM | Agent slots full | "u can create new session to start work if no agent slot is free; pls rmemebr this logic" | Never leave work waiting for an agent: use or open a helper session. |
+| 29/12, 1:14 AM | Test server resize | "pls half size is immdidatly" | Resize now even if a run must be rerun; then idle stop. |
 
 Answers I gave (my reading, not his words):
 
@@ -1328,6 +1329,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:07 AM | Base | All current work goes into 0.3.46 | 0.3.46 is held until all of it is in main and tested. Sent to Base. (Withdrawn: question 326.) |
 | 29/12, 1:08 AM | Base | #773 parked | Later. Not part of 0.3.46. |
 | 29/12, 1:09 AM | Base | Waiting base work goes to helper sessions | Opening Base Keep; Base Runs and Base Alerts are idle. |
+| 29/12, 1:14 AM | Base | Test server half size: now | Sent to Test Server 1:15 AM; was still c7i.4xlarge. |
 
 ## Heavy jobs
 
