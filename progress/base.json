@@ -1427,27 +1427,27 @@
    "branch": "answer-export",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "the final check of the no-false-Done part (#739) found 3 points with ready fixes; being put in",
-   "stageNote": "the final check of the no-false-Done part (#739) found 3 points with ready fixes; being put in",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "#739 fixed and checked; the last full checks on the joined code run now",
+   "stageNote": "#739 fixed and checked; the last full checks on the joined code run now",
    "issues": [
     {
      "n": 734,
      "t": "An answer with no sheet must not wait for ever",
-     "s": "fixing"
+     "s": "signoff"
     },
     {
      "n": 739,
      "t": "No Done goes out when nothing ran",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T23:15:00+05:30",
+   "etaAt": "2026-12-28T23:20:00+05:30",
    "round": "1"
   },
   {
