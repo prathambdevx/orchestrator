@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 2:18 AM IST",
+ "updated": "29/12, 2:19 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1032,8 +1032,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "Port of base #681 started",
-   "stageNote": "Port of base #681 started",
+   "note": "Waits for a free agent slot (8 are running)",
+   "stageNote": "Waits for a free agent slot (8 are running)",
    "issues": [],
    "step": 0,
    "stepState": "active",
