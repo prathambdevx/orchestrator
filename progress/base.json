@@ -1831,30 +1831,33 @@
    "title": "Only admins and teachers, no owner (#771, #772, #765)",
    "branch": "feat/no-owner",
    "level": "L3",
-   "active": false,
-   "stage": "Plan",
-   "state": "planning",
-   "note": "the plan comes first, then it is built on top of the admin rights",
-   "stageNote": "the plan comes first, then it is built on top of the admin rights",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "started 1:13 AM in session Base Runs, two builders",
+   "stageNote": "started 1:13 AM in session Base Runs, two builders",
    "issues": [
     {
      "n": 771,
      "t": "Remove the owner: only admins, and the setup person is always one",
-     "s": "planning"
+     "s": "building"
     },
     {
      "n": 772,
      "t": "One idea: teachers, no settings for messages and documents",
-     "s": "planning"
+     "s": "building"
     },
     {
      "n": 765,
      "t": "Settings answers: names in the refusal, no \"a new entry\"",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-29T08:00:00+05:30"
   },
   {
    "id": "auto-gaps",
