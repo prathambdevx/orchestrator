@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 9:25 PM IST.
+Last update: 28/12/2026, 9:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1181,6 +1181,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 9:13 PM | Eshopbox | Store Restock: stores see other stores' rows | Filter works on UAT; prod held until you choose. |
 | 28/12, 9:16 PM | Base | Automatic updates: plan ready, 4 choices | None blocks tonight's release. |
 | 28/12, 9:25 PM | Darzi | Mac disk: 15 GB free now | A further large folder waits for your yes. |
+| 28/12, 9:47 PM | Base | 0.3.46 ready for your word about 11:50 PM (estimate) | #734 merged; #740 in tests; #739 expected 11:10 PM; then full test. |
 
 ## Heavy jobs
 
