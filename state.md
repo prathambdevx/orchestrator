@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:51 AM IST.
+Last update: 28/12/2026, 10:27 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -46,6 +46,9 @@ Last update: 28/12/2026, 6:51 AM IST.
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 243 | 7d2-settings-order | Base | 7d2: your fix works, but a second fault: when an admin writes 'put it back please' after a forget, the agent can undo the last SETTINGS change instead, and the rule stays out. A: fix the order (in that thread, take back reads the reply first), test many wordings, about 1 hour; if the next check finds another serious problem, 7d2 leaves this release without asking you. B: leave 7d2 out now; it comes in the next release. | A: fix the order | Base Runs | 7d2; with A it may move the release | *A: fix the order, about 1 hour // B: leave 7d2 out of this release |
+| 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
+| 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
+| 246 | strapi-next | Darzi | Darzi: should the Strapi build start next? | Yes | Darzi | the Strapi build | *Yes, start it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -658,6 +661,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:06 AM | Base | Release ~11:30; 240 by 6:30 | Base: 7d2 and #691 about 8:15, then 2-3 h of final checks. #724 asked too. |
 | 28/12, 6:07 AM | Base | 7d2: option A chosen | Page answer 240 went to Base Runs in time for 11:30 AM. |
 | 28/12, 6:51 AM | Base | 7d2: second put-back fault | 'put it back please' can undo the last settings change instead. Waits for A or B. |
+| 28/12, 10:27 AM | Darzi | Three Darzi questions | Cancellation routing (Mittal vs your 25/12 rule), a wrong-reply fix, and Strapi. |
 
 ## Heavy jobs
 
