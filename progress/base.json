@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 1:14 AM IST",
+ "updated": "29/12, 1:15 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -444,9 +444,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "stageNote": "in main",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Words slice of the admin change: before answers are being collected",
    "issues": [
     {
      "n": "new",
@@ -461,11 +461,11 @@
    "reviews": [
     "Passed"
    ],
-   "state": "merged",
-   "note": "in main",
+   "state": "building",
+   "note": "Words slice of the admin change: before answers are being collected",
    "round": "Passed",
    "title": "\"Build this\" in a thread",
-   "step": 4,
+   "step": 1,
    "stepState": "building"
   },
   {
