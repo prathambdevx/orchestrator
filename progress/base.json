@@ -1398,8 +1398,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "building",
-   "stageNote": "building",
+   "note": "building, a learn that edits a procedure added",
+   "stageNote": "building, a learn that edits a procedure added",
    "issues": [
     {
      "n": 735,
@@ -1416,7 +1416,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T16:00:00+05:30"
+   "etaAt": "2026-12-28T16:30:00+05:30"
   },
   {
    "id": "answer-export",
