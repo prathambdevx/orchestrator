@@ -1639,8 +1639,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for Darzi's commit; planned for the release after 0.3.46",
-   "stageNote": "waits for Darzi's commit; planned for the release after 0.3.46",
+   "note": "started 1:13 AM in session Base Alerts",
+   "stageNote": "started 1:13 AM in session Base Alerts",
    "issues": [
     {
      "n": "new",
@@ -1649,7 +1649,10 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-29T04:30:00+05:30"
   },
   {
    "id": "write-hang",
