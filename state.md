@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:33 PM IST.
+Last update: 28/12/2026, 11:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,7 +56,6 @@ Last update: 28/12/2026, 11:33 PM IST.
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
-| 318 | mittal-update-short | Eshopbox | Reply-all to Mittal with this shorter mail? draft 60 | Send it | Eshopbox | correcting the wrong line | *Send it // Change it first // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -813,6 +812,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 10:36 PM | janak-reply (question 315) | "I choose: Send it" | His answer on the page, sent to Inventory |
 | 28/12, 11:30 PM | #395 and #397 | "close 397 and on 395 revert my change just keep the chagnes of agent" | Close #397; revert the double-payment stop on #395. |
 | 28/12, 11:33 PM | PR reading | "it should be able to read all PRs of the repos it has access to" | Any PR and its code is readable; in another PR thread it says it has no context, then explains from the code. |
+| 28/12, 11:34 PM | Mittal correction mail | "we dont need to send that because now that holds true our earlier mail" | No correction; nothing more to Mittal on this. |
 
 Answers I gave (my reading, not his words):
 
@@ -1262,6 +1262,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:31 PM | Darzi | #395 merged to prod with the agent change only; #397 closed | A repeat of the same payment on one sale is no longer refused on prod. |
 | 28/12, 11:33 PM | Darzi | Darzi to read any PR of its repos, and its code | With Darzi; Base checks the same gap. |
 | 28/12, 11:33 PM | Eshopbox | Mittal draft shortened | Waits for your yes. (Withdrawn: question 317.) |
+| 28/12, 11:34 PM | Eshopbox | No correction mail to Mittal | Not sent: the earlier mail holds now that the fix is live. (Withdrawn: question 318.) |
 
 ## Heavy jobs
 
