@@ -1327,8 +1327,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "fixes done; both reviewers check them",
-   "stageNote": "fixes done; both reviewers check them",
+   "note": "Both reviewers said yes to the function; the last rights fix is in. Joined with main, final checks are running.",
+   "stageNote": "Both reviewers said yes to the function; the last rights fix is in. Joined with main, final checks are running.",
    "issues": [
     {
      "n": 691,
@@ -1347,7 +1347,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T07:45:00+05:30",
+   "etaAt": "2026-12-28T07:30:00+05:30",
    "round": "round 3"
   },
   {
