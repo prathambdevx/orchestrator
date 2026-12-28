@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 11:07 PM IST",
+ "updated": "28/12, 11:18 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1429,8 +1429,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "#739 fixed and checked; the last full checks on the joined code run now",
-   "stageNote": "#739 fixed and checked; the last full checks on the joined code run now",
+   "note": "last checks before the merge; the final full test run already runs on the same code",
+   "stageNote": "last checks before the merge; the final full test run already runs on the same code",
    "issues": [
     {
      "n": 734,
@@ -1447,7 +1447,7 @@
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T23:20:00+05:30",
+   "etaAt": "2026-12-28T23:30:00+05:30",
    "round": "1"
   },
   {
