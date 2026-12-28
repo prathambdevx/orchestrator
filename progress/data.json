@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 12:53 AM IST",
+ "updated": "29/12, 1:09 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -996,13 +996,13 @@
    "name": "Darzi answers a store that asks while a fix waits for approval",
    "branch": "feat/asked-while-waiting",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Builder running",
-   "stageNote": "Builder running",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built; Opus review running",
+   "stageNote": "Built; Opus review running",
    "issues": [],
    "step": 1,
-   "stepState": "building",
+   "stepState": "review",
    "round": ""
   }
  ],
