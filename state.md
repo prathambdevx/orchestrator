@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:31 AM IST.
+Last update: 29/12/2026, 2:37 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 29/12/2026, 2:31 AM IST.
 | 327 | 753 several changes | Base | A developer says yes and the staging PR holds more than one change. What should the agent take to production? (A person still merges the production PR.) | A: all of the PR, with every change named before the yes | Base | #753 | *A: take the whole PR, name every change first // B: take only PRs with one change, else a developer raises it by hand |
 | 328 | Resize test server | Inventory | Resize the test server to c7i.2xlarge (8 vCPU, 16 GB) now? About 5 running test jobs get cut and must run again. | Yes, resize now | Test Server | the half size | *yes resize now // wait for a gap with no test running |
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
+| 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1345,6 +1346,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:25 AM | Base | Regular posts list: hide posts that never happen | Sent to Base for 0.3.46; Agents - Client checks Mokobara history. |
 | 29/12, 2:27 AM | Base | #780: doubts post off by default, screenshot trials not listed | Sent to Base. |
 | 29/12, 2:31 AM | Base | Doubts post wording approved | Sent to Base (#780). |
+| 29/12, 2:37 AM | Darzi | Darzi: which mail to open | Not urgent, blocks nothing. |
 
 ## Heavy jobs
 
