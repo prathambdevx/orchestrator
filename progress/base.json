@@ -1985,7 +1985,7 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "step 1 of 5 of the corrections is done",
+   "note": "",
    "stageNote": "step 1 of 5 of the corrections is done",
    "issues": [
     {
@@ -2000,7 +2000,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T07:15:00+05:30",
+   "etaAt": "2026-12-29T08:15:00+05:30",
    "round": "round 1"
   },
   {
