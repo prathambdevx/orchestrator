@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:05 AM IST",
+ "updated": "29/12, 3:06 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -2047,6 +2047,30 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-29T05:30:00+05:30",
+   "round": ""
+  },
+  {
+   "id": "siren",
+   "badge": "SIR",
+   "name": "Siren only for server incidents",
+   "title": "Only a server incident tags @channel; database and CPU are checked (#782)",
+   "branch": "feat/server-incident-siren",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Base Alerts starts it",
+   "stageNote": "Base Alerts starts it",
+   "issues": [
+    {
+     "n": 782,
+     "t": "Only a server incident rings the siren and tags the channel",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T09:30:00+05:30",
    "round": ""
   }
  ],
