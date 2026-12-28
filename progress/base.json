@@ -2141,8 +2141,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "",
-   "stageNote": "",
+   "note": "started 3:10 AM at Base Alerts",
+   "stageNote": "started 3:10 AM at Base Alerts",
    "issues": [
     {
      "n": 770,
@@ -2152,7 +2152,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T08:00:00+05:30",
+   "etaAt": "2026-12-29T06:15:00+05:30",
    "round": ""
   }
  ],
