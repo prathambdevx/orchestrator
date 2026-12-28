@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 2:09 PM IST",
+ "updated": "28/12, 2:15 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1593,6 +1593,29 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-28T18:00:00+05:30"
+  },
+  {
+   "id": "older-settings",
+   "badge": "744",
+   "name": "Clients with the older settings files can convert (#744)",
+   "title": "Clients with the older settings files can convert (#744)",
+   "branch": "older-settings",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building: first the proof on today's code",
+   "stageNote": "building: first the proof on today's code",
+   "issues": [
+    {
+     "n": 744,
+     "t": "/update converts the older files; behaviour stays the same",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-28T18:30:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
