@@ -1125,11 +1125,11 @@
    "title": "The agent learns from every channel (#676)",
    "branch": "keep-answers",
    "level": "L3",
-   "active": false,
-   "stage": "Merged",
-   "state": "merged",
-   "note": "in main, switched off; the new way is repaired later (#731)",
-   "stageNote": "in main, switched off; the new way is repaired later (#731)",
+   "active": true,
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "All four parts in main (new way for tickets off, #731); last proof runs: five real corrections",
+   "stageNote": "All four parts in main (new way for tickets off, #731); last proof runs: five real corrections",
    "issues": [
     {
      "n": 676,
@@ -1143,7 +1143,8 @@
    "confidence": [],
    "step": 4,
    "stepState": "signoff",
-   "round": "part 1 merged"
+   "round": "part 1 merged",
+   "etaAt": "2026-12-28T06:50:00+05:30"
   },
   {
    "id": "lost-db",
