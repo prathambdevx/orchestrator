@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:06 AM IST",
+ "updated": "28/12, 6:07 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -353,18 +353,18 @@
    "title": "Settings from Slack",
    "branch": "",
    "level": "L3",
-   "active": false,
-   "stage": "Build",
-   "state": "building",
-   "note": "9 of 10 parts in main, 0 being worked on, 1 waiting",
-   "stageNote": "9 of 10 parts in main, 0 being worked on, 1 waiting",
+   "active": true,
+   "stage": "Review",
+   "state": "fixing",
+   "note": "9 of 10 parts in main, 1 being worked on, 0 waiting",
+   "stageNote": "9 of 10 parts in main, 1 being worked on, 0 waiting",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "building",
+     "s": "fixing",
      "url": ""
     }
    ],
@@ -419,8 +419,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "waiting",
-     "note": "waits for Pratham's answer; then one sentence, a test and one join",
+     "s": "fixing",
+     "note": "Option A: one sentence and a test; to Base in about 40 minutes",
      "etaAt": "2026-12-28T08:15:00+05:30"
     }
    },
