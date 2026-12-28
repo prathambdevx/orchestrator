@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 2:15 PM IST.
+Last update: 28/12/2026, 2:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,6 +56,7 @@ Last update: 28/12/2026, 2:15 PM IST.
 | 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
+| 290 | release-744 | Base | Should the base release wait for #744 (older client settings files can then convert)? With it, full test about 7:00 PM. Without it, about 6:30 PM, and TWT, Comet, Eume and Mokobara still cannot change most settings from Slack. | Wait for #744 | Base | the release time | *Wait for #744 // Release without it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1047,6 +1048,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:13 PM | Darzi | Issue flow: channels known | #desk-devs (Enigma), #pos-darzi-devs (POS). |
 | 28/12, 2:13 PM | Darzi | 286: new issues | All three answered. |
 | 28/12, 2:15 PM | Darzi | 289: Raj POS access | He said yes in Orchestrator; needs one click for Darzi. |
+| 28/12, 2:20 PM | Base | Release ETA moved to 7:00 PM | #744 is the longest part. |
 
 ## Heavy jobs
 
