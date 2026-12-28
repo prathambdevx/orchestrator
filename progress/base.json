@@ -444,9 +444,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "stageNote": "Lost lesson fix proven; plan key part waits for files owned by another task",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "in main",
    "issues": [
     {
      "n": "new",
@@ -461,8 +461,8 @@
    "reviews": [
     "Passed"
    ],
-   "state": "building",
-   "note": "Lost lesson fix proven; plan key part waits for files owned by another task",
+   "state": "merged",
+   "note": "in main",
    "round": "Passed",
    "title": "\"Build this\" in a thread",
    "step": 4,
