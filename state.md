@@ -51,6 +51,9 @@ Last update: 28/12/2026, 12:07 PM IST.
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 250 | raj-design-pending | Eshopbox | Send this Slack DM to Raj (draft 41)? | Send it | Eshopbox | the reply to Raj | *Send it // Don't send |
 | 251 | eshopbox-qa-mail | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 42, Gmail draft r-6841674602675683224)? | Send it | Eshopbox | the filePath recheck | *Send it // Don't send |
+| 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
+| 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
+| 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -119,6 +122,10 @@ Last update: 28/12/2026, 12:07 PM IST.
 > Procedure 8, line 13: replace "see Provenance 01/12/2026" with: the same employee gets the staged scans back after entering their PIN, for up to 12 hours.
 >
 > Procedure 16: move the line "Only reads are retried" out of Provenance and into Facts as a trap: after a temporary Unicommerce error only reads are retried, writes such as order creation are never retried.
+
+### Draft 44, atchannel-request (NOT sent)
+
+> Can you please allow the Darzi app to use @channel in #technology-questions? It will use it only when a courier like Blue Dart stops taking bookings, and when it works again. The setting is in Slack's workspace settings, under Permissions, who can use @channel and @here.
 
 ## Decisions log
 
@@ -716,6 +723,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:02 PM | Base | Next release bugs + Mokobara procedures | Base takes #734, #736 and important bugs; client session fixes Mokobara's 4 lines. |
 | 28/12, 12:06 PM | Eshopbox | Three drafts to send | Raj reply, Eshopbox email, Mokobara learn. One click here sends. |
 | 28/12, 12:07 PM | Base | Mokobara learn posted | Posted 12:05 PM from his 'send' in the client window. Waiting for Moko's answer. (Withdrawn: question 252.) |
+| 28/12, 12:07 PM | Darzi | Three more Darzi questions | @channel request, repeat changes, wrong row numbers in an incident post. |
 
 ## Heavy jobs
 
