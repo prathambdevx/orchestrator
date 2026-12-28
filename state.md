@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:09 PM IST.
+Last update: 28/12/2026, 6:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1077,6 +1077,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 4:44 PM | Base | PR template, skill, hook in main | c21193f8f. #745 goes in for #736. dependency-cruiser: no. AWS sign-in needed about 6:15 PM. |
 | 28/12, 5:42 PM | Base | #733 and #368 part 1 in main; panel updated | Panel update live, pushed past the PR rule. Full test about 7:30 PM. AWS sign-in about 6:15 PM. |
 | 28/12, 6:09 PM | Base | AWS sign-in open; ETA about 8:15 PM | Approve code GDPK-RJQQ before 6:39 PM. |
+| 28/12, 6:13 PM | Darzi | Darzi release live 6:10 PM | Waiting line, no false Done, go-ahead names, short plans. Merge card in #bsc-devs waits. |
 
 ## Heavy jobs
 
