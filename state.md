@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:31 PM IST.
+Last update: 28/12/2026, 11:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -795,6 +795,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 10:23 PM | vendor-stock-layout (question 314) | "I choose: Yes, build both" | His answer on the page, sent to Inventory |
 | 28/12, 10:36 PM | janak-reply (question 315) | "I choose: Send it" | His answer on the page, sent to Inventory |
 | 28/12, 11:30 PM | #395 and #397 | "close 397 and on 395 revert my change just keep the chagnes of agent" | Close #397; revert the double-payment stop on #395. |
+| 28/12, 11:33 PM | PR reading | "it should be able to read all PRs of the repos it has access to" | Any PR and its code is readable; in another PR thread it says it has no context, then explains from the code. |
 
 Answers I gave (my reading, not his words):
 
@@ -1242,6 +1243,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:30 PM | Darzi | #397 to be closed; #395 back to the agent change only | With Darzi. (Withdrawn: question 316.) |
 | 28/12, 11:30 PM | Eshopbox | Restock fix and Store filter live on prod (11:28 PM) | New mail to Mittal waits for your yes. |
 | 28/12, 11:31 PM | Darzi | #395 merged to prod with the agent change only; #397 closed | A repeat of the same payment on one sale is no longer refused on prod. |
+| 28/12, 11:33 PM | Darzi | Darzi to read any PR of its repos, and its code | With Darzi; Base checks the same gap. |
 
 ## Heavy jobs
 
