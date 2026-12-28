@@ -1710,8 +1710,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "building",
-   "stageNote": "building",
+   "note": "building, for the release after tonight's",
+   "stageNote": "building, for the release after tonight's",
    "issues": [
     {
      "n": 690,
@@ -1720,7 +1720,8 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-28T22:00:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
