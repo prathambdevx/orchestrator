@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:44 AM IST.
+Last update: 29/12/2026, 3:46 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -858,6 +858,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:15 AM | First client for 0.3.46 | "instead do this for eume, if it looks healthy then roll out to all" | Eume first for this release, then all if healthy. |
 | 29/12, 3:16 AM | Night work | "now im sleeping make sure eveyrthing is done" | Sessions finish what needs no yes; questions are held; no release, prod write or message without him. |
 | 29/12, 3:15 AM | Release 0.3.46, Eume first (question 338) | "I choose: Yes, Eume first, then roll out to all if healthy" | His answer on the page, sent to Base |
+| 29/12, 3:46 AM | Late item in 0.3.46 | "all the current work we do go in next relase which is .46" | Base waits for #756/#757 instead of asking; he can still cut it. |
 
 Answers I gave (my reading, not his words):
 
@@ -1388,6 +1389,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:16 AM | Base | Test server AWS sign-in ends 10:16 AM | Sign in to AWS again before 10:16 AM if 0.3.46 is not released by then. Without it, new test runs cannot reach the server and it cannot be switched back to half size. |
 | 29/12, 3:19 AM | Base | AWS sign-ins at 3:18 AM | DevX works, about 11:18 AM (estimate). BSC test server still ends 10:16 AM. npm publish can come after the rollout. (Withdrawn: question 339.) |
 | 29/12, 3:44 AM | Base | Base Reviews session started | Runs reviews for Base so everything reaches main sooner. |
+| 29/12, 3:46 AM | Base | #756/#757 (read before merge) stays in 0.3.46 | May be ready 8:30 to 9:30 AM; release could move 1 to 2 hours and need a test server sign-in after 10:16. To release without it, say so. |
 
 ## Heavy jobs
 
