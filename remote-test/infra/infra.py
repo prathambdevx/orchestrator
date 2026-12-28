@@ -15,7 +15,7 @@ import boto3
 
 PROFILE = os.environ.get("RT_PROFILE", "devx-consultancy-admin")
 REGION = os.environ.get("RT_REGION", "ap-south-1")
-TYPE = os.environ.get("RT_TYPE", "c7i.4xlarge")
+TYPE = os.environ.get("RT_TYPE", "c7i.2xlarge")
 DISK_GB = int(os.environ.get("RT_DISK_GB", "50"))  # 50 GB is enough for Base (Pratham, 26/12)
 NAME = "remote-test"
 TAGS = [{"Key": "Name", "Value": NAME}, {"Key": "purpose", "Value": "remote test runs - Pratham 25-12-2026"},
