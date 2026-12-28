@@ -83,6 +83,15 @@
         "companyOS-base"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Base Reviews",
+      "sessionId": "a1bc6dbf-a7a6-4732-b886-a1962f1a6b0d",
+      "owns": "temporary helper for Base (29/12): runs review agents only; reports to Base, only Base merges",
+      "repos": [
+        "companyOS-base"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
