@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 9:13 PM IST.
+Last update: 28/12/2026, 9:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -58,6 +58,10 @@ Last update: 28/12/2026, 9:13 PM IST.
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
 | 307 | restock-backend | Eshopbox | 666 pending restock rows have no store saved, so every store login sees them. The new filter does not hide them. Fix the backend? Store-order rows would show only to the order's store; online-order rows would show on the Factory Restock page. | Fix it, release with the filter | Eshopbox | the prod release | *Fix it, release with the filter // Release the filter now, decide later // Hold both |
 | 308 | restock-correction | Eshopbox | Send Mittal this correction (reply-all)? draft 56 | Send it | Eshopbox | a wrong line in the mail already sent | *Send it // Don't send |
+| 309 | au-channel | Base | Automatic updates: in which Slack channel should we be told when an update starts, fails or finishes? Recommended: one internal DevX channel. Someone creates a Slack webhook there (a link that can only post to that channel) and it is stored in the admin panel. No client sees these posts. | One internal DevX channel | Base | automatic updates (#744), not tonight's release | *One internal DevX channel // Another way |
+| 310 | au-sign | Base | Automatic updates: may every release get our digital signature, so a server can prove the files really come from us? It would use the key we already use for the server scripts. Without it, a person must still click Merge on each client repo's update PR. | Yes | Base | automatic updates (#744), not tonight's release | *Yes // No, a person keeps merging |
+| 311 | au-two-repos | Base | Comet and Mokobara do not let our bot change their main branch without a person. Keep it so? Then the agent prepares the update PR, posts the link, and an admin of that repo merges it. | Yes, keep it | Base | automatic updates (#744), not tonight's release | *Yes, keep it // No, ask them to allow the bot |
+| 312 | au-others | Base | When do the other clients get automatic updates? Recommended: their servers after one good release on TWT, and their repos after one good update PR on TWT. | After one good round on TWT | Base | automatic updates (#744), not tonight's release | *After one good round on TWT // All from the start |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1174,6 +1178,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:44 PM | Eshopbox | Mittal reply sent; #396 open; invites created; Store filter building | Filter goes to UAT then prod after one review. |
 | 28/12, 8:46 PM | Base | Issues token approved | Base builds it after tonight; the token service part needs a person to deploy. |
 | 28/12, 9:13 PM | Eshopbox | Store Restock: stores see other stores' rows | Filter works on UAT; prod held until you choose. |
+| 28/12, 9:16 PM | Base | Automatic updates: plan ready, 4 choices | None blocks tonight's release. |
 
 ## Heavy jobs
 
