@@ -1987,20 +1987,23 @@
    "title": "Client repos update by themselves, first step (#744)",
    "branch": "feat/repo-update-dry",
    "level": "L3",
-   "active": false,
-   "stage": "Plan",
-   "state": "planning",
-   "note": "the plan comes first, then it is built on top of the admin rights",
-   "stageNote": "the plan comes first, then it is built on top of the admin rights",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "started 1:03 AM: the server prepares the update and checks it",
+   "stageNote": "started 1:03 AM: the server prepares the update and checks it",
    "issues": [
     {
      "n": 744,
      "t": "The server prepares and checks the update of the client repo; nothing is written yet",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-29T05:30:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
