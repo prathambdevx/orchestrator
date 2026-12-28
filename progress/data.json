@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 4:50 AM IST",
+ "updated": "29/12, 5:02 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -943,13 +943,13 @@
    "name": "GitHub issues: a developer says yes, Darzi builds",
    "branch": "feat/issue-yes",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "New design built, all 23 points handled; code review runs, security next",
-   "stageNote": "New design built, all 23 points handled; code review runs, security next",
+   "note": "Code review: 10 points to fix (one could hold up other fixes)",
+   "stageNote": "Code review: 10 points to fix (one could hold up other fixes)",
    "issues": [],
-   "step": 2,
-   "stepState": "review",
+   "step": 3,
+   "stepState": "fixing",
    "round": ""
   },
   {
