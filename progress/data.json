@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 2:21 AM IST",
+ "updated": "29/12, 2:29 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -979,13 +979,13 @@
    "name": "Darzi can read every PR of its repos, with the code",
    "branch": "feat/pr-relay",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Fixes done; reviewer checks them",
-   "stageNote": "Fixes done; reviewer checks them",
+   "note": "4 of 5 fixed; pauses on very large PRs and two context points left",
+   "stageNote": "4 of 5 fixed; pauses on very large PRs and two context points left",
    "issues": [],
    "step": 2,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": ""
   },
   {
