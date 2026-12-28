@@ -42,7 +42,6 @@ Last update: 28/12/2026, 12:08 PM IST.
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
 | 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
-| 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
@@ -425,6 +424,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:02 PM | next release and Mokobara | "'ok ask base to solve it and new issues too eg 736 and some imp bugs for next release, and if mokobara needs procedur change we already have its repo access change it direclty in their agnetm meory or better send learn msg in their devs cahnnel as my user' (28/12, page)" | Base builds; no release without his word. Mokobara: learn as him, else edit agent-memory. |
 | 28/12, 10:56 AM | strapi-next (question 246) | "I choose: Yes, start it" | His answer on the page, sent to Darzi |
 | 28/12, 10:56 AM | wrong-reply-fix (question 245) | "I choose: Yes, build it what as the wrong reply tell me that too" | His answer on the page, sent to Darzi |
+| 27/12, 5:27 PM | moko-pr17 (question 229) | "which 3 ids" | His answer on the page, sent to Base Runs |
 
 Answers I gave (my reading, not his words):
 
@@ -732,6 +732,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:08 PM | Darzi | No change | Check of open Darzi questions. |
 | 28/12, 12:08 PM | Darzi | Wrong-reply fix answered | Recorded. |
 | 28/12, 12:08 PM | Base | Base Runs questions | 7d2 start time, and Mokobara PR 17 with the three names. |
+| 28/12, 12:08 PM | Base | 229 replaced by 258 | Re-asked with the three names. |
 
 ## Heavy jobs
 
