@@ -54,7 +54,6 @@ Last update: 28/12/2026, 8:44 PM IST.
 | 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
-| 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
 | 306 | issues-token-3 | Base | You already let the bot read and write issues on GitHub. That is done. The other half is in base: it asks for a short-lived token for one job (read code, change code, the brain, a release), and none of these jobs includes issues. May Base add one more job, "issues", for the one repo that holds the issues? Nothing more for you to do on GitHub. | Yes | Base | the GitHub issue flow | *Yes // Not now |
@@ -732,6 +731,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 8:42 PM | au-first (question 292) | "all should get this update with no manual step, and this needs a change in base right? not ainvidiaul client repos" | His answer on the page, sent to Base |
 | 28/12, 8:43 PM | Auto-update rollout | "all should get this update with no manual step" | All clients get a new version with no manual step; one client first, the rest after 2 healthy hours. |
 | 28/12, 8:43 PM | issues-token-2 (question 305) | "i lareayd gave access to company os bot to read write issues, are u saying we need to enabele this funcaitonlity i nbase? i dont undersant epxlain again" | His answer on the page, sent to Base |
+| 28/12, 8:39 PM | esb-access (question 298) | "I choose: Yes, as admin" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -1156,6 +1156,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:42 PM | Base | 299 and 293 answered; 295 asked again | Release about 11 PM (estimate). |
 | 28/12, 8:43 PM | Base | Auto-update: all clients, no manual step | On #744; built after tonight. One client first, the rest after 2 healthy hours, unless you say all at once. |
 | 28/12, 8:44 PM | Base | Issues token: explained again | Waits for your yes. |
+| 28/12, 8:44 PM | Eshopbox | Mittal reply sent; #396 open; invites created; Store filter building | Filter goes to UAT then prod after one review. |
 
 ## Heavy jobs
 
