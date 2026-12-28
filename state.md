@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:44 PM IST.
+Last update: 28/12/2026, 1:45 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -653,6 +653,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:08 PM | port-test-cleanup (question 272) | "I choose: Copy it now" | His answer on the page, sent to Darzi |
 | 28/12, 1:15 PM | #741 in the next release | "ok ask base to solve it and new issues too eg 736 and some imp bugs for next release" | Orchestrator reading: a medium disk-growth fault found before the release counts. He was told and can say no. |
 | 28/12, 1:28 PM | New issues and porting | "whatever new issues u findbase has to start fixing it let base know about this, and darzi and base has to port i hope they both remmber" | Standing: Base starts fixing new issues as they are found; Darzi and Base each port what the other fixed. |
+| 28/12, 1:45 PM | POS or Enigma routing | "i mean if darzi is able to identify whehter request is for new pos or for enigma it should work regardless of channel and for approval it should send in apporval cahnnel and tag jianng like we intended" | Darzi decides POS or Enigma from the request itself; POS approvals go to the approval channel and tag Jinang. |
 
 Answers I gave (my reading, not his words):
 
@@ -1007,6 +1008,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:41 PM | Base | Moko public website: new question | A PR first; nothing goes live from the click. |
 | 28/12, 1:41 PM | Base | 280 replaced | The newer question covers it. (Withdrawn: question 280.) |
 | 28/12, 1:44 PM | Darzi | Staff mail ID wrong in the new POS | Darzi searched only Enigma/CMS; fix being built. |
+| 28/12, 1:45 PM | Darzi | Darzi: route by the request, not the channel | Sent to Darzi. |
 
 ## Heavy jobs
 
