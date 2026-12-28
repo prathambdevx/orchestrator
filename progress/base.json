@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 10:55 AM IST",
- "release": "Not released. All work is in main and tested except 7d2 (take back a lesson), which waits for question 248: B releases now, A takes 2 to 2.5 more hours",
+ "release": "Not released. Everything for 0.3.45 is in main and tested; 7d2 (learnings undo) is parked for the next release. Waits for your 'release' and the npm approval",
  "stages": [
   "Plan",
   "Build",
@@ -420,7 +420,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "waiting",
-     "note": "Not started: waits for your answer to 248 (B advised: release without it)",
+     "note": "Parked for the next release (your words, 28/12)",
      "etaAt": "2026-12-28T14:15:00+05:30"
     }
    },
@@ -1377,7 +1377,7 @@
    "round": "round 2"
   }
  ],
- "eta": "B: ready now, on your 'release'. A: 2 to 2.5 hours after your answer (estimate)",
+ "eta": "Ready now, on your 'release'",
  "released": [
   {
    "id": "578",
