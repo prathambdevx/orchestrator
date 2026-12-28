@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:02 PM IST.
+Last update: 28/12/2026, 12:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -49,6 +49,9 @@ Last update: 28/12/2026, 12:02 PM IST.
 | 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
 | 246 | strapi-next | Darzi | Darzi: should the Strapi build start next? | Yes | Darzi | the Strapi build | *Yes, start it // Not now |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
+| 250 | raj-design-pending | Eshopbox | Send this Slack DM to Raj (draft 41)? | Send it | Eshopbox | the reply to Raj | *Send it // Don't send |
+| 251 | eshopbox-qa-mail | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 42, Gmail draft r-6841674602675683224)? | Send it | Eshopbox | the filePath recheck | *Send it // Don't send |
+| 252 | moko-learn | Eshopbox | Post this as you in #mokobara-devs (draft 43)? | Send it | Agents - Client | Mokobara's 4 lines | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -80,6 +83,43 @@ Last update: 28/12/2026, 12:02 PM IST.
 ### Draft 39, Tell Kaushal to hold the Comet access (NOT sent)
 
 > @Kaushal Pls hold this one for now. comet's AWS account is shared with other clients, so the agent would see their infra too. it needs a fix in base first, i'll ping you when it's ready
+
+### Draft 41, raj-design-pending (NOT sent)
+
+> Right now Enigma doesn't read any of these, so the tag, `pos_order_state` and `_designPending` all get ignored.
+>
+> What happens today: every store line comes in as PRE_CONFIRMED, then Enigma tries to reserve the SKU/fabric. For new POS orders, if that works, the line moves to ORDERED by itself. So a line with no design can still end up ORDERED and go to production. If the reserve fails, it just sits at PRE_CONFIRMED.
+>
+> So we'll need a small change on our side: read `_designPending = true` and keep that line at PRE_CONFIRMED. Not built yet.
+>
+> Also, when the design is ready, how are you planning to send it? Update the same Shopify line, or add a new one?
+
+### Draft 42, eshopbox-qa-mail (NOT sent)
+
+> Hi Shivani,
+>
+> Thank you for the update. We retested both points on QA (qa-11470) today.
+>
+> 1. Reference number reuse: working. A consignment create with a reference number failed, and the retry with the same reference and document number was accepted. Thank you.
+>
+> 2. B2B order creation (filePath length): still failing on QA. createB2BOrder answers 500 "An unexpected error occurred" for every filePath longer than 256 characters. We tried 257, 600, 1,700 and 2,048 characters, and a real pre-signed S3 URL of 1,689 characters. A filePath of 256 characters works. Could you please check the QA deployment again? This blocks our outward STO test.
+>
+> Once this works on QA, we will send the details for the assisted GRN and packing test.
+>
+> Regards,
+> Pratham
+
+### Draft 43, moko-learn (NOT sent)
+
+> @Moko Bot learn: Four procedure lines point at their history, which a diagnosis no longer reads. Put the text into the lines, change no other meaning.
+>
+> Procedure 6, line 3: replace "see the 22/12/2026 Provenance bullet" with: the dev post names the two payment ids and the created and completed times of both, to show the second try started while the first was still open. Finance refunds by a Razorpay link, not POS. A code fix must cover Razorpay link, Razorpay POS, Pine Labs and Snapmint.
+>
+> Procedure 8, line 11: remove the note about the old "until today's store deploy" condition. The step stays the same.
+>
+> Procedure 8, line 13: replace "see Provenance 01/12/2026" with: the same employee gets the staged scans back after entering their PIN, for up to 12 hours.
+>
+> Procedure 16: move the line "Only reads are retried" out of Provenance and into Facts as a trap: after a temporary Unicommerce error only reads are retried, writes such as order creation are never retried.
 
 ## Decisions log
 
@@ -675,6 +715,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:09 AM | Base | 0.3.45 released | Out at 11:09 AM: GitHub, npm, admin panel. No client server updated. 7d2 next release. |
 | 28/12, 11:47 AM | Eshopbox | Raj API message | Send it: no greeting, with PRE_CONFIRMED and ORDERED examples. |
 | 28/12, 12:02 PM | Base | Next release bugs + Mokobara procedures | Base takes #734, #736 and important bugs; client session fixes Mokobara's 4 lines. |
+| 28/12, 12:06 PM | Eshopbox | Three drafts to send | Raj reply, Eshopbox email, Mokobara learn. One click here sends. |
 
 ## Heavy jobs
 
