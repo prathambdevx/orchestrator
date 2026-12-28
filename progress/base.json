@@ -1686,21 +1686,21 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "security review, for the release after tonight's",
-   "stageNote": "security review, for the release after tonight's",
+   "state": "fixing",
+   "note": "review clean, two small points, merge after tonight's release",
+   "stageNote": "review clean, two small points, merge after tonight's release",
    "issues": [
     {
      "n": 683,
      "t": "The Scheduled tab shows titles of private channels",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T21:30:00+05:30",
+   "etaAt": "2026-12-28T22:30:00+05:30",
    "round": "1"
   },
   {
