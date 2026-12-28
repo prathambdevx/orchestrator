@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:51 AM IST",
+ "updated": "28/12, 6:52 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -420,11 +420,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "fixing",
-     "note": "Second fault: 'put it back' can undo a settings change. Waits for your A or B",
-     "etaAt": "2026-12-28T07:30:00+05:30"
+     "note": "The new sentence works. The check found one more fault: 'put it back' could undo a setting instead. Being fixed; Pratham is asked whether it stays in this re...",
+     "etaAt": "2026-12-28T08:15:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T07:30:00+05:30"
+   "etaAt": "2026-12-28T08:15:00+05:30"
   },
   {
    "id": "teach-without-learn",
