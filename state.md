@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:14 PM IST.
+Last update: 28/12/2026, 12:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -50,6 +50,7 @@ Last update: 28/12/2026, 12:14 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 | 258 | moko-pr17-names | Base | Merge Mokobara PR 17? It adds one sentence: 'Other DevX people in #mokobara-ops, not escalation contacts: Karan Desai, Kaushal, Aparna Sen' with their Slack ids. These are the 3 ids you asked about. The server takes it in about 10 minutes; no message is sent. https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | Merge | Base Runs | PR 17 | *Merge // Don't merge, close the PR |
+| 260 | eshopbox-qa-mail-3 | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 46)? QA testing points only. | Send it | Eshopbox | the QA testing with Eshopbox | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -140,6 +141,29 @@ Last update: 28/12/2026, 12:14 PM IST.
 > 3. Production setup: please create our supplier and warehouse locations in the production workspace, and tell us when they are ready. We already have the prod FC (Eshop_XMUM2 / 3157) and the B2B accountId (11463).
 >
 > 4. B2B shipped and delivered events: could you share the event names and when they will be available? We will register them in production together with the consignment completed event.
+>
+> Regards,
+> Pratham
+
+### Draft 46, eshopbox-qa-mail-3 (NOT sent)
+
+> Hi Shivani,
+>
+> Thank you for the update. We retested both points on QA (qa-11470) today.
+>
+> 1. Reference number reuse: working. A consignment create with a reference number failed, and the retry with the same reference and document number was accepted. Thank you.
+>
+> 2. B2B order creation (filePath length): still failing on QA. createB2BOrder answers 500 "An unexpected error occurred" for every filePath longer than 256 characters. We tried 257, 600, 1,700 and 2,048 characters, and a real pre-signed S3 URL of 1,689 characters. A filePath of 256 characters works. Could you please check the QA deployment again? This blocks our outward STO test.
+>
+> To finish our testing on QA, we also need your help with these:
+>
+> 3. Assisted GRN test (inward): we can send you a QA consignment number now. Could your team complete its GRN on QA, with one line marked short and one line rejected? We have not been able to test the receipt step on QA yet.
+>
+> 4. Assisted packing test (outward): once point 2 works, we will send a confirmed B2B order id. Could your team pack and dispatch it on QA?
+>
+> 5. Callbacks: for both tests, please share the full callback bodies for "consignment completed" and "b2b_order packed".
+>
+> 6. B2B shipped and delivered events: if these are available on QA, please share the event names, so we can test them too.
 >
 > Regards,
 > Pratham
@@ -757,6 +781,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:13 PM | Eshopbox | 250 sent, 251 replaced | Raj reply sent 12:12 PM. (Withdrawn: question 250.) (Withdrawn: question 251.) |
 | 28/12, 12:13 PM | Base | 7d2 later | Parked; no date. (Withdrawn: question 257.) |
 | 28/12, 12:14 PM | Eshopbox | Shivani mail: QA only | Production points out; QA needs going in. (Withdrawn: question 259.) |
+| 28/12, 12:15 PM | Eshopbox | Shivani mail: QA version | Production points removed; QA needs added. |
 
 ## Heavy jobs
 
