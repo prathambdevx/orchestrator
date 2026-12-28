@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 5:40 AM IST.
+Last update: 28/12/2026, 5:45 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,6 +45,7 @@ Last update: 28/12/2026, 5:40 AM IST.
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 240 | 7d2-putback | Base | 7d2: after 'put it back, but it is 7 days now', the agent asks for the new rule; you type it, and it often saves the OLD rule again and says 'Learned and kept' (22 of 50 real-model runs). A: one sentence in a prompt plus a test (the reviewer tried it: 30 of 30 new rules right), about 40 minutes. B: release 7d2 without 'put it back'. C: leave 7d2 out. | A: one sentence and a test | Base Runs | 7d2 and so the release | *A: one sentence and a test // B: release without 'put it back' // C: leave 7d2 out |
+| 241 | 676-part4-off | Base | #676 part 4 failed its test on 17 past tickets: right lessons saved old way 88, new way 37 (bar: none lost); harmful steps 1 and 2 (bar 0); private details 20 and 0. A: ship 0.3.45 with part 4's code switched off (tickets are learned as today, parts 1-3 are on; today's way still saves some private details, #724); repair it for the next release. B: hold the release and fix it: several hours, and it can miss again. | A: ship with it off | Base Keep | the 0.3.45 release | *A: ship with part 4 switched off // B: hold until it passes |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -649,6 +650,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 4:10 AM | Base | Release waits for #676 part 4 | His page answer went to Base Keep. Part 4 not before 10:30 AM; AWS sign-in ends 8:31 AM, so one more approval. |
 | 28/12, 4:21 AM | Base | 7d1 merging; new high bug #730 | #730 (older than this release): words of an unapproved newer plan can be sent. Fix started, in main ~7 AM. Release still ~11:30 AM. |
 | 28/12, 5:40 AM | Base | 7d2: one more fix needs his yes | After 'put it back, but it is 7 days now' the agent often saves the OLD rule and says 'Learned and kept' (22 of 50 runs). Waits for A, B or C. |
+| 28/12, 5:45 AM | Base | #676 part 4 missed the bar | 17 past tickets, blind judge: right lessons old 88, new 37. New way stays off. Waits for A or B. |
 
 ## Heavy jobs
 
