@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:46 PM IST.
+Last update: 28/12/2026, 7:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -696,6 +696,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 6:33 PM | Base bug picking | "if there ar emore bugs it can pick pimportatn ones then it should" | Base keeps picking the important open bugs without moving the release. |
 | 28/12, 6:34 PM | Vendor names in inventory automation | "it should just confirm once; several matches give options 1 2" | Darzi matches near vendor names, confirms once, offers numbered options. |
 | 28/12, 7:31 PM | Conflict fix (#753) | "ok sstart sovling 753 eihter by darzi or base , other can port" | Darzi builds first, Base ports; not in tonight's release. |
+| 28/12, 7:49 PM | Vendor stock test posts | "test it in vendor stock channel itself u can use my profiel" | Inventory may post test messages there as him, after the UAT merge. |
 
 Answers I gave (my reading, not his words):
 
@@ -1103,6 +1104,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:31 PM | Base | #753: Darzi builds, Base ports | Sent to both. |
 | 28/12, 7:44 PM | Darzi | #394 prod PR in review; one more agent allowed | Darzi password scan never worked on Linux (Base too); safety fix queued for review. |
 | 28/12, 7:46 PM | Base | 0.3.46: ready about 10:05 PM | Full test about 9:30 PM (estimates). #754 secret-file scan fix after tonight. |
+| 28/12, 7:49 PM | Inventory | Test vendor stock in its channel after UAT merge | Sent to Inventory. |
 
 ## Heavy jobs
 
