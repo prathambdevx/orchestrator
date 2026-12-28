@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:23 PM IST",
+ "updated": "28/12, 12:35 PM IST",
  "release": "0.3.45 released at 11:09 AM IST on 28/12 (GitHub, npm, admin panel). No client server is updated yet. 7d2 goes in the next release",
  "stages": [
   "Plan",
@@ -1368,22 +1368,25 @@
    "branch": "plan-swap",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Builder writes the tests and the fix",
-   "stageNote": "Builder writes the tests and the fix",
+   "stage": "Review",
+   "state": "review",
+   "note": "code and security review run",
+   "stageNote": "code and security review run",
    "issues": [
     {
      "n": 733,
      "t": "A newer plan must not run on an older approval",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
-   "step": 1,
-   "stepState": "building",
-   "etaAt": "2026-12-28T14:45:00+05:30"
+   "step": 3,
+   "stepState": "review",
+   "etaAt": "2026-12-28T15:00:00+05:30",
+   "round": "1"
   },
   {
    "id": "learn-answers",
