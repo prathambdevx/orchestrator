@@ -1612,21 +1612,21 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built; the review runs",
-   "stageNote": "Built; the review runs",
+   "state": "fixing",
+   "note": "Review found two untrue lines and small points: being fixed",
+   "stageNote": "Review found two untrue lines and small points: being fixed",
    "issues": [
     {
      "n": 744,
      "t": "/update converts the older files; behaviour stays the same",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "Review 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T18:30:00+05:30",
+   "etaAt": "2026-12-28T18:45:00+05:30",
    "round": "Review 1"
   },
   {
