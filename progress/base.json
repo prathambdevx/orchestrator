@@ -1126,22 +1126,22 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Part 4 missed its test; stays off. Waits for your A or B (parts 1-3 done)",
-   "stageNote": "Part 4 missed its test; stays off. Waits for your A or B (parts 1-3 done)",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "missed the bar on 17 past tickets, so it stays switched off; joining main now",
+   "stageNote": "missed the bar on 17 past tickets, so it stays switched off; joining main now",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T06:45:00+05:30",
+   "etaAt": "2026-12-28T07:00:00+05:30",
    "step": 4,
    "stepState": "signoff",
    "round": "part 1 merged"
