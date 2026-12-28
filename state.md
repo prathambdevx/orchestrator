@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:46 AM IST.
+Last update: 29/12/2026, 3:47 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1390,6 +1390,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:19 AM | Base | AWS sign-ins at 3:18 AM | DevX works, about 11:18 AM (estimate). BSC test server still ends 10:16 AM. npm publish can come after the rollout. (Withdrawn: question 339.) |
 | 29/12, 3:44 AM | Base | Base Reviews session started | Runs reviews for Base so everything reaches main sooner. |
 | 29/12, 3:46 AM | Base | #756/#757 (read before merge) stays in 0.3.46 | May be ready 8:30 to 9:30 AM; release could move 1 to 2 hours and need a test server sign-in after 10:16. To release without it, say so. |
+| 29/12, 3:47 AM | Base | When you wake: sign in before the release | Test server sign-in (final full test run), DevX AWS sign-in if after about 11:18 AM, npm key can come later. Release and Eume rollout follow. |
 
 ## Heavy jobs
 
