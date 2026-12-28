@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 12:13 AM IST",
+ "updated": "29/12, 12:36 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -962,13 +962,13 @@
    "name": "PRs: \"Please read before you merge\" and the never-minor list",
    "branch": "feat/pr-read-first",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Warnings could vanish on Retry; Enigma goes back to declining as today",
-   "stageNote": "Warnings could vanish on Retry; Enigma goes back to declining as today",
+   "note": "Fixes done; the reviewer checks them",
+   "stageNote": "Fixes done; the reviewer checks them",
    "issues": [],
-   "step": 1,
-   "stepState": "fixing",
+   "step": 2,
+   "stepState": "review",
    "round": "Review 1: 8 harmful, 7 minor"
   },
   {
