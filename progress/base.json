@@ -1736,8 +1736,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "security review: it would close too many files, being fixed",
-   "stageNote": "security review: it would close too many files, being fixed",
+   "note": "security review: it would close too many files, being fixed; goes in after tonight's release",
+   "stageNote": "security review: it would close too many files, being fixed; goes in after tonight's release",
    "issues": [
     {
      "n": 754,
@@ -1750,7 +1750,7 @@
    ],
    "confidence": [],
    "round": "1",
-   "etaAt": "2026-12-28T22:00:00+05:30"
+   "etaAt": "2026-12-28T23:55:00+05:30"
   },
   {
    "id": "port-conflict",
