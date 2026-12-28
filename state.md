@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:10 PM IST.
+Last update: 28/12/2026, 10:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -64,6 +64,7 @@ Last update: 28/12/2026, 10:10 PM IST.
 | 312 | au-others | Base | When do the other clients get automatic updates? Recommended: their servers after one good release on TWT, and their repos after one good update PR on TWT. | After one good round on TWT | Base | automatic updates (#744), not tonight's release | *After one good round on TWT // All from the start |
 | 313 | darzi-brain-copies | Darzi | Darzi's temp folder holds about 28 GB, mostly test copies of its brain (about 7,700 entries). May Darzi delete the copies that are older than 6 hours and not in use? | Yes | Darzi | freeing disk space | *Yes // No, keep them |
 | 314 | vendor-stock-layout | Inventory | Build the new layout for both vendor stock messages? Before approval: totals on top, short rows (item, now to after, difference), rows that need you listed first, the approve line at the end. After approval: green tick only after Darzi reads every fabric back; no tick if only part saved. About 4 hours with review. | Yes, build both | Inventory | the new message layout | *Yes, build both // Change the layout first // Not now |
+| 315 | janak-reply | Inventory | Send this reply to Janak in his thread? draft 57 | Send it | Inventory | Janak's retest | *Send it // Change it first // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -399,6 +400,18 @@ Last update: 28/12/2026, 10:10 PM IST.
 >
 > Regards,
 > Pratham
+
+### Draft 57, janak-reply (NOT sent)
+
+> @Janak Both points are fixed and live on UAT.
+>
+> 1. Vendor name: Darzi now takes a close name like "RP ENTERPRISE" and asks once "Is the vendor R.P.Enterprises?". Reply yes. If two vendors match, it gives options 1, 2 to pick from.
+>
+> 2. Design and shade: Darzi joins them, so X01803 with shade E1000 is read as X01803/E1000, each shade with its own metres. I re-ran your RP file: all 7 such codes matched one fabric each. I approved that test list, so those 12 fabrics on UAT already have the new stock.
+>
+> 3. Bulk create: the sheet now has Panna, Mills, Mill Country, Mill Description and Washcare Description with drop-downs, the same as the single fabric form. Download a fresh template to see them.
+>
+> Can you try both again on UAT and tell me if anything is off?
 
 ## Decisions log
 
@@ -1187,6 +1200,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:08 PM | Base | Test server: half size and idle stop, first priority | Not live yet; with Test Server. |
 | 28/12, 10:08 PM | Inventory | Vendor stock UAT test passed; bulk template merged to staging | Template check on UAT next, then a draft reply to Janak. |
 | 28/12, 10:10 PM | Inventory | Vendor stock messages: new layout proposed | Before and after approval; nothing built. |
+| 28/12, 10:17 PM | Inventory | Janak's fixes live on UAT; reply drafted | Bulk create full run not tested yet. |
 
 ## Heavy jobs
 
