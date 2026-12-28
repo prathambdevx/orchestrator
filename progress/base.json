@@ -1711,8 +1711,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "ready: security review and fresh final check clean; goes into main right after tonight's release",
-   "stageNote": "ready: security review and fresh final check clean; goes into main right after tonight's release",
+   "note": "ready; last tests on the joined code run",
+   "stageNote": "ready; last tests on the joined code run",
    "issues": [
     {
      "n": 690,
@@ -1721,7 +1721,8 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-29T02:25:00+05:30"
   },
   {
    "id": "secret-scan",
