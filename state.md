@@ -62,7 +62,6 @@ Last update: 29/12/2026, 3:16 AM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 338 | Release 0.3.46, Eume first | Base | When everything is in and tested: Base releases 0.3.46, gives it to Eume only, checks about 30 minutes, then rolls out to all if Eume is healthy. Confirm? | Yes, Eume first then all | Base | The release | *Yes, Eume first, then roll out to all if healthy // Ask me again when ready |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -858,6 +857,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:14 AM | Release and rollout | "once eveyrthing is odne ask base to relaese it and using my tab to roll out to all" | After everything is done: Base releases and rolls out to all; his click on the page carries the yes. |
 | 29/12, 3:15 AM | First client for 0.3.46 | "instead do this for eume, if it looks healthy then roll out to all" | Eume first for this release, then all if healthy. |
 | 29/12, 3:16 AM | Night work | "now im sleeping make sure eveyrthing is done" | Sessions finish what needs no yes; questions are held; no release, prod write or message without him. |
+| 29/12, 3:15 AM | Release 0.3.46, Eume first (question 338) | "I choose: Yes, Eume first, then roll out to all if healthy" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
@@ -1383,6 +1383,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:14 AM | Base | 0.3.46 release plan | Base waits for everything done and your yes; about noon. (Withdrawn: question 336.) |
 | 29/12, 3:15 AM | Base | 0.3.46: Eume first, then all | Base told; one click on the page gives it your yes. (Withdrawn: question 337.) |
 | 29/12, 3:16 AM | Base | You are asleep (3:16 AM): work goes on | All sessions told to finish what needs no yes; release waits for your click and sign-ins. |
+| 29/12, 3:16 AM | Base | Release yes for 0.3.46 given | Eume first then all; reached Base from your page click. |
 
 ## Heavy jobs
 
