@@ -28,10 +28,10 @@ trap 'exit 129' HUP INT TERM   # SSH dropped or stopped: still clean up
 sweep_tmp
 mkdir -p "$DIR/checkout"
 tar -xz -C "$DIR/checkout" || { echo "[remote-test] could not unpack the source" >&2; exit 70; }
-# Up to 6 jobs at once; the others wait for a slot.
+# Up to 10 jobs at once; the others wait for a slot.
 SLOT=""; T0=$SECONDS
 while [ -z "$SLOT" ]; do
-  for i in 1 2 3 4 5 6; do exec {fd}>"$STATE/slot$i.lock"; if flock -n $fd; then SLOT=$i; break; fi; exec {fd}>&-; done
+  for i in 1 2 3 4 5 6 7 8 9 10; do exec {fd}>"$STATE/slot$i.lock"; if flock -n $fd; then SLOT=$i; break; fi; exec {fd}>&-; done
   [ -z "$SLOT" ] && { echo "[remote-test] waiting for a free slot" >&2; sleep 10; }
 done
 echo "[remote-test] job $JOB, slot $SLOT, $(nproc) CPU" >&2
