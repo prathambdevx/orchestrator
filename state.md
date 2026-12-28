@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:38 PM IST.
+Last update: 28/12/2026, 12:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -50,6 +50,7 @@ Last update: 28/12/2026, 12:38 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 265 | raj-jinang-access | Darzi | Give Raj (raj.kakadiya) and Jinang (jinang.vohera) read access to the Enigma Bitbucket repos? Raj is not in the workspace and may use one more paid seat (not checked). Jinang can WRITE to 107 repos today and would drop to read only. bsc-config-repo and config hold production config that appears to contain live passwords. A: both read only, without those two and without Darzi's two repos. B: both read only, all 109. C: Raj as in A, leave Jinang as is. D: not now. | A: read only, without the config and Darzi repos | Darzi | Bitbucket access | *A: both read only, 4 repos left out // B: both read only, all 109 // C: Raj only, Jinang unchanged // D: not now |
+| 266 | send-issue-md | Darzi | Send the file BSC-github-issues-for-claude.md, as an attachment with no other text, to the new 4-person Slack DM that includes Raj and Jinang? | Send it | Darzi | Raj and Jinang getting the file | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -795,6 +796,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:26 PM | Base | Sensory CSM already set | Aparna is already the Pulse CSM since 25/12. No PR. (Withdrawn: question 264.) |
 | 28/12, 12:35 PM | Darzi | Raj and Jinang: repo access and issue setup | With Darzi: access list first, then issue setup on devx-commerce/BSC and the MD file. |
 | 28/12, 12:38 PM | Darzi | Raj and Jinang: MD file ready, labels done | MD in Desktop/Docs. Severity labels created on devx-commerce/BSC. No Bitbucket access granted yet. |
+| 28/12, 12:43 PM | Darzi | Issue file to the group DM | With Darzi to send as an attached file. |
 
 ## Heavy jobs
 
