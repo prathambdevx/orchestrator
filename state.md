@@ -1263,6 +1263,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:33 PM | Darzi | Darzi to read any PR of its repos, and its code | With Darzi; Base checks the same gap. |
 | 28/12, 11:33 PM | Eshopbox | Mittal draft shortened | Waits for your yes. (Withdrawn: question 317.) |
 | 28/12, 11:34 PM | Eshopbox | No correction mail to Mittal | Not sent: the earlier mail holds now that the fix is live. (Withdrawn: question 318.) |
+| 28/12, 11:34 PM | Base | 0.3.46 ready for your word about 12:20 AM (estimate) | #739 in main about 11:45 PM. PR reading: base #759 and #760 after the release. |
 
 ## Heavy jobs
 
