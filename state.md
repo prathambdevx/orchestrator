@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:59 AM IST.
+Last update: 29/12/2026, 3:01 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1364,6 +1364,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:58 AM | Base | Siren headline approved | Sent to Base for the mockup; which incidents ring is still open. |
 | 29/12, 2:58 AM | Base | Siren rule decided | Sent to Base for the mockup; checkout/billing tag still open. |
 | 29/12, 2:59 AM | Base | Channel tag: server incidents only | Checkout and billing lose the tag; Base finishing the mockup. |
+| 29/12, 3:01 AM | Base | Skill: take a new client agent live (local only) | Sent to Agents - Client. |
 
 ## Heavy jobs
 
