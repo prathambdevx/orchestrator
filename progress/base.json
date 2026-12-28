@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:52 AM IST",
+ "updated": "28/12, 6:53 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -1324,21 +1324,21 @@
    "title": "People in a channel are always tagged right (#691, #706)",
    "branch": "tag-people",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Both reviewers said yes to the function; the last rights fix is in. Joined with main, final checks are running.",
-   "stageNote": "Both reviewers said yes to the function; the last rights fix is in. Joined with main, final checks are running.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main: people in a channel are tagged by name; ids of people who are only tagged are saved by themselves.",
+   "stageNote": "In main: people in a channel are tagged by name; ids of people who are only tagged are saved by themselves.",
    "issues": [
     {
      "n": 691,
      "t": "People in the channel are tagged, no id list needed",
-     "s": "review"
+     "s": "merged"
     },
     {
      "n": 706,
      "t": "A question by first name reaches that person",
-     "s": "review"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1347,7 +1347,6 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T07:30:00+05:30",
    "round": "round 3"
   },
   {
