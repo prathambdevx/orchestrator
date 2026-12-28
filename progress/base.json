@@ -420,11 +420,11 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "waiting",
-     "note": "waits for Pratham's answer: one more sentence in the prompt, or release without 'put it back'",
-     "etaAt": "2026-12-28T07:20:00+05:30"
+     "note": "waits for Pratham's answer; then one sentence, a test and one join",
+     "etaAt": "2026-12-28T08:15:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T07:20:00+05:30"
+   "etaAt": "2026-12-28T08:15:00+05:30"
   },
   {
    "id": "teach-without-learn",
