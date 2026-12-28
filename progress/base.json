@@ -1733,8 +1733,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "ready and joined; its tests start after #690",
-   "stageNote": "ready and joined; its tests start after #690",
+   "note": "joined with the newest main, last tests run",
+   "stageNote": "joined with the newest main, last tests run",
    "issues": [
     {
      "n": 754,
@@ -1747,7 +1747,7 @@
    ],
    "confidence": [],
    "round": "1",
-   "etaAt": "2026-12-29T02:55:00+05:30"
+   "etaAt": "2026-12-29T03:20:00+05:30"
   },
   {
    "id": "port-conflict",
