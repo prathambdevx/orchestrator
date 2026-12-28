@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:58 AM IST",
+ "updated": "29/12, 2:59 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1874,26 +1874,29 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "panel page: 6 security points are being fixed; base part is being built",
-   "stageNote": "panel page: 6 security points are being fixed; base part is being built",
+   "state": "review",
+   "note": "fixed; both reviewers check the fixes",
+   "stageNote": "fixed; both reviewers check the fixes",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "fixing"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "round 2"
+   ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T06:00:00+05:30"
+   "etaAt": "2026-12-29T06:00:00+05:30",
+   "round": "round 2"
   },
   {
    "id": "asked-waiting",
