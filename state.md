@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:15 AM IST.
+Last update: 29/12/2026, 3:16 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -857,6 +857,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:10 AM | Brain Word file sharing | "sent in dev os internal channel once i approve it and prachi should be tagged asking her to get veified with csm" | The skill drafts, waits for yes, then posts and tags Prachi. |
 | 29/12, 3:14 AM | Release and rollout | "once eveyrthing is odne ask base to relaese it and using my tab to roll out to all" | After everything is done: Base releases and rolls out to all; his click on the page carries the yes. |
 | 29/12, 3:15 AM | First client for 0.3.46 | "instead do this for eume, if it looks healthy then roll out to all" | Eume first for this release, then all if healthy. |
+| 29/12, 3:16 AM | Night work | "now im sleeping make sure eveyrthing is done" | Sessions finish what needs no yes; questions are held; no release, prod write or message without him. |
 
 Answers I gave (my reading, not his words):
 
@@ -1381,6 +1382,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:14 AM | Base | 0.3.46: release, then roll out to all | Planned with Base; waits until everything is done and tested. |
 | 29/12, 3:14 AM | Base | 0.3.46 release plan | Base waits for everything done and your yes; about noon. (Withdrawn: question 336.) |
 | 29/12, 3:15 AM | Base | 0.3.46: Eume first, then all | Base told; one click on the page gives it your yes. (Withdrawn: question 337.) |
+| 29/12, 3:16 AM | Base | You are asleep (3:16 AM): work goes on | All sessions told to finish what needs no yes; release waits for your click and sign-ins. |
 
 ## Heavy jobs
 
