@@ -1429,8 +1429,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "the sheet answer is in main; the no-false-Done part (#739) gets its last cases, then a check",
-   "stageNote": "the sheet answer is in main; the no-false-Done part (#739) gets its last cases, then a check",
+   "note": "the sheet answer is in main; the no-false-Done part (#739) got new cases, then a check",
+   "stageNote": "the sheet answer is in main; the no-false-Done part (#739) got new cases, then a check",
    "issues": [
     {
      "n": 734,
@@ -1447,7 +1447,7 @@
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T22:50:00+05:30",
+   "etaAt": "2026-12-28T23:10:00+05:30",
    "round": "1"
   },
   {
