@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:14 AM IST.
+Last update: 29/12/2026, 1:15 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,7 +59,6 @@ Last update: 29/12/2026, 1:14 AM IST.
 | 320 | admin-add | Base | Add you as admin in TWT, Comet, Mokobara and Eume, beside today's admin? You can then change settings from Slack, teach the agent and get sheets without approval; in Comet, Eume and Mokobara it also reads your normal messages for new rules. You stay a developer until admins can approve. Sensory waits for a release. | Yes, add and merge | Agents - Client | settings changes from Slack | *Yes, add and merge // No |
 | 322 | moko-admin | Base | Add you as admin in the Mokobara client repo, beside Rachit, and push to main? It reaches the live agent. You can then change settings from Slack, teach it, and get sheets without approval. You stay a developer. | Yes, push it | Agents - Client | Mokobara admin | *Yes, push it // No |
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
-| 325 | moko-setup | Base | Mokobara settings name Rachit as the setup person, and Rachit was removed from its admins today. With the new rule the setup person is always admin. What should happen at Mokobara? | Make you the setup person | Base | owner removal at Mokobara | *Make me the setup person // Let Rachit be admin again |
 | 327 | 753 several changes | Base | A developer says yes and the staging PR holds more than one change. What should the agent take to production? (A person still merges the production PR.) | A: all of the PR, with every change named before the yes | Base | #753 | *A: take the whole PR, name every change first // B: take only PRs with one change, else a developer raises it by hand |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -1330,6 +1329,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:08 AM | Base | #773 parked | Later. Not part of 0.3.46. |
 | 29/12, 1:09 AM | Base | Waiting base work goes to helper sessions | Opening Base Keep; Base Runs and Base Alerts are idle. |
 | 29/12, 1:14 AM | Base | Test server half size: now | Sent to Test Server 1:15 AM; was still c7i.4xlarge. |
+| 29/12, 1:15 AM | Base | Mokobara setup person settled | Rachit is admin again (added in Slack). (Withdrawn: question 325.) |
 
 ## Heavy jobs
 
