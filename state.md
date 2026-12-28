@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:27 PM IST.
+Last update: 28/12/2026, 7:31 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -694,6 +694,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 6:31 PM | Test server cost | "yes u do this" | Test server stops after 15 idle minutes and starts when a run needs it. |
 | 28/12, 6:33 PM | Base bug picking | "if there ar emore bugs it can pick pimportatn ones then it should" | Base keeps picking the important open bugs without moving the release. |
 | 28/12, 6:34 PM | Vendor names in inventory automation | "it should just confirm once; several matches give options 1 2" | Darzi matches near vendor names, confirms once, offers numbered options. |
+| 28/12, 7:31 PM | Conflict fix (#753) | "ok sstart sovling 753 eihter by darzi or base , other can port" | Darzi builds first, Base ports; not in tonight's release. |
 
 Answers I gave (my reading, not his words):
 
@@ -1098,6 +1099,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:05 PM | Base | 0.3.46: ready about 9:35 PM | Full test about 9:00 PM (estimate). |
 | 28/12, 7:06 PM | Eshopbox | Eshopbox prod invites ready | Waits for your yes; lands in the Eshopbox window. |
 | 28/12, 7:27 PM | Darzi | Prod PR for #394 blocked by conflict | Darzi fixes and raises it; Base checks its own. |
+| 28/12, 7:31 PM | Base | #753: Darzi builds, Base ports | Sent to both. |
 
 ## Heavy jobs
 
