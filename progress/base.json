@@ -1422,7 +1422,7 @@
    "title": "A finished answer is always sent (#734)",
    "branch": "answer-export",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
    "note": "waits for #733: same files",
@@ -1435,7 +1435,8 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "etaAt": "2026-12-28T17:00:00+05:30"
   }
  ],
  "eta": "Released at 11:09 AM",
