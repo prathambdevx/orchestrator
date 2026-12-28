@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 8:15 PM IST.
+Last update: 28/12/2026, 8:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -698,6 +698,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 6:34 PM | Vendor names in inventory automation | "it should just confirm once; several matches give options 1 2" | Darzi matches near vendor names, confirms once, offers numbered options. |
 | 28/12, 7:31 PM | Conflict fix (#753) | "ok sstart sovling 753 eihter by darzi or base , other can port" | Darzi builds first, Base ports; not in tonight's release. |
 | 28/12, 7:49 PM | Vendor stock test posts | "test it in vendor stock channel itself u can use my profiel" | Inventory may post test messages there as him, after the UAT merge. |
+| 28/12, 8:23 PM | Never minor in code review | "ok add new lsit in that file ... never consider minor espcially for ... ecommerce/ retail pos clients" | 19-point list in its own file, used by code-fix writer and review; matching findings block and are fixed. |
 
 Answers I gave (my reading, not his words):
 
@@ -1111,6 +1112,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:11 PM | Darzi | Prod DB password readable in stock-transfer repo | Darzi waits for your choice; nothing changed. |
 | 28/12, 8:13 PM | Base | Deck artifact updated; link sent to him on Slack | Base fact check still open. |
 | 28/12, 8:15 PM | Base | Deck updated with Base's 7 corrections | Live on the same artifact link. |
+| 28/12, 8:23 PM | Base | Never-minor list for code review | Sent to Base and Darzi; after tonight. |
 
 ## Heavy jobs
 
