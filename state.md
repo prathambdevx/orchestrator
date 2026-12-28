@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:52 PM IST.
+Last update: 28/12/2026, 4:44 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1073,6 +1073,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:34 PM | Darzi | Approval line: old wording preferred | Sent to Darzi and Base. |
 | 28/12, 3:44 PM | Base | Global PR hook checks base template | Done, 11 of 11 tests. |
 | 28/12, 3:52 PM | Base | dependency-cruiser: Base decides | Sent to Base. |
+| 28/12, 4:44 PM | Base | PR template, skill, hook in main | c21193f8f. #745 goes in for #736. dependency-cruiser: no. AWS sign-in needed about 6:15 PM. |
 
 ## Heavy jobs
 
