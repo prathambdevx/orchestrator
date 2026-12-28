@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 6:58 AM IST",
- "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
+ "release": "One release, after all of smart alerts. Only 7d2 is open (question 243). About 10:30 AM without it, 11:30 AM to 12:30 PM with it. AWS sign-in ends 8:31 AM",
  "stages": [
   "Plan",
   "Build",
@@ -1377,7 +1377,7 @@
    "round": "round 2"
   }
  ],
- "eta": "About 11:30 AM on 28/12 (estimate)",
+ "eta": "10:30 AM without 7d2, 11:30 AM to 12:30 PM with it (estimates)",
  "released": [
   {
    "id": "578",
@@ -2120,5 +2120,5 @@
    "reviews": []
   }
  ],
- "etaAt": "2026-12-28T11:30:00+05:30"
+ "etaAt": "2026-12-28T12:30:00+05:30"
 }
