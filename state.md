@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:19 AM IST.
+Last update: 29/12/2026, 3:44 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1387,6 +1387,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:16 AM | Base | Morning list (3:17 AM) | In main about 10 AM, release about noon. Needs you: DevX AWS sign-in, npm key, maybe test server sign-in; go for the Darzi release (restart about 1 min), which also unblocks the Inventory UAT test; yes to commit the test file. |
 | 29/12, 3:16 AM | Base | Test server AWS sign-in ends 10:16 AM | Sign in to AWS again before 10:16 AM if 0.3.46 is not released by then. Without it, new test runs cannot reach the server and it cannot be switched back to half size. |
 | 29/12, 3:19 AM | Base | AWS sign-ins at 3:18 AM | DevX works, about 11:18 AM (estimate). BSC test server still ends 10:16 AM. npm publish can come after the rollout. (Withdrawn: question 339.) |
+| 29/12, 3:44 AM | Base | Base Reviews session started | Runs reviews for Base so everything reaches main sooner. |
 
 ## Heavy jobs
 
