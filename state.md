@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:15 PM IST.
+Last update: 28/12/2026, 1:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -53,6 +53,7 @@ Last update: 28/12/2026, 1:15 PM IST.
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 277 | disk-brain-stage | Darzi | The Mac's temp folder still holds 48 GB in ticketdesk-4323/brain-stage: copies of Darzi's brain left by test runs (13,906 folders, 9,356 older than 6 hours). Delete the ones older than 6 hours that no process has open? This cannot be undone. The live brain is on Darzi's server and in Bitbucket. | Delete them | Darzi | free disk space | *Delete older than 6 hours, not open // Leave them |
 | 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
+| 279 | darzi-brain-cleanup-release | Darzi | Darzi's server keeps a copy of the brain from every learning run (2,637 folders, 4.6 GB; 8.8 GB free). The fix is built: each run deletes its own copy, and a daily clean-up deletes copies older than one day. At the first start it deletes about 2,590 old copies on the live server, which cannot be undone. The real brain is not touched. OK to release it like this? It goes live in the same restart as the Strapi build and the newer-request fix. | Yes, release it | Darzi | the clean-up fix | *Yes, release it // No, keep the old copies |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -996,6 +997,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:12 PM | Darzi | Disk: 48 GB brain copies | 270 done (39 GB of old folders); disk still 95% full. |
 | 28/12, 1:13 PM | Eshopbox | Restock dropdown: UAT test not possible | UAT has no delivered Eshopbox line. |
 | 28/12, 1:15 PM | Base | #741 brain copies fill the disk | In the next release. |
+| 28/12, 1:22 PM | Darzi | Darzi server keeps brain copies | Fix built, not live. |
 
 ## Heavy jobs
 
