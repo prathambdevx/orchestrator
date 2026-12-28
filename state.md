@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:07 PM IST.
+Last update: 28/12/2026, 12:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -53,6 +53,7 @@ Last update: 28/12/2026, 12:07 PM IST.
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
+| 256 | client-update-logs | Base | Base: may it read the update log on the Mokobara and Sensory servers? Read only: the saved failure reason, updater and service logs since 11:55 AM, and memory size. Nothing is changed or restarted. It also needs to know which AWS login reaches Mokobara's server; answer that in a message here if you know. | Yes, both | Base | the cause of the failed updates | *Yes, both // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -725,6 +726,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:07 PM | Base | Mokobara learn posted | Posted 12:05 PM from his 'send' in the client window. Waiting for Moko's answer. (Withdrawn: question 252.) |
 | 28/12, 12:07 PM | Darzi | Three more Darzi questions | @channel request, repeat changes, wrong row numbers in an incident post. |
 | 28/12, 12:07 PM | Darzi | Strapi answered | He answered it on the page. |
+| 28/12, 12:08 PM | Base | Failed updates: Mokobara and Sensory | Retried from your panel at 12:06 PM. Sensory likely a time-out (not confirmed); Mokobara cause unknown. |
 
 ## Heavy jobs
 
