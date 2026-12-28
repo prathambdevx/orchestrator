@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 11:38 AM IST",
+ "updated": "28/12, 12:11 PM IST",
  "release": "0.3.45 released at 11:09 AM IST on 28/12 (GitHub, npm, admin panel). No client server is updated yet. 7d2 goes in the next release",
  "stages": [
   "Plan",
@@ -1384,6 +1384,58 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-28T14:45:00+05:30"
+  },
+  {
+   "id": "learn-answers",
+   "badge": "735",
+   "name": "A teacher is told the truth about a lesson (#735, #736)",
+   "title": "A teacher is told the truth about a lesson (#735, #736)",
+   "branch": "learn-answers",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building",
+   "stageNote": "building",
+   "issues": [
+    {
+     "n": 735,
+     "t": "The test channel says it does not learn",
+     "s": "building"
+    },
+    {
+     "n": 736,
+     "t": "A refused lesson says why, in a whole sentence",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T16:00:00+05:30"
+  },
+  {
+   "id": "answer-export",
+   "badge": "734",
+   "name": "A finished answer is always sent (#734)",
+   "title": "A finished answer is always sent (#734)",
+   "branch": "answer-export",
+   "level": "L3",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "waits for #733: same files",
+   "stageNote": "waits for #733: same files",
+   "issues": [
+    {
+     "n": 734,
+     "t": "An answer with no sheet must not wait for ever",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "Released at 11:09 AM",
