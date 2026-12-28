@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 7:43 PM IST",
+ "updated": "28/12, 7:45 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1722,6 +1722,32 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-28T22:00:00+05:30"
+  },
+  {
+   "id": "secret-scan",
+   "badge": "754",
+   "name": "The search for secrets in readable files works on Linux (#754, next release)",
+   "title": "The search for secrets in readable files works on Linux (#754, next release)",
+   "branch": "secret-scan",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "state": "review",
+   "note": "security review, for the release after tonight's",
+   "stageNote": "security review, for the release after tonight's",
+   "issues": [
+    {
+     "n": 754,
+     "t": "The search never runs on a Linux server",
+     "s": "review"
+    }
+   ],
+   "reviews": [
+    "1"
+   ],
+   "confidence": [],
+   "round": "1",
+   "etaAt": "2026-12-28T21:30:00+05:30"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
