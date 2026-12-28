@@ -1384,6 +1384,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:15 AM | Base | 0.3.46: Eume first, then all | Base told; one click on the page gives it your yes. (Withdrawn: question 337.) |
 | 29/12, 3:16 AM | Base | You are asleep (3:16 AM): work goes on | All sessions told to finish what needs no yes; release waits for your click and sign-ins. |
 | 29/12, 3:16 AM | Base | Release yes for 0.3.46 given | Eume first then all; reached Base from your page click. |
+| 29/12, 3:16 AM | Base | Morning list (3:17 AM) | In main about 10 AM, release about noon. Needs you: DevX AWS sign-in, npm key, maybe test server sign-in; go for the Darzi release (restart about 1 min), which also unblocks the Inventory UAT test; yes to commit the test file. |
 
 ## Heavy jobs
 
