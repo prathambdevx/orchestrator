@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:40 PM IST.
+Last update: 28/12/2026, 11:41 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -815,6 +815,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:34 PM | Mittal correction mail | "we dont need to send that because now that holds true our earlier mail" | No correction; nothing more to Mittal on this. |
 | 28/12, 11:35 PM | Another PR question, opening line | "This thread is not about that PR, but here is what I found in the PR and its code: ... this sounds better" | Use that line, a blank line, then the explanation (Darzi and base). |
 | 28/12, 11:39 PM | Tags in threads | "ok this looks good your after shorter simple msgs i approve it" | Tag only when the person must act, plus the first answer; short lines; Darzi and base. |
+| 28/12, 11:41 PM | Tags and short messages | "pls show me before vs after acc to base then only i appove it till the nnot approved" | The earlier approval is withdrawn; nothing is built until he approves the corrected page. |
 
 Answers I gave (my reading, not his words):
 
@@ -1270,6 +1271,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:38 PM | Base | Repeated tags in one thread | Before/after page made; nothing built. |
 | 28/12, 11:39 PM | Darzi | Shorter messages with fewer tags approved | Sent to Darzi and Base. |
 | 28/12, 11:40 PM | Base | Tag rule: base #761 raised | Next release, after #759. (Withdrawn: question 319.) |
+| 28/12, 11:41 PM | Base | Shorter messages: ON HOLD | Not approved until you see the base-style version with emojis. |
 
 ## Heavy jobs
 
