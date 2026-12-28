@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 9:50 PM IST",
+ "updated": "28/12, 9:54 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -774,10 +774,10 @@
    "name": "Darzi reads your email from any channel when you ask",
    "branch": "feat/email-any-channel",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Email text gets its own field, so an email can never count as a yes or a lesson",
-   "stageNote": "Email text gets its own field, so an email can never count as a yes or a lesson",
+   "note": "Rebuilt: mail kept apart from the message; reviewer checks it",
+   "stageNote": "Rebuilt: mail kept apart from the message; reviewer checks it",
    "issues": [],
    "step": 1,
    "stepState": "fixing",
