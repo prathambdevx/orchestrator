@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:42 AM IST.
+Last update: 29/12/2026, 2:45 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1351,6 +1351,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:40 AM | Base | Test server going back to full size | Running now; half again after 0.3.46. 328 done. |
 | 29/12, 2:40 AM | Base | #753 asked again in simple words | Explained in chat. |
 | 29/12, 2:42 AM | Base | #753: A chosen | Sent to Base for 0.3.46. (Withdrawn: question 332.) |
+| 29/12, 2:45 AM | Base | Knya setup advice (devs only) | Sent to Agents - Client: doc, channel, AWS sign-in, channel layout. |
 
 ## Heavy jobs
 
