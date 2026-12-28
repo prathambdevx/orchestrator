@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:04 AM IST",
+ "updated": "29/12, 12:10 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1841,6 +1841,29 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-29T03:45:00+05:30"
+  },
+  {
+   "id": "say-csm",
+   "badge": "CSM",
+   "name": "Every text says CSM",
+   "title": "Every text says CSM, not project manager (#768, next release)",
+   "branch": "fix/say-csm",
+   "level": "L2",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "started 12:10 AM; a small change of words",
+   "stageNote": "started 12:10 AM; a small change of words",
+   "issues": [
+    {
+     "n": 768,
+     "t": "Say CSM, not project manager, in every text a person reads",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T02:00:00+05:30"
   },
   {
    "id": "pr-code",
