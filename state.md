@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 3:22 PM IST.
+Last update: 28/12/2026, 3:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,6 +59,7 @@ Last update: 28/12/2026, 3:22 PM IST.
 | 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
 | 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
+| 294 | promise-line | Base | Waiting line: after "A developer needs to approve before this runs.", may the agent also keep "I will tell you here when it is live"? Without it the person does not know they will hear back. The channel name is removed. | Keep it | Base | the new waiting line | *Keep it // Only the first line |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1061,6 +1062,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 3:01 PM | Darzi | Stop daily stuck-orders post | Sent to Darzi. |
 | 28/12, 3:16 PM | Darzi | Darzi release live 3:13 PM | Imran done; 247 answered in Darzi. (Withdrawn: question 247.) |
 | 28/12, 3:22 PM | Darzi | Short waiting line on tags | Sent to Darzi; Base ports. |
+| 28/12, 3:23 PM | Base | Waiting line: Base plan | One question. |
 
 ## Heavy jobs
 
