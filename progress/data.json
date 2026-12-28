@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 10:06 PM IST",
+ "updated": "28/12, 10:10 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -901,20 +901,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Review round 1"
+    "Security review: 3 harmful, 4 minor"
    ],
    "id": "pos-approver",
    "name": "A POS-only approver: approve and start PRs for POS",
    "branch": "feat/pos-approver",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built and merged with live code; Opus review runs",
-   "stageNote": "Built and merged with live code; Opus review runs",
+   "note": "No way to reach Enigma or website; two real POS cases were refused",
+   "stageNote": "No way to reach Enigma or website; two real POS cases were refused",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
-   "round": "Review round 1"
+   "round": "Security review: 3 harmful, 4 minor"
   },
   {
    "level": "L3",
