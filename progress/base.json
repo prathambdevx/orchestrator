@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:49 PM IST",
+ "updated": "28/12, 1:01 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1453,26 +1453,25 @@
    "title": "The program starts with Pulse on (#738)",
    "branch": "pulse-program",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "the last check runs",
-   "stageNote": "the last check runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main, reaches Sensory with the next release",
+   "stageNote": "in main, reaches Sensory with the next release",
    "issues": [
     {
      "n": 738,
      "t": "The released program never starts when Pulse is on",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "step": 4,
-   "stepState": "signoff",
-   "round": "1",
-   "etaAt": "2026-12-28T14:00:00+05:30"
+   "step": 5,
+   "stepState": "merged",
+   "round": "1"
   },
   {
    "id": "update-reason",
