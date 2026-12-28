@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 8:53 PM IST",
+ "updated": "28/12, 9:07 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -793,10 +793,10 @@
    "name": "Darzi can change anything in POS UAT",
    "branch": "feat/pos-uat-write",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Merged with the live code (23636e8c). A fresh Opus sign-off runs.",
-   "stageNote": "Merged with the live code (23636e8c). A fresh Opus sign-off runs.",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Signed off, 0 harmful. Four small points at the builder; not in tonight's restart.",
+   "stageNote": "Signed off, 0 harmful. Four small points at the builder; not in tonight's restart.",
    "issues": [],
    "step": 3,
    "stepState": "fixing",
