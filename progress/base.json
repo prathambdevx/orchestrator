@@ -1617,8 +1617,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "final review: 3 misleading texts, being fixed by the lead",
-   "stageNote": "final review: 3 misleading texts, being fixed by the lead",
+   "note": "review points fixed, last checks run",
+   "stageNote": "review points fixed, last checks run",
    "issues": [
     {
      "n": 744,
@@ -1630,7 +1630,7 @@
     "sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T19:20:00+05:30",
+   "etaAt": "2026-12-28T19:25:00+05:30",
    "round": "sign-off"
   },
   {
