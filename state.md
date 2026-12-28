@@ -1052,6 +1052,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:20 PM | Base | Release ETA moved to 7:00 PM | #744 is the longest part. |
 | 28/12, 2:21 PM | Darzi | Issue flow: yes on GitHub too | Changed; dark mockup ready. |
 | 28/12, 2:56 PM | Base | Release now about 7:30 PM | #733 review found 3 more issues. Auto-update after release asked of Base. |
+| 28/12, 2:56 PM | Base | #744: add auto-update design | Sent to Base. |
 
 ## Heavy jobs
 
