@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:12 PM IST.
+Last update: 28/12/2026, 12:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -53,6 +53,7 @@ Last update: 28/12/2026, 12:12 PM IST.
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 | 257 | 7d2-when | Base | 7d2, the undo for learnings ('forget this rule', 'put it back'): when should Base Runs start the fix? About 2 to 2.5 hours, goes into the next release; one round may not be enough. | Start now: 0.3.45 is out | Base Runs | 7d2 | *Start now // Later, I will name a time |
 | 258 | moko-pr17-names | Base | Merge Mokobara PR 17? It adds one sentence: 'Other DevX people in #mokobara-ops, not escalation contacts: Karan Desai, Kaushal, Aparna Sen' with their Slack ids. These are the 3 ids you asked about. The server takes it in about 10 minutes; no message is sent. https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | Merge | Base Runs | PR 17 | *Merge // Don't merge, close the PR |
+| 259 | eshopbox-qa-mail-2 | Eshopbox | Send this new email to Shivani, copying Mayur, Mittal and Manabendra (draft 45)? It replaces 251: points 3 and 4 are added. | Send it | Eshopbox | the filePath recheck and two go-live items | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -125,6 +126,27 @@ Last update: 28/12/2026, 12:12 PM IST.
 ### Draft 44, atchannel-request (NOT sent)
 
 > Can you please allow the Darzi app to use @channel in #technology-questions? It will use it only when a courier like Blue Dart stops taking bookings, and when it works again. The setting is in Slack's workspace settings, under Permissions, who can use @channel and @here.
+
+### Draft 45, eshopbox-qa-mail-2 (NOT sent)
+
+> Hi Shivani,
+>
+> Thank you for the update. We retested both points on QA (qa-11470) today.
+>
+> 1. Reference number reuse: working. A consignment create with a reference number failed, and the retry with the same reference and document number was accepted. Thank you.
+>
+> 2. B2B order creation (filePath length): still failing on QA. createB2BOrder answers 500 "An unexpected error occurred" for every filePath longer than 256 characters. We tried 257, 600, 1,700 and 2,048 characters, and a real pre-signed S3 URL of 1,689 characters. A filePath of 256 characters works. Could you please check the QA deployment again? This blocks our outward STO test.
+>
+> Once this works on QA, we will send the details for the assisted GRN and packing test.
+>
+> Two more points for go-live:
+>
+> 3. Production setup: please create our supplier and warehouse locations in the production workspace, and tell us when they are ready. We already have the prod FC (Eshop_XMUM2 / 3157) and the B2B accountId (11463).
+>
+> 4. B2B shipped and delivered events: could you share the event names and when they will be available? We will register them in production together with the consignment completed event.
+>
+> Regards,
+> Pratham
 
 ## Decisions log
 
@@ -734,6 +756,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:08 PM | Base | Base Runs questions | 7d2 start time, and Mokobara PR 17 with the three names. |
 | 28/12, 12:08 PM | Base | 229 replaced by 258 | Re-asked with the three names. |
 | 28/12, 12:12 PM | Base | 258 and 256 | PR 17: merge. Server logs: no AWS access. (Withdrawn: question 256.) |
+| 28/12, 12:13 PM | Eshopbox | Shivani mail: two points added | Checklist found 2 more items. Raj reply sent 12:12 PM. |
 
 ## Heavy jobs
 
