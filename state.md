@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:59 PM IST.
+Last update: 28/12/2026, 8:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1106,6 +1106,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:46 PM | Base | 0.3.46: ready about 10:05 PM | Full test about 9:30 PM (estimates). #754 secret-file scan fix after tonight. |
 | 28/12, 7:49 PM | Inventory | Test vendor stock in its channel after UAT merge | Sent to Inventory. |
 | 28/12, 7:59 PM | Darzi | Prod PR #395 open for #394 | Waits for a person to merge. https://github.com/devx-commerce/BSC/pull/395 |
+| 28/12, 8:07 PM | Base | Deck built locally (104 slides) | Opened for him; Base fact check before publishing. |
 
 ## Heavy jobs
 
