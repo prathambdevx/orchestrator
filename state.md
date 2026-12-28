@@ -824,6 +824,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:53 PM | Admin rights | "ok then give admin all the righs tell base to do this" | An admin can do everything a developer or approver can, plus settings. Base and Darzi. |
 | 28/12, 11:54 PM | twt-admin (question 321) | "I choose: Yes, push it" | His answer on the page, sent to Agents - Client |
 | 29/12, 12:09 AM | Teachers | "developers are alwasys allowed to teach" | Every teach list includes the developers role, so new developers can teach without an edit. |
+| 29/12, 12:09 AM | CSM wording | "rename Project Manager to CSM instead; only write CSM" | People-facing text says CSM, never Project manager. |
 
 Answers I gave (my reading, not his words):
 
@@ -1295,6 +1296,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:04 AM | Base | 0.3.46 delayed: last full test had 114 failures | Red files re-running alone; no new time. Silent-store fault is base #764, in 0.3.47. |
 | 29/12, 12:07 AM | Base | New settings format: Mokobara part ready | Rest waits for 0.3.46 on the servers. Nothing pushed. |
 | 29/12, 12:09 AM | Base | Mokobara teach list: developers must stay automatic | Being revised. Nothing pushed. (Withdrawn: question 323.) |
+| 29/12, 12:09 AM | Base | Rename Project manager to CSM | Sent to Base. |
 
 ## Heavy jobs
 
