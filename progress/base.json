@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 5:43 AM IST",
+ "updated": "28/12, 5:45 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -1126,24 +1126,24 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Part 4 running again; signed about 8:45 AM if numbers pass",
-   "stageNote": "Part 4 running again; signed about 8:45 AM if numbers pass",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Part 4: numbers missed the bar, the new way stays off; code signed for off, join with main next",
+   "stageNote": "Part 4: numbers missed the bar, the new way stays off; code signed for off, join with main next",
    "issues": [
     {
      "n": 676,
      "t": "Learning from answers and sheets (#676)",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T08:45:00+05:30",
+   "etaAt": "2026-12-28T06:45:00+05:30",
    "step": 4,
-   "stepState": "fixing",
+   "stepState": "signoff",
    "round": "part 1 merged"
   },
   {
