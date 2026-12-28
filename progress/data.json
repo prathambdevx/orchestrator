@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 11:11 PM IST",
+ "updated": "28/12, 11:13 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -960,10 +960,10 @@
    "name": "PRs: \"Please read before you merge\" and the never-minor list",
    "branch": "feat/pr-read-first",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Never-minor list, warning block, migration names",
-   "stageNote": "Never-minor list, warning block, migration names",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built (3 commits); Opus review runs",
+   "stageNote": "Built (3 commits); Opus review runs",
    "issues": [],
    "step": 1,
    "stepState": "fixing",
