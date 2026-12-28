@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:32 PM IST.
+Last update: 28/12/2026, 1:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -53,6 +53,7 @@ Last update: 28/12/2026, 1:32 PM IST.
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
 | 279 | darzi-brain-cleanup-release | Darzi | Darzi's server keeps a copy of the brain from every learning run (about 2,640 folders, 4.6 GB; 8.8 GB free). The fix is built and reviewed: each run deletes its own copy, and the restart deletes every copy made before it, so all of about 2,640. That cannot be undone. The real brain is not touched. OK to release it like this? It goes live in the same restart as the Strapi build and the newer-request fix. | Yes, release it | Darzi | the clean-up fix | *Yes, release it // No, keep the old copies |
+| 280 | moko-public-website | Base | Moko cannot open Mokobara's public website because it is not in its site list. Add the public website (www.mokobara.com and mokobara.com) to links.allowedHosts in the live settings on Mokobara's server? This changes a client server. | Yes, add it | Agents - Client | Moko reading storefront pages | *Yes, add it // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1001,6 +1002,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:28 PM | Darzi | Old brain copies on the Mac deleted | 9,356 deleted; disk 13 GB free. scripts/temp-clean.py added. (Withdrawn: question 277.) |
 | 28/12, 1:28 PM | Base | New issues: Base fixes, both port | Told Base and Darzi. |
 | 28/12, 1:32 PM | Darzi | 279: review changed the scope | Now deletes every copy made before the restart. |
+| 28/12, 1:39 PM | Base | Moko: public website not listed | Storefront pages do not open. |
 
 ## Heavy jobs
 
