@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:49 PM IST.
+Last update: 28/12/2026, 1:52 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -52,6 +52,7 @@ Last update: 28/12/2026, 1:49 PM IST.
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 283 | moko-aws-access | Base | To make mokobara.com readable now, someone needs a login to Mokobara's AWS account (248108944482), which this Mac does not have. A: ask Rachit to add it in the server's live settings. B: wait for the Base fix (#744) in the next release, then add it from the repo. | B: wait for the Base fix | Agents - Client | Moko reading mokobara.com | *B: wait for the Base fix // A: ask Rachit to add it |
+| 284 | darzi-pos-channel-note | Darzi | When someone asks about the new POS in #technology-questions, Darzi still handles it and adds this line (draft 52). Teach Darzi to use it? | Use this line | Darzi | nothing | *Use this line // Don't add a line |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -335,6 +336,10 @@ Last update: 28/12/2026, 1:49 PM IST.
 > | After how many failed pickups should Enigma stop waiting for Eshopbox? | Pratham with Eshopbox | Only cancel on a restock; no timer for now. |
 >
 > cc @prathambdevx
+
+### Draft 52, darzi-pos-channel-note (NOT sent)
+
+> For anything about the new POS, please ask in #devx-bsc-pilot-stores next time. I'll still take care of this one here.
 
 ## Decisions log
 
@@ -1016,6 +1021,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:48 PM | Base | 281: yes, but blocked by #744 | The website cannot be added until the settings can convert (#744) and someone with a server login edits the server file. |
 | 28/12, 1:49 PM | Eshopbox | 278: release the restock fix | Eshopbox releases and checks in prod. Skill tone-check created. |
 | 28/12, 1:49 PM | Base | Moko website: needs server access | Blocked by #744 or an AWS login. |
+| 28/12, 1:52 PM | Darzi | Note for new POS questions | Draft; not live. |
 
 ## Heavy jobs
 
