@@ -53,6 +53,8 @@ Last update: 28/12/2026, 12:08 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 | 256 | client-update-logs | Base | Base: may it read the update log on the Mokobara and Sensory servers? Read only: the saved failure reason, updater and service logs since 11:55 AM, and memory size. Nothing is changed or restarted. It also needs to know which AWS login reaches Mokobara's server; answer that in a message here if you know. | Yes, both | Base | the cause of the failed updates | *Yes, both // No |
+| 257 | 7d2-when | Base | 7d2, the undo for learnings ('forget this rule', 'put it back'): when should Base Runs start the fix? About 2 to 2.5 hours, goes into the next release; one round may not be enough. | Start now: 0.3.45 is out | Base Runs | 7d2 | *Start now // Later, I will name a time |
+| 258 | moko-pr17-names | Base | Merge Mokobara PR 17? It adds one sentence: 'Other DevX people in #mokobara-ops, not escalation contacts: Karan Desai, Kaushal, Aparna Sen' with their Slack ids. These are the 3 ids you asked about. The server takes it in about 10 minutes; no message is sent. https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | Merge | Base Runs | PR 17 | *Merge // Don't merge, close the PR |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -729,6 +731,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:08 PM | Base | Failed updates: Mokobara and Sensory | Retried from your panel at 12:06 PM. Sensory likely a time-out (not confirmed); Mokobara cause unknown. |
 | 28/12, 12:08 PM | Darzi | No change | Check of open Darzi questions. |
 | 28/12, 12:08 PM | Darzi | Wrong-reply fix answered | Recorded. |
+| 28/12, 12:08 PM | Base | Base Runs questions | 7d2 start time, and Mokobara PR 17 with the three names. |
 
 ## Heavy jobs
 
