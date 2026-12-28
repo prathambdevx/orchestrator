@@ -57,7 +57,6 @@ Last update: 28/12/2026, 10:26 PM IST.
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
 | 307 | restock-backend | Eshopbox | 666 pending restock rows have no store saved, so every store login sees them. The new filter does not hide them. Fix the backend? Store-order rows would show only to the order's store; online-order rows would show on the Factory Restock page. | Fix it, release with the filter | Eshopbox | the prod release | *Fix it, release with the filter // Release the filter now, decide later // Hold both |
-| 308 | restock-correction | Eshopbox | Send Mittal this correction (reply-all)? draft 56 | Send it | Eshopbox | a wrong line in the mail already sent | *Send it // Don't send |
 | 314 | vendor-stock-layout | Inventory | Build the new layout for both vendor stock messages? Before approval: totals on top, short rows (item, now to after, difference), rows that need you listed first, the approve line at the end. After approval: green tick only after Darzi reads every fabric back; no tick if only part saved. About 4 hours with review. | Yes, build both | Inventory | the new message layout | *Yes, build both // Change the layout first // Not now |
 | 315 | janak-reply | Inventory | Send this reply to Janak in his thread? draft 57 | Send it | Inventory | Janak's retest | *Send it // Change it first // Don't send |
 
@@ -769,6 +768,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 10:25 PM | au-channel (question 309) | "no need to send any message for utomatic updates for now" | His answer on the page, sent to Base |
 | 28/12, 10:25 PM | Auto-update messages | "no need to send any message for utomatic updates for now" | No Slack posts for automatic updates for now. |
 | 28/12, 10:24 PM | au-sign (question 310) | "I choose: Yes" | His answer on the page, sent to Base |
+| 28/12, 10:26 PM | restock-correction (question 308) | "fix it right now then prepare draft email" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -1208,6 +1208,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:24 PM | Base | Comet and Mokobara: let the bot update main | Base to add the bot as the only exception; after tonight. |
 | 28/12, 10:25 PM | Base | Automatic updates: no Slack messages for now | No channel or webhook needed. |
 | 28/12, 10:26 PM | Base | Bot may now update main on Comet and Mokobara; releases get signed | 311 done; signature work starts after tonight. |
+| 28/12, 10:26 PM | Eshopbox | Restock: fix first, then a new draft to Mittal | Nothing sent to Mittal. |
 
 ## Heavy jobs
 
