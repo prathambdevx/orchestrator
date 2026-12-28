@@ -821,16 +821,21 @@
   {
    "level": "L3",
    "confidence": [],
-   "reviews": [],
+   "reviews": [
+    "Review round 1"
+   ],
    "id": "issue-merge",
    "name": "GitHub issues: a person merges the staging PR",
    "branch": "feat/issue-merge",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "",
-   "stageNote": "",
-   "issues": []
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Review 1 found 4 gaps; the builder fixes them",
+   "stageNote": "Review 1 found 4 gaps; the builder fixes them",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
   }
  ],
  "later": [],
