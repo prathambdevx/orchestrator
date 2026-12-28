@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 2:56 PM IST.
+Last update: 28/12/2026, 2:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -57,6 +57,9 @@ Last update: 28/12/2026, 2:56 PM IST.
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 290 | release-744 | Base | Should the base release wait for #744 (older client settings files can then convert)? With it, full test about 7:00 PM. Without it, about 6:30 PM, and TWT, Comet, Eume and Mokobara still cannot change most settings from Slack. | Wait for #744 | Base | the release time | *Wait for #744 // Release without it |
+| 291 | au-rollout | Base | Updates with no manual step: should your word "release" also start the rollout to client servers? One client goes first; if it stays healthy for 2 hours, the rest follow; a failure stops it. | Yes, one client first | Base | updates with no manual step | *Yes, one client first // No, I click once in the panel |
+| 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
+| 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1053,6 +1056,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:21 PM | Darzi | Issue flow: yes on GitHub too | Changed; dark mockup ready. |
 | 28/12, 2:56 PM | Base | Release now about 7:30 PM | #733 review found 3 more issues. Auto-update after release asked of Base. |
 | 28/12, 2:56 PM | Base | #744: add auto-update design | Sent to Base. |
+| 28/12, 2:57 PM | Base | Auto-update: plan ready | 3 questions; after this release. |
 
 ## Heavy jobs
 
