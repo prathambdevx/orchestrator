@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:03 AM IST.
+Last update: 29/12/2026, 12:04 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1291,6 +1291,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:57 PM | Darzi | Store not told the fix waits for approval | Sent to Darzi (fix) and Base (check and fix). |
 | 28/12, 11:58 PM | Base | You are admin in TWT, Comet, Mokobara and Eume | On main 11:58 PM. Developers lists unchanged until 0.3.47. |
 | 29/12, 12:03 AM | Darzi | Darzi release live 11:57 PM; silent-store fix being built | Also silent on 5+ other tickets since 11/12. Admin role waits for base #763. |
+| 29/12, 12:04 AM | Base | 0.3.46 delayed: last full test had 114 failures | Red files re-running alone; no new time. Silent-store fault is base #764, in 0.3.47. |
 
 ## Heavy jobs
 
