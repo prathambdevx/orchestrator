@@ -52,7 +52,6 @@ Last update: 28/12/2026, 1:08 PM IST.
 | 270 | disk-td-test | Darzi | The Mac disk is 96% full (9.4 GB free) and some test runs were refused today. 2,382 leftover test folders named td-test-* are older than 6 hours (about 48 GB together with newer ones, measured by a reviewer). Delete the old ones that no process has open? They hold only test data (3 were opened and checked). This cannot be undone. | Delete them | Darzi | test runs | *Delete td-test-* older than 6 hours, not open // Leave them |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 272 | port-test-cleanup | Darzi | Darzi's tests leave temp folders behind, which filled the disk. Base already fixed this in one test file. Copy that into Darzi now? You said to stop porting everything, so it has not started. One test-only file, one review, no Darzi restart. Without it the folders come back with every test run. | Copy it now | Darzi | the disk filling again | *Copy it now // Leave it on the port list |
-| 275 | post-issue-pickup | Eshopbox | Post the failed pickup issue to devx-commerce/BSC (draft 51)? As open; it tags @prathambdevx. | Post it | Eshopbox | the example issue | *Post it // Don't post |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -646,6 +645,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:48 PM | dm-use-skill (question 267) | "I choose: Send it" | His answer on the page, sent to Darzi |
 | 28/12, 12:49 PM | dm-use-skill-2 (question 269) | "I choose: Send it" | His answer on the page, sent to Darzi |
 | 28/12, 1:08 PM | post-issue-restock (question 274) | "I choose: Post it" | His answer on the page, sent to Eshopbox |
+| 28/12, 1:08 PM | post-issue-pickup (question 275) | "I choose: Post it" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -985,6 +985,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:03 PM | Darzi | DM update: yes | Darzi replaces the file. (Withdrawn: question 273.) |
 | 28/12, 1:06 PM | Eshopbox | Two example issues drafted | Not posted. Both checked against prod code by Eshopbox. |
 | 28/12, 1:08 PM | Eshopbox | Restock issue: post | Eshopbox posts it. |
+| 28/12, 1:08 PM | Eshopbox | Pickup issue: post | Eshopbox posts it. |
 
 ## Heavy jobs
 
