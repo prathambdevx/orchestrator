@@ -48,7 +48,7 @@ Last update: 28/12/2026, 12:16 PM IST.
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
-| 260 | eshopbox-qa-mail-3 | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 46)? QA testing points only. | Send it | Eshopbox | the QA testing with Eshopbox | *Send it // Don't send |
+| 262 | restock-dropdown-build | Eshopbox | Eshopbox: build Nagendra's ask? For an item Eshopbox delivered, the Restock dropdown (Cancel/Refund and Exchange) shows your own stores, Factory and Eshopbox, with nothing preselected. Store or Factory only when reverse pickup is off; a customer pickup still goes to Eshopbox only. CMS change, one UAT test on the full path. | Yes, build it | Eshopbox | the dropdown change | *Yes, build it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -468,6 +468,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:13 PM | 7d2 start | "'257 much later' (28/12, typed to the Orchestrator)" | Do not start the 7d2 fix until he names a time. |
 | 28/12, 12:16 PM | incident-row-numbers (question 255) | "I choose: Yes, correct them" | His answer on the page, sent to Darzi |
 | 28/12, 12:16 PM | moko-pr17-how (question 261) | "I choose: A: merge with admin rights" | His answer on the page, sent to Base Runs |
+| 28/12, 12:16 PM | eshopbox-qa-mail-3 (question 260) | "I choose: Send it" | His answer on the page, sent to Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -785,6 +786,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:15 PM | Base | PR 17 needs a review | Blocked only by the missing approval. (Withdrawn: question 258.) |
 | 28/12, 12:16 PM | Darzi | Row numbers | Yes, went to Darzi. |
 | 28/12, 12:16 PM | Base | PR 17 merged | Merged after your answer A. |
+| 28/12, 12:16 PM | Eshopbox | Shivani mail sent; Restock dropdown plan | Mail sent 12:16 PM. Nagendra's ask planned, waits for your yes. |
 
 ## Heavy jobs
 
