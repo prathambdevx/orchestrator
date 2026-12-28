@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:13 PM IST.
+Last update: 28/12/2026, 6:31 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -685,6 +685,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 3:34 PM | Approval waiting line | "The full line is: Found the cause. A developer has to approve the fix before it runs. I will update you here when it is done., this line is better" | This line replaces the newer one for a plan waiting for approval. |
 | 28/12, 3:44 PM | PR template hook on this Mac | "ok update our hook just" | pr-review-gate.py also checks companyOS-base PR bodies for Fixes, In short, What changed, Tests. |
 | 28/12, 3:52 PM | dependency-cruiser in base | "ask base for its opinion and tell it decide onits own and do it if it wants to" | Base decides alone whether to add it. |
+| 28/12, 6:31 PM | Test server cost | "yes u do this" | Test server stops after 15 idle minutes and starts when a run needs it. |
 
 Answers I gave (my reading, not his words):
 
@@ -1078,6 +1079,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 5:42 PM | Base | #733 and #368 part 1 in main; panel updated | Panel update live, pushed past the PR rule. Full test about 7:30 PM. AWS sign-in about 6:15 PM. |
 | 28/12, 6:09 PM | Base | AWS sign-in open; ETA about 8:15 PM | Approve code GDPK-RJQQ before 6:39 PM. |
 | 28/12, 6:13 PM | Darzi | Darzi release live 6:10 PM | Waiting line, no false Done, go-ahead names, short plans. Merge card in #bsc-devs waits. |
+| 28/12, 6:31 PM | Base | Test server: stop when idle | Sent to Test Server; on after tonight's full test. |
 
 ## Heavy jobs
 
