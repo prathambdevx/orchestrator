@@ -53,7 +53,6 @@ Last update: 28/12/2026, 1:41 PM IST.
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 278 | restock-release-without-uat | Eshopbox | The restock dropdown fix cannot be tested on UAT: no delivered Eshopbox line exists there. A: release to prod now, then open Cancel/Refund and Exchange on one real delivered order and check the list without saving; roll back if wrong. A real save stays untested until a store does one. B: first build a delivered line on UAT (needs Eshopbox QA, 1 to 2 hours or more). C: wait. | A: release, then check the list in prod | Eshopbox | the restock fix going live | *A: release now and check in prod // B: test on UAT first // C: wait |
 | 279 | darzi-brain-cleanup-release | Darzi | Darzi's server keeps a copy of the brain from every learning run (about 2,640 folders, 4.6 GB; 8.8 GB free). The fix is built and reviewed: each run deletes its own copy, and the restart deletes every copy made before it, so all of about 2,640. That cannot be undone. The real brain is not touched. OK to release it like this? It goes live in the same restart as the Strapi build and the newer-request fix. | Yes, release it | Darzi | the clean-up fix | *Yes, release it // No, keep the old copies |
-| 280 | moko-public-website | Base | Moko cannot open Mokobara's public website because it is not in its site list. Add the public website (www.mokobara.com and mokobara.com) to links.allowedHosts in the live settings on Mokobara's server? This changes a client server. | Yes, add it | Agents - Client | Moko reading storefront pages | *Yes, add it // No |
 | 281 | moko-public-website-pr | Base | Let Moko open pages of the public Mokobara website (mokobara.com), read only, no login? It could also link to it, including in channels with Mokobara's own people. Their repo has the older settings format, so a pull request comes first (the /update to v0.3.45 plus the website), with a separate merge question. Nothing goes live from this click. | Yes, add it | Agents - Client | Moko reading storefront pages | *Yes, add it // No, leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -1005,6 +1004,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:32 PM | Darzi | 279: review changed the scope | Now deletes every copy made before the restart. |
 | 28/12, 1:39 PM | Base | Moko: public website not listed | Storefront pages do not open. |
 | 28/12, 1:41 PM | Base | Moko public website: new question | A PR first; nothing goes live from the click. |
+| 28/12, 1:41 PM | Base | 280 replaced | The newer question covers it. (Withdrawn: question 280.) |
 
 ## Heavy jobs
 
