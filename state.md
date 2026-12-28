@@ -50,6 +50,7 @@ Last update: 28/12/2026, 12:47 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 267 | dm-use-skill | Darzi | Send this to the 4-person DM, under the skill file (draft 47)? Darzi sends it only after it has confirmed the access. | Send it | Darzi | telling Raj and Jinang | *Send it // Don't send |
+| 268 | moko-learn-4 | Base | Moko never learned the 4 lines: v0.3.43 took your message as a question. Send it again as you, as 4 short messages in #mokobara-devs, one at a time (draft 48)? Nothing breaks if you leave it. | Yes, send the 4 messages | Agents - Client | Mokobara's 4 lines | *Yes, send the 4 messages // No, leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -172,6 +173,16 @@ Last update: 28/12/2026, 12:47 PM IST.
 > @Kartik @Jinang @Raj please use the skill above to raise and work on issues across the POS and Enigma repos.
 >
 > Raj, Jinang: you have read access to the Enigma repos here: https://bitbucket.org/bsctech/workspace/repositories/
+
+### Draft 48, moko-learn-4 (NOT sent)
+
+> 1) @Moko Bot learn: In Procedure 6, line 3, replace "see the 22/12/2026 Provenance bullet" with: the dev post names the two payment ids and the created and completed times of both, to show the second try started while the first was still open. Finance refunds by a Razorpay link, not POS. A code fix must cover Razorpay link, Razorpay POS, Pine Labs and Snapmint. Change nothing else.
+>
+> 2) @Moko Bot learn: In Procedure 8, line 11, remove the note about the old "until today's store deploy" condition. The step stays the same.
+>
+> 3) @Moko Bot learn: In Procedure 8, line 13, replace "see Provenance 01/12/2026" with: the same employee gets the staged scans back after entering their PIN, for up to 12 hours. Change nothing else.
+>
+> 4) @Moko Bot learn: In Procedure 16, move the line "Only reads are retried" out of Provenance and into Facts as a trap: after a temporary Unicommerce error only reads are retried, writes such as order creation are never retried.
 
 ## Decisions log
 
@@ -806,6 +817,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:44 PM | Darzi | Access: A clicked | Darzi grants read only, 4 repos left out. |
 | 28/12, 12:45 PM | Darzi | Issue file sent | Updated version sent 12:44 PM to the 4-person DM. (Withdrawn: question 266.) |
 | 28/12, 12:47 PM | Darzi | Message under the skill file | Draft; send only after access is confirmed. |
+| 28/12, 12:47 PM | Base | Moko learn did not save | v0.3.43 took it as a question. Moko now on v0.3.45. |
 
 ## Heavy jobs
 
