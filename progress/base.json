@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:57 PM IST",
+ "updated": "28/12, 6:59 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1394,21 +1394,21 @@
    "title": "A teacher is told the truth about a lesson (#735, #736)",
    "branch": "learn-answers",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "found points fixed, last checks run before the merge",
-   "stageNote": "found points fixed, last checks run before the merge",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main (2e878bb4e)",
+   "stageNote": "in main (2e878bb4e)",
    "issues": [
     {
      "n": 735,
      "t": "The test channel says it does not learn",
-     "s": "signoff"
+     "s": "merged"
     },
     {
      "n": 736,
      "t": "A refused lesson says why, in a whole sentence",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1417,7 +1417,6 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T18:55:00+05:30",
    "round": "Final check"
   },
   {
