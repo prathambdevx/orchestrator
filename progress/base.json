@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 10:39 AM IST",
+ "updated": "28/12, 10:40 AM IST",
  "release": "One release, after all of smart alerts. Final checks good; only 7d2 open (question 243). About 8:30 AM without it, 2 to 2.5 hours after your answer with it",
  "stages": [
   "Plan",
@@ -353,18 +353,18 @@
    "title": "Settings from Slack",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "9 of 10 parts in main, 1 being worked on, 0 waiting",
-   "stageNote": "9 of 10 parts in main, 1 being worked on, 0 waiting",
+   "active": false,
+   "stage": "Build",
+   "state": "building",
+   "note": "9 of 10 parts in main, 0 being worked on, 1 waiting",
+   "stageNote": "9 of 10 parts in main, 0 being worked on, 1 waiting",
    "issues": [
     {
      "n": "new",
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "fixing",
+     "s": "building",
      "url": ""
     }
    ],
@@ -419,12 +419,12 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "fixing",
-     "note": "Pratham said continue: the fix for 'put it back' is being built now. All other parts are in main and tested.",
-     "etaAt": "2026-12-28T12:15:00+05:30"
+     "s": "waiting",
+     "note": "Waits for Pratham's choice, A or B (question 243). The fix has not started; the design and the failing tests are ready. All other parts are in main and tested.",
+     "etaAt": "2026-12-28T13:00:00+05:30"
     }
    },
-   "etaAt": "2026-12-28T12:15:00+05:30"
+   "etaAt": "2026-12-28T13:00:00+05:30"
   },
   {
    "id": "teach-without-learn",
