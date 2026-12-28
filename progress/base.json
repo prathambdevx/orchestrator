@@ -1611,20 +1611,23 @@
    "branch": "older-settings",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "building: first the proof on today's code",
-   "stageNote": "building: first the proof on today's code",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built; the review runs",
+   "stageNote": "Built; the review runs",
    "issues": [
     {
      "n": 744,
      "t": "/update converts the older files; behaviour stays the same",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "Review 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-28T18:30:00+05:30"
+   "etaAt": "2026-12-28T18:30:00+05:30",
+   "round": "Review 1"
   },
   {
    "id": "plan-layout",
