@@ -1015,10 +1015,10 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "6 of 6 fixed; one rare point left, and the change gets smaller",
-   "stageNote": "6 of 6 fixed; one rare point left, and the change gets smaller",
+   "note": "Written; last tests on the test server",
+   "stageNote": "Written; last tests on the test server",
    "issues": [],
-   "step": 2,
+   "step": 3,
    "stepState": "fixing",
    "round": ""
   },
