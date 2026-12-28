@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:08 AM IST",
+ "updated": "28/12, 6:10 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -1326,19 +1326,19 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "faults fixed, the reviewer checks them; saving the ids is being built",
-   "stageNote": "faults fixed, the reviewer checks them; saving the ids is being built",
+   "state": "fixing",
+   "note": "tags are fine; the saved ids must never give rights: being fixed",
+   "stageNote": "tags are fine; the saved ids must never give rights: being fixed",
    "issues": [
     {
      "n": 691,
      "t": "People in the channel are tagged, no id list needed",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 706,
      "t": "A question by first name reaches that person",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
