@@ -1562,8 +1562,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "The fixes are right; a fresh check of the whole fix runs",
-   "stageNote": "The fixes are right; a fresh check of the whole fix runs",
+   "note": "signed off, final checks before the merge",
+   "stageNote": "signed off, final checks before the merge",
    "issues": [
     {
      "n": 742,
