@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:10 AM IST.
+Last update: 29/12/2026, 12:16 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1300,6 +1300,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:09 AM | Base | Rename Project manager to CSM | Sent to Base. |
 | 29/12, 12:09 AM | Base | Mokobara format change ready | Developers stay automatic. Not pushed. |
 | 29/12, 12:10 AM | Base | CSM wording: base #768, building | Release 0.3.47. Also #767 (medium): late message does not stop an automatic run. |
+| 29/12, 12:16 AM | Base | Mokobara format changes merged 12:15 AM (PR 20) | Rights unchanged. Rachit removed from Moko admins by his own Slack change. |
 
 ## Heavy jobs
 
