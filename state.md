@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:16 AM IST.
+Last update: 29/12/2026, 12:17 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -826,6 +826,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:54 PM | twt-admin (question 321) | "I choose: Yes, push it" | His answer on the page, sent to Agents - Client |
 | 29/12, 12:09 AM | Teachers | "developers are alwasys allowed to teach" | Every teach list includes the developers role, so new developers can teach without an edit. |
 | 29/12, 12:09 AM | CSM wording | "rename Project Manager to CSM instead; only write CSM" | People-facing text says CSM, never Project manager. |
+| 29/12, 12:17 AM | Owner removed | "remove the concept of owner completely, and just keep admin; the setup person is admin and only they can remove themself; client repos have no owners" | Base change; client files move after the release. |
 
 Answers I gave (my reading, not his words):
 
@@ -1301,6 +1302,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:09 AM | Base | Mokobara format change ready | Developers stay automatic. Not pushed. |
 | 29/12, 12:10 AM | Base | CSM wording: base #768, building | Release 0.3.47. Also #767 (medium): late message does not stop an automatic run. |
 | 29/12, 12:16 AM | Base | Mokobara format changes merged 12:15 AM (PR 20) | Rights unchanged. Rachit removed from Moko admins by his own Slack change. |
+| 29/12, 12:17 AM | Base | Remove the owner concept | Sent to Base, Agents - Client, Darzi. Next release. |
 
 ## Heavy jobs
 
