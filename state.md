@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:08 PM IST.
+Last update: 28/12/2026, 10:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 28/12/2026, 10:08 PM IST.
 | 311 | au-two-repos | Base | Comet and Mokobara do not let our bot change their main branch without a person. Keep it so? Then the agent prepares the update PR, posts the link, and an admin of that repo merges it. | Yes, keep it | Base | automatic updates (#744), not tonight's release | *Yes, keep it // No, ask them to allow the bot |
 | 312 | au-others | Base | When do the other clients get automatic updates? Recommended: their servers after one good release on TWT, and their repos after one good update PR on TWT. | After one good round on TWT | Base | automatic updates (#744), not tonight's release | *After one good round on TWT // All from the start |
 | 313 | darzi-brain-copies | Darzi | Darzi's temp folder holds about 28 GB, mostly test copies of its brain (about 7,700 entries). May Darzi delete the copies that are older than 6 hours and not in use? | Yes | Darzi | freeing disk space | *Yes // No, keep them |
+| 314 | vendor-stock-layout | Inventory | Build the new layout for both vendor stock messages? Before approval: totals on top, short rows (item, now to after, difference), rows that need you listed first, the approve line at the end. After approval: green tick only after Darzi reads every fabric back; no tick if only part saved. About 4 hours with review. | Yes, build both | Inventory | the new message layout | *Yes, build both // Change the layout first // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1185,6 +1186,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 9:47 PM | Base | 0.3.46 ready for your word about 11:50 PM (estimate) | #734 merged; #740 in tests; #739 expected 11:10 PM; then full test. |
 | 28/12, 10:08 PM | Base | Test server: half size and idle stop, first priority | Not live yet; with Test Server. |
 | 28/12, 10:08 PM | Inventory | Vendor stock UAT test passed; bulk template merged to staging | Template check on UAT next, then a draft reply to Janak. |
+| 28/12, 10:10 PM | Inventory | Vendor stock messages: new layout proposed | Before and after approval; nothing built. |
 
 ## Heavy jobs
 
