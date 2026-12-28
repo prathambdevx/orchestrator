@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:26 AM IST",
+ "updated": "28/12, 6:32 AM IST",
  "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
@@ -1358,15 +1358,15 @@
    "branch": "draft-ran",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "fixes done; the reviewer checks them",
-   "stageNote": "fixes done; the reviewer checks them",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Second review says yes; the final checks are green. The fresh sign-off is running.",
+   "stageNote": "Second review says yes; the final checks are green. The fresh sign-off is running.",
    "issues": [
     {
      "n": 730,
      "t": "A newer plan never speaks before its approval",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -1375,7 +1375,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T07:15:00+05:30",
+   "etaAt": "2026-12-28T07:00:00+05:30",
    "round": "round 2"
   }
  ],
