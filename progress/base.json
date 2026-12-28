@@ -2084,25 +2084,25 @@
    "branch": "fix/read-first",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Base Keep starts it",
+   "stage": "Review",
+   "state": "review",
+   "note": "",
    "stageNote": "Base Keep starts it",
    "issues": [
     {
      "n": 756,
      "t": "Side effects on money, data or access are shown first",
-     "s": "building"
+     "s": "review"
     },
     {
      "n": 757,
      "t": "A list of effects that are never minor",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T08:45:00+05:30",
+   "etaAt": "2026-12-29T08:00:00+05:30",
    "round": ""
   },
   {
