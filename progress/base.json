@@ -1427,27 +1427,27 @@
    "branch": "answer-export",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "review points fixed, recheck and final check run",
-   "stageNote": "review points fixed, recheck and final check run",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "final check found a rare wrong recipient, being fixed",
+   "stageNote": "final check found a rare wrong recipient, being fixed",
    "issues": [
     {
      "n": 734,
      "t": "An answer with no sheet must not wait for ever",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 739,
      "t": "No Done goes out when nothing ran",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "2"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T20:10:00+05:30",
+   "etaAt": "2026-12-28T20:50:00+05:30",
    "round": "2"
   },
   {
