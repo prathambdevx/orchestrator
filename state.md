@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:47 PM IST.
+Last update: 28/12/2026, 12:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -50,7 +50,6 @@ Last update: 28/12/2026, 12:47 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 267 | dm-use-skill | Darzi | Send this to the 4-person DM, under the skill file (draft 47)? Darzi sends it only after it has confirmed the access. | Send it | Darzi | telling Raj and Jinang | *Send it // Don't send |
-| 268 | moko-learn-4 | Base | Moko never learned the 4 lines: v0.3.43 took your message as a question. Send it again as you, as 4 short messages in #mokobara-devs, one at a time (draft 48)? Nothing breaks if you leave it. | Yes, send the 4 messages | Agents - Client | Mokobara's 4 lines | *Yes, send the 4 messages // No, leave it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -489,6 +488,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 12:16 PM | eshopbox-qa-mail-3 (question 260) | "I choose: Send it" | His answer on the page, sent to Eshopbox |
 | 28/12, 12:19 PM | restock-dropdown-build (question 262) | "u have understood right acl , stores see only their store name mention and factory apart from eshopbox for exchange as well as inititae cancel/refund when it shwos restock" | His answer on the page, sent to Eshopbox |
 | 28/12, 12:44 PM | raj-jinang-access (question 265) | "I choose: A: both read only, 4 repos left out" | His answer on the page, sent to Darzi |
+| 28/12, 12:47 PM | moko-learn-4 (question 268) | "I choose: Yes, send the 4 messages" | His answer on the page, sent to Agents - Client |
 
 Answers I gave (my reading, not his words):
 
@@ -818,6 +818,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:45 PM | Darzi | Issue file sent | Updated version sent 12:44 PM to the 4-person DM. (Withdrawn: question 266.) |
 | 28/12, 12:47 PM | Darzi | Message under the skill file | Draft; send only after access is confirmed. |
 | 28/12, 12:47 PM | Base | Moko learn did not save | v0.3.43 took it as a question. Moko now on v0.3.45. |
+| 28/12, 12:48 PM | Base | Moko learn: yes | Client session sends the 4 messages. |
 
 ## Heavy jobs
 
