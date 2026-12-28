@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:18 AM IST.
+Last update: 29/12/2026, 12:20 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -60,6 +60,7 @@ Last update: 29/12/2026, 12:18 AM IST.
 | 322 | moko-admin | Base | Add you as admin in the Mokobara client repo, beside Rachit, and push to main? It reaches the live agent. You can then change settings from Slack, teach it, and get sheets without approval. You stay a developer. | Yes, push it | Agents - Client | Mokobara admin | *Yes, push it // No |
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 325 | moko-setup | Base | Mokobara settings name Rachit as the setup person, and Rachit was removed from its admins today. With the new rule the setup person is always admin. What should happen at Mokobara? | Make you the setup person | Base | owner removal at Mokobara | *Make me the setup person // Let Rachit be admin again |
+| 326 | release-346 | Base | Release 0.3.46? Base reports a clean server start, all five client repos load, and 24,521 tests pass; the failures left are test faults, some also in 0.3.45. You then approve npm in the browser and click the rollout in the admin panel. | Release | Base | release 0.3.46 | *Release // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1305,6 +1306,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:16 AM | Base | Mokobara format changes merged 12:15 AM (PR 20) | Rights unchanged. Rachit removed from Moko admins by his own Slack change. |
 | 29/12, 12:17 AM | Base | Remove the owner concept | Sent to Base, Agents - Client, Darzi. Next release. |
 | 29/12, 12:18 AM | Base | Owner removal: Mokobara setup person is Rachit | Needs your choice before Base builds that part. |
+| 29/12, 12:20 AM | Base | 0.3.46 ready for your word | Say release in Base, approve npm, click rollout in the admin panel. 3 known test faults. Rollback: pause automatic runs first. |
 
 ## Heavy jobs
 
