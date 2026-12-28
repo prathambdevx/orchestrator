@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:50 AM IST.
+Last update: 29/12/2026, 12:54 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -832,6 +832,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:21 AM | Teachers | "any teacher is always by default going to be allowed to teach from messages as well as documents; only one concept: teachers; CSM name" | Remove lessons from messages/documents; fix the duplicate Teachers line. |
 | 29/12, 12:43 AM | Missing primitives page | "ok i approve ur propsosal" | Build #573 with the panel page as in the mockup; no click needed. |
 | 29/12, 12:50 AM | Gap type | "is it even a primitive or is it just a bug? add the label properly (bug, new primitive, or enhancement)" | can_do no: set the type and matching labels; show the type in the panel. |
+| 29/12, 12:54 AM | #774 | "ok i approve 774" | Build the narrowed #774 with #573. |
 
 Answers I gave (my reading, not his words):
 
@@ -1317,6 +1318,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:47 AM | Base | Missing primitives raised: base #773, #774 | Do not click Raise on the panel rows. Click fix on a branch, goes with #573 in 0.3.47. |
 | 29/12, 12:50 AM | Base | #573 and #774 building since 12:51 AM | Main about 5:30 AM. #759 3:30 AM, #760 5:00 AM. 0.3.46 needs your release word and a new AWS sign-in for DevX. |
 | 29/12, 12:50 AM | Base | #573: classify each gap as bug, primitive or enhancement | Sent to Base; also relabel #773 and #774. |
+| 29/12, 12:54 AM | Base | #774 approved | Sent to Base; built with #573. |
 
 ## Heavy jobs
 
