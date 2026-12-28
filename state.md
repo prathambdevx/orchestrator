@@ -55,6 +55,7 @@ Last update: 28/12/2026, 2:13 PM IST.
 | 285 | issue-flow-merge | Darzi | GitHub issue flow: who merges the staging PR for Enigma? Today Darzi merges it itself after its review; your words say a person merges it. (The Slack flow stays as it is.) | A person merges in the issue flow | Darzi | the GitHub issue flow | *A person merges // Darzi merges, as on Slack |
 | 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
 | 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
+| 289 | raj-pos-yes | Darzi | GitHub issue flow: the yes would be given in Slack (#desk-devs for Enigma, #pos-darzi-devs for POS). Only you, Kartik, Mridul and Jinang can say yes today. Should Raj also be able to say yes for POS builds? | Yes, for POS only | Darzi | Raj approving POS builds | *Yes, for POS only // No, keep the four |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1042,6 +1043,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 2:10 PM | Darzi | Bot Issues permission active | Verified: devx-companyos-bot has issues write on devx-commerce. |
 | 28/12, 2:13 PM | Darzi | 287: plan first | Where the yes is taken: suggested Slack. |
 | 28/12, 2:13 PM | Darzi | 285: a person merges | Sent to Darzi. |
+| 28/12, 2:13 PM | Darzi | Issue flow: channels known | #desk-devs (Enigma), #pos-darzi-devs (POS). |
 
 ## Heavy jobs
 
