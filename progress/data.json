@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 9:26 PM IST",
+ "updated": "28/12, 9:37 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -793,10 +793,10 @@
    "name": "Darzi can change anything in POS UAT",
    "branch": "feat/pos-uat-write",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Signed off, 0 harmful. Four small points at the builder; not in tonight's restart.",
-   "stageNote": "Signed off, 0 harmful. Four small points at the builder; not in tonight's restart.",
+   "note": "Four small fixes done; I check them after tonight's release",
+   "stageNote": "Four small fixes done; I check them after tonight's release",
    "issues": [],
    "step": 3,
    "stepState": "fixing",
