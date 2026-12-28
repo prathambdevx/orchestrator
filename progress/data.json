@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 1:26 PM IST",
+ "updated": "28/12, 1:27 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -749,20 +749,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Final check"
+    "Last fix"
    ],
    "id": "newer-plan-reply",
    "name": "Darzi sends only the reply of the plan it ran",
    "branch": "fix/newer-plan-reply",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All findings fixed (a1a51e3e); the sign-off reviewer checks only the fixes",
-   "stageNote": "All findings fixed (a1a51e3e); the sign-off reviewer checks only the fixes",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "One new fault: Retry marked a message with a sheet as read without giving the sheet to Darzi",
+   "stageNote": "One new fault: Retry marked a message with a sheet as read without giving the sheet to Darzi",
    "issues": [],
    "step": 1,
    "stepState": "building",
-   "round": "Final check"
+   "round": "Last fix"
   }
  ],
  "later": [],
