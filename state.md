@@ -1184,6 +1184,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 9:25 PM | Darzi | Mac disk: 15 GB free now | A further large folder waits for your yes. |
 | 28/12, 9:47 PM | Base | 0.3.46 ready for your word about 11:50 PM (estimate) | #734 merged; #740 in tests; #739 expected 11:10 PM; then full test. |
 | 28/12, 10:08 PM | Base | Test server: half size and idle stop, first priority | Not live yet; with Test Server. |
+| 28/12, 10:08 PM | Inventory | Vendor stock UAT test passed; bulk template merged to staging | Template check on UAT next, then a draft reply to Janak. |
 
 ## Heavy jobs
 
