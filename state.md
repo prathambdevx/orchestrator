@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:05 AM IST.
+Last update: 28/12/2026, 6:06 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -45,6 +45,7 @@ Last update: 28/12/2026, 6:05 AM IST.
 | 229 | moko-pr17 | Base | Merge Mokobara PR 17 (adds 3 DevX Slack ids, no roles)? The server takes it in about 10 minutes after merge. | Yes, merge | Base Runs | The ids going live | *Yes, merge // No |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 240 | 7d2-putback | Base | 7d2: after 'put it back, but it is 7 days now', the agent asks for the new rule; you type it, and it often saves the OLD rule again and says 'Learned and kept' (22 of 50 real-model runs). A: one sentence in a prompt plus a test (the reviewer tried it: 30 of 30 new rules right), about 40 minutes. B: release 7d2 without 'put it back'. C: leave 7d2 out. | A: one sentence and a test | Base Runs | 7d2 and so the release | *A: one sentence and a test // B: release without 'put it back' // C: leave 7d2 out |
+| 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -652,6 +653,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 5:40 AM | Base | 7d2: one more fix needs his yes | After 'put it back, but it is 7 days now' the agent often saves the OLD rule and says 'Learned and kept' (22 of 50 runs). Waits for A, B or C. |
 | 28/12, 5:45 AM | Base | #676 part 4 missed the bar | 17 past tickets, blind judge: right lessons old 88, new 37. New way stays off. Waits for A or B. |
 | 28/12, 6:05 AM | Base | #676 part 4 parked | 0.3.45 ships with it switched off. He decided it here; Base Keep and Base told. (Withdrawn: question 241.) |
+| 28/12, 6:06 AM | Base | Release ~11:30; 240 by 6:30 | Base: 7d2 and #691 about 8:15, then 2-3 h of final checks. #724 asked too. |
 
 ## Heavy jobs
 
