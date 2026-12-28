@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:20 AM IST.
+Last update: 29/12/2026, 2:12 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,6 +61,7 @@ Last update: 29/12/2026, 1:20 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 327 | 753 several changes | Base | A developer says yes and the staging PR holds more than one change. What should the agent take to production? (A person still merges the production PR.) | A: all of the PR, with every change named before the yes | Base | #753 | *A: take the whole PR, name every change first // B: take only PRs with one change, else a developer raises it by hand |
 | 328 | Resize test server | Inventory | Resize the test server to c7i.2xlarge (8 vCPU, 16 GB) now? About 5 running test jobs get cut and must run again. | Yes, resize now | Test Server | the half size | *yes resize now // wait for a gap with no test running |
+| 329 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? Full size: ready about noon. Half size: about 2 PM. | Keep half size | Test Server | release time | *keep half size // full size until the release, then half |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1334,6 +1335,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:15 AM | Base | Mokobara setup person settled | Rachit is admin again (added in Slack). (Withdrawn: question 325.) |
 | 29/12, 1:18 AM | Inventory | Test server half size: needs your yes | Idle stop is on (15 min, since 1:18 AM). Size still c7i.4xlarge. |
 | 29/12, 1:20 AM | Base | Tabs in work profile | Rule saved and sent to every session. |
+| 29/12, 2:12 AM | Base | Test server half size done 1:31 AM; idle stop 15 min | Ready for release moves to about 2 PM. AWS sign-in ends 2:41 AM. |
 
 ## Heavy jobs
 
