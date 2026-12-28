@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:30 PM IST.
+Last update: 28/12/2026, 11:31 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1241,6 +1241,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:53 PM | Darzi | Jinang asked why there are two PRs | Waits for your yes to answer. |
 | 28/12, 11:30 PM | Darzi | #397 to be closed; #395 back to the agent change only | With Darzi. (Withdrawn: question 316.) |
 | 28/12, 11:30 PM | Eshopbox | Restock fix and Store filter live on prod (11:28 PM) | New mail to Mittal waits for your yes. |
+| 28/12, 11:31 PM | Darzi | #395 merged to prod with the agent change only; #397 closed | A repeat of the same payment on one sale is no longer refused on prod. |
 
 ## Heavy jobs
 
