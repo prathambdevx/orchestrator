@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:13 PM IST.
+Last update: 28/12/2026, 12:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -50,7 +50,6 @@ Last update: 28/12/2026, 12:13 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 | 258 | moko-pr17-names | Base | Merge Mokobara PR 17? It adds one sentence: 'Other DevX people in #mokobara-ops, not escalation contacts: Karan Desai, Kaushal, Aparna Sen' with their Slack ids. These are the 3 ids you asked about. The server takes it in about 10 minutes; no message is sent. https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | Merge | Base Runs | PR 17 | *Merge // Don't merge, close the PR |
-| 259 | eshopbox-qa-mail-2 | Eshopbox | Send this new email to Shivani, copying Mayur, Mittal and Manabendra (draft 45)? It replaces 251: points 3 and 4 are added. | Send it | Eshopbox | the filePath recheck and two go-live items | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -757,6 +756,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:13 PM | Eshopbox | Shivani mail: two points added | Checklist found 2 more items. Raj reply sent 12:12 PM. |
 | 28/12, 12:13 PM | Eshopbox | 250 sent, 251 replaced | Raj reply sent 12:12 PM. (Withdrawn: question 250.) (Withdrawn: question 251.) |
 | 28/12, 12:13 PM | Base | 7d2 later | Parked; no date. (Withdrawn: question 257.) |
+| 28/12, 12:14 PM | Eshopbox | Shivani mail: QA only | Production points out; QA needs going in. (Withdrawn: question 259.) |
 
 ## Heavy jobs
 
