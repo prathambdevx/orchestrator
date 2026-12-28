@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 11:09 PM IST",
+ "updated": "28/12, 11:11 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -831,10 +831,10 @@
    "name": "GitHub issues: a person merges the staging PR",
    "branch": "feat/issue-merge",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Clean review; three wrong sentences to correct",
-   "stageNote": "Clean review; three wrong sentences to correct",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "All review points fixed (1d4dab64); goes live switched off",
+   "stageNote": "All review points fixed (1d4dab64); goes live switched off",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
