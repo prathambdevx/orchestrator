@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:18 AM IST.
+Last update: 29/12/2026, 1:20 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -838,6 +838,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 1:08 AM | #773 Shopify admin screenshot | "lets part 773 for later" | Parked; keep the issue open, do not build now. |
 | 29/12, 1:09 AM | Agent slots full | "u can create new session to start work if no agent slot is free; pls rmemebr this logic" | Never leave work waiting for an agent: use or open a helper session. |
 | 29/12, 1:14 AM | Test server resize | "pls half size is immdidatly" | Resize now even if a run must be rerun; then idle stop. |
+| 29/12, 1:20 AM | Browser tabs | "tell alway all sesion to open any tab including aws always in my work profile" | Every session opens every tab, AWS too, in Chrome Profile 1. |
 
 Answers I gave (my reading, not his words):
 
@@ -1332,6 +1333,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:14 AM | Base | Test server half size: now | Sent to Test Server 1:15 AM; was still c7i.4xlarge. |
 | 29/12, 1:15 AM | Base | Mokobara setup person settled | Rachit is admin again (added in Slack). (Withdrawn: question 325.) |
 | 29/12, 1:18 AM | Inventory | Test server half size: needs your yes | Idle stop is on (15 min, since 1:18 AM). Size still c7i.4xlarge. |
+| 29/12, 1:20 AM | Base | Tabs in work profile | Rule saved and sent to every session. |
 
 ## Heavy jobs
 
