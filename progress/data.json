@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 7:25 PM IST",
+ "updated": "28/12, 8:12 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -829,6 +829,44 @@
    ],
    "id": "issue-merge",
    "name": "GitHub issues: a person merges the staging PR",
+   "branch": "feat/issue-merge",
+   "active": true,
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Review 1 found 4 gaps; the builder fixes them",
+   "stageNote": "Review 1 found 4 gaps; the builder fixes them",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "prod-port-conflict",
+   "name": "Prod PR also after a conflict",
+   "branch": "feat/issue-merge",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Built (37 tests fail before, pass after). Opus review runs, with a replay of the real PR #394.",
+   "stageNote": "Built (37 tests fail before, pass after). Opus review runs, with a replay of the real PR #394.",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "secret-scan",
+   "name": "The search for passwords in readable files works on Linux",
    "branch": "feat/issue-merge",
    "active": true,
    "state": "fixing",
