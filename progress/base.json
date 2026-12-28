@@ -1784,23 +1784,23 @@
    "branch": "fix/pr-facts",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "3 points of the fresh sign-off",
-   "stageNote": "3 points of the fresh sign-off",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "check of the last fixes",
+   "stageNote": "check of the last fixes",
    "issues": [
     {
      "n": 759,
      "t": "A question about a pull request gets no facts",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "sign-off: 3 points"
+    "sign-off: 3 harmful, 6 minor, all fixed"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T06:15:00+05:30",
-   "round": "sign-off: 3 points",
+   "round": "sign-off: 3 harmful, 6 minor, all fixed",
    "step": 2,
    "stepState": "fixing"
   },
