@@ -727,6 +727,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:07 PM | Darzi | Three more Darzi questions | @channel request, repeat changes, wrong row numbers in an incident post. |
 | 28/12, 12:07 PM | Darzi | Strapi answered | He answered it on the page. |
 | 28/12, 12:08 PM | Base | Failed updates: Mokobara and Sensory | Retried from your panel at 12:06 PM. Sensory likely a time-out (not confirmed); Mokobara cause unknown. |
+| 28/12, 12:08 PM | Darzi | No change | Check of open Darzi questions. |
 
 ## Heavy jobs
 
