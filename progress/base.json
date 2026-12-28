@@ -1326,29 +1326,29 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "tags are fine; the saved ids must never give rights: being fixed",
-   "stageNote": "tags are fine; the saved ids must never give rights: being fixed",
+   "state": "review",
+   "note": "fixes done; both reviewers check them",
+   "stageNote": "fixes done; both reviewers check them",
    "issues": [
     {
      "n": 691,
      "t": "People in the channel are tagged, no id list needed",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 706,
      "t": "A question by first name reaches that person",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "round 2"
+    "round 3"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T08:15:00+05:30",
-   "round": "round 2"
+   "etaAt": "2026-12-28T07:45:00+05:30",
+   "round": "round 3"
   },
   {
    "id": "draft-ran",
