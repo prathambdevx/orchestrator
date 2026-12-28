@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 4:30 AM IST",
+ "updated": "29/12, 4:37 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1811,23 +1811,22 @@
    "title": "An admin can do what a developer can (#763)",
    "branch": "fix/admin-rights",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "the fixes are checked and the fresh sign-off runs",
-   "stageNote": "the fixes are checked and the fresh sign-off runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 763,
      "t": "An admin can approve, say yes to a build and close incidents",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
     "round 1 fixed"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T05:30:00+05:30",
    "round": "round 1 fixed"
   },
   {
