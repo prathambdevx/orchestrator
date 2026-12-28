@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:06 AM IST.
+Last update: 29/12/2026, 3:09 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1371,6 +1371,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:04 AM | Base | Server incident siren and new checks | Approved by you; Base building all five parts for 0.3.46. (Withdrawn: question 334.) |
 | 29/12, 3:06 AM | Base | client-go-live skill written | Done, page opened. Tried on paper scenarios only, no real go-live. Knya AWS sign-in worked. |
 | 29/12, 3:06 AM | Base | #782 siren and new checks: started | Base Alerts building for 0.3.46. #768 in main. |
+| 29/12, 3:09 AM | Base | After #782: update test file and go-live skill only if needed | Given to Agents - Client; waits for #782 in main. |
 
 ## Heavy jobs
 
