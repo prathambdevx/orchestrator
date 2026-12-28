@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 5:55 AM IST",
+ "updated": "28/12, 6:02 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -1326,29 +1326,29 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "3 faults found and being fixed; saving the ids follows in the same merge",
-   "stageNote": "3 faults found and being fixed; saving the ids follows in the same merge",
+   "state": "review",
+   "note": "faults fixed, the reviewer checks them; saving the ids is being built",
+   "stageNote": "faults fixed, the reviewer checks them; saving the ids is being built",
    "issues": [
     {
      "n": 691,
      "t": "People in the channel are tagged, no id list needed",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 706,
      "t": "A question by first name reaches that person",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "round 1"
+    "round 2"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
    "etaAt": "2026-12-28T08:15:00+05:30",
-   "round": "round 1"
+   "round": "round 2"
   },
   {
    "id": "draft-ran",
