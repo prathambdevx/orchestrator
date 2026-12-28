@@ -2112,8 +2112,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "",
-   "stageNote": "",
+   "note": "Base Keep starts it",
+   "stageNote": "Base Keep starts it",
    "issues": [
     {
      "n": 775,
@@ -2128,7 +2128,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T08:00:00+05:30",
+   "etaAt": "2026-12-29T07:30:00+05:30",
    "round": ""
   },
   {
