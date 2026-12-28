@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 6:37 PM IST.
+Last update: 28/12/2026, 6:41 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1085,6 +1085,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 6:34 PM | Base | Six more bugs picked; 242 covered | #724 goes after tonight's release (my reading of pick important ones). (Withdrawn: question 242.) |
 | 28/12, 6:34 PM | Inventory | Janak vendor stock: name matching and other problems | Inventory window opened; sent. |
 | 28/12, 6:37 PM | Inventory | Janak: 8 problems found | Cause confirmed (strict vendor name). Darzi fixes about 10:30 PM; bulk create dropdowns tomorrow, staging only. |
+| 28/12, 6:41 PM | Base | AWS sign-in again | Approve code NFVC-WTQB in work Chrome. Tonight's checks wait. |
 
 ## Heavy jobs
 
