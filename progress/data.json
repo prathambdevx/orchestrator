@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 11:50 AM IST",
+ "updated": "28/12, 12:18 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -755,10 +755,10 @@
    "name": "Darzi sends only the reply of the plan it ran",
    "branch": "fix/newer-plan-reply",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Review: a newer request during a running plan could be lost or run unchecked (rare). Being fixed",
-   "stageNote": "Review: a newer request during a running plan could be lost or run unchecked (rare). Being fixed",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Rebuilt with the simpler design: a new diagnosis waits while an approval runs. Fix check and final check run now",
+   "stageNote": "Rebuilt with the simpler design: a new diagnosis waits while an approval runs. Fix check and final check run now",
    "issues": [],
    "step": 1,
    "stepState": "building",
