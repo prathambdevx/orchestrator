@@ -1687,8 +1687,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "ready, merge after tonight's release",
-   "stageNote": "ready, merge after tonight's release",
+   "note": "ready; goes in right after tonight's release",
+   "stageNote": "ready; goes in right after tonight's release",
    "issues": [
     {
      "n": 683,
@@ -1700,7 +1700,7 @@
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T22:30:00+05:30",
+   "etaAt": "2026-12-28T23:30:00+05:30",
    "round": "1"
   },
   {
