@@ -1325,27 +1325,30 @@
    "branch": "tag-people",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "tag change committed; two name-scan hits and comment approval are for the lead",
-   "stageNote": "tag change committed; two name-scan hits and comment approval are for the lead",
+   "stage": "Review",
+   "state": "review",
+   "note": "tags are built and in review; saving the ids is being built at the same time",
+   "stageNote": "tags are built and in review; saving the ids is being built at the same time",
    "issues": [
     {
      "n": 691,
      "t": "People in the channel are tagged, no id list needed",
-     "s": "building"
+     "s": "review"
     },
     {
      "n": 706,
      "t": "A question by first name reaches that person",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "round 1"
+   ],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-28T06:15:00+05:30"
+   "etaAt": "2026-12-28T06:30:00+05:30",
+   "round": "round 1"
   },
   {
    "id": "draft-ran",
