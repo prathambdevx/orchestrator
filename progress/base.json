@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:11 PM IST",
+ "updated": "28/12, 12:23 PM IST",
  "release": "0.3.45 released at 11:09 AM IST on 28/12 (GitHub, npm, admin panel). No client server is updated yet. 7d2 goes in the next release",
  "stages": [
   "Plan",
@@ -1437,6 +1437,56 @@
    "reviews": [],
    "confidence": [],
    "etaAt": "2026-12-28T17:00:00+05:30"
+  },
+  {
+   "id": "pulse-program",
+   "badge": "738",
+   "name": "The program starts with Pulse on (#738)",
+   "title": "The program starts with Pulse on (#738)",
+   "branch": "pulse-program",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "state": "review",
+   "note": "review 1 runs",
+   "stageNote": "review 1 runs",
+   "issues": [
+    {
+     "n": 738,
+     "t": "The released program never starts when Pulse is on",
+     "s": "review"
+    }
+   ],
+   "reviews": [
+    "1"
+   ],
+   "confidence": [],
+   "step": 3,
+   "stepState": "review",
+   "round": "1",
+   "etaAt": "2026-12-28T14:15:00+05:30"
+  },
+  {
+   "id": "update-reason",
+   "badge": "368",
+   "name": "The panel says why an update failed (#368)",
+   "title": "The panel says why an update failed (#368)",
+   "branch": "update-reason",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building",
+   "stageNote": "building",
+   "issues": [
+    {
+     "n": 368,
+     "t": "The exact reason of a failed update, and a post about it",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "Released at 11:09 AM",
