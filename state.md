@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:58 PM IST.
+Last update: 28/12/2026, 1:59 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -52,6 +52,9 @@ Last update: 28/12/2026, 1:58 PM IST.
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 283 | moko-aws-access | Base | To make mokobara.com readable now, someone needs a login to Mokobara's AWS account (248108944482), which this Mac does not have. A: ask Rachit to add it in the server's live settings. B: wait for the Base fix (#744) in the next release, then add it from the repo. | B: wait for the Base fix | Agents - Client | Moko reading mokobara.com | *B: wait for the Base fix // A: ask Rachit to add it |
+| 285 | issue-flow-merge | Darzi | GitHub issue flow: who merges the staging PR for Enigma? Today Darzi merges it itself after its review; your words say a person merges it. (The Slack flow stays as it is.) | A person merges in the issue flow | Darzi | the GitHub issue flow | *A person merges // Darzi merges, as on Slack |
+| 286 | issue-flow-which | Darzi | GitHub issue flow: which issues does Darzi act on? 28 old ones are open. | Every new one; an old one only when asked | Darzi | the GitHub issue flow | *New issues; old ones only when asked // All open issues // Only when asked on the issue |
+| 287 | issue-flow-requirement | Darzi | GitHub issue flow: for a requirement (a new feature, not a bug), what does Darzi do? | Plan and questions first | Darzi | the GitHub issue flow | *Plan first; build when a developer says yes // Build straight away, like a bug |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1027,6 +1030,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:54 PM | Darzi | 284: yes, add the line | He said so here; with Darzi. (Withdrawn: question 284.) |
 | 28/12, 1:56 PM | Darzi | Enigma PRs: same template | Sent to Darzi and Eshopbox. |
 | 28/12, 1:58 PM | Darzi | GitHub issue flow: no build question | Added to Darzi plan. |
+| 28/12, 1:59 PM | Darzi | GitHub issue flow: plan ready | Needs a GitHub permission and 3 answers. |
 
 ## Heavy jobs
 
