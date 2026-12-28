@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 4:31 AM IST",
+ "updated": "29/12, 4:39 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -978,14 +978,14 @@
    "id": "pr-relay",
    "name": "Darzi can read every PR of its repos, with the code",
    "branch": "feat/pr-relay",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Fixes done; last tests on the test server",
-   "stageNote": "Fixes done; last tests on the test server",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Signed off and checked with real PRs on the server; joins the release after the morning one",
+   "stageNote": "Signed off and checked with real PRs on the server; joins the release after the morning one",
    "issues": [],
-   "step": 3,
-   "stepState": "fixing",
+   "step": 4,
+   "stepState": "merged",
    "round": ""
   },
   {
