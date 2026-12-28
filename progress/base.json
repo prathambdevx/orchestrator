@@ -1429,8 +1429,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "the sheet answer is in its last checks; the no-false-Done part is being fixed",
-   "stageNote": "the sheet answer is in its last checks; the no-false-Done part is being fixed",
+   "note": "the sheet answer is in its last check; the no-false-Done part is being fixed",
+   "stageNote": "the sheet answer is in its last check; the no-false-Done part is being fixed",
    "issues": [
     {
      "n": 734,
@@ -1447,7 +1447,7 @@
     "1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T22:15:00+05:30",
+   "etaAt": "2026-12-28T22:45:00+05:30",
    "round": "1"
   },
   {
