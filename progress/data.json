@@ -812,9 +812,11 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "",
-   "stageNote": "",
-   "issues": []
+   "note": "Builder at work, tests running",
+   "stageNote": "Builder at work, tests running",
+   "issues": [],
+   "step": 3,
+   "stepState": "building"
   },
   {
    "level": "L3",
