@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:02 AM IST.
+Last update: 29/12/2026, 1:07 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,6 +61,7 @@ Last update: 29/12/2026, 1:02 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 325 | moko-setup | Base | Mokobara settings name Rachit as the setup person, and Rachit was removed from its admins today. With the new rule the setup person is always admin. What should happen at Mokobara? | Make you the setup person | Base | owner removal at Mokobara | *Make me the setup person // Let Rachit be admin again |
 | 326 | release-346 | Base | Release 0.3.46? Base reports a clean server start, all five client repos load, and 24,521 tests pass; the failures left are test faults, some also in 0.3.45. You then approve npm in the browser and click the rollout in the admin panel. | Release | Base | release 0.3.46 | *Release // Wait |
+| 327 | 753 several changes | Base | A developer says yes and the staging PR holds more than one change. What should the agent take to production? (A person still merges the production PR.) | A: all of the PR, with every change named before the yes | Base | #753 | *A: take the whole PR, name every change first // B: take only PRs with one change, else a developer raises it by hand |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1321,6 +1322,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:50 AM | Base | #573: classify each gap as bug, primitive or enhancement | Sent to Base; also relabel #773 and #774. |
 | 29/12, 12:54 AM | Base | #774 approved | Sent to Base; built with #573. |
 | 29/12, 1:02 AM | Base | #774 approved; example list being added to the issue | Sent to Base. |
+| 29/12, 1:07 AM | Base | #753 staging to production: your choice needed | Base stopped fixing after 3 rounds; 4 serious points left. Nothing is live. Not in 0.3.46. |
 
 ## Heavy jobs
 
