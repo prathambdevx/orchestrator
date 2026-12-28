@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 10:32 PM IST",
+ "updated": "28/12, 10:41 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -901,20 +901,20 @@
    "level": "L3",
    "confidence": [],
    "reviews": [
-    "Security review: 3 harmful, 4 minor"
+    "Sign-off 1: 1 harmful, 5 minor"
    ],
    "id": "pos-approver",
    "name": "A POS-only approver: approve and start PRs for POS",
    "branch": "feat/pos-approver",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Six fixes done (9f046300); fresh sign-off runs",
-   "stageNote": "Six fixes done (9f046300); fresh sign-off runs",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "A person's no to their own build was ignored; being fixed",
+   "stageNote": "A person's no to their own build was ignored; being fixed",
    "issues": [],
    "step": 2,
    "stepState": "fixing",
-   "round": "Security review: 3 harmful, 4 minor"
+   "round": "Sign-off 1: 1 harmful, 5 minor"
   },
   {
    "level": "L3",
