@@ -829,6 +829,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:09 AM | Teachers | "developers are alwasys allowed to teach" | Every teach list includes the developers role, so new developers can teach without an edit. |
 | 29/12, 12:09 AM | CSM wording | "rename Project Manager to CSM instead; only write CSM" | People-facing text says CSM, never Project manager. |
 | 29/12, 12:17 AM | Owner removed | "remove the concept of owner completely, and just keep admin; the setup person is admin and only they can remove themself; client repos have no owners" | Base change; client files move after the release. |
+| 29/12, 12:21 AM | Teachers | "any teacher is always by default going to be allowed to teach from messages as well as documents; only one concept: teachers; CSM name" | Remove lessons from messages/documents; fix the duplicate Teachers line. |
 
 Answers I gave (my reading, not his words):
 
@@ -1308,6 +1309,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:18 AM | Base | Owner removal: Mokobara setup person is Rachit | Needs your choice before Base builds that part. |
 | 29/12, 12:20 AM | Base | 0.3.46 ready for your word | Say release in Base, approve npm, click rollout in the admin panel. 3 known test faults. Rollback: pause automatic runs first. |
 | 29/12, 12:21 AM | Base | Owner removal: base #771, 0.3.47 | Waits for 325 (Mokobara). Agent will speak as itself; before/after shown before merge. |
+| 29/12, 12:21 AM | Base | One Teachers concept, no lessons-from settings | Sent to Base for the next release. |
 
 ## Heavy jobs
 
