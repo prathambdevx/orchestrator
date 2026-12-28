@@ -46,7 +46,6 @@ Last update: 28/12/2026, 12:08 PM IST.
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 242 | 724-when | Base | #724: finished tickets can still teach names and order numbers (today's behaviour, not new). Fix it in 0.3.45, or in the next release? | Next release | Base | nothing if next release | *Next release // In 0.3.45 |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
-| 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 250 | raj-design-pending | Eshopbox | Send this Slack DM to Raj (draft 41)? | Send it | Eshopbox | the reply to Raj | *Send it // Don't send |
 | 251 | eshopbox-qa-mail | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 42, Gmail draft r-6841674602675683224)? | Send it | Eshopbox | the filePath recheck | *Send it // Don't send |
@@ -423,6 +422,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:47 AM | Slack style | "'dont say hi and eveyrthing for this draft msg, whenever we send msg on slack remember this rule, for email its fine ok send this to raj' (28/12, page)" | No greeting on Slack messages; send the Raj message. |
 | 28/12, 12:02 PM | next release and Mokobara | "'ok ask base to solve it and new issues too eg 736 and some imp bugs for next release, and if mokobara needs procedur change we already have its repo access change it direclty in their agnetm meory or better send learn msg in their devs cahnnel as my user' (28/12, page)" | Base builds; no release without his word. Mokobara: learn as him, else edit agent-memory. |
 | 28/12, 10:56 AM | strapi-next (question 246) | "I choose: Yes, start it" | His answer on the page, sent to Darzi |
+| 28/12, 10:56 AM | wrong-reply-fix (question 245) | "I choose: Yes, build it what as the wrong reply tell me that too" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -728,6 +728,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:07 PM | Darzi | Strapi answered | He answered it on the page. |
 | 28/12, 12:08 PM | Base | Failed updates: Mokobara and Sensory | Retried from your panel at 12:06 PM. Sensory likely a time-out (not confirmed); Mokobara cause unknown. |
 | 28/12, 12:08 PM | Darzi | No change | Check of open Darzi questions. |
+| 28/12, 12:08 PM | Darzi | Wrong-reply fix answered | Recorded. |
 
 ## Heavy jobs
 
