@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 6:06 AM IST",
- "release": "One release, after all of smart alerts. #676 part 4 is parked for the next release. Waits on your 7d2 choice (question 240)",
+ "release": "One release, after all of smart alerts. #676 part 4 is parked. About 11:30 AM IST (estimate); answer question 240 (7d2) by about 6:30 AM",
  "stages": [
   "Plan",
   "Build",
@@ -1379,7 +1379,7 @@
    "round": "round 1"
   }
  ],
- "eta": "Waiting for your 7d2 choice; new time coming from Base",
+ "eta": "About 11:30 AM on 28/12 (estimate)",
  "released": [
   {
    "id": "578",
@@ -2121,5 +2121,6 @@
    "confidence": [],
    "reviews": []
   }
- ]
+ ],
+ "etaAt": "2026-12-28T11:30:00+05:30"
 }
