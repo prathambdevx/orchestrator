@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:52 PM IST.
+Last update: 28/12/2026, 11:53 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -820,6 +820,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:44 PM | Shorter PR messages | "ok i apporve this one" | Build what darzi-tagging-mockup.html shows. Base extra cases from its file are not approved. |
 | 28/12, 11:46 PM | PR reading | "ok i approve both 759 and 760" | Build both; Darzi builds the relay. |
 | 28/12, 11:50 PM | Admin role | "add me as admin in all client repos and remove me from developers; admin should also be allowed to approve" | Read as the agent settings of each client. Add admin first, then remove from developers. |
+| 28/12, 11:53 PM | Admin rights | "ok then give admin all the righs tell base to do this" | An admin can do everything a developer or approver can, plus settings. Base and Darzi. |
 
 Answers I gave (my reading, not his words):
 
@@ -1281,6 +1282,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:47 PM | Darzi | PR reading (Darzi half) | Building since 11:34 PM. Code about 12:30 AM, sign-off about 1:15 AM (estimates). |
 | 28/12, 11:50 PM | Base | You as admin, not developer, in all agents | Sent to Agents - Client, Base and Darzi. Removal only after admin can approve. |
 | 28/12, 11:52 PM | Base | Add you as admin in 4 client agents | Nothing pushed. Admins cannot approve yet; base change asked. |
+| 28/12, 11:53 PM | Base | Admin gets all rights in base | Sent to Base. |
 
 ## Heavy jobs
 
