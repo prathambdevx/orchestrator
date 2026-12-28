@@ -56,6 +56,7 @@ Last update: 28/12/2026, 11:30 PM IST.
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
+| 317 | mittal-update | Eshopbox | Reply-all to Mittal with this correction and update? draft 59 | Send it | Eshopbox | correcting the wrong line | *Send it // Change it first // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -410,6 +411,23 @@ Last update: 28/12/2026, 11:30 PM IST.
 > • <https://github.com/devx-commerce/BSC/pull/397|#397> goes into `uat`. It stops the same Razorpay payment from being saved twice on one sale. The change you asked for is already in `uat`.
 > • <https://github.com/devx-commerce/BSC/pull/395|#395> goes into `prod`. It has both: the change you asked for, and the same stop.
 > Please merge #397 first and test a Razorpay payment on UAT. Then merge #395.
+
+### Draft 59, mittal-update (NOT sent)
+
+> Hi Mittal,
+>
+> One correction to point 3 of my last mail, and an update.
+>
+> 1. Correction: I wrote that each store login sees only its own store. That was wrong. A restock row with no store saved on it was shown to every store login. There were 666 such pending rows.
+>
+> 2. Fixed: on Store Restock, a row with no store now shows only to the store of its order. Each store sees only its own rows.
+>
+> 3. Store filter: live on Store Restock and Factory Restock. People who can see many stores can now pick one or more of their stores.
+>
+> Both are live on prod from tonight. Rows from online orders with no store still show on Factory Restock, as before.
+>
+> Regards,
+> Pratham
 
 ## Decisions log
 
@@ -1222,6 +1240,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:36 PM | Inventory | Reply to Janak approved | Inventory sends it. |
 | 28/12, 10:53 PM | Darzi | Jinang asked why there are two PRs | Waits for your yes to answer. |
 | 28/12, 11:30 PM | Darzi | #397 to be closed; #395 back to the agent change only | With Darzi. (Withdrawn: question 316.) |
+| 28/12, 11:30 PM | Eshopbox | Restock fix and Store filter live on prod (11:28 PM) | New mail to Mittal waits for your yes. |
 
 ## Heavy jobs
 
