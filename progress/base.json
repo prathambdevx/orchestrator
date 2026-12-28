@@ -1397,8 +1397,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Joined with pull request 745; a fresh check of the whole fix runs",
-   "stageNote": "Joined with pull request 745; a fresh check of the whole fix runs",
+   "note": "one fresh final check runs",
+   "stageNote": "one fresh final check runs",
    "issues": [
     {
      "n": 735,
@@ -1417,7 +1417,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T18:00:00+05:30",
+   "etaAt": "2026-12-28T18:30:00+05:30",
    "round": "Final check"
   },
   {
