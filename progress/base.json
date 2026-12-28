@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "28/12, 6:58 AM IST",
- "release": "One release, after all of smart alerts. Only 7d2 is open (question 243). About 10:30 AM without it, 11:30 AM to 12:30 PM with it. AWS sign-in ends 8:31 AM",
+ "release": "One release, after all of smart alerts. Final checks good; only 7d2 open (question 243). About 8:30 AM without it, 2 to 2.5 hours after your answer with it",
  "stages": [
   "Plan",
   "Build",
@@ -1377,7 +1377,7 @@
    "round": "round 2"
   }
  ],
- "eta": "10:30 AM without 7d2, 11:30 AM to 12:30 PM with it (estimates)",
+ "eta": "8:30 AM without 7d2, or 2 to 2.5 hours after your answer (estimates)",
  "released": [
   {
    "id": "578",
@@ -2120,5 +2120,5 @@
    "reviews": []
   }
  ],
- "etaAt": "2026-12-28T12:30:00+05:30"
+ "etaAt": "2026-12-28T10:15:00+05:30"
 }
