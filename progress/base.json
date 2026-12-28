@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:50 AM IST",
+ "updated": "29/12, 1:07 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1753,25 +1753,25 @@
    "branch": "port-conflict",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "all points of both reviews fixed; the final reviewer checks this round",
-   "stageNote": "all points of both reviews fixed; the final reviewer checks this round",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "stopped after 3 fix rounds: 4 serious points left; waits for Pratham's choice between two ways",
+   "stageNote": "stopped after 3 fix rounds: 4 serious points left; waits for Pratham's choice between two ways",
    "issues": [
     {
      "n": 753,
      "t": "A conflict leaves no production PR",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "round 3 check"
+    "round 3"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T02:15:00+05:30",
    "step": 1,
    "stepState": "signoff",
-   "round": "round 3 check"
+   "round": "round 3"
   },
   {
    "id": "pr-facts",
@@ -1876,7 +1876,7 @@
     },
     {
      "n": 774,
-     "t": "A system that is only switched off is reported as a missing ability",
+     "t": "A system that is only switched off must not be reported as a missing ability",
      "s": "building"
     }
    ],
