@@ -1486,7 +1486,10 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-28T16:30:00+05:30"
   }
  ],
  "eta": "Released at 11:09 AM",
