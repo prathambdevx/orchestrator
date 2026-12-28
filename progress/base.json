@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:48 AM IST",
+ "updated": "29/12, 12:49 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1863,25 +1863,28 @@
    "title": "What the agent cannot do becomes a GitHub issue by itself (#573, #774, next release)",
    "branch": "feat/auto-primitives",
    "level": "L3",
-   "active": false,
-   "stage": "Plan",
-   "state": "planning",
-   "note": "approved; waits for a free agent; the click fault of the page is fixed on its branch",
-   "stageNote": "approved; waits for a free agent; the click fault of the page is fixed on its branch",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "started 12:51 AM: the base part; the panel page comes next",
+   "stageNote": "started 12:51 AM: the base part; the panel page comes next",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "planning"
+     "s": "building"
     },
     {
      "n": 774,
      "t": "A system that is only switched off is reported as a missing ability",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-29T05:30:00+05:30"
   },
   {
    "id": "asked-waiting",
