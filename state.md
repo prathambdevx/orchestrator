@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 9:16 PM IST.
+Last update: 28/12/2026, 9:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 28/12/2026, 9:16 PM IST.
 | 310 | au-sign | Base | Automatic updates: may every release get our digital signature, so a server can prove the files really come from us? It would use the key we already use for the server scripts. Without it, a person must still click Merge on each client repo's update PR. | Yes | Base | automatic updates (#744), not tonight's release | *Yes // No, a person keeps merging |
 | 311 | au-two-repos | Base | Comet and Mokobara do not let our bot change their main branch without a person. Keep it so? Then the agent prepares the update PR, posts the link, and an admin of that repo merges it. | Yes, keep it | Base | automatic updates (#744), not tonight's release | *Yes, keep it // No, ask them to allow the bot |
 | 312 | au-others | Base | When do the other clients get automatic updates? Recommended: their servers after one good release on TWT, and their repos after one good update PR on TWT. | After one good round on TWT | Base | automatic updates (#744), not tonight's release | *After one good round on TWT // All from the start |
+| 313 | darzi-brain-copies | Darzi | Darzi's temp folder holds about 28 GB, mostly test copies of its brain (about 7,700 entries). May Darzi delete the copies that are older than 6 hours and not in use? | Yes | Darzi | freeing disk space | *Yes // No, keep them |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1179,6 +1180,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:46 PM | Base | Issues token approved | Base builds it after tonight; the token service part needs a person to deploy. |
 | 28/12, 9:13 PM | Eshopbox | Store Restock: stores see other stores' rows | Filter works on UAT; prod held until you choose. |
 | 28/12, 9:16 PM | Base | Automatic updates: plan ready, 4 choices | None blocks tonight's release. |
+| 28/12, 9:25 PM | Darzi | Mac disk: 15 GB free now | A further large folder waits for your yes. |
 
 ## Heavy jobs
 
