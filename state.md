@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:15 PM IST.
+Last update: 28/12/2026, 12:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -48,7 +48,6 @@ Last update: 28/12/2026, 12:15 PM IST.
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 253 | atchannel-request | Darzi | Darzi: who should get this request, sent from your Slack profile (draft 44)? | Akshay, the workspace owner | Darzi | @channel for courier outages | *Akshay // Chippy // Pujan // Don't send |
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
-| 255 | incident-row-numbers | Darzi | Darzi: correct the wrong row numbers in its own incident post of 26/12 7:25 PM in #pos-darzi-devs? Rows 9805768 and 9805772 are not duplicates; the duplicate is sizing rows 9805655 and 9805656. Only the numbers change. | Yes | Darzi | the correction | *Yes, correct them // No, leave it |
 | 260 | eshopbox-qa-mail-3 | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 46)? QA testing points only. | Send it | Eshopbox | the QA testing with Eshopbox | *Send it // Don't send |
 | 261 | moko-pr17-how | Base | Mokobara PR 17 (one sentence: three DevX people are not escalation contacts) needs a review approval before it can merge. How? A: merge without the review, with admin rights (the last five PRs there, 12 to 16, were also merged without one, per Base Runs). B: ask rachitshah-devx for the review, with this PR comment: 'Please review: one sentence in who-to-tag.json that names three DevX people as not escalation contacts. No other change.' https://github.com/devx-commerce/companyOS-mokobara-brain/pull/17 | A: merge with admin rights | Base Runs | PR 17 | *A: merge with admin rights // B: ask for a review first |
 
@@ -468,6 +467,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 27/12, 5:27 PM | moko-pr17 (question 229) | "which 3 ids" | His answer on the page, sent to Base Runs |
 | 28/12, 12:12 PM | PR 17 and server logs | "'yes 258 merge, 256 we dont ave aws acccess' (28/12, typed to the Orchestrator)" | Merge PR 17. Base finds the update fault without the server logs. |
 | 28/12, 12:13 PM | 7d2 start | "'257 much later' (28/12, typed to the Orchestrator)" | Do not start the 7d2 fix until he names a time. |
+| 28/12, 12:16 PM | incident-row-numbers (question 255) | "I choose: Yes, correct them" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -783,6 +783,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 12:14 PM | Eshopbox | Shivani mail: QA only | Production points out; QA needs going in. (Withdrawn: question 259.) |
 | 28/12, 12:15 PM | Eshopbox | Shivani mail: QA version | Production points removed; QA needs added. |
 | 28/12, 12:15 PM | Base | PR 17 needs a review | Blocked only by the missing approval. (Withdrawn: question 258.) |
+| 28/12, 12:16 PM | Darzi | Row numbers | Yes, went to Darzi. |
 
 ## Heavy jobs
 
