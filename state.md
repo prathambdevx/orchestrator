@@ -58,6 +58,7 @@ Last update: 29/12/2026, 12:09 AM IST.
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
 | 320 | admin-add | Base | Add you as admin in TWT, Comet, Mokobara and Eume, beside today's admin? You can then change settings from Slack, teach the agent and get sheets without approval; in Comet, Eume and Mokobara it also reads your normal messages for new rules. You stay a developer until admins can approve. Sensory waits for a release. | Yes, add and merge | Agents - Client | settings changes from Slack | *Yes, add and merge // No |
 | 322 | moko-admin | Base | Add you as admin in the Mokobara client repo, beside Rachit, and push to main? It reaches the live agent. You can then change settings from Slack, teach it, and get sheets without approval. You stay a developer. | Yes, push it | Agents - Client | Mokobara admin | *Yes, push it // No |
+| 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1297,6 +1298,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:07 AM | Base | New settings format: Mokobara part ready | Rest waits for 0.3.46 on the servers. Nothing pushed. |
 | 29/12, 12:09 AM | Base | Mokobara teach list: developers must stay automatic | Being revised. Nothing pushed. (Withdrawn: question 323.) |
 | 29/12, 12:09 AM | Base | Rename Project manager to CSM | Sent to Base. |
+| 29/12, 12:09 AM | Base | Mokobara format change ready | Developers stay automatic. Not pushed. |
 
 ## Heavy jobs
 
