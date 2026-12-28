@@ -786,16 +786,21 @@
   {
    "level": "L3",
    "confidence": [],
-   "reviews": [],
+   "reviews": [
+    "Security review 1"
+   ],
    "id": "pos-uat",
    "name": "Darzi can change anything in POS UAT",
    "branch": "feat/pos-uat-write",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "",
-   "stageNote": "",
-   "issues": []
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Fixing the 5 findings of the security review",
+   "stageNote": "Fixing the 5 findings of the security review",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Security review 1"
   },
   {
    "level": "L3",
