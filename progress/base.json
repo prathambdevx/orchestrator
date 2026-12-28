@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 10:46 AM IST",
- "release": "One release, after all of smart alerts. Final checks good; only 7d2 open (question 243). About 8:30 AM without it, 2 to 2.5 hours after your answer with it",
+ "updated": "28/12, 10:55 AM IST",
+ "release": "Not released. All work is in main and tested except 7d2 (take back a lesson), which waits for question 248: B releases now, A takes 2 to 2.5 more hours",
  "stages": [
   "Plan",
   "Build",
@@ -420,7 +420,7 @@
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
      "s": "waiting",
-     "note": "Waits for Pratham's choice (question 243). A: fix it now, about 2.5 hours, then checks. B: next release. Nothing is being built. The time shown counts only i...",
+     "note": "Not started: waits for your answer to 248 (B advised: release without it)",
      "etaAt": "2026-12-28T14:15:00+05:30"
     }
    },
@@ -1377,7 +1377,7 @@
    "round": "round 2"
   }
  ],
- "eta": "8:30 AM without 7d2, or 2 to 2.5 hours after your answer (estimates)",
+ "eta": "B: ready now, on your 'release'. A: 2 to 2.5 hours after your answer (estimate)",
  "released": [
   {
    "id": "578",
@@ -2119,6 +2119,5 @@
    "confidence": [],
    "reviews": []
   }
- ],
- "etaAt": "2026-12-28T10:15:00+05:30"
+ ]
 }
