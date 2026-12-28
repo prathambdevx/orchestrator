@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 4:58 PM IST",
+ "updated": "28/12, 5:08 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1483,16 +1483,16 @@
    "title": "The panel says why an update failed (#368)",
    "branch": "update-reason",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Second review clean; a fresh check of the whole change runs",
-   "stageNote": "Second review clean; a fresh check of the whole change runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main; the panel is updated first",
+   "stageNote": "In main; the panel is updated first",
    "issues": [
     {
      "n": 368,
      "t": "The exact reason of a failed update, and a post about it",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1501,7 +1501,6 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-28T17:20:00+05:30",
    "round": "Final check"
   },
   {
