@@ -6,7 +6,7 @@ Built 25/12/2026 at Pratham's request ("some general logic we built such that ru
 ## Status: live in BSC dev (26/12/2026, 3:30 AM IST)
 
 Pratham chose the BSC dev account (`546820407290`, profile `bsc-dev-admin`, the bsc-platform dev account) and a 50 GB disk.
-Server `i-00b2d013f3fcbb46c` (`c7i.4xlarge`), own VPC `10.77.0.0/16`, no inbound, SSM-only role. USD 0.714/hour while running plus
+Server `i-00b2d013f3fcbb46c` (`c7i.2xlarge`), own VPC `10.77.0.0/16`, no inbound, SSM-only role. USD 0.357/hour while running plus
 USD 4.56/month for the disk. The hook `hooks/route-heavy.py` is on in `~/.claude/settings.json` (Pratham's yes, 26/12): Base full-suite runs go here.
 The DevX setup of 25/12 was deleted. User namespaces are enabled on the server (Base's shadow harness uses `unshare -rn`).
 The BSC login expires every few hours: then runs fall back to the Mac until `aws sso login --profile bsc-dev-admin`.
@@ -53,7 +53,7 @@ at the end, and leftover processes of the job are killed. Only download caches (
 | Item | Value |
 |---|---|
 | Account | DevX consultancy, profile `devx-consultancy-admin`, Mumbai `ap-south-1` |
-| Server | `c7i.4xlarge` (16 vCPU, 32 GB), Ubuntu 24.04, 100 GB encrypted gp3; USD 0.714/hour while running |
+| Server | `c7i.2xlarge` (8 vCPU, 16 GB), Ubuntu 24.04, 100 GB encrypted gp3; USD 0.357/hour while running |
 | Network | its own VPC `10.77.0.0/16` (no peering), security group with **no inbound rules** |
 | Access | SSH inside an SSM session (`AWS-StartSSHSession`), key in `~/.config/remote-test/` (never in this repo) |
 | Role | inline policy `ssm-agent-only` (agent channels only; no Parameter Store, S3 or other data). Jobs cannot reach the metadata service (iptables) |
