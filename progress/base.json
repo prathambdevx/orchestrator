@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 6:02 AM IST",
+ "updated": "28/12, 6:04 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -1128,8 +1128,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "missed the bar on 17 past tickets, so it stays switched off; joining main now",
-   "stageNote": "missed the bar on 17 past tickets, so it stays switched off; joining main now",
+   "note": "Part 4 signed (new way off), at Base for the merge; repair of the new way is #731",
+   "stageNote": "Part 4 signed (new way off), at Base for the merge; repair of the new way is #731",
    "issues": [
     {
      "n": 676,
@@ -1141,7 +1141,7 @@
     "part 1 merged"
    ],
    "confidence": [],
-   "etaAt": "2026-12-28T07:00:00+05:30",
+   "etaAt": "2026-12-28T06:45:00+05:30",
    "step": 4,
    "stepState": "signoff",
    "round": "part 1 merged"
