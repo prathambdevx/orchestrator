@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:39 PM IST.
+Last update: 28/12/2026, 11:40 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -56,7 +56,6 @@ Last update: 28/12/2026, 11:39 PM IST.
 | 289 | raj-pos-yes | Darzi | Raj for POS tickets: let Raj approve and also start the PR flow, for POS only (not Enigma)? Your click here is the yes that Darzi needs. | Yes, approve and start PR, POS only | Darzi | Raj approving POS builds | *Yes, approve and start PR, POS only // No, keep the four |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
-| 319 | tag-rule | Base | Tag a person only when they must act (and on the first answer to them), never on progress lines? Same rule in Darzi and base. See darzi-tagging-mockup.html. | Yes, both | Base | less tagging in threads | *Yes, both // Change it first // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1270,6 +1269,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:35 PM | Darzi | Opening line for another PR agreed | Sent to Darzi and Base. |
 | 28/12, 11:38 PM | Base | Repeated tags in one thread | Before/after page made; nothing built. |
 | 28/12, 11:39 PM | Darzi | Shorter messages with fewer tags approved | Sent to Darzi and Base. |
+| 28/12, 11:40 PM | Base | Tag rule: base #761 raised | Next release, after #759. (Withdrawn: question 319.) |
 
 ## Heavy jobs
 
