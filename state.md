@@ -58,7 +58,6 @@ Last update: 28/12/2026, 8:41 PM IST.
 | 292 | au-first | Base | Updates with no manual step: which client gets a new version first? TWT has a test channel and you already allowed read-only checks there. | TWT | Base | updates with no manual step | *TWT // Sensory // Comet // Eume // Mokobara |
 | 293 | au-merge | Base | Updates with no manual step: may the client repo update PR merge by itself when only our own files change (skills, scripts, version) and every check passes? | Yes | Base | updates with no manual step | *Yes // No, a person always merges |
 | 295 | issues-token | Base | May Base build the new token right for Darzi's GitHub issue flow (read and write issues, one named repo only)? It gets a security review, and you or DevOps run its deploy. Not for this release. | Yes, build it | Base | the GitHub issue flow | *Yes, build it // Not now |
-| 296 | bulk-columns | Inventory | Janak's bulk create sheet skips fields marked inactive; the single fabric form shows them. Which columns should the sheet show? Option 1 also adds Softness, Sheen, Coverage, Fabric line and GSM (cells may stay empty). | Same as the single fabric form | Inventory | the bulk create fix | *Same as the single fabric form // Only the 5 fields Janak named |
 | 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
 | 299 | waiting-line-change | Base | When someone only asks for a change (nothing is broken), the waiting line still says Found the cause. Use this instead: A developer has to approve this before it runs. I will update you here when it is done.? | Yes, use it | Base | the waiting line for change requests | *Yes, use it // Keep Found the cause |
 | 300 | prod-db-password | Darzi | The password of the main login (postgres) of the Enigma PRODUCTION database is written in a file in the stock-transfer repo (src/main/resources/db-config.yml, there since 05/08/2025), and it is still the current password. Everyone who can read that repo can read it, and with it change or delete production data. Since today that includes Jinang, and Raj when the invite is accepted. Option 1, plan the change: I first list every service, Lambda and tool that uses this password, and show you the order. I change nothing before your next yes. | Yes, plan the change | Darzi | securing the Enigma prod database | *Yes, plan the change // Only remove Jinang and Raj from stock-transfer for now // Leave it |
@@ -729,6 +728,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 8:41 PM | 0.3.46 release | "we wil release when everything is done" | Release after #734, #739 and #740 are in and the full test passes. |
 | 28/12, 8:37 PM | mittal-reply (question 303) | "I choose: Send and start the Store filter" | His answer on the page, sent to Eshopbox |
 | 28/12, 8:38 PM | jubilee-bug (question 304) | "I choose: Yes, open it" | His answer on the page, sent to Eshopbox |
+| 28/12, 8:40 PM | bulk-columns (question 296) | "I choose: Same as the single fabric form" | His answer on the page, sent to Inventory |
 
 Answers I gave (my reading, not his words):
 
@@ -1149,6 +1149,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 8:33 PM | Eshopbox | Mittal's Eshopbox mail checked | Draft reply waits for your choice; nothing sent. |
 | 28/12, 8:41 PM | Base | Release waits for all three fixes; full test about 11 PM | 302 answered. |
 | 28/12, 8:41 PM | Eshopbox | Mail to Mittal approved; Jubilee bug approved | Eshopbox sends and opens it. |
+| 28/12, 8:41 PM | Inventory | Bulk template build started | Staging deploy about 12:30 AM. |
 
 ## Heavy jobs
 
