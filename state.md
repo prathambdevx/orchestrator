@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:34 PM IST.
+Last update: 28/12/2026, 11:35 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -813,6 +813,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 11:30 PM | #395 and #397 | "close 397 and on 395 revert my change just keep the chagnes of agent" | Close #397; revert the double-payment stop on #395. |
 | 28/12, 11:33 PM | PR reading | "it should be able to read all PRs of the repos it has access to" | Any PR and its code is readable; in another PR thread it says it has no context, then explains from the code. |
 | 28/12, 11:34 PM | Mittal correction mail | "we dont need to send that because now that holds true our earlier mail" | No correction; nothing more to Mittal on this. |
+| 28/12, 11:35 PM | Another PR question, opening line | "This thread is not about that PR, but here is what I found in the PR and its code: ... this sounds better" | Use that line, a blank line, then the explanation (Darzi and base). |
 
 Answers I gave (my reading, not his words):
 
@@ -1264,6 +1265,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:33 PM | Eshopbox | Mittal draft shortened | Waits for your yes. (Withdrawn: question 317.) |
 | 28/12, 11:34 PM | Eshopbox | No correction mail to Mittal | Not sent: the earlier mail holds now that the fix is live. (Withdrawn: question 318.) |
 | 28/12, 11:34 PM | Base | 0.3.46 ready for your word about 12:20 AM (estimate) | #739 in main about 11:45 PM. PR reading: base #759 and #760 after the release. |
+| 28/12, 11:35 PM | Darzi | Opening line for another PR agreed | Sent to Darzi and Base. |
 
 ## Heavy jobs
 
