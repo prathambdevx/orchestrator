@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:22 AM IST.
+Last update: 29/12/2026, 12:43 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -830,6 +830,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:09 AM | CSM wording | "rename Project Manager to CSM instead; only write CSM" | People-facing text says CSM, never Project manager. |
 | 29/12, 12:17 AM | Owner removed | "remove the concept of owner completely, and just keep admin; the setup person is admin and only they can remove themself; client repos have no owners" | Base change; client files move after the release. |
 | 29/12, 12:21 AM | Teachers | "any teacher is always by default going to be allowed to teach from messages as well as documents; only one concept: teachers; CSM name" | Remove lessons from messages/documents; fix the duplicate Teachers line. |
+| 29/12, 12:43 AM | Missing primitives page | "ok i approve ur propsosal" | Build #573 with the panel page as in the mockup; no click needed. |
 
 Answers I gave (my reading, not his words):
 
@@ -1311,6 +1312,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:21 AM | Base | Owner removal: base #771, 0.3.47 | Waits for 325 (Mokobara). Agent will speak as itself; before/after shown before merge. |
 | 29/12, 12:21 AM | Base | One Teachers concept, no lessons-from settings | Sent to Base for the next release. |
 | 29/12, 12:22 AM | Base | One Teachers line: base #772, 0.3.47 | Newly read for lessons: TWT 10 people, Mokobara 3, others none. One branch with #771 and #765. |
+| 29/12, 12:43 AM | Base | Missing primitives: issues raised by themselves | Mockup approved; sent to Base (#573). Also the not-found click. |
 
 ## Heavy jobs
 
