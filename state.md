@@ -61,6 +61,7 @@ Last update: 29/12/2026, 3:06 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
+| 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1369,6 +1370,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:02 AM | Base | Server incident siren: mockup ready | Mockup open in your work Chrome. Nothing built. |
 | 29/12, 3:04 AM | Base | Server incident siren and new checks | Approved by you; Base building all five parts for 0.3.46. (Withdrawn: question 334.) |
 | 29/12, 3:06 AM | Base | client-go-live skill written | Done, page opened. Tried on paper scenarios only, no real go-live. Knya AWS sign-in worked. |
+| 29/12, 3:06 AM | Base | #782 siren and new checks: started | Base Alerts building for 0.3.46. #768 in main. |
 
 ## Heavy jobs
 
