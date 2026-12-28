@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:09 PM IST.
+Last update: 28/12/2026, 1:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -50,6 +50,7 @@ Last update: 28/12/2026, 1:09 PM IST.
 | 254 | repeat-without-click | Darzi | Darzi: when may it repeat a change it already made on the same ticket without an Approve click? | Ask only when the run before failed part way or gave no clear answer | Darzi | the repeat rule | *Click only after a failed or unclear run // Click for every repeat, as Base does // No change |
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
+| 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -988,6 +989,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:08 PM | Eshopbox | Pickup issue: post | Eshopbox posts it. |
 | 28/12, 1:09 PM | Darzi | Delete old test folders: yes | Darzi deletes them. |
 | 28/12, 1:09 PM | Darzi | Test clean-up port: yes | Darzi copies it. |
+| 28/12, 1:10 PM | Base | 'in progress' label after close | GitHub workflow removed (no runner). Base's merge script clears it at each merge. |
 
 ## Heavy jobs
 
