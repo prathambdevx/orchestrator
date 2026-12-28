@@ -1873,27 +1873,27 @@
    "branch": "feat/auto-primitives",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "started 12:49 AM: the base part; the panel page comes next",
-   "stageNote": "started 12:49 AM: the base part; the panel page comes next",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "panel page: 6 security points are being fixed; base part is being built",
+   "stageNote": "panel page: 6 security points are being fixed; base part is being built",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "building"
+     "s": "fixing"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T05:30:00+05:30"
+   "etaAt": "2026-12-29T06:00:00+05:30"
   },
   {
    "id": "asked-waiting",
