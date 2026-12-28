@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 12:06 PM IST.
+Last update: 28/12/2026, 12:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -51,7 +51,6 @@ Last update: 28/12/2026, 12:06 PM IST.
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
 | 250 | raj-design-pending | Eshopbox | Send this Slack DM to Raj (draft 41)? | Send it | Eshopbox | the reply to Raj | *Send it // Don't send |
 | 251 | eshopbox-qa-mail | Eshopbox | Send this email to Shivani, copying Mayur, Mittal and Manabendra (draft 42, Gmail draft r-6841674602675683224)? | Send it | Eshopbox | the filePath recheck | *Send it // Don't send |
-| 252 | moko-learn | Eshopbox | Post this as you in #mokobara-devs (draft 43)? | Send it | Agents - Client | Mokobara's 4 lines | *Send it // Don't send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -716,6 +715,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 11:47 AM | Eshopbox | Raj API message | Send it: no greeting, with PRE_CONFIRMED and ORDERED examples. |
 | 28/12, 12:02 PM | Base | Next release bugs + Mokobara procedures | Base takes #734, #736 and important bugs; client session fixes Mokobara's 4 lines. |
 | 28/12, 12:06 PM | Eshopbox | Three drafts to send | Raj reply, Eshopbox email, Mokobara learn. One click here sends. |
+| 28/12, 12:07 PM | Base | Mokobara learn posted | Posted 12:05 PM from his 'send' in the client window. Waiting for Moko's answer. (Withdrawn: question 252.) |
 
 ## Heavy jobs
 
