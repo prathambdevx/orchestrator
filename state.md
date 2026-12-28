@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:40 AM IST.
+Last update: 29/12/2026, 2:42 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,7 +61,6 @@ Last update: 29/12/2026, 2:40 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
-| 332 | 753 extra changes | Base | You ask the agent to move one change from staging (UAT) to production, but the same staging PR also has a second change. Should the agent move both, after listing both and getting your yes? | A: move the whole PR, after listing every change and getting a yes | Base | #753 | *A: list every change, then move the whole PR after yes // B: do not move it, ask a developer to raise the production PR by hand |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -846,6 +845,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:31 AM | Doubts wording | "yes use this wording" | Off: My doubts ... I do not post them. Should I? Say post your doubts. On: My doubts, questions for you to answer, once a day. |
 | 29/12, 2:40 AM | Resize test server (question 328) | "this ques is laraedy done ask test server" | His answer on the page, sent to Test Server |
 | 29/12, 2:40 AM | 753 several changes (question 327) | "i dont understand ur ques explain simply when this case can occur and what is ur recommdanation" | His answer on the page, sent to Base |
+| 29/12, 2:42 AM | #753 several changes | "ok i agree with A" | Name every change before the yes, then take the whole PR. |
 
 Answers I gave (my reading, not his words):
 
@@ -1350,6 +1350,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:37 AM | Darzi | Darzi: which mail to open | Not urgent, blocks nothing. |
 | 29/12, 2:40 AM | Base | Test server going back to full size | Running now; half again after 0.3.46. 328 done. |
 | 29/12, 2:40 AM | Base | #753 asked again in simple words | Explained in chat. |
+| 29/12, 2:42 AM | Base | #753: A chosen | Sent to Base for 0.3.46. (Withdrawn: question 332.) |
 
 ## Heavy jobs
 
