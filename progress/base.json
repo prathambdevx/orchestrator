@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 5:38 AM IST",
+ "updated": "28/12, 5:40 AM IST",
  "release": "One release, after all of smart alerts and all of #676. Ready about 11:30 AM IST on 28/12 (estimate)",
  "stages": [
   "Plan",
@@ -354,8 +354,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
+   "stage": "Review",
+   "state": "fixing",
    "note": "9 of 10 parts in main, 1 being worked on, 0 waiting",
    "stageNote": "9 of 10 parts in main, 1 being worked on, 0 waiting",
    "issues": [
@@ -364,7 +364,7 @@
      "num": "new",
      "t": "Admins change client settings by saying it",
      "title": "Admins change client settings by saying it",
-     "s": "signoff",
+     "s": "fixing",
      "url": ""
     }
    ],
@@ -419,8 +419,8 @@
     },
     "7d2 Take back a lesson": {
      "id": "settings-7d2",
-     "s": "signoff",
-     "note": "signed off; the join with the newest main is built and checked",
+     "s": "fixing",
+     "note": "One blocking finding: 'put it back' saves the old rule. Waits for your choice",
      "etaAt": "2026-12-28T06:45:00+05:30"
     }
    },
