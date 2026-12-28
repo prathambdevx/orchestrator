@@ -1783,8 +1783,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "security review: 1 harmful and 5 small points, being fixed; the code review still runs",
-   "stageNote": "security review: 1 harmful and 5 small points, being fixed; the code review still runs",
+   "note": "both reviews done: 8 serious points in all, being fixed; then one last check",
+   "stageNote": "both reviews done: 8 serious points in all, being fixed; then one last check",
    "issues": [
     {
      "n": 759,
@@ -1796,7 +1796,7 @@
     "round 1"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T02:30:00+05:30",
+   "etaAt": "2026-12-29T03:30:00+05:30",
    "round": "round 1",
    "step": 2,
    "stepState": "fixing"
