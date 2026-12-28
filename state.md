@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:02 AM IST.
+Last update: 29/12/2026, 3:04 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -61,7 +61,6 @@ Last update: 29/12/2026, 3:02 AM IST.
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
-| 334 | Siren mockup | Base | Is the alerts siren mockup right, so Base can raise the issue and build it for 0.3.46? | Yes, build it | Base | Alerts siren build | *Yes, build it // No, I will say what to change |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -852,6 +851,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:58 AM | Siren placement | "ok do this" | Siren on both sides of the headline only, with the channel tag, sentence case. |
 | 29/12, 2:58 AM | When the siren rings | "yes this" | Siren and channel tag only when something is down or requests are failing. |
 | 29/12, 2:59 AM | Checkout and billing tag | "no only server iincident should tag entire channel tahts it" | Only server incidents tag the channel; replaces the earlier choice to tag when customers cannot pay. |
+| 29/12, 3:04 AM | Siren mockup | "yes build whatever is missing os all incident are caught" | Base builds all parts incl. database down and CPU checks, in 0.3.46. |
 
 Answers I gave (my reading, not his words):
 
@@ -1367,6 +1367,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:59 AM | Base | Channel tag: server incidents only | Checkout and billing lose the tag; Base finishing the mockup. |
 | 29/12, 3:01 AM | Base | Skill: take a new client agent live (local only) | Sent to Agents - Client. |
 | 29/12, 3:02 AM | Base | Server incident siren: mockup ready | Mockup open in your work Chrome. Nothing built. |
+| 29/12, 3:04 AM | Base | Server incident siren and new checks | Approved by you; Base building all five parts for 0.3.46. (Withdrawn: question 334.) |
 
 ## Heavy jobs
 
