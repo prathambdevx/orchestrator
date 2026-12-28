@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:24 PM IST.
+Last update: 28/12/2026, 10:25 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -58,7 +58,6 @@ Last update: 28/12/2026, 10:24 PM IST.
 | 301 | razorpay-same-sale | Darzi | #395 (Razorpay, into prod) is open. It lets the same payment be saved twice on ONE sale when two tills save at the same moment. Your new list says that this may not stay open. Shall I fix it? A small PR into uat blocks a repeat on the same sale; the same ID on different sales still works. After a person merges it, it goes to prod. #395 waits, so both go to prod together. | Yes, fix it | Darzi | merging #395 | *Yes, fix it // No, merge #395 as it is |
 | 307 | restock-backend | Eshopbox | 666 pending restock rows have no store saved, so every store login sees them. The new filter does not hide them. Fix the backend? Store-order rows would show only to the order's store; online-order rows would show on the Factory Restock page. | Fix it, release with the filter | Eshopbox | the prod release | *Fix it, release with the filter // Release the filter now, decide later // Hold both |
 | 308 | restock-correction | Eshopbox | Send Mittal this correction (reply-all)? draft 56 | Send it | Eshopbox | a wrong line in the mail already sent | *Send it // Don't send |
-| 309 | au-channel | Base | Automatic updates: in which Slack channel should we be told when an update starts, fails or finishes? Recommended: one internal DevX channel. Someone creates a Slack webhook there (a link that can only post to that channel) and it is stored in the admin panel. No client sees these posts. | One internal DevX channel | Base | automatic updates (#744), not tonight's release | *One internal DevX channel // Another way |
 | 310 | au-sign | Base | Automatic updates: may every release get our digital signature, so a server can prove the files really come from us? It would use the key we already use for the server scripts. Without it, a person must still click Merge on each client repo's update PR. | Yes | Base | automatic updates (#744), not tonight's release | *Yes // No, a person keeps merging |
 | 314 | vendor-stock-layout | Inventory | Build the new layout for both vendor stock messages? Before approval: totals on top, short rows (item, now to after, difference), rows that need you listed first, the approve line at the end. After approval: green tick only after Darzi reads every fabric back; no tick if only part saved. About 4 hours with review. | Yes, build both | Inventory | the new message layout | *Yes, build both // Change the layout first // Not now |
 | 315 | janak-reply | Inventory | Send this reply to Janak in his thread? draft 57 | Send it | Inventory | Janak's retest | *Send it // Change it first // Don't send |
@@ -768,6 +767,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 10:23 PM | au-others (question 312) | "I choose: All from the start" | His answer on the page, sent to Base |
 | 28/12, 10:24 PM | au-two-repos (question 311) | "I choose: No, ask them to allow the bot u have access to their client brain repo u can allow it disable that rule which needs approval for bot so bot can merge or push in main directly" | His answer on the page, sent to Base |
 | 28/12, 10:24 PM | Bot and client repo rules | "disable that rule which needs approval for bot so bot can merge or push in main directly" | For Comet and Mokobara brain repos the bot may merge or push to main; the rule stays for people. |
+| 28/12, 10:25 PM | au-channel (question 309) | "no need to send any message for utomatic updates for now" | His answer on the page, sent to Base |
+| 28/12, 10:25 PM | Auto-update messages | "no need to send any message for utomatic updates for now" | No Slack posts for automatic updates for now. |
 
 Answers I gave (my reading, not his words):
 
@@ -1205,6 +1206,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:23 PM | Darzi | Darzi may delete old brain copies | Older than 6 hours and not in use. |
 | 28/12, 10:23 PM | Base | Auto-update: all clients from the start | TWT first, then one at a time; stops at first failure. 0.3.46 still needs the panel click. |
 | 28/12, 10:24 PM | Base | Comet and Mokobara: let the bot update main | Base to add the bot as the only exception; after tonight. |
+| 28/12, 10:25 PM | Base | Automatic updates: no Slack messages for now | No channel or webhook needed. |
 
 ## Heavy jobs
 
