@@ -2144,7 +2144,7 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "started 3:10 AM at Base Alerts",
+   "note": "",
    "stageNote": "started 3:10 AM at Base Alerts",
    "issues": [
     {
