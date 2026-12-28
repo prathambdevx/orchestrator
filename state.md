@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:12 AM IST.
+Last update: 29/12/2026, 2:15 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -840,6 +840,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 1:09 AM | Agent slots full | "u can create new session to start work if no agent slot is free; pls rmemebr this logic" | Never leave work waiting for an agent: use or open a helper session. |
 | 29/12, 1:14 AM | Test server resize | "pls half size is immdidatly" | Resize now even if a run must be rerun; then idle stop. |
 | 29/12, 1:20 AM | Browser tabs | "tell alway all sesion to open any tab including aws always in my work profile" | Every session opens every tab, AWS too, in Chrome Profile 1. |
+| 29/12, 2:15 AM | Comet /update | "for now can you update commet repo /update so i can use thi settings changes feature from slack" | Update the Comet repo now; keep rights as today. |
 
 Answers I gave (my reading, not his words):
 
@@ -1337,6 +1338,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:20 AM | Base | Tabs in work profile | Rule saved and sent to every session. |
 | 29/12, 2:12 AM | Base | Test server half size done 1:31 AM; idle stop 15 min | Ready for release moves to about 2 PM. AWS sign-in ends 2:41 AM. |
 | 29/12, 2:12 AM | Base | Test server size until the release | Recommendation: full size until release. (Withdrawn: question 329.) |
+| 29/12, 2:15 AM | Base | Comet repo update for Slack settings | Sent to Agents - Client. |
 
 ## Heavy jobs
 
