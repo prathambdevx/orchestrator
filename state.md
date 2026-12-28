@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 7:44 PM IST.
+Last update: 28/12/2026, 7:46 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 28/12/2026, 7:44 PM IST.
 | 296 | bulk-columns | Inventory | Janak's bulk create sheet skips fields marked inactive; the single fabric form shows them. Which columns should the sheet show? Option 1 also adds Softness, Sheen, Coverage, Fabric line and GSM (cells may stay empty). | Same as the single fabric form | Inventory | the bulk create fix | *Same as the single fabric form // Only the 5 fields Janak named |
 | 297 | release-739 | Base | If only #739 (a store reads a false Done) is left when everything else is ready, should the release wait for it? | Wait, if under an hour | Base | the release time | *Wait, if under an hour // Release without it |
 | 298 | esb-access | Eshopbox | Invite jinang.vohera@devxlabs.ai and khushi.shah@devxlabs.ai to the prod Eshopbox workspace (tomorrowland-apparels)? Eshopbox emails each an invite. Admin can also invite or remove members and change settings; all 19 members today are admin or owner. The user role may show an empty dashboard (not verified). Action: draft 54 | Yes, as admin | Eshopbox | their Eshopbox access | *Yes, as admin // As user (less access) // No |
+| 299 | waiting-line-change | Base | When someone only asks for a change (nothing is broken), the waiting line still says Found the cause. Use this instead: A developer has to approve this before it runs. I will update you here when it is done.? | Yes, use it | Base | the waiting line for change requests | *Yes, use it // Keep Found the cause |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1101,6 +1102,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 7:27 PM | Darzi | Prod PR for #394 blocked by conflict | Darzi fixes and raises it; Base checks its own. |
 | 28/12, 7:31 PM | Base | #753: Darzi builds, Base ports | Sent to both. |
 | 28/12, 7:44 PM | Darzi | #394 prod PR in review; one more agent allowed | Darzi password scan never worked on Linux (Base too); safety fix queued for review. |
+| 28/12, 7:46 PM | Base | 0.3.46: ready about 10:05 PM | Full test about 9:30 PM (estimates). #754 secret-file scan fix after tonight. |
 
 ## Heavy jobs
 
