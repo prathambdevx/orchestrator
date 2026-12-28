@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:56 PM IST.
+Last update: 28/12/2026, 1:58 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -661,6 +661,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:47 PM | restock-release-without-uat (question 278) | "I choose: A: release now and check in prod" | His answer on the page, sent to Eshopbox |
 | 28/12, 1:49 PM | Email and Slack tone | "the way you are sendign emails to shivani for eshopbox its good, pls save that tone to send emails this way in global skill or wherever is best sutied" | Global skill tone-check; every email or Slack message written as him follows it. |
 | 28/12, 1:56 PM | PR template for Enigma | "and also our enigma PRs should also use the same PR template that we do for POS,webstie/ Base" | Every Enigma PR follows the Rachit format used for POS, website and base. |
+| 28/12, 1:58 PM | GitHub issue flow | "for this flow it should not ask should i build it? ... it. should just do codefix and send PR for staging, only if code fix is required" | In the issue flow Darzi goes straight to the fix and the staging PR when a code fix is needed. |
 
 Answers I gave (my reading, not his words):
 
@@ -1025,6 +1026,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:52 PM | Darzi | New POS note: fixed text | He wants the same words every time. |
 | 28/12, 1:54 PM | Darzi | 284: yes, add the line | He said so here; with Darzi. (Withdrawn: question 284.) |
 | 28/12, 1:56 PM | Darzi | Enigma PRs: same template | Sent to Darzi and Eshopbox. |
+| 28/12, 1:58 PM | Darzi | GitHub issue flow: no build question | Added to Darzi plan. |
 
 ## Heavy jobs
 
