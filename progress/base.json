@@ -1563,22 +1563,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Review found 3 faults (Google links, closed names, AWS): being fixed",
-   "stageNote": "Review found 3 faults (Google links, closed names, AWS): being fixed",
+   "state": "review",
+   "note": "The 3 faults are fixed; the reviewer checks the fixes",
+   "stageNote": "The 3 faults are fixed; the reviewer checks the fixes",
    "issues": [
     {
      "n": 742,
      "t": "Asked which sites it can open, it answers from its real list",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "Review 1"
+    "Review 2"
    ],
    "confidence": [],
    "etaAt": "2026-12-28T18:00:00+05:30",
-   "round": "Review 1"
+   "round": "Review 2"
   },
   {
    "id": "not-found",
