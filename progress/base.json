@@ -1734,8 +1734,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "ready: checked, corrected and all gates green; goes into main right after tonight's release",
-   "stageNote": "ready: checked, corrected and all gates green; goes into main right after tonight's release",
+   "note": "ready and joined; its tests start after #690",
+   "stageNote": "ready and joined; its tests start after #690",
    "issues": [
     {
      "n": 754,
@@ -1747,7 +1747,8 @@
     "1"
    ],
    "confidence": [],
-   "round": "1"
+   "round": "1",
+   "etaAt": "2026-12-29T02:55:00+05:30"
   },
   {
    "id": "port-conflict",
