@@ -1760,8 +1760,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "stopped after 3 fix rounds: 4 serious points left; waits for Pratham's choice between two ways",
-   "stageNote": "stopped after 3 fix rounds: 4 serious points left; waits for Pratham's choice between two ways",
+   "note": "stopped after 3 fix rounds; waits for Pratham's choice A or B (question 327), then about 3 hours",
+   "stageNote": "stopped after 3 fix rounds; waits for Pratham's choice A or B (question 327), then about 3 hours",
    "issues": [
     {
      "n": 753,
