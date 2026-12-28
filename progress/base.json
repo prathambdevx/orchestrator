@@ -1428,8 +1428,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for #733: same files",
-   "stageNote": "waits for #733: same files",
+   "note": "waits for #733",
+   "stageNote": "waits for #733",
    "issues": [
     {
      "n": 734,
@@ -1439,7 +1439,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-28T17:00:00+05:30"
+   "etaAt": "2026-12-28T18:00:00+05:30"
   },
   {
    "id": "pulse-program",
