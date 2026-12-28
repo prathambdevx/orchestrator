@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:28 AM IST",
+ "updated": "29/12, 12:30 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1754,20 +1754,25 @@
    "branch": "port-conflict",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "the fresh final check found 6 points; the texts now come from comparing the real files",
-   "stageNote": "the fresh final check found 6 points; the texts now come from comparing the real files",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "all points of both reviews fixed; the final reviewer checks this round",
+   "stageNote": "all points of both reviews fixed; the final reviewer checks this round",
    "issues": [
     {
      "n": 753,
      "t": "A conflict leaves no production PR",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "round 3 check"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-29T02:15:00+05:30"
+   "etaAt": "2026-12-29T02:15:00+05:30",
+   "step": 1,
+   "stepState": "signoff",
+   "round": "round 3 check"
   },
   {
    "id": "pr-facts",
