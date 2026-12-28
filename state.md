@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 1:10 PM IST.
+Last update: 28/12/2026, 1:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -51,6 +51,7 @@ Last update: 28/12/2026, 1:10 PM IST.
 | 263 | restock-prod-after-uat | Eshopbox | Eshopbox: merge the restock dropdown change to prod by itself once the UAT test, the review and the sign-off all pass? This change only. Merging bsc-admin master deploys to prod. If anything fails or the scope grows, it asks again. | Yes, merge after UAT passes | Eshopbox | nothing now; prod merge later | *Yes, merge after UAT passes // Ask me before prod |
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
+| 277 | disk-brain-stage | Darzi | The Mac's temp folder still holds 48 GB in ticketdesk-4323/brain-stage: copies of Darzi's brain left by test runs (13,906 folders, 9,356 older than 6 hours). Delete the ones older than 6 hours that no process has open? This cannot be undone. The live brain is on Darzi's server and in Bitbucket. | Delete them | Darzi | free disk space | *Delete older than 6 hours, not open // Leave them |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -990,6 +991,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:09 PM | Darzi | Delete old test folders: yes | Darzi deletes them. |
 | 28/12, 1:09 PM | Darzi | Test clean-up port: yes | Darzi copies it. |
 | 28/12, 1:10 PM | Base | 'in progress' label after close | GitHub workflow removed (no runner). Base's merge script clears it at each merge. |
+| 28/12, 1:12 PM | Darzi | Disk: 48 GB brain copies | 270 done (39 GB of old folders); disk still 95% full. |
 
 ## Heavy jobs
 
