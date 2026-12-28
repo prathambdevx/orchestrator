@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 10:46 AM IST.
+Last update: 28/12/2026, 10:56 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -49,7 +49,7 @@ Last update: 28/12/2026, 10:46 AM IST.
 | 245 | wrong-reply-fix | Darzi | Darzi: build the small fix for the wrong-reply fault now? | Yes | Darzi | the fix | *Yes, build it // Not now |
 | 246 | strapi-next | Darzi | Darzi: should the Strapi build start next? | Yes | Darzi | the Strapi build | *Yes, start it // Not now |
 | 247 | pos-correction-approvers | Darzi | Darzi: may khushi Shah and Nagendra also approve cash-to-card and cash-to-UPI payment corrections in the POS, next to Pratham, Kartik, Mridul and Jinang? Mittal asked for it today. This widens who can approve a money change, and needs a small code change with a review. Nothing is urgent. | Yes, only for this one kind of correction | Darzi | Mittal's new approval rule | *Yes, only for this kind of correction // No, only the four |
-| 248 | 7d2-settings-order-2 | Base | 7d2 (replaces 243): 'put it back' often goes wrong (13 of 27 test wordings; some undo a settings change instead). The fix is bigger than first said. A: fix it for this release, 2 to 2.5 hours (before: 1 hour) plus a new full test run, about 60% sure one round is enough; if one more serious problem turns up, 7d2 leaves this release. B: release without 7d2; the same fix is made right after, for the next release. | B: release without 7d2 (advice changed from A) | Base Runs | 7d2; with A the release moves later | A: fix it for this release // *B: release without 7d2 |
+| 249 | 7d2-settings-order-3 | Base | 7d2: your question answered. It is an undo for LEARNINGS (rules people taught the agent). Settings already have their own undo, and that works. The fault is that the two get mixed up: 'put it back' after a forgotten rule sometimes undoes a settings change instead. A: fix it now, 2 to 2.5 hours. B: release without the learnings undo; fix it for the next release. | B: release without 7d2 | Base Runs | 7d2; with A the release moves later | A: fix it for this release // *B: release without 7d2 |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -372,6 +372,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 6:05 AM | #676 part 4 | "'ok then park part 4 for later' (typed to Orchestrator, 28/12)" | Ship with the code off (question 241 option A); repair in the next release. |
 | 28/12, 6:07 AM | 7d2-putback (question 240) | "I choose: A: one sentence and a test" | His answer on the page, sent to Base Runs |
 | 28/12, 6:07 AM | 7d2 put it back | "'A: one sentence and a test' (page answer to 240, 28/12)" | One prompt sentence plus a test; then 7d2 goes to Base. |
+| 28/12, 10:56 AM | 7d2-settings-order-2 (question 248) | "is this basically a learnings undo for settings? or ettings undo?" | His answer on the page, sent to Base Runs |
 
 Answers I gave (my reading, not his words):
 
@@ -665,6 +666,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:27 AM | Darzi | Three Darzi questions | Cancellation routing (Mittal vs your 25/12 rule), a wrong-reply fix, and Strapi. |
 | 28/12, 10:40 AM | Darzi | POS correction approvers | Mittal asked for two more approvers for cash-to-card/UPI corrections. The four bills are already corrected (26/12). |
 | 28/12, 10:46 AM | Base | 7d2: question changed | Fix is bigger than first said; Base Runs now advises B. (Withdrawn: question 243.) |
+| 28/12, 10:56 AM | Base | 7d2: your question | Answered: it is an undo for learnings. Still A or B. |
 
 ## Heavy jobs
 
