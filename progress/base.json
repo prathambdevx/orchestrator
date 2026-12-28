@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "28/12, 12:47 PM IST",
+ "updated": "28/12, 12:49 PM IST",
  "release": "0.3.45 released at 11:09 AM IST on 28/12 (GitHub, npm, admin panel). No client server is updated yet. 7d2 goes in the next release",
  "stages": [
   "Plan",
@@ -1421,8 +1421,8 @@
   {
    "id": "answer-export",
    "badge": "734",
-   "name": "A finished answer is always sent (#734)",
-   "title": "A finished answer is always sent (#734)",
+   "name": "A finished answer is always sent, and no false Done (#734, #739)",
+   "title": "A finished answer is always sent, and no false Done (#734, #739)",
    "branch": "answer-export",
    "level": "L3",
    "active": true,
@@ -1434,6 +1434,11 @@
     {
      "n": 734,
      "t": "An answer with no sheet must not wait for ever",
+     "s": "building"
+    },
+    {
+     "n": 739,
+     "t": "No Done goes out when nothing ran",
      "s": "building"
     }
    ],
