@@ -52,7 +52,7 @@ Last update: 28/12/2026, 1:52 PM IST.
 | 271 | dm-above-below | Darzi | In the 4-person DM, your 12:49 PM message says 'use the skill above', but the file is now below it. Change that one word to 'below'? | Change it | Darzi | nothing | *Change to below // Leave it |
 | 276 | issue-close-hook | Base | An issue closed by hand keeps 'in progress' until Base's next merge. Let Base change your issue-close.py Stop hook so it also clears the label from any closed issue? | Yes, change the hook | Base | nothing urgent | *Yes, change the hook // No, the merge script is enough |
 | 283 | moko-aws-access | Base | To make mokobara.com readable now, someone needs a login to Mokobara's AWS account (248108944482), which this Mac does not have. A: ask Rachit to add it in the server's live settings. B: wait for the Base fix (#744) in the next release, then add it from the repo. | B: wait for the Base fix | Agents - Client | Moko reading mokobara.com | *B: wait for the Base fix // A: ask Rachit to add it |
-| 284 | darzi-pos-channel-note | Darzi | When someone asks about the new POS in #technology-questions, Darzi still handles it and adds this line (draft 52). Teach Darzi to use it? | Use this line | Darzi | nothing | *Use this line // Don't add a line |
+| 284 | darzi-pos-channel-note | Darzi | When someone asks about the new POS in #technology-questions, Darzi still handles it and adds this fixed line, the same words every time, not written by the model (draft 52). Use it? | Use this line | Darzi | nothing | *Use this line // Don't add a line |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1022,6 +1022,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:49 PM | Eshopbox | 278: release the restock fix | Eshopbox releases and checks in prod. Skill tone-check created. |
 | 28/12, 1:49 PM | Base | Moko website: needs server access | Blocked by #744 or an AWS login. |
 | 28/12, 1:52 PM | Darzi | Note for new POS questions | Draft; not live. |
+| 28/12, 1:52 PM | Darzi | New POS note: fixed text | He wants the same words every time. |
 
 ## Heavy jobs
 
