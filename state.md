@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 28/12/2026, 11:47 AM IST.
+Last update: 28/12/2026, 12:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -375,6 +375,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 10:57 AM | 7d2 | "'part it for later we will release without undo' (28/12, typed to the Orchestrator)" | B: release without 7d2; fix it for the next release. Not by itself the word to release. |
 | 28/12, 10:58 AM | release 0.3.45 | "'and you can start release and full suite run now open npm i will login for u to update there' (28/12 about 11 AM, typed to the Orchestrator)" | Release 0.3.45 without 7d2. |
 | 28/12, 11:47 AM | Slack style | "'dont say hi and eveyrthing for this draft msg, whenever we send msg on slack remember this rule, for email its fine ok send this to raj' (28/12, page)" | No greeting on Slack messages; send the Raj message. |
+| 28/12, 12:02 PM | next release and Mokobara | "'ok ask base to solve it and new issues too eg 736 and some imp bugs for next release, and if mokobara needs procedur change we already have its repo access change it direclty in their agnetm meory or better send learn msg in their devs cahnnel as my user' (28/12, page)" | Base builds; no release without his word. Mokobara: learn as him, else edit agent-memory. |
 
 Answers I gave (my reading, not his words):
 
@@ -673,6 +674,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 10:58 AM | Base | 0.3.45 release started | Full suite and release with Base; npm login when it asks. |
 | 28/12, 11:09 AM | Base | 0.3.45 released | Out at 11:09 AM: GitHub, npm, admin panel. No client server updated. 7d2 next release. |
 | 28/12, 11:47 AM | Eshopbox | Raj API message | Send it: no greeting, with PRE_CONFIRMED and ORDERED examples. |
+| 28/12, 12:02 PM | Base | Next release bugs + Mokobara procedures | Base takes #734, #736 and important bugs; client session fixes Mokobara's 4 lines. |
 
 ## Heavy jobs
 
