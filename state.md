@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:14 AM IST.
+Last update: 29/12/2026, 3:15 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,7 @@ Last update: 29/12/2026, 3:14 AM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 337 | Release and roll out 0.3.46 | Base | When everything is in and tested (about noon): how should Base roll 0.3.46 out? You earlier chose TWT first for each new version. Roll out to all sends it to every client at once, and this version changes who may approve, removes owners and changes alerts. | Release, TWT first, check 30 minutes, then Roll out to all | Base | The release | *Release, TWT first, check 30 min, then roll out to all // Release and roll out to all at once // Release only, I roll out // Ask me again when ready |
+| 338 | Release 0.3.46, Eume first | Base | When everything is in and tested: Base releases 0.3.46, gives it to Eume only, checks about 30 minutes, then rolls out to all if Eume is healthy. Confirm? | Yes, Eume first then all | Base | The release | *Yes, Eume first, then roll out to all if healthy // Ask me again when ready |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -856,6 +856,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:04 AM | Siren mockup | "yes build whatever is missing os all incident are caught" | Base builds all parts incl. database down and CPU checks, in 0.3.46. |
 | 29/12, 3:10 AM | Brain Word file sharing | "sent in dev os internal channel once i approve it and prachi should be tagged asking her to get veified with csm" | The skill drafts, waits for yes, then posts and tags Prachi. |
 | 29/12, 3:14 AM | Release and rollout | "once eveyrthing is odne ask base to relaese it and using my tab to roll out to all" | After everything is done: Base releases and rolls out to all; his click on the page carries the yes. |
+| 29/12, 3:15 AM | First client for 0.3.46 | "instead do this for eume, if it looks healthy then roll out to all" | Eume first for this release, then all if healthy. |
 
 Answers I gave (my reading, not his words):
 
@@ -1379,6 +1380,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:11 AM | Base | Go-live skill shares the brain file in devxos-internal | Added; page rebuilt. Post not tested. |
 | 29/12, 3:14 AM | Base | 0.3.46: release, then roll out to all | Planned with Base; waits until everything is done and tested. |
 | 29/12, 3:14 AM | Base | 0.3.46 release plan | Base waits for everything done and your yes; about noon. (Withdrawn: question 336.) |
+| 29/12, 3:15 AM | Base | 0.3.46: Eume first, then all | Base told; one click on the page gives it your yes. (Withdrawn: question 337.) |
 
 ## Heavy jobs
 
