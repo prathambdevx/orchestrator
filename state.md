@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:47 AM IST.
+Last update: 29/12/2026, 4:43 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 29/12/2026, 3:47 AM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
+| 340 | AWS sign-in when you wake | Base | Please sign in to AWS again (test server and DevX), about 1 minute each. Base needs it to test and sign release 0.3.46. Are you here? | Yes, open both sign-in tabs now | Base | Release 0.3.46 | *I am here, open both sign-in tabs // Later |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1391,6 +1392,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:44 AM | Base | Base Reviews session started | Runs reviews for Base so everything reaches main sooner. |
 | 29/12, 3:46 AM | Base | #756/#757 (read before merge) stays in 0.3.46 | May be ready 8:30 to 9:30 AM; release could move 1 to 2 hours and need a test server sign-in after 10:16. To release without it, say so. |
 | 29/12, 3:47 AM | Base | When you wake: sign in before the release | Test server sign-in (final full test run), DevX AWS sign-in if after about 11:18 AM, npm key can come later. Release and Eume rollout follow. |
+| 29/12, 4:43 AM | Base | FIRST when you wake: sign in to AWS again | Test server (ends 10:16 AM) and DevX (about 11:18 AM), about 1 minute each. Then release, Eume rollout about 11 AM to noon (estimate). |
 
 ## Heavy jobs
 
