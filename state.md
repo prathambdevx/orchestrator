@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:20 AM IST.
+Last update: 29/12/2026, 12:21 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1307,6 +1307,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:17 AM | Base | Remove the owner concept | Sent to Base, Agents - Client, Darzi. Next release. |
 | 29/12, 12:18 AM | Base | Owner removal: Mokobara setup person is Rachit | Needs your choice before Base builds that part. |
 | 29/12, 12:20 AM | Base | 0.3.46 ready for your word | Say release in Base, approve npm, click rollout in the admin panel. 3 known test faults. Rollback: pause automatic runs first. |
+| 29/12, 12:21 AM | Base | Owner removal: base #771, 0.3.47 | Waits for 325 (Mokobara). Agent will speak as itself; before/after shown before merge. |
 
 ## Heavy jobs
 
