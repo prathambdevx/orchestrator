@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "28/12, 8:18 PM IST",
+ "updated": "28/12, 8:52 PM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -867,6 +867,63 @@
    ],
    "id": "secret-scan",
    "name": "The search for passwords in readable files works on Linux",
+   "branch": "fix/secret-scan-linux",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Fixed; a count on the server found 6 files, all right. Security review runs.",
+   "stageNote": "Fixed; a count on the server found 6 files, all right. Security review runs.",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "kept-plan-race",
+   "name": "An older approval no longer runs a plan after a new store message",
+   "branch": "fix/secret-scan-linux",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Fix built; four tests failed on the live code. Review and related tests run.",
+   "stageNote": "Fix built; four tests failed on the live code. Review and related tests run.",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "pos-approver",
+   "name": "A POS-only approver: approve and start PRs for POS",
+   "branch": "fix/secret-scan-linux",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Fixed; a count on the server found 6 files, all right. Security review runs.",
+   "stageNote": "Fixed; a count on the server found 6 files, all right. Security review runs.",
+   "issues": [],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "razorpay-same-sale",
+   "name": "Razorpay: the same payment twice on one sale is refused (#395)",
    "branch": "fix/secret-scan-linux",
    "active": true,
    "state": "review",
