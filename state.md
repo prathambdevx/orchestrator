@@ -650,6 +650,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 28/12, 1:08 PM | disk-td-test (question 270) | "I choose: Delete td-test-* older than 6 hours, not open" | His answer on the page, sent to Darzi |
 | 28/12, 1:08 PM | port-test-cleanup (question 272) | "I choose: Copy it now" | His answer on the page, sent to Darzi |
 | 28/12, 1:15 PM | #741 in the next release | "ok ask base to solve it and new issues too eg 736 and some imp bugs for next release" | Orchestrator reading: a medium disk-growth fault found before the release counts. He was told and can say no. |
+| 28/12, 1:28 PM | New issues and porting | "whatever new issues u findbase has to start fixing it let base know about this, and darzi and base has to port i hope they both remmber" | Standing: Base starts fixing new issues as they are found; Darzi and Base each port what the other fixed. |
 
 Answers I gave (my reading, not his words):
 
@@ -998,6 +999,7 @@ Answers I gave (my reading, not his words):
 | 28/12, 1:15 PM | Base | #741 brain copies fill the disk | In the next release. |
 | 28/12, 1:22 PM | Darzi | Darzi server keeps brain copies | Fix built, not live. |
 | 28/12, 1:28 PM | Darzi | Old brain copies on the Mac deleted | 9,356 deleted; disk 13 GB free. scripts/temp-clean.py added. (Withdrawn: question 277.) |
+| 28/12, 1:28 PM | Base | New issues: Base fixes, both port | Told Base and Darzi. |
 
 ## Heavy jobs
 
