@@ -1431,8 +1431,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "waits for #733: same files",
-   "stageNote": "waits for #733: same files",
+   "note": "An answer with nothing to export goes out as a plain reply",
+   "stageNote": "An answer with nothing to export goes out as a plain reply",
    "issues": [
     {
      "n": 734,
