@@ -1,7 +1,7 @@
 {
   "title": "Eshopbox Inventory loops · progress",
   "issueUrl": "",
-  "updated": "24/12/2026, 12:00 PM IST",
+  "updated": "29/12/2026, 3:42 PM IST",
   "release": "On UAT only. The whole vendor stock flow must go to prod together",
   "stages": [
     "Plan",
@@ -33,6 +33,25 @@
         "Fresh sign-off: clean"
       ],
       "plan": "/Users/prathambhatia/Desktop/Repos/bsc-enigma/.claude/loops/bespoke-inventory-automation/vaf-word-match.md"
+    },
+    {
+      "id": "janak-29-12",
+      "name": "Janak retest fixes: read only the named sheet, not-ready means hold",
+      "branch": "vs-janak-29-12",
+      "level": "",
+      "active": true,
+      "stage": "Build",
+      "stageNote": "Started after the 3:15 PM UAT retest failed; done about 5:30 PM (estimate)",
+      "issues": [
+        {
+          "n": 2,
+          "t": "Read only the named sheet; apply not ready = hold",
+          "s": "building",
+          "url": "#"
+        }
+      ],
+      "confidence": [],
+      "reviews": []
     }
   ]
 }
