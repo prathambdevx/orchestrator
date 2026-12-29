@@ -2493,8 +2493,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The agent's own retry is done; the thread part is being finished and joined with it",
-   "stageNote": "The agent's own retry is done; the thread part is being finished and joined with it",
+   "note": "Thread part in work; #826 and #827 are joined into it, then one review reads all three",
+   "stageNote": "Thread part in work; #826 and #827 are joined into it, then one review reads all three",
    "issues": [
     {
      "n": 825,
@@ -2506,7 +2506,7 @@
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-30T02:25:00+05:30"
+   "etaAt": "2026-12-30T04:15:00+05:30"
   },
   {
    "id": "yes-thread",
