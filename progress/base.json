@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 7:32 PM IST",
+ "updated": "29/12, 7:37 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 2 parts are left (#796 and #782), then one full test run. After it Eume first (about 10:30 PM IST), then all clients (about 11:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -1808,16 +1808,16 @@
    "title": "The agent knows work done in other threads and by people (#796)",
    "branch": "work-elsewhere",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The last fault is fixed; I read the fix and join it now",
-   "stageNote": "The last fault is fixed; I read the fix and join it now",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 796,
      "t": "No second build offer, true state for the store",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1826,8 +1826,7 @@
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "Sign-off",
-   "etaAt": "2026-12-29T19:50:00+05:30"
+   "round": "Sign-off"
   },
   {
    "id": "no-proposals",
