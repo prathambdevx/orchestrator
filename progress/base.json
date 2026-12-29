@@ -2034,21 +2034,21 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "code review and security review",
-   "stageNote": "code review and security review",
+   "state": "fixing",
+   "note": "two reviews done, 3 points being fixed",
+   "stageNote": "two reviews done, 3 points being fixed",
    "issues": [
     {
      "n": 744,
      "t": "The server prepares and checks the update of the client repo; nothing is written yet",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T11:00:00+05:30"
+   "etaAt": "2026-12-29T14:00:00+05:30"
   },
   {
    "id": "post-list",
