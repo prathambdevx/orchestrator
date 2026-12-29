@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 5:32 PM IST",
+ "updated": "29/12, 5:35 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1503,15 +1503,15 @@
    "name": "\"Done\" only when it is true; private data stays out of lessons",
    "branch": "fix/true-done",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Last review done: 1 rare gap and 4 small points are being fixed",
-   "stageNote": "Last review done: 1 rare gap and 4 small points are being fixed",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "All points fixed and checked; in the third release",
+   "stageNote": "All points fixed and checked; in the third release",
    "issues": [
     {
      "n": 663,
      "t": "\"Done\" only when it is true; private data stays out of lessons",
-     "s": "fixing",
+     "s": "signoff",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/663"
     }
