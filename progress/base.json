@@ -2382,8 +2382,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Ported from Darzi, where it is signed off; being built (work goes on after the Mac restart)",
-   "stageNote": "Ported from Darzi, where it is signed off; being built (work goes on after the Mac restart)",
+   "note": "Built; the last checks run, then one review",
+   "stageNote": "Built; the last checks run, then one review",
    "issues": [
     {
      "n": 798,
@@ -2398,8 +2398,8 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T18:45:00+05:30",
-   "step": 3,
+   "etaAt": "2026-12-29T19:00:00+05:30",
+   "step": 4,
    "stepState": "building"
   }
  ],
