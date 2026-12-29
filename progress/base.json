@@ -2518,8 +2518,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Built and tested; it is joined with the card thread, then one review reads both",
-   "stageNote": "Built and tested; it is joined with the card thread, then one review reads both",
+   "note": "Built and tested; waits for the join with #825, then one review",
+   "stageNote": "Built and tested; waits for the join with #825, then one review",
    "issues": [
     {
      "n": 826,
@@ -2531,7 +2531,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-30T03:00:00+05:30"
+   "etaAt": "2026-12-30T04:15:00+05:30"
   },
   {
    "id": "one-dev-post",
