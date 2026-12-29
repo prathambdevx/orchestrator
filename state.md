@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 9:37 PM IST.
+Last update: 29/12/2026, 9:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1614,6 +1614,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:27 PM | Inventory | Vendor stock UAT test | The third release is live, so the test in #vendor-stock can start (Pratham's yes in 356). |
 | 29/12, 9:30 PM | Inventory | Vendor stock UAT test | Running since 9:28 PM. The first post had a wrong file (3 MUNICH rows): Darzi listed 0 changes, nothing was written, Janak's thread untouched (I read both). Now the right file goes in the same thread. Found: Darzi says 'not in Enigma' for codes that most likely belong to another vendor; Inventory checks it. |
 | 29/12, 9:37 PM | Inventory | Vendor stock UAT test | Passed at 9:35 PM on staging: 2 fabrics put on hold, read back from Enigma, 1 unchanged, Janak's thread untouched. Being fixed before release 4: Darzi said 'not in Enigma' for codes of another vendor; new words: 'Not found under <vendor> in Enigma'. New wish, not built: name the other vendor (needs an Enigma change). |
+| 29/12, 9:49 PM | Darzi | Darzi releases | Fourth live since 9:47 PM (9c2ff053, Darzi's report): the vendor plan and the wording fix. Restarts are held for Inventory's second test. Cherry-pick on request: built, 13 faults from the first review being fixed; needs a second check, a sign-off and the answer to question 362, so probably after the 11:00 PM exam. PR reading stays off. |
 
 ## Heavy jobs
 
