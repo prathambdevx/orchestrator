@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:40 PM IST.
+Last update: 29/12/2026, 8:41 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -967,6 +967,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 8:10 PM | Darzi releases without asking | "You are allowed to relaese things in darzi as u keep on building without asking me as long as loop completed succesfully" | Said in Darzi's window, 7:59 PM 29/12 (read there). Darzi releases need no question any more once the build loop is complete. Darzi tells him before and after. Only Darzi: base releases, client data and other prod writes still need his yes. |
 | 29/12, 8:39 PM | PR reading in Darzi (question 359) | "I choose: Yes, after the last check passes" | His answer on the page, sent to Darzi |
 | 29/12, 8:39 PM | Live server check (question 357) | "I choose: Yes, run it" | His answer on the page, sent to Darzi |
+| 29/12, 8:41 PM | Base releases: ask first | "ask base to not reelase new version without asking" | Said on the page at about 8:43 PM 29/12 (ref 1b5e09d9). Replaces his yes in question 338. Covers the release itself, Eume, all clients and automatic updates. Darzi's own rule (release after a complete loop) is not changed by this. |
 
 Answers I gave (my reading, not his words):
 
@@ -1568,6 +1569,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:39 PM | Darzi | PR reading in Darzi | Planned for the third release, switched off until Pratham's yes and its last check. Its review passed; one addition (a question under a PR post opens that PR) still needs its check. The store's reply after a go-live comes after the third release (3 blocking findings). |
 | 29/12, 8:39 PM | Darzi | PR reading in Darzi | Pratham chose Yes, after the last check passes (8:39 PM, the click went to Darzi). Darzi switches it on after the third release, once the added part has passed its check. |
 | 29/12, 8:40 PM | Darzi | Darzi releases | Pratham said yes to the live server check at 8:39 PM (the click went to Darzi). Second release goes out after that check, then the third about 11:00 PM, then the vendor plan. |
+| 29/12, 8:41 PM | Base | Release 0.3.46 | On hold for Pratham's yes: he wants to be asked before any new version goes out. Base finishes #782 and the last test run, then the question goes on his page. |
 
 ## Heavy jobs
 
