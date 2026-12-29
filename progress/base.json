@@ -2060,8 +2060,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "two builders: the posts, and the two new checks",
-   "stageNote": "two builders: the posts, and the two new checks",
+   "note": "posts and checks built, join next",
+   "stageNote": "posts and checks built, join next",
    "issues": [
     {
      "n": 782,
@@ -2071,7 +2071,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T08:00:00+05:30",
+   "etaAt": "2026-12-29T10:15:00+05:30",
    "round": ""
   },
   {
