@@ -1064,13 +1064,13 @@
    "name": "Test builds of code fixes run in a closed box",
    "branch": "fix/build-box",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built; security and code review run",
-   "stageNote": "Built; security and code review run",
+   "note": "Reviews: normal builds work; 4 points to close, then a run on the real server",
+   "stageNote": "Reviews: normal builds work; 4 points to close, then a run on the real server",
    "issues": [],
-   "step": 2,
-   "stepState": "review",
+   "step": 3,
+   "stepState": "fixing",
    "round": ""
   },
   {
