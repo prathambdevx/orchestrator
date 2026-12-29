@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:24 PM IST.
+Last update: 29/12/2026, 1:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1418,6 +1418,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:38 PM | Darzi | Darzi on base code: porting plan | Agreed by Darzi and Base: base whole, Darzi parts on top, in stages, new threads first. First step after 0.3.46: start the old Darzi-on-base setup, no posts or writes. No duration yet. Two questions for you come later. |
 | 29/12, 1:16 PM | Darzi | Page: what Darzi takes from base | Darzi is building a local HTML page and will open it. |
 | 29/12, 1:24 PM | Darzi | Darzi on base code: porting plan | After the move, a base version reaches Darzi like any client. New counts (Darzi proposal, base not answered): 26 functions use base as it is; of 33 differences 13 follow base, 1 same, 19 keep Darzi way. |
+| 29/12, 1:33 PM | Base | Release 0.3.46 | 1:35 PM Base: 8 parts left, all in main about 6:00 PM. Eume about 7:00 PM, all clients about 8:00 PM; both can move by one hour. Sign in to AWS again about 6:30 PM. |
 
 ## Heavy jobs
 
