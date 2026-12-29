@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 4:04 PM IST",
+ "updated": "29/12, 4:06 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 7 parts are left, then one full test run. After it Eume first (about 10:00 PM IST), then all clients (about 11:00 PM). Estimates",
  "stages": [
   "Plan",
@@ -1838,25 +1838,25 @@
    "branch": "no-proposals",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The common fault is fixed. One rare fault is left: a teacher could undo what a developer confirmed; it is being fixed",
-   "stageNote": "The common fault is fixed. One rare fault is left: a teacher could undo what a developer confirmed; it is being fixed",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Safe to merge from the code side; the last full run and runs with the real model go on",
+   "stageNote": "Safe to merge from the code side; the last full run and runs with the real model go on",
    "issues": [
     {
      "n": 800,
      "t": "No proposals to developers",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "sign-off 2: 1 rare harmful, 1 minor"
+    "sign-off 3: 1 rare, into an issue"
    ],
    "confidence": [],
    "step": 0,
    "stepState": "building",
-   "round": "sign-off 2: 1 rare harmful, 1 minor",
-   "etaAt": "2026-12-29T19:15:00+05:30"
+   "round": "sign-off 3: 1 rare, into an issue",
+   "etaAt": "2026-12-29T18:15:00+05:30"
   },
   {
    "id": "pr-facts",
