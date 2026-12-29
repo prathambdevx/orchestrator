@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:23 PM IST.
+Last update: 29/12/2026, 10:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -996,6 +996,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 9:55 PM | Cherry-pick design approved | "ok i approve this deisgn" | Typed in the Orchestrator chat 29/12, about question 362 and issue #821, for Base and Darzi. My reading: it covers the two suggestions named just before (uat PR first for a brand-new change; a prod PR may open before the uat merge when a person asks). It is a yes to build, not to release 0.3.46. |
 | 29/12, 10:01 PM | Message to Janak | "when testing is done and if it passed write a msg tagging janak that its done in ven dor stock channel itself not some thread" | Page message to Eshopbox Inventory, 10:01 PM 29/12 (ref 1a2911f9). Condition: both parts of the second test pass. |
 | 29/12, 10:21 PM | A failed plan: retry and where to post | "it should retry itself if it faild and then update whatver the current status in that ticket thread itself where i clicked on approve" | Typed in the Orchestrator chat 29/12, about 10:20 PM. No request to a developer to press Retry on the board; every update of a ticket with an approval card goes in that card's thread. |
+| 29/12, 10:28 PM | Everything about an approval ticket goes in its thread | "then ask base to build the thread part, any otherm essages for a specific approval ticket should always go in thraad and ofcouse the approval message should itself be also updated" | Typed in the Orchestrator chat 29/12, about 10:25 PM. For Base. The approval card itself also always shows the last true state. A yes to build, not to release. |
 
 Answers I gave (my reading, not his words):
 
@@ -1628,6 +1629,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:21 PM | Darzi | Failed plan: retry by itself | Asked Base if it is built; Darzi retries the one ticket from 10:19 PM and posts the state in the approval thread. No build in Darzi yet (freeze). |
 | 29/12, 10:22 PM | Darzi | Customer email ticket of 10:19 PM | Settled: the store had changed the email in Shopify by hand at 11:00 AM, so there was nothing left to merge. Darzi changed nothing; the state is in the approval card's thread (I read it). Enigma still has the old email. |
 | 29/12, 10:23 PM | Darzi | Customer email ticket of 10:19 PM | Closed on the board (through Pratham's signed-in tab), nothing posted to the store. The old post in #bsc-devs still says press Retry; Darzi edits it only if Pratham asks. Question 366 (old email in Enigma) is open. |
+| 29/12, 10:28 PM | Base | Approval thread and automatic retry | Pratham said to build it. Base finishes its check, opens the issue, then builds; it goes into 0.3.46, new ready time to come. Darzi deletes its 10:19 PM error post in #bsc-devs, as he asked. |
 
 ## Heavy jobs
 
