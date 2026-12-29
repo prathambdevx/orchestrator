@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:09 PM IST.
+Last update: 29/12/2026, 2:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 29/12/2026, 2:09 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
+| 342 | Server for release | Base | May the test server run again until v0.3.46 is out, then stay off? On the Mac the release moves to about 11:30 PM Eume and 12:30 AM all clients. With the server it is about 8:30 PM Eume. Cost about 5 dollars for today (estimate). If you say no, Base still needs it for 10 minutes before the release, because the Linux program must start on Linux once. | Yes, until the release, then off | Base | Release time of v0.3.46 | *Yes, until the release, then off // No, only the 10 minute Linux check // No, not at all |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
