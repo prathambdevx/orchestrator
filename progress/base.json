@@ -2149,8 +2149,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The third check found one design fault; each fault now gets its own record and its own ring, by one table of ten rules",
-   "stageNote": "The third check found one design fault; each fault now gets its own record and its own ring, by one table of ten rules",
+   "note": "Each fault gets its own record and its own ring, by one table of ten rules (work goes on after the Mac restart)",
+   "stageNote": "Each fault gets its own record and its own ring, by one table of ten rules (work goes on after the Mac restart)",
    "issues": [
     {
      "n": 782,
@@ -2162,7 +2162,7 @@
     "check 3: 7 harmful, one cause"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T18:15:00+05:30",
+   "etaAt": "2026-12-29T18:30:00+05:30",
    "round": "check 3: 7 harmful, one cause"
   },
   {
