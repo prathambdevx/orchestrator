@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 10:38 PM IST",
- "release": "v0.3.45 is out. v0.3.46: four parts are left (#820, #821, #825 and #826), then one last full test run. The release waits for your yes on the page",
+ "updated": "29/12, 10:42 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: five parts are left (#820, #821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
   "Build",
@@ -2533,9 +2533,34 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-30T02:40:00+05:30"
+  },
+  {
+   "id": "one-dev-post",
+   "badge": "827",
+   "name": "One ticket has one post in the developers channel",
+   "title": "One ticket has one post in the developers channel (#827)",
+   "branch": "fix/one-dev-post",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "One builder: later news about a ticket goes in the thread of its first post",
+   "stageNote": "One builder: later news about a ticket goes in the thread of its first post",
+   "issues": [
+    {
+     "n": 827,
+     "t": "Hand-off, error, build question and sheet notice in one thread",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-30T02:50:00+05:30"
   }
  ],
- "eta": "Ready for your yes about 3:30 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
+ "eta": "Ready for your yes not before 3:30 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
  "released": [
   {
    "id": "578",
