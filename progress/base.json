@@ -2147,8 +2147,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The check found six cases where the siren is missing or names the wrong thing; two needed a new rule, now decided",
-   "stageNote": "The check found six cases where the siren is missing or names the wrong thing; two needed a new rule, now decided",
+   "note": "The ring rules get a simpler form: one list of sirens on disk and four questions at every check",
+   "stageNote": "The ring rules get a simpler form: one list of sirens on disk and four questions at every check",
    "issues": [
     {
      "n": 782,
@@ -2157,11 +2157,11 @@
     }
    ],
    "reviews": [
-    "check 3: 6 harmful, 3 minor"
+    "check 4: 7 harmful, 1 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T19:45:00+05:30",
-   "round": "check 3: 6 harmful, 3 minor"
+   "etaAt": "2026-12-29T20:30:00+05:30",
+   "round": "check 4: 7 harmful, 1 minor"
   },
   {
    "id": "read-first",
