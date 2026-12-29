@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 1:21 PM IST",
+ "updated": "29/12, 1:23 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1915,31 +1915,31 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "joined proof, then recheck and sign-off",
-   "stageNote": "joined proof, then recheck and sign-off",
+   "state": "review",
+   "note": "Both reviewers check the fixes, then the fresh sign-off",
+   "stageNote": "Both reviewers check the fixes, then the fresh sign-off",
    "issues": [
     {
      "n": 771,
      "t": "Remove the owner: only admins, and the setup person is always one",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 772,
      "t": "One idea: teachers, no settings for messages and documents",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 765,
      "t": "Settings answers: names in the refusal, no \"a new entry\"",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T14:30:00+05:30"
+   "etaAt": "2026-12-29T15:30:00+05:30"
   },
   {
    "id": "auto-gaps",
