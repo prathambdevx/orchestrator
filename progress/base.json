@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 4:57 PM IST",
+ "updated": "29/12, 5:04 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 6 parts are left, then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
  "stages": [
   "Plan",
@@ -1838,15 +1838,15 @@
    "branch": "no-proposals",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "One gap found at the end: the board page must hide stored passwords as a Slack post does",
-   "stageNote": "One gap found at the end: the board page must hide stored passwords as a Slack post does",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The last review says safe to merge; one small repair for a password that is cut in half, then the join with main",
+   "stageNote": "The last review says safe to merge; one small repair for a password that is cut in half, then the join with main",
    "issues": [
     {
      "n": 800,
      "t": "No proposals to developers",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -1856,7 +1856,7 @@
    "step": 0,
    "stepState": "building",
    "round": "sign-off 3: 1 rare, into an issue",
-   "etaAt": "2026-12-29T18:45:00+05:30"
+   "etaAt": "2026-12-29T18:30:00+05:30"
   },
   {
    "id": "pr-facts",
