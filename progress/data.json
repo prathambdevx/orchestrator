@@ -1425,15 +1425,15 @@
    "name": "A store message at the last second stops the run",
    "branch": "fix/last-look",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built and tested; the Opus review runs",
-   "stageNote": "Built and tested; the Opus review runs",
+   "note": "1 must-fix, 6 small; the helper fixes them",
+   "stageNote": "1 must-fix, 6 small; the helper fixes them",
    "issues": [
     {
      "n": 767,
      "t": "A store message at the last second stops the run",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/767"
     }
