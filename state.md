@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:36 PM IST.
+Last update: 29/12/2026, 8:38 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -64,6 +64,9 @@ Last update: 29/12/2026, 8:36 PM IST.
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 355 | UPI paid, draft bill | Darzi | Not urgent. When a customer already paid by UPI but the bill is still a draft, what should Darzi do? Today it tells the store to close the bill in cash, and then changes it to UPI after a developer's approval. It did that for Inorbit Hyderabad on 28 Dec. Mittal wrote to that store today at 11:10 AM: we will not accept such request, why order was not actually punched? With Ask Mittal first, Darzi asks the store why the bill was not punched, tags Mittal, and changes nothing before Mittal's yes. Thread: https://bombayshirts.slack.com/archives/C0CAY8EDGNS/p1798458549177979 | Ask Mittal first | Darzi | Darzi's answer to the next such request | *Ask Mittal first // Keep it as it is // Refuse such requests |
 | 356 | Test in vendor-stock | Inventory | May Inventory post this test in #vendor-stock from your profile? draft 67 It goes in one new thread, tags only Darzi, and writes nothing in Janak's thread. It changes staging (UAT) only: LL1202 and LL1206 go on hold there and stay on hold. The approve is sent only if Darzi's list holds exactly these two. After the third release it tests the version that Janak will use next. | Yes, after the third release is live | Eshopbox Inventory | The live check of Darzi's new vendor stock posts | *Yes, after the third release is live // Yes, now // No test in the channel |
+| 357 | Live server check | Darzi | May Darzi run the check for its second release on Darzi's live server? It reads a copy of the tickets, changes nothing live, and deletes the copy afterwards. The second release waits only for this, and the third and fourth come after it. | Yes, run it | Darzi | Darzi's second, third and fourth releases, with Janak's fixes | *Yes, run it // No |
+| 358 | Freeze Darzi | Darzi | Freeze Darzi after the work already in progress, and put everything new into Base? Darzi then changes only if it writes wrong data, tells a store something untrue, leaks private data or stops working. The releases in progress still go out, with the vendor plan. Three items wait for the move to Base: you as admin instead of developer, work from GitHub issues, and reading email from any channel. The move starts the day after 0.3.46 is out, and Darzi expects it to take weeks. | Yes, freeze | Darzi | Darzi's work after tonight | *Yes, freeze // No, keep building in Darzi |
+| 359 | PR reading in Darzi | Darzi | May Darzi switch PR reading on by itself, once its last review passes? Developers can then ask about any PR in our repos, and the answers only explain, they change nothing. It is off now because the checks found faults: one was that an answer could show a password. It is not in tonight's third release. | Yes, after the review passes | Darzi | Darzi's answers about pull requests | *Yes, after the review passes // Ask me again then // Keep it off |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1561,6 +1564,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:22 PM | Inventory | Vendor stock UAT test | Stopped before the first post: a Nandlal test would post in Janak's open thread. New test uses R.P.Enterprises, which has no pending list. Waits for Pratham. |
 | 29/12, 8:36 PM | Inventory | Vendor design, simpler | Signed off at 92541aba (606 vendor stock tests pass, old vs new no differences, 3 replays of the real files the same). Handed to Darzi as its fourth release, after the third. Not verified: real Slack and Enigma, and the server's PDF tool version. Then the UAT test (356) and the final message draft for Janak. |
 | 29/12, 8:36 PM | Base | Release 0.3.46 | Only #782 is left, two small faults being fixed. Early full test run: 27,284 pass, nothing unexpected failed. Estimates: #782 in main 9:45 PM, Eume 10:45 PM, all clients 11:45 PM. Signature made; no AWS sign-in needed. |
+| 29/12, 8:38 PM | Darzi | Darzi releases | Second waits for Pratham's yes to one check on Darzi's live server. Third about 11:00 PM, no new test failures so far, two PR thread builds left. Fourth (vendor plan): colour reader tests pass with the server's PDF tool version. |
 
 ## Heavy jobs
 
