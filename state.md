@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 4:50 PM IST.
+Last update: 29/12/2026, 4:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1492,6 +1492,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:49 PM | Inventory | Final message to Janak | No reply to Janak until everything he asked for is done; then one final message, shown to Pratham first. (Withdrawn: question 345.) |
 | 29/12, 4:50 PM | Darzi | 6+1 answer for Jinang | He clicked Yes, post it on the page about 5 PM; the answer went to the Darzi window. Darzi posts it. |
 | 29/12, 4:50 PM | Inventory | Vendor report design | Plan and rule questions due about 6:15 PM, then one architect review, then Pratham sees it before the build. Darzi reply replay due about 5:45 PM. 7 asks from Janak tracked: 1 live on UAT, 4 built, 2 in design. |
+| 29/12, 4:55 PM | Inventory | Template dropdown fix | Passed in Google Sheets .XLSX mode, the way Janak works: 42, 63 and True accepted; the old format gives his exact error. Screenshots on the Desktop. Not tested: a mouse pick and Excel desktop. |
 
 ## Heavy jobs
 
