@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 4:58 PM IST.
+Last update: 29/12/2026, 5:02 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1494,6 +1494,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:50 PM | Inventory | Vendor report design | Plan and rule questions due about 6:15 PM, then one architect review, then Pratham sees it before the build. Darzi reply replay due about 5:45 PM. 7 asks from Janak tracked: 1 live on UAT, 4 built, 2 in design. |
 | 29/12, 4:55 PM | Inventory | Template dropdown fix | Passed in Google Sheets .XLSX mode, the way Janak works: 42, 63 and True accepted; the old format gives his exact error. Screenshots on the Desktop. Not tested: a mouse pick and Excel desktop. |
 | 29/12, 4:58 PM | Inventory | Janak fixes, replay | 12 of 12 real and Hinglish messages understood right in the live-model replay (nothing posted). Before sign-off: no repeated list when nothing changes, one code format, real UAT code match. Ready about 7:30 PM, then the Darzi release yes. |
+| 29/12, 5:02 PM | Inventory | Vendor report design | Plan v1 ready: one saved profile per vendor, same steps for every report, 6 slices, about 32 h by Inventory estimate. Architect review runs; then one build question for Pratham. No build before his yes. |
 
 ## Heavy jobs
 
