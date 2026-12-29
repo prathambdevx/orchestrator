@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 11:35 AM IST",
+ "updated": "29/12, 11:47 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1800,6 +1800,32 @@
    "stepState": "building",
    "round": "",
    "etaAt": "2026-12-29T15:15:00+05:30"
+  },
+  {
+   "id": "work-elsewhere",
+   "badge": "796",
+   "name": "The agent knows work done in other threads and by people (#796)",
+   "title": "The agent knows work done in other threads and by people (#796)",
+   "branch": "work-elsewhere",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "part 2 is being built; part 1 comes from Darzi",
+   "stageNote": "part 2 is being built; part 1 comes from Darzi",
+   "issues": [
+    {
+     "n": 796,
+     "t": "No second build offer, true state for the store",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 0,
+   "stepState": "building",
+   "round": "",
+   "etaAt": "2026-12-29T17:00:00+05:30"
   },
   {
    "id": "pr-facts",
