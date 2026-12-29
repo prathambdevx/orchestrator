@@ -1834,22 +1834,24 @@
    "branch": "no-proposals",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "being built: silent learning first, the take-out button second",
-   "stageNote": "being built: silent learning first, the take-out button second",
+   "stage": "Review",
+   "state": "review",
+   "note": "Code and security review; five more posts and the model proof still in work",
+   "stageNote": "Code and security review; five more posts and the model proof still in work",
    "issues": [
     {
      "n": 800,
      "t": "No proposals to developers",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
    "step": 0,
    "stepState": "building",
-   "round": "",
+   "round": "1",
    "etaAt": "2026-12-29T17:00:00+05:30"
   },
   {
