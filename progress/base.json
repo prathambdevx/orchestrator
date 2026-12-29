@@ -1916,8 +1916,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Both reviewers check the fixes, then the fresh sign-off",
-   "stageNote": "Both reviewers check the fixes, then the fresh sign-off",
+   "note": "Security check clean; the code reviewer checks the fixes, then the fresh sign-off",
+   "stageNote": "Security check clean; the code reviewer checks the fixes, then the fresh sign-off",
    "issues": [
     {
      "n": 771,
@@ -1935,11 +1935,14 @@
      "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "security: 0 harmful, 4 minor"
+   ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T15:30:00+05:30"
+   "etaAt": "2026-12-29T15:30:00+05:30",
+   "round": "security: 0 harmful, 4 minor"
   },
   {
    "id": "auto-gaps",
