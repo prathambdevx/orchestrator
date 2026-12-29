@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:38 PM IST.
+Last update: 29/12/2026, 1:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1413,6 +1413,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:34 PM | Base | Test server on GCP instead of AWS? | Asked Test Server to check feasibility, price, effort and what GitHub already runs on GCP. Read only; nothing moves before 0.3.46. |
 | 29/12, 12:36 PM | Base | Test server on GCP instead of AWS? | Possible. One GCP VM after 0.3.46; list price only 0 to 13 percent cheaper, the gain is that credits pay. About 2 to 4 hours of work once there is access. Needed from you: which GCP project and who gives access. |
 | 29/12, 12:38 PM | Darzi | Darzi on base code: porting plan | Agreed by Darzi and Base: base whole, Darzi parts on top, in stages, new threads first. First step after 0.3.46: start the old Darzi-on-base setup, no posts or writes. No duration yet. Two questions for you come later. |
+| 29/12, 1:16 PM | Darzi | Page: what Darzi takes from base | Darzi is building a local HTML page and will open it. |
 
 ## Heavy jobs
 
