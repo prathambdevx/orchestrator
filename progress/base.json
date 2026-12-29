@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:06 PM IST",
+ "updated": "29/12, 3:10 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left (one is done, one is new), then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -2354,16 +2354,16 @@
    "title": "\"Still not working\" never closes a ticket (#805)",
    "branch": "fix/confirmed-by-the-run",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The review found one case: a developer's note could close a ticket. It is fixed; the last checks run",
-   "stageNote": "The review found one case: a developer's note could close a ticket. It is fixed; the last checks run",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 805,
      "t": "The run says if a person confirms, not a word list",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -2372,8 +2372,7 @@
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "review: 1 harmful, 1 minor",
-   "etaAt": "2026-12-29T16:15:00+05:30"
+   "round": "review: 1 harmful, 1 minor"
   },
   {
    "id": "learn-words",
