@@ -354,6 +354,77 @@ class ClosedWindow(unittest.TestCase):
         code, text = board.message({"to": "Base", "text": "do this"})
         self.assertEqual((code, self.opened, self.sent[0][0]), (200, [("open", "Base")], "/dev/ttys6"), text)
 
+    def orchestrator_closed(self, ids=("id-Orch",)):
+        meta = os.path.join(TMP, "meta.json")
+        with open(meta, "w") as f:
+            json.dump({i: {"name": "Orchestrator"} for i in ids}, f)
+        old, board.windows.META = board.windows.META, meta
+        self.addCleanup(setattr, board.windows, "META", old)
+
+        def act(do, name):
+            self.opened.append((do, name))
+            self.base = {"id-Orch": {"pid": 7, "status": "idle", "sessionId": "id-Orch", "cwd": board.REPO}}
+            return True, "opened"
+        board.windows.act = act
+        board.deliver = lambda tty, text: (self.sent.append((tty, text)), write("id-Orch", typed(text)))
+
+    def test_orchestrator_opens_then_sends(self):
+        self.orchestrator_closed()
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, self.opened, [t for t, _ in self.sent]), (200, [("open", "Orchestrator")], ["/dev/ttys7"]), text)
+
+    def test_open_orchestrator_is_not_opened_again(self):
+        self.orchestrator_closed()
+        board.windows.act("open", "Orchestrator")
+        self.opened.clear()
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, self.opened, len(self.sent)), (200, [], 1), text)
+
+    def test_two_orchestrators_open_nothing(self):
+        self.orchestrator_closed()
+        self.base = {i: {"pid": 7, "status": "idle", "sessionId": i, "cwd": board.REPO} for i in ("a", "b")}
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, self.opened, self.sent), (409, [], []), text)
+
+    def test_another_session_in_the_folder_gets_nothing(self):
+        self.orchestrator_closed()
+        self.base = {"other": {"pid": 8, "status": "idle", "sessionId": "other", "cwd": board.REPO}}
+        code, text = board.message({"to": "Orchestrator", "text": "yes, do it"})
+        self.assertEqual((code, self.opened, self.sent), (409, [], []), text)
+
+    def test_open_orchestrator_gets_it_beside_another_session(self):
+        self.orchestrator_closed()
+        self.base = {i: {"pid": n, "status": "idle", "sessionId": i, "cwd": board.REPO} for i, n in (("other", 8), ("id-Orch", 7))}
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, [t for t, _ in self.sent]), (200, ["/dev/ttys7"]), text)
+
+    def test_two_sessions_with_the_name_say_why(self):
+        self.orchestrator_closed(("a", "b"))
+        board.windows.act = self.act
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, self.sent), (409, []))
+        self.assertIn("no single session named Orchestrator", text)
+        self.assertFalse(next(r for r in board.sessions() if r["name"] == "Orchestrator")["live"])
+
+    def test_dialog_after_opening_gets_no_text(self):
+        self.orchestrator_closed()
+        opening = board.windows.act
+
+        def act(do, name):
+            done = opening(do, name)
+            self.base["id-Orch"]["status"] = "waiting"
+            return done
+        board.windows.act, wait, board.OPEN_WAIT = act, board.OPEN_WAIT, 0.2
+        self.addCleanup(setattr, board, "OPEN_WAIT", wait)
+        code, text = board.message({"to": "Orchestrator", "text": "do this"})
+        self.assertEqual((code, self.sent), (409, []))
+        self.assertIn("dialog open", text)
+
+    def test_closed_orchestrator_stays_on_the_page(self):
+        self.orchestrator_closed()
+        row = next(r for r in board.sessions() if r["name"] == "Orchestrator")
+        self.assertFalse(row["live"])
+
     def test_short_name_opens_the_team_session(self):
         board.windows.act = lambda do, name: (self.opened.append((do, name)), (False, "no"))[1]
         running = board.common.live_sessions

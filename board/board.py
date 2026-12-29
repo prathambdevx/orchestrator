@@ -145,9 +145,10 @@ def sessions():
     procs = common.processes()
     kids = common.children(procs)
     live, dead, _ = common.live_sessions(procs)
-    me = next((d for d in live.values() if os.path.realpath(d.get("cwd") or "/") == os.path.realpath(REPO)), None)
+    me = windows.boss_live(live)[0]
+    boss = me["sessionId"] if me else windows.boss() or ""
     out = []
-    for s in common.config()["sessions"] + ([{"name": "Orchestrator", "sessionId": me["sessionId"]}] if me else []):
+    for s in common.config()["sessions"] + [{"name": "Orchestrator", "sessionId": boss}]:
         d = live.get(s["sessionId"])
         row = {"name": s["name"], "owns": s.get("owns", ""), "live": bool(d), "why": dead.get(s["sessionId"], ""), "summary": summary(s["name"]),
                "progress": "/loop/" + urllib.parse.quote(s["name"]) if progress(s["name"]) else "",
@@ -367,10 +368,9 @@ def terminal(to):
     """((terminal, session id), None) of a live session that can take text now, or (None, why not)."""
     procs = common.processes()
     live, _, _ = common.live_sessions(procs)
-    mine = [x for x in live.values() if os.path.realpath(x.get("cwd") or "/") == os.path.realpath(REPO)]
-    if to == "Orchestrator" and len(mine) > 1:
-        return None, "Two sessions run in the orchestrator folder. Close one first."
-    d = live.get(session_id(to)) if to != "Orchestrator" else (mine or [None])[0]
+    d, unclear = windows.boss_live(live) if to == "Orchestrator" else (live.get(session_id(to)), "")
+    if unclear:
+        return None, unclear
     if not d:
         return None, f"The {to} session is not running"
     if d.get("status") not in ("busy", "idle", "shell"):
@@ -387,7 +387,7 @@ READY_AFTER, OPEN_WAIT = 10, 90  # a resumed window must stay idle this long bef
 def reach(to):
     """terminal(to), after opening the window of a session that is not running."""
     place, problem = terminal(to)
-    if to == "Orchestrator" or problem != f"The {to} session is not running":
+    if problem != f"The {to} session is not running":
         return place, problem
     ok, why = windows.act("open", NAMES.get(to, to))
     if not ok:
@@ -395,7 +395,7 @@ def reach(to):
     end, since = time.time() + OPEN_WAIT, None
     while time.time() < end:
         place, problem = terminal(to)
-        d = common.live_sessions(common.processes())[0].get(session_id(to)) or {}
+        d = common.live_sessions(common.processes())[0].get(place[1]) or {} if place else {}
         since = (since or time.time()) if place and d.get("status") == "idle" else None
         if since and time.time() - since >= READY_AFTER:
             return place, None

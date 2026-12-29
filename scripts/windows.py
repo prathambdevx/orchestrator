@@ -43,6 +43,25 @@ def outside(live):
     return [{"name": n, "sessionId": i} for n, i in sorted(found.items()) if i not in mine and n != "Orchestrator"]
 
 
+def boss():
+    """The Orchestrator's session id by its name in the session manager, or None if there is not exactly one."""
+    ids = [sid for sid, v in read(META).items() if isinstance(v, dict) and (v.get("name") or "").strip() == "Orchestrator"]
+    return ids[0] if len(ids) == 1 else None
+
+
+def boss_live(live):
+    """(running Orchestrator or None, why it is unclear or ""). Another session in its folder is never taken for it."""
+    sid = boss()
+    if sid in live:
+        return live[sid], ""
+    here = [d for d in live.values() if os.path.realpath(d.get("cwd") or "/") == os.path.realpath(ROOT)]
+    if not here:
+        return None, ""
+    if sid or len(here) > 1:
+        return None, "Another session runs in the orchestrator folder. Close it first."
+    return here[0], ""
+
+
 def remember(do, name, sid):
     kept = read(CLOSED)
     if do == "close":
@@ -79,7 +98,9 @@ def act(do, name):
     if do == "show":
         running = common.live_sessions(common.processes())[0]
         if name == "Orchestrator":
-            me = next((d for d in running.values() if os.path.realpath(d.get("cwd") or "/") == os.path.realpath(ROOT)), None)
+            me, unclear = boss_live(running)
+            if unclear:
+                return False, unclear
         else:
             s = next((s for s in common.config()["sessions"] + outside(running) if s["name"] == name), None)
             if not s:
@@ -93,7 +114,12 @@ def act(do, name):
     running = common.live_sessions(common.processes())[0]
     team = common.config()["sessions"]
     s = next((s for s in team + outside(running) if s["name"] == name), None)
-    if not s or name == "Orchestrator":
+    if name == "Orchestrator" and do == "open":
+        sid = boss()
+        if not sid:
+            return False, "The session manager has no single session named Orchestrator"
+        s = {"name": name, "sessionId": sid}
+    if not s or (name == "Orchestrator" and do == "close"):
         return False, f"{name} is not a session that can be {'opened' if do == 'open' else 'closed'} here"
     live = running.get(s["sessionId"])
     why = refusal(do, live)
@@ -108,7 +134,7 @@ def act(do, name):
         return False, f"{name}: the session manager did not do it ({type(e).__name__})"
     if not reply.get("ok"):
         return False, f"{name}: the session manager did not do it"
-    if s not in team:
+    if s not in team and name != "Orchestrator":
         remember(do, name, s["sessionId"])
     return True, f"{name}: window {'opened' if do == 'open' else 'closed'}"
 

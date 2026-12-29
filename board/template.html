@@ -325,7 +325,7 @@ function content(key) {
       (s.progress ? `<a class="plink" href="${esc(s.progress)}" target="_blank" rel="noopener">${ICON.build}<span>Loop progress</span><em>Open ↗</em></a>` : "") + files(s) +
       s.summary.filter((x) => !/^Waits for Pratham/.test(x.k)).map((x) => field(esc(plain(x.k)), x.v)).join("") +
       (mine.length ? `<p class="lbl">Waits for you</p>${mine.map((q) => row("q:" + q["#"], q["#"], q["Short name"] || plain(q["Question"]).slice(0, 60), urgent(q) ? "Urgent" : "Open", urgent(q) ? "r" : "a")).join("")}` : "") +
-      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}`, foot: s.live || s.name !== "Orchestrator" ? reply("s:" + s.name, s.live ? "Message " + s.name : "Message " + s.name + " (its window opens first)", s.name) : "" };
+      `<p class="lbl">Now</p>${facts.filter((f) => f[1]).map(([a, b]) => `<div class="chg"><span>${a}</span><span class="ba">${esc(b)}</span></div>`).join("")}`, foot: reply("s:" + s.name, s.live ? "Message " + s.name : "Message " + s.name + " (its window opens first)", s.name) };
   }
   if (k === "q") {
     const q = D.questions.find((x) => x["#"] === id); if (!q) return null;
@@ -437,7 +437,7 @@ async function sendAnswer(id, text, yes) {
   if (sending) return toast("Still sending the last one. A closed window takes up to two minutes.");
   if (!asked || asked.id !== id || Date.now() < holdUntil) return;
   const from = openKey;
-  const closed = D.sessions.some((s) => s.name === asked.to && s.name !== "Orchestrator" && !s.live);
+  const closed = D.sessions.some((s) => s.name === asked.to && !s.live);
   toast(closed ? "That window is closed. It is opened first, which takes up to two minutes." : "Sending…", 120000);
   if (!text.trim() && !pics().length) return $("say").focus({ preventScroll: true });
   sending = true; $("panel").querySelectorAll(".dfoot button,.dfoot textarea").forEach((b) => (b.disabled = true));
