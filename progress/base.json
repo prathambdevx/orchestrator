@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 5:31 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 6 parts are left, then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
+ "updated": "29/12, 5:32 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: 5 parts are left, then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
