@@ -1635,6 +1635,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:41 PM | Base | Pull request messages stay in the thread of the yes | Issue #826, being built for 0.3.46: https://github.com/devx-commerce/companyOS-base/issues/826 . Ready for Pratham's yes at about 3:30 AM IST on 30/12 (Base's estimate). |
 | 29/12, 10:41 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Eshopbox prepares it, reads only. The ticket is the Orchestrator's guess (thread of 8:19 PM in #technology-questions), because the screenshot showed another thread. One question for Pratham's yes follows, then the writes and the reply in the thread. |
 | 29/12, 10:42 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Pratham wants proof first that RTW is right for these T-shirts. Eshopbox checks the product, past orders, who set the type, the risk, and if the type is really why the lines are stuck. Then the write plan and one question for Pratham's yes. |
+| 29/12, 10:42 PM | Base | One thread is one conversation: other places | Base found 7 more places, by reading the code: https://github.com/devx-commerce/companyOS-base/issues/827 . Three common ones are being built for 0.3.46 (tickets without an approval card, fixes built without a yes, a sheet that waits for approval); four rare ones come later. 0.3.46 is ready not before 3:30 AM IST on 30/12; the real time comes when the four builders report. |
 
 ## Heavy jobs
 
