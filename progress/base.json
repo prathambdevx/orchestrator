@@ -444,9 +444,9 @@
    "name": "\"Build this\" in a thread",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "stageNote": "Words slice of the admin change: before answers are being collected",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "in main",
    "issues": [
     {
      "n": "new",
@@ -461,12 +461,12 @@
    "reviews": [
     "Passed"
    ],
-   "state": "building",
-   "note": "Words slice of the admin change: before answers are being collected",
+   "state": "merged",
+   "note": "in main",
    "round": "Passed",
    "title": "\"Build this\" in a thread",
-   "step": 1,
-   "stepState": "building"
+   "step": 4,
+   "stepState": "merged"
   },
   {
    "id": "test-full-command",
@@ -1838,8 +1838,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "code of both parts is done; reviews start",
-   "stageNote": "code of both parts is done; reviews start",
+   "note": "fixes of both reviews are done; joining and testing, ready about 10:30 AM IST (estimate)",
+   "stageNote": "fixes of both reviews are done; joining and testing, ready about 10:30 AM IST (estimate)",
    "issues": [
     {
      "n": 771,
@@ -1861,7 +1861,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T09:30:00+05:30"
+   "etaAt": "2026-12-29T10:30:00+05:30"
   },
   {
    "id": "auto-gaps",
