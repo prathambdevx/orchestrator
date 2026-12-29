@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:07 AM IST.
+Last update: 29/12/2026, 11:33 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1398,6 +1398,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:34 AM | Base | Mac ran low on memory about 6:30 AM | Page server and watchers were stopped and restarted. Eshopbox ELK tunnel stopped, not restarted. Base told to run one local test at a time. |
 | 29/12, 8:16 AM | Base | Release 0.3.46 | Now about 3 to 4 PM IST (Base estimate, was noon): two parts got a safer design. Nothing is dropped. Needs your two AWS sign-ins: test server ends 10:16 AM, DevX about 11:18 AM. |
 | 29/12, 11:07 AM | Base | Sessions after the weekly limit | 11:08 AM: both AWS sign-ins done. Eshopbox, Inventory and Agents - Client replied. Base, its four helpers, Darzi and Test Server have a dialog open and have not read the message: press Esc in those 7 windows, or tell the Orchestrator to restart them. |
+| 29/12, 11:33 AM | Base | Release 0.3.46 | 11:40 AM Base estimate: Eume about 5:30 PM IST, all clients about 6:30 PM if Eume is healthy. Test server sign-in ends about 7:05 PM. For you, no hurry: how the agent answers before and after no owner, in companyOS-base .claude/loops/no-owner-voice/before-after-0516.md. |
 
 ## Heavy jobs
 
