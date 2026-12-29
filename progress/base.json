@@ -2035,20 +2035,20 @@
    "branch": "fix/post-list",
    "level": "L2",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "checks every post in the list against the code that sends it",
-   "stageNote": "checks every post in the list against the code that sends it",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "works also with older settings files",
+   "stageNote": "works also with older settings files",
    "issues": [
     {
      "n": 780,
      "t": "The list of regular posts names posts that can never go out",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T05:30:00+05:30",
+   "etaAt": "2026-12-29T07:15:00+05:30",
    "round": ""
   },
   {
