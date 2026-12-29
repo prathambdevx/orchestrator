@@ -2518,25 +2518,25 @@
    "branch": "fix/yes-thread",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last rare points from the check are being fixed",
-   "stageNote": "Last rare points from the check are being fixed",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "One fresh sign-off reads the joined code; all checks run",
+   "stageNote": "One fresh sign-off reads the joined code; all checks run",
    "issues": [
     {
      "n": 826,
      "t": "UAT and production pull requests, stops and live in the thread of the yes",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "2"
+    "1"
    ],
    "confidence": [],
-   "step": 2,
-   "stepState": "fixing",
-   "etaAt": "2026-12-30T05:45:00+05:30",
-   "round": "2"
+   "step": 1,
+   "stepState": "signoff",
+   "etaAt": "2026-12-30T06:15:00+05:30",
+   "round": "1"
   },
   {
    "id": "one-dev-post",
