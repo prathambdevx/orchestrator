@@ -1349,15 +1349,15 @@
    "name": "Knows its own PRs and the staging code before it offers a build",
    "branch": "feat/existing-fix",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "The review found 10 harmful cases; the part is cut to its core and fixed",
-   "stageNote": "The review found 10 harmful cases; the part is cut to its core and fixed",
+   "note": "All 10 points fixed; the reviewer checks them",
+   "stageNote": "All 10 points fixed; the reviewer checks them",
    "issues": [
     {
      "n": 796,
      "t": "Knows its own PRs and the staging code before it offers a build",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/796"
     }
