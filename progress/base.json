@@ -2546,25 +2546,25 @@
    "branch": "fix/one-dev-post",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last rare points from the check are being fixed",
-   "stageNote": "Last rare points from the check are being fixed",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "One fresh sign-off reads the joined code; all checks run",
+   "stageNote": "One fresh sign-off reads the joined code; all checks run",
    "issues": [
     {
      "n": 827,
      "t": "Hand-off, error, build question and sheet notice in one thread",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "2"
+    "1"
    ],
    "confidence": [],
-   "step": 2,
-   "stepState": "fixing",
-   "etaAt": "2026-12-30T05:45:00+05:30",
-   "round": "2"
+   "step": 1,
+   "stepState": "signoff",
+   "etaAt": "2026-12-30T06:15:00+05:30",
+   "round": "1"
   }
  ],
  "eta": "Ready for your yes at about 7:00 AM (estimate), if you sign in to AWS by about 6:00 AM. After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
