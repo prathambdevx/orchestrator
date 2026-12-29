@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 1:18 PM IST.
+Last update: 29/12/2026, 1:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -866,6 +866,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 12:24 PM | Helper sessions | "One helper per product with up to 4 agents, only when the main session is full. Ask before closing a finished helper window." | 29/12, said yes to the proposal |
 | 29/12, 12:25 PM | Helper size and reviews | "His words: you have to decide the ideal strategy. Chosen: one helper per product, up to 8 agents, at most 4 building; no separate reviewer session." | 29/12, Orchestrator choice at his request |
 | 29/12, 1:18 PM | Base changes always reach Darzi | "Base tells Darzi every change it makes so Darzi ports it and loses no work. Applies from now and after the porting." | 29/12, sent to Base and Darzi |
+| 29/12, 1:22 PM | Darzi follows base | "Darzi should behave like base apart from our custom logic; the two sessions decide the details. A base upgrade should reach Darzi by itself." | 29/12, sent to Darzi and Base |
 
 Answers I gave (my reading, not his words):
 
