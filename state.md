@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 9:55 PM IST.
+Last update: 29/12/2026, 9:56 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1617,6 +1617,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:49 PM | Darzi | Darzi releases | Fourth live since 9:47 PM (9c2ff053, Darzi's report): the vendor plan and the wording fix. Restarts are held for Inventory's second test. Cherry-pick on request: built, 13 faults from the first review being fixed; needs a second check, a sign-off and the answer to question 362, so probably after the 11:00 PM exam. PR reading stays off. |
 | 29/12, 9:49 PM | Inventory | Vendor design, simpler | Live in Darzi since 9:47 PM. Second staging test now: a colour PDF (list only, no approve) and a metres file, in the same test thread. Then the final message draft for Janak. |
 | 29/12, 9:55 PM | Base | Prod cherry-pick on request | Pratham approved the design (#821) in the Orchestrator chat, right after the issue was opened. Base builds now, about 3 hours; it goes into 0.3.46, which is then ready for the release yes at about 1:30 AM (estimate). Not a yes to release. (Withdrawn: question 362.) |
+| 29/12, 9:56 PM | Base | Release 0.3.46 | On hold for Pratham's yes. #821 (cherry-pick) is being built since about 10 PM by two builders; built about 11 PM, reviewed about 12:45 AM, then the last full test run. #820: two of three parts reviewed, the third being built. Ready for the release question at about 1:45 AM (Base's estimate). |
 
 ## Heavy jobs
 
