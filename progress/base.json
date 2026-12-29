@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "29/12, 2:49 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
+ "release": "v0.3.45 is out. v0.3.46: 9 parts are left (one is done, one is new), then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -2374,6 +2374,36 @@
    "stepState": "building",
    "round": "review runs",
    "etaAt": "2026-12-29T16:45:00+05:30"
+  },
+  {
+   "id": "learn-words",
+   "badge": "798",
+   "name": "An edited lesson counts with its new words",
+   "title": "An edited lesson counts with its new words, and a refusal gives its true reason (#798, #799)",
+   "branch": "feat/learn-words",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Ported from Darzi, where it is signed off; being built now",
+   "stageNote": "Ported from Darzi, where it is signed off; being built now",
+   "issues": [
+    {
+     "n": 798,
+     "t": "An edited lesson is saved with its new words",
+     "s": "building"
+    },
+    {
+     "n": 799,
+     "t": "After a refusal the agent gives the true reason",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2026-12-29T18:30:00+05:30",
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "All parts in main about 8:15 PM, then a full test run of about 35 minutes (estimates)",
