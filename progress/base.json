@@ -2231,14 +2231,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "The check found three points, one could stop the server; they are being fixed",
-   "stageNote": "The check found three points, one could stop the server; they are being fixed",
+   "state": "review",
+   "note": "The three faults are fixed; the security reviewer checks them, then one fresh last review",
+   "stageNote": "The three faults are fixed; the security reviewer checks them, then one fresh last review",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
