@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:26 PM IST",
+ "updated": "29/12, 2:27 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run on the Mac. After it Eume first (about 11:30 PM IST), then all clients (about 12:30 AM). Estimates",
  "stages": [
   "Plan",
@@ -2232,22 +2232,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built, also for direct messages; security review runs, then sign-off",
-   "stageNote": "Built, also for direct messages; security review runs, then sign-off",
+   "state": "fixing",
+   "note": "Five security points are being fixed, one of them common: a normal \"Email:\" line got a wrong answer",
+   "stageNote": "Five security points are being fixed, one of them common: a normal \"Email:\" line got a wrong answer",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "security review runs"
+    "security review: 5 harmful, 2 minor"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T20:30:00+05:30",
-   "round": "security review runs"
+   "round": "security review: 5 harmful, 2 minor"
   },
   {
    "id": "edited-message",
