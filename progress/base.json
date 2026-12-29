@@ -2084,8 +2084,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "one last point",
-   "stageNote": "one last point",
+   "note": "last points",
+   "stageNote": "last points",
    "issues": [
     {
      "n": 756,
@@ -2102,7 +2102,7 @@
     "round 1: 3 harmful, 5 minor, all fixed"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T08:30:00+05:30",
+   "etaAt": "2026-12-29T09:15:00+05:30",
    "round": "round 1: 3 harmful, 5 minor, all fixed"
   },
   {
