@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 12:23 PM IST",
+ "updated": "29/12, 12:24 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1947,20 +1947,20 @@
    "branch": "feat/auto-primitives",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "closing the private channel leak, then a short check",
-   "stageNote": "closing the private channel leak, then a short check",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The sign-off reviewer checks the last fixes",
+   "stageNote": "The sign-off reviewer checks the last fixes",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "fixing"
+     "s": "signoff"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -1969,7 +1969,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T13:15:00+05:30",
+   "etaAt": "2026-12-29T13:30:00+05:30",
    "round": "sign-off: 3 harmful, 7 minor"
   },
   {
