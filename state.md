@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 4:49 PM IST.
+Last update: 29/12/2026, 4:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,7 +63,6 @@ Last update: 29/12/2026, 4:49 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
-| 346 | 6+1 answer to Jinang | Darzi | May Darzi post this answer in Jinang's 6+1 thread in #pos-darzi-devs? draft 64. Checked in the POS prod code and Shopify; no real bill was tested. Thread: https://bombayshirts.slack.com/archives/C0CT9U5LG4A/p1798539794964689 | Yes, post it | Darzi | Answer to Jinang | *Yes, post it // No // Change it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -930,6 +929,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:28 PM | Server for release (question 342) | "I choose: Yes, until the release, then off" | His answer on the page, sent to Base |
 | 29/12, 4:48 PM | Vendor report design | "bascilly ask inventory session to not make specific solution to those msgs as well but overall design of your inventory automation so it can be automated nad handled by darzi" | Page message, 29/12 4:47 PM. Inventory designs saved profiles per vendor; no per-vendor code. |
 | 29/12, 4:49 PM | One final message to Janak | "we wills end a final message to janak after eveyrhign he has asked for is done" | Typed to the Orchestrator, 29/12 about 5 PM. No interim replies; open rule questions go to Pratham, not to Janak. |
+| 29/12, 4:49 PM | 6+1 answer to Jinang (question 346) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1490,6 +1490,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:48 PM | Darzi | 6+1 answer for Jinang | Draft ready, waits for his yes. All Darzi agents run again since 4:46 PM. |
 | 29/12, 4:49 PM | Base | Release v0.3.46 times | All agents run again. Estimates: all parts in main about 8:45 PM, Eume about 10:15 PM, all clients about 11:15 PM. #796 has 4 faults in repair and is the most likely to move the time. |
 | 29/12, 4:49 PM | Inventory | Final message to Janak | No reply to Janak until everything he asked for is done; then one final message, shown to Pratham first. (Withdrawn: question 345.) |
+| 29/12, 4:50 PM | Darzi | 6+1 answer for Jinang | He clicked Yes, post it on the page about 5 PM; the answer went to the Darzi window. Darzi posts it. |
 
 ## Heavy jobs
 
