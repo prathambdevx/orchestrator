@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:13 PM IST.
+Last update: 29/12/2026, 10:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -994,6 +994,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 8:42 PM | UPI paid, draft bill (question 355) | "what would it ask mittal show example of that convo, and once mittal rpeleis what will happen" | His answer on the page, sent to Darzi |
 | 29/12, 9:55 PM | Cherry-pick design approved | "ok i approve this deisgn" | Typed in the Orchestrator chat 29/12, about question 362 and issue #821, for Base and Darzi. My reading: it covers the two suggestions named just before (uat PR first for a brand-new change; a prod PR may open before the uat merge when a person asks). It is a yes to build, not to release 0.3.46. |
 | 29/12, 10:01 PM | Message to Janak | "when testing is done and if it passed write a msg tagging janak that its done in ven dor stock channel itself not some thread" | Page message to Eshopbox Inventory, 10:01 PM 29/12 (ref 1a2911f9). Condition: both parts of the second test pass. |
+| 29/12, 10:21 PM | A failed plan: retry and where to post | "it should retry itself if it faild and then update whatver the current status in that ticket thread itself where i clicked on approve" | Typed in the Orchestrator chat 29/12, about 10:20 PM. No request to a developer to press Retry on the board; every update of a ticket with an approval card goes in that card's thread. |
 
 Answers I gave (my reading, not his words):
 
@@ -1623,6 +1624,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:02 PM | Inventory | Final message to Janak | Second staging test passed: 1,027 colour marks read right, metres saved and read back for 3 fabrics (I read the threads). I held the post for one more live check of the two things Janak hit today: a rule in words and 'use only this sheet'. Then Inventory posts it in the channel. |
 | 29/12, 10:12 PM | Inventory | Final message to Janak | All live tests passed, also the rule in words and 'use only this sheet'. Inventory posts now, after it confirms the template dropdown. Two faults found and being fixed: 'forget the X sheet' does the opposite, and 'read all sheets' in a reply does nothing. A small leftover for R.P.Enterprises stays in Darzi's staging memory until that fix. |
 | 29/12, 10:13 PM | Inventory | Final message to Janak | Posted at 10:13 PM in #vendor-stock, top level, tagging Janak (I read it back): https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798562599158099 . Next: Janak posts the Nandlal report again; Inventory watches it. The two sheet faults are being fixed, then a Darzi release and the R.P.Enterprises leftover is cleared. |
+| 29/12, 10:21 PM | Darzi | Failed plan: retry by itself | Asked Base if it is built; Darzi retries the one ticket from 10:19 PM and posts the state in the approval thread. No build in Darzi yet (freeze). |
 
 ## Heavy jobs
 
