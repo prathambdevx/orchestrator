@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 3:42 PM IST.
+Last update: 29/12/2026, 3:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -64,7 +64,6 @@ Last update: 29/12/2026, 3:42 PM IST.
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
 | 342 | Server for release | Base | May the test server run again until v0.3.46 is out, then stay off? On the Mac the release moves to about 11:30 PM Eume and 12:30 AM all clients. With the server it is about 8:30 PM Eume. Cost about 5 dollars for today (estimate). If you say no, Base still needs it for 10 minutes before the release, because the Linux program must start on Linux once. | Yes, until the release, then off | Base | Release time of v0.3.46 | *Yes, until the release, then off // No, only the 10 minute Linux check // No, not at all |
-| 343 | Reply to Janak | Inventory | Send this reply to Janak in the vendor stock thread? draft 61. Their 3:15 PM UAT retest failed on two points and a fix is starting. | Send it | Eshopbox Inventory | Janak UAT retest | *Send it // Change it // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1440,6 +1439,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:34 PM | Darzi | Loop pages | Both current (1:35 PM). Darzi waits for you on two things: the first release (yes or no) and reading the 81 PR message texts. No Darzi ETAs: no measured basis. Porting counts: 12 follow base, 1 same, 20 keep Darzi way. |
 | 29/12, 1:34 PM | Base | Release 0.3.46 | Moved one hour: Eume about 8:00 PM IST, all clients about 9:00 PM (estimates). Reviews of #800 found faults to fix first. AWS sign-in is needed for sure about 6:45 PM; the release is signed after it ends. |
 | 29/12, 2:36 PM | Eshopbox | Order IND-470574-EX3061 sent to a vendor location | Eshopbox is checking why it was assigned to Infinity-Tirupur and whether the fault is ours |
+| 29/12, 3:48 PM | Inventory | Janak vendor stock fixes | Eshopbox Inventory fixing: Ready means release, only the named sheet, short replies, explain each vendor file, sheet dropdown error. UAT only. (Withdrawn: question 343.) |
 
 ## Heavy jobs
 
