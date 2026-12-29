@@ -1491,6 +1491,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:49 PM | Base | Release v0.3.46 times | All agents run again. Estimates: all parts in main about 8:45 PM, Eume about 10:15 PM, all clients about 11:15 PM. #796 has 4 faults in repair and is the most likely to move the time. |
 | 29/12, 4:49 PM | Inventory | Final message to Janak | No reply to Janak until everything he asked for is done; then one final message, shown to Pratham first. (Withdrawn: question 345.) |
 | 29/12, 4:50 PM | Darzi | 6+1 answer for Jinang | He clicked Yes, post it on the page about 5 PM; the answer went to the Darzi window. Darzi posts it. |
+| 29/12, 4:50 PM | Inventory | Vendor report design | Plan and rule questions due about 6:15 PM, then one architect review, then Pratham sees it before the build. Darzi reply replay due about 5:45 PM. 7 asks from Janak tracked: 1 live on UAT, 4 built, 2 in design. |
 
 ## Heavy jobs
 
