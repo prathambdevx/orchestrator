@@ -30,7 +30,7 @@
 .wires path{fill:none;stroke:var(--border);stroke-width:1.5}
 .wires path.on{stroke:color-mix(in srgb,var(--accent) 45%,var(--border))}
 .wires circle{fill:var(--accent)}
-.rs.wrap{white-space:normal}.rich{font-size:14px;color:var(--text2);overflow-wrap:anywhere;margin-bottom:12px}.rich p{margin:0 0 8px}.rich b{color:var(--text);font-weight:500}.rich a{color:var(--accent)}.rich .li{display:flex;gap:8px;margin-bottom:4px}.rich .li>span:first-child{color:var(--muted);flex:none}.rich .qt{border-left:2px solid var(--border);padding-left:12px;margin-bottom:4px}.rich table{border-collapse:collapse;width:100%;margin:4px 0 12px;font-size:13px}.rich th,.rich td{text-align:left;vertical-align:top;padding:6px 10px 6px 0;border-bottom:1px solid var(--border)}.rich th{color:var(--muted);font-weight:500}.rich pre{overflow-x:auto;background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:11.5px;line-height:1.35;margin:0 0 10px}.reply.own{margin-top:14px}.reply.own textarea{width:100%}.wires.talk{height:84px}.wires marker path{fill:var(--border);stroke:none}.wires marker.on path{fill:var(--accent)}.wires.talk path.on{stroke:var(--accent)}
+.rs.wrap{white-space:normal}.rich{font-size:14px;color:var(--text2);overflow-wrap:anywhere;margin-bottom:12px}.rich p{margin:0 0 8px}.rich b{color:var(--text);font-weight:500}.rich a,.txt a{color:var(--accent);overflow-wrap:anywhere}.rich .li{display:flex;gap:8px;margin-bottom:4px}.rich .li>span:first-child{color:var(--muted);flex:none}.rich .qt{border-left:2px solid var(--border);padding-left:12px;margin-bottom:4px}.rich table{border-collapse:collapse;width:100%;margin:4px 0 12px;font-size:13px}.rich th,.rich td{text-align:left;vertical-align:top;padding:6px 10px 6px 0;border-bottom:1px solid var(--border)}.rich th{color:var(--muted);font-weight:500}.rich pre{overflow-x:auto;background:var(--surface2);border-radius:10px;padding:10px 12px;font-size:11.5px;line-height:1.35;margin:0 0 10px}.reply.own{margin-top:14px}.reply.own textarea{width:100%}.wires.talk{height:84px}.wires marker path{fill:var(--border);stroke:none}.wires marker.on path{fill:var(--accent)}.wires.talk path.on{stroke:var(--accent)}
 .nodes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .lb.on{background:var(--accent);border-color:var(--accent);color:#fff}
 [data-theme=dark] .lb.on{color:#06201c}
@@ -279,8 +279,13 @@ async function changeTeam(what, name) {
   toast(message);
 }
 
-// The small part of Markdown that the sessions use. Text is escaped first; only web links become links.
-const linked = (s) => md(s).replace(/https?:\/\/[^\s<]*[^\s<.,;:)]/g, (u) => `<a href="${u}" target="_blank" rel="noopener noreferrer">${u}</a>`);
+// The small part of Markdown that the sessions use. Text is escaped first; web links and known HTML pages become links.
+const weblinks = (h) => h.replace(/https?:\/\/(?:(?!&(?:quot|#39|lt|gt);)[^\s<|])+/g, (m) => { const u = m.replace(/[.,;:)*]+$/, ""); return `<a href="${u}" target="_blank" rel="noopener noreferrer">${u}</a>${m.slice(u.length)}`; });
+const pageLinks = (h) => (D?.sessions || []).flatMap((s) => (s.html || []).map((f) => [s.name, f.path])).reduce((out, [name, path]) => {
+  const full = esc(path), short = full.replace(/^\/Users\/[^/]+/, "~"), hit = out.includes(short) ? short : out.includes(full) ? full : "";
+  return hit && !out.includes(`data-file="${full}"`) ? out.replace(hit, () => `<a href="file://${esc(encodeURI(path))}" data-file="${full}" data-session="${esc(name)}">${hit}</a>`) : out;
+}, h);
+const linked = (s) => pageLinks(weblinks(md(s)));
 function rich(text) {
   const L = text.split("\n"), out = [], cells = (l) => l.trim().replace(/^\||\|$/g, "").split(/(?<!\\)\|/).map((c) => linked(c.trim().replace(/\\\|/g, "|")));
   for (let i = 0; i < L.length; i++) {
@@ -305,7 +310,7 @@ function replies(s) {
   return one(first, "Latest reply") + (rest.length ? `<button class="btn sm" data-more="${esc(key)}" aria-expanded="${open}">${open ? "Hide" : "Show"} ${count(rest.length, "earlier reply").replace("replys", "replies")}</button>${open ? rest.map((r) => one(r, "Reply")).join("") : ""}` : "");
 }
 
-const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${md(v)}</p>` : "";
+const field = (l, v) => v ? `<p class="lbl">${l}</p><p class="txt">${linked(v)}</p>` : "";
 const reply = (id, hint, to) => `<div class="reply"><div class="pics" id="pics"></div><textarea id="say" rows="1" data-id="${esc(id)}" aria-label="${esc(hint)}" placeholder="${esc(hint)}"></textarea><div class="acts"><span class="note">Goes to the ${esc(to)} session as your own message. You can paste an image.</span><label class="btn" for="pick" tabindex="0" role="button">Add image</label><input type="file" id="pick" accept="image/png,image/jpeg,image/gif,image/webp" multiple hidden><span id="acts" class="actb"></span></div></div>`;
 const fileLink = (s, h) => `<a class="hl" href="file://${esc(encodeURI(h.path))}" title="${esc(h.path)}" data-file="${esc(h.path)}" data-session="${esc(s.name)}"><span>${esc(h.title)}</span><em>${ago(h.at)} ago</em></a>`;
 const more = new Set();
@@ -332,7 +337,7 @@ function content(key) {
     const dn = (q["Question"].match(/\bdraft (\d+)\b/i) || [])[1], rec = !/^(none|asked|wait)/i.test(q["Recommended"]);
     return { ic: "ask", t: q["Short name"] || "Question " + id, sub: `Question ${id} · ${q["Session"]}`, body: lostNote(lost("q", q["Question"])) + (sent(q) ? field("You answered", `${sent(q).answer} (sent to ${sent(q).to} ${ago(sent(q).at)} ago)`) : "") +
       (q["Asked"] ? field("Asked", q["Asked"]) : "") + (q["Updated"] ? field("Re-asked (text changed)", q["Updated"]) : "") + field("Question", q["Question"]) + (choices(q).length ? `<p class="lbl">Options</p><div class="opts" role="radiogroup" aria-label="Options">${choices(q).map((o, i) => `<button class="opt" role="radio" aria-checked="false" data-pick="${i}"><i></i><span>${md(esc(o.text))}</span>${o.rec ? `<em>Recommended</em>` : ""}</button>`).join("")}</div>` : "") + field(choices(q).length ? "Why" : "I recommend", rec ? q["Recommended"] : "No recommendation yet") + field("What it blocks", q["Blocks"]) +
-      (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${md(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
+      (dn && D.drafts[dn] ? `<p class="lbl">Draft text, not sent</p>${D.drafts[dn].split("\n").map((l) => `<p class="txt">${linked(l.replace(/^> ?/, ""))}</p>`).join("")}` : ""),
       foot: reply(id, choices(q).length ? "Or type your own answer" : "Type an answer", q["Yes in"]) };
   }
   if (k === "b") {
