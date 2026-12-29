@@ -2147,14 +2147,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "The new rule table is built and joined with main; the last tests run, then the reviewer looks",
-   "stageNote": "The new rule table is built and joined with main; the last tests run, then the reviewer looks",
+   "state": "review",
+   "note": "The new rule table is built and joined with main; all tests pass; the reviewer looks at it",
+   "stageNote": "The new rule table is built and joined with main; all tests pass; the reviewer looks at it",
    "issues": [
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
