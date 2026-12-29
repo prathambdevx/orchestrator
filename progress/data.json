@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:33 PM IST",
+ "updated": "29/12, 1:34 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -722,7 +722,15 @@
    "stage": "Merged",
    "note": "Both fixes live; shorter restart since 1:37 AM",
    "stageNote": "Both fixes live; shorter restart since 1:37 AM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Slack clicks are not lost while Darzi restarts",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 1,
    "stepState": "building"
   },
@@ -740,7 +748,15 @@
    "stage": "Merged",
    "note": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
    "stageNote": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Website CMS (Strapi) changes with an approval card",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 3,
    "stepState": "building",
    "round": "Fix round 4"
@@ -759,7 +775,15 @@
    "stage": "Merged",
    "note": "Live 28/12 6:10 PM IST",
    "stageNote": "Live 28/12 6:10 PM IST",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi sends only the reply of the plan it ran",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 1,
    "stepState": "building",
    "round": "Last fix"
@@ -778,7 +802,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet; stays off until you say",
    "stageNote": "In the second release, not live yet; stays off until you say",
-   "issues": [],
+   "issues": [
+    {
+     "n": 770,
+     "t": "Darzi reads your email from any channel when you ask",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/770"
+    }
+   ],
    "step": 3,
    "stepState": "fixing",
    "round": "Review 4: 10 harmful, 7 minor; design replaced"
@@ -797,7 +829,15 @@
    "stage": "Merged",
    "note": "Live since 28/12 11:57 PM",
    "stageNote": "Live since 28/12 11:57 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi can change anything in POS UAT",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 3,
    "stepState": "fixing",
    "round": "Security review 1"
@@ -816,7 +856,15 @@
    "stage": "Merged",
    "note": "Live since 28/12 11:57 PM",
    "stageNote": "Live since 28/12 11:57 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: Darzi reads, plans and answers",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Re-check: 2 harmful, 3 minor"
@@ -835,7 +883,15 @@
    "stage": "Merged",
    "note": "Live since 28/12 11:57 PM",
    "stageNote": "Live since 28/12 11:57 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: a person merges the staging PR",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Review 4: 0 harmful, 3 minor"
@@ -854,7 +910,15 @@
    "stage": "Merged",
    "note": "Live 28/12 9:46 PM",
    "stageNote": "Live 28/12 9:46 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Prod PR also after a conflict",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Review round 1"
@@ -873,7 +937,15 @@
    "stage": "Merged",
    "note": "Live 28/12 9:46 PM; 6 files blocked",
    "stageNote": "Live 28/12 9:46 PM; 6 files blocked",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "The search for passwords in readable files works on Linux",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Review round 1"
@@ -892,7 +964,15 @@
    "stage": "Merged",
    "note": "Live 28/12 9:46 PM",
    "stageNote": "Live 28/12 9:46 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "An older approval no longer runs a plan after a new store message",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Review round 1"
@@ -911,7 +991,15 @@
    "stage": "Merged",
    "note": "Live since 28/12 11:57 PM",
    "stageNote": "Live since 28/12 11:57 PM",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "A POS-only approver: approve and start PRs for POS",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Sign-off 2: 0 harmful, 2 minor"
@@ -930,7 +1018,15 @@
    "stage": "Merged",
    "note": "#395 is merged into prod with the agent's change only; #397 is closed",
    "stageNote": "#395 is merged into prod with the agent's change only; #397 is closed",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Razorpay: the same payment twice on one sale is refused (#395)",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": "Review round 1"
@@ -947,7 +1043,15 @@
    "stage": "Review",
    "note": "Both reviews done; the builder fixes one list of 7 points",
    "stageNote": "Both reviews done; the builder fixes one list of 7 points",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: a developer says yes, Darzi builds",
+     "s": "fixing",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 1,
    "stepState": "fixing",
    "round": ""
@@ -966,7 +1070,15 @@
    "stage": "Merged",
    "note": "In the first release, tested; waits for your yes",
    "stageNote": "In the first release, tested; waits for your yes",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "PRs: \"Please read before you merge\" and the never-minor list",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 4,
    "stepState": "signoff",
    "round": "Review 1: 8 harmful, 7 minor"
@@ -983,7 +1095,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi can read every PR of its repos, with the code",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 4,
    "stepState": "merged",
    "round": ""
@@ -1000,7 +1120,15 @@
    "stage": "Merged",
    "note": "In the first release, tested; waits for your yes",
    "stageNote": "In the first release, tested; waits for your yes",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi answers a store that asks while a fix waits for approval",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 4,
    "stepState": "merged",
    "round": ""
@@ -1017,7 +1145,15 @@
    "stage": "Sign-off",
    "note": "Signed off, in no release yet: waits for you to read the 81 texts",
    "stageNote": "Signed off, in no release yet: waits for you to read the 81 texts",
-   "issues": [],
+   "issues": [
+    {
+     "n": 761,
+     "t": "Shorter PR messages in Slack, tag only who must act",
+     "s": "signoff",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/761"
+    }
+   ],
    "step": 3,
    "stepState": "signoff",
    "round": ""
@@ -1034,7 +1170,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "A database change that cannot start ends with a clear error",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 4,
    "stepState": "merged",
    "round": ""
@@ -1051,7 +1195,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "The guard on code fixes sees every line and file",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 4,
    "stepState": "merged",
    "round": ""
@@ -1068,7 +1220,15 @@
    "stage": "Review",
    "note": "Both reviews done; the builder fixes 6 points",
    "stageNote": "Both reviews done; the builder fixes 6 points",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Test builds of code fixes run in a closed box",
+     "s": "fixing",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "fixing",
    "round": ""
@@ -1085,7 +1245,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": 739,
+     "t": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/739"
+    }
+   ],
    "step": 4,
    "stepState": "signoff",
    "round": ""
@@ -1102,7 +1270,15 @@
    "stage": "Review",
    "note": "Second look done; the builder fixes 5 points",
    "stageNote": "Second look done; the builder fixes 5 points",
-   "issues": [],
+   "issues": [
+    {
+     "n": 759,
+     "t": "Darzi answers about any PR from facts read just now",
+     "s": "fixing",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
+    }
+   ],
    "step": 3,
    "stepState": "fixing",
    "round": ""
@@ -1119,7 +1295,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Hide more forms of passwords, with no slow patterns",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 5,
    "stepState": "merged",
    "round": ""
@@ -1136,7 +1320,15 @@
    "stage": "Review",
    "note": "Built, 19 new tests pass; code and security review run now",
    "stageNote": "Built, 19 new tests pass; code and security review run now",
-   "issues": [],
+   "issues": [
+    {
+     "n": 797,
+     "t": "Read forwarded messages, tables, links and pictures in team channels",
+     "s": "review",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
+    }
+   ],
    "step": 1,
    "stepState": "review",
    "round": ""
@@ -1153,7 +1345,15 @@
    "stage": "Build",
    "note": "Port from Base; the builder runs its scenario tests",
    "stageNote": "Port from Base; the builder runs its scenario tests",
-   "issues": [],
+   "issues": [
+    {
+     "n": 796,
+     "t": "Knows its own PRs and the staging code before it offers a build",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/796"
+    }
+   ],
    "step": 4,
    "stepState": "building",
    "round": ""
@@ -1170,7 +1370,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": 800,
+     "t": "Learns quietly: no proposals, no \"I learned\" posts",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/800"
+    }
+   ],
    "step": 3,
    "stepState": "review",
    "round": ""
@@ -1187,7 +1395,15 @@
    "stage": "Build",
    "note": "A helper session builds it",
    "stageNote": "A helper session builds it",
-   "issues": [],
+   "issues": [
+    {
+     "n": 798,
+     "t": "An edited lesson counts with its new words; the true reason of a refusal",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/798"
+    }
+   ],
    "step": 2,
    "stepState": "building",
    "round": ""
@@ -1204,7 +1420,15 @@
    "stage": "Build",
    "note": "A helper session builds it; first commit is in",
    "stageNote": "A helper session builds it; first commit is in",
-   "issues": [],
+   "issues": [
+    {
+     "n": 767,
+     "t": "A store message at the last second stops the run",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/767"
+    }
+   ],
    "step": 2,
    "stepState": "building",
    "round": ""
@@ -1221,7 +1445,15 @@
    "stage": "Merged",
    "note": "Tested and ready. Waits for your yes; Darzi is away for about a minute",
    "stageNote": "Tested and ready. Waits for your yes; Darzi is away for about a minute",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "First release: silent store fix, vendor stock post, first PR says what to read",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 1,
    "stepState": "merged",
    "round": ""
@@ -1238,7 +1470,15 @@
    "stage": "Sign-off",
    "note": "Full test run and a fresh sign-off run now; goes live after the first release",
    "stageNote": "Full test run and a fresh sign-off run now; goes live after the first release",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Second release: 9 finished parts together",
+     "s": "signoff",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 2,
    "stepState": "signoff",
    "round": ""
@@ -1255,7 +1495,15 @@
    "stage": "Build",
    "note": "Port from Base; the builder commits its fixes",
    "stageNote": "Port from Base; the builder commits its fixes",
-   "issues": [],
+   "issues": [
+    {
+     "n": 663,
+     "t": "\"Done\" only when it is true; private data stays out of lessons",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/663"
+    }
+   ],
    "step": 5,
    "stepState": "building",
    "round": ""
@@ -1272,7 +1520,15 @@
    "stage": "Merged",
    "note": "In the second release, not live yet",
    "stageNote": "In the second release, not live yet",
-   "issues": [],
+   "issues": [
+    {
+     "n": 764,
+     "t": "\"Is it fixed now?\" no longer closes a ticket",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/764"
+    }
+   ],
    "step": 1,
    "stepState": "merged",
    "round": ""
@@ -1289,7 +1545,15 @@
    "stage": "Build",
    "note": "Fault found in Darzi through Base's fix #784; tests are being written",
    "stageNote": "Fault found in Darzi through Base's fix #784; tests are being written",
-   "issues": [],
+   "issues": [
+    {
+     "n": 784,
+     "t": "A message that comes while Darzi reads the thread is not lost",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/784"
+    }
+   ],
    "step": 2,
    "stepState": "building",
    "round": ""
@@ -1306,7 +1570,15 @@
    "stage": "Build",
    "note": "Not started: comes after the first release",
    "stageNote": "Not started: comes after the first release",
-   "issues": [],
+   "issues": [
+    {
+     "n": 763,
+     "t": "One admin list, no owner (#763)",
+     "s": "building",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/763"
+    }
+   ],
    "step": 1,
    "stepState": "building",
    "round": ""
@@ -1323,7 +1595,15 @@
    "stage": "Build",
    "note": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
    "stageNote": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
-   "issues": [],
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi runs on Base's code",
+     "s": "building",
+     "auto": true,
+     "url": "#"
+    }
+   ],
    "step": 1,
    "stepState": "building",
    "round": ""
