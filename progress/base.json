@@ -2548,24 +2548,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Both reviews are in; their faults are being fixed",
-   "stageNote": "Both reviews are in; their faults are being fixed",
+   "state": "review",
+   "note": "All faults are fixed; both reviewers check the fixes",
+   "stageNote": "All faults are fixed; both reviewers check the fixes",
    "issues": [
     {
      "n": 827,
      "t": "Hand-off, error, build question and sheet notice in one thread",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
-   "step": 2,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "review",
    "etaAt": "2026-12-30T05:30:00+05:30",
-   "round": "1"
+   "round": "2"
   }
  ],
  "eta": "Ready for your yes at about 6:45 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
