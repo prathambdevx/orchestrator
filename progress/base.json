@@ -2033,20 +2033,20 @@
    "branch": "fix/post-list",
    "level": "L2",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "works also with older settings files",
-   "stageNote": "works also with older settings files",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "all points fixed, last look runs",
+   "stageNote": "all points fixed, last look runs",
    "issues": [
     {
      "n": 780,
      "t": "The list of regular posts names posts that can never go out",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T07:15:00+05:30",
+   "etaAt": "2026-12-29T09:00:00+05:30",
    "round": ""
   },
   {
