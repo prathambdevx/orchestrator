@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 7:56 PM IST.
+Last update: 29/12/2026, 8:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,6 @@ Last update: 29/12/2026, 7:56 PM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 351 | First Darzi release | Darzi | Release the first new Darzi version now? It is tested and reviewed. Darzi needs about 10 minutes and is away for about 1 of them. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. One rare case can still lose the click mark (a reply without a new plan, then a third message that makes one). It is in the live version too, and its fix comes in the third release. | Yes, release it now | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, release it now // Wait |
 | 355 | UPI paid, draft bill | Darzi | Not urgent. When a customer already paid by UPI but the bill is still a draft, what should Darzi do? Today it tells the store to close the bill in cash, and then changes it to UPI after a developer's approval. It did that for Inorbit Hyderabad on 28 Dec. Mittal wrote to that store today at 11:10 AM: we will not accept such request, why order was not actually punched? With Ask Mittal first, Darzi asks the store why the bill was not punched, tags Mittal, and changes nothing before Mittal's yes. Thread: https://bombayshirts.slack.com/archives/C0CAY8EDGNS/p1798458549177979 | Ask Mittal first | Darzi | Darzi's answer to the next such request | *Ask Mittal first // Keep it as it is // Refuse such requests |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -955,6 +954,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 6:16 PM | Vendor plan v3 | "is the plan started i approve this plan i just saw before vs after it looks good" | His yes to build plan v3 (page ref b2289950, sent to Eshopbox Inventory). UAT only; each Darzi release asks again. |
 | 29/12, 6:35 PM | Second Darzi release (question 353) | "I choose: Yes, after the first runs well" | His answer on the page, sent to Darzi |
 | 29/12, 7:37 PM | 0.3.46 waits for #782 | "ok pls stop sayign again and again and deciding which thinsg go in which versio... all the current work we do go in next relase which is .46" | Base offered to release without #782 to be faster. Answered from his words: wait for #782. He can still choose the faster way. |
+| 29/12, 8:10 PM | Darzi releases without asking | "You are allowed to relaese things in darzi as u keep on building without asking me as long as loop completed succesfully" | Said in Darzi's window, 7:59 PM 29/12 (read there). Darzi releases need no question any more once the build loop is complete. Darzi tells him before and after. Only Darzi: base releases, client data and other prod writes still need his yes. |
 
 Answers I gave (my reading, not his words):
 
@@ -1548,6 +1548,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 7:37 PM | Base | Release 0.3.46 | Only #782 (server alarms) is left; all others are in main. Estimates: #782 in main 10:00 PM, Eume 11:10 PM, all clients 12:10 AM. Both AWS sign-ins needed by about 9:45 PM. |
 | 29/12, 7:42 PM | Inventory | Vendor design, simpler | All 4 parts built and reviewed, 0 harmful points left (Inventory's report). Now joined into one branch, then one full run with the real files and a fresh sign-off, about 1:30 AM 30/12 (estimate). Goes out as Darzi's fourth release, after the third, with Pratham's yes. UAT only. |
 | 29/12, 7:56 PM | Base | AWS sign-in | Both sign-ins work since 7:57 PM (Base). Nothing more is needed from Pratham for release 0.3.46 tonight. (Withdrawn: question 354.) |
+| 29/12, 8:10 PM | Darzi | Darzi releases | First is live since 8:01 PM at de47c204 (Darzi's report). Second goes out once the first runs well. Third: all merged except two parts he asked for tonight (the PR post knows its ticket; a question under it opens the PR); wide test runs, new time after it. (Withdrawn: question 351.) |
 
 ## Heavy jobs
 
