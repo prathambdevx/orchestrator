@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:58 AM IST.
+Last update: 30/12/2026, 1:59 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,6 +66,7 @@ Last update: 30/12/2026, 1:58 AM IST.
 | 364 | Save two test files | Base | May Agents - Client commit and push its latest changes in two files to our private companyOS-notes repo? They are the client bot test (tests/client-bot-test.md) and the AWS access test (tests/aws-access-test.md). They say how we test a new client's agent, and now also the server alarms. The changes since the last commit exist only on this Mac. I read them: no passwords and no customer data. | Yes, commit and push | Agents - Client | Nothing urgent; the files have no backup | *Yes, commit and push // Not now |
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
 | 371 | Comet AWS, ask Kaushal | Base | Comet's server has rights in AWS to read the logs of every client in the shared account. companyOS blocks that, but AWS does not. Our own message of 25/12 asked Kaushal for this wide policy, so this is our mistake to correct. May Agents - Client ask Kaushal in #comet-devs, as you, to limit it to Comet's own logs? This changes the production AWS account. draft 73 | Yes, send it | Agents - Client | Nothing | *Yes, send it // Not now |
+| 373 | Eume AWS, ask Rachit | Base | You said we do not have Eume's AWS access, so someone who has it must do that part. May Agents - Client send this to Rachit Shah in #eume-devs, as you? Compared with the text you saw before, only the two lines about the merge are gone: we merge the PR ourselves after the release. Point 2 changes the production AWS account: Eume's server gets read-only rights, and log text only from Eume's own logs. draft 74 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -595,6 +596,18 @@ Last update: 30/12/2026, 1:58 AM IST.
 >
 > 3. Run `npm run server-check` and tell me if the `aws access` row is OK.
 
+### Draft 74, Eume AWS, ask Rachit (NOT sent)
+
+> @Rachit Shah Eume's bot needs read-only AWS access. The PR is ready.
+>
+> 1. Names: in the Eume brain repo, please run `npm run aws-read-access -- names --profile <admin profile> --region ap-south-1 --word eume` and compare the result with the PR. It only reads. Tell me if a name is different.
+>
+> 2. Policy, read only: run `npm run aws-read-access -- plan --profile <admin profile>`. It changes nothing in AWS and writes the policy to `.companyos/local/agent-read-policy.json`. Then run the one `aws iam put-role-policy` command that it prints. Please don't run `apply`, it can also change the login that reads the logs.
+>
+> Please use this file and not `infra-read-policy.json`. That one can read the logs of every client in the account.
+>
+> (second message, same thread) https://github.com/devx-commerce/companyOS-eume-brain/pull/11
+
 ## Decisions log
 
 Pratham's words. "Checked" = I read them in his own message in the Eshopbox transcript (`7fd8c07a…`); spelling cleaned.
@@ -1056,6 +1069,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 1:57 AM | The website address design (#828) waits | "i will decide this design later" | Page answer to question 372, 30/12, 1:57 AM, sent to Base. Not a yes: Base builds nothing for #828 yet. |
 | 30/12, 1:57 AM | Eume AWS, ask Rachit (question 369) | "u can merge this urself we have access" | His answer on the page, sent to Agents - Client |
 | 30/12, 1:58 AM | Eume PR 11: Agents - Client merges it, Rachit is not asked | "u can merge this urself we have access" | Page answer to 369, 30/12, 1:57 AM. It covers the merge. The AWS policy is a production write and still needs two confirmations. |
+| 30/12, 1:59 AM | Client pull requests are merged by us after the 0.3.46 release | "u can merge those prs after ourrelease its fine" | Orchestrator chat 30/12, about 2 AM, right after 'we donthave eume aws access'. Read as: Eume PR 11, by Agents - Client. It does not cover an AWS change. |
 
 Answers I gave (my reading, not his words):
 
@@ -1717,6 +1731,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:39 AM | Darzi | PR reading in developer channels (q359) | Live and switched on since 1:37 AM 30/12 (8c6903bc), from Darzi's report: the last check passed. Darzi opens the PR and its code to answer a question about it; a request that names a PR starts as work. Not tried with a real question yet. |
 | 30/12, 1:57 AM | Base | Base finds client website addresses (#828) | On hold: Pratham decides the design later (30/12, 1:57 AM). Not built after 0.3.46 until he says yes. Ask again only when he brings it up or after the 0.3.46 roll-out. |
 | 30/12, 1:58 AM | Base | Eume database alarms (PR 11, AWS rights) | We do it ourselves, nothing sent to Rachit. Order: DevX AWS sign-in (page open in Pratham's work profile), check the names, put the narrow policy on eume-ec2 (production: Agents - Client asks Pratham twice first), Eume on v0.3.46, then merge PR 11. If the sign-in shows the shared account, Comet's wide policy can be narrowed the same way and 371 is not needed. |
+| 30/12, 1:59 AM | Base | Eume database alarms (PR 11, AWS rights) | No AWS access to Eume's account on our side (Pratham, 30/12, 1:59 AM). Rachit is asked for the AWS part only, after Pratham's click. We merge PR 11 after Eume runs v0.3.46. |
 
 ## Heavy jobs
 
