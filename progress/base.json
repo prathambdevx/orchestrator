@@ -2143,20 +2143,20 @@
    "branch": "fix/mail-store-only",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "",
-   "stageNote": "started 3:10 AM at Base Alerts",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "only admins and developers, never stores",
+   "stageNote": "only admins and developers, never stores",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T06:15:00+05:30",
+   "etaAt": "2026-12-29T08:00:00+05:30",
    "round": ""
   }
  ],
