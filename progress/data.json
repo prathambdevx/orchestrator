@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 2:05 PM IST",
+ "updated": "29/12, 2:09 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1477,24 +1477,23 @@
    "id": "release-2",
    "name": "Second release: 9 finished parts together",
    "branch": "release/29-12b",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Sign-off: 1 very rare blocking point and 6 small ones, all fixed; tests run now",
-   "stageNote": "Sign-off: 1 very rare blocking point and 6 small ones, all fixed; tests run now",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Tested and ready. Goes live after the first release, on your yes",
+   "stageNote": "Tested and ready. Goes live after the first release, on your yes",
    "issues": [
     {
      "n": "•",
      "t": "Second release: 9 finished parts together",
-     "s": "fixing",
+     "s": "merged",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 3,
    "stepState": "fixing",
-   "round": "",
-   "etaAt": "2026-12-29T15:30:00+05:30"
+   "round": ""
   },
   {
    "level": "L3",
