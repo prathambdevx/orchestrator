@@ -2380,8 +2380,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "One small fix: after a question, the answer must show the words that were really learned",
-   "stageNote": "One small fix: after a question, the answer must show the words that were really learned",
+   "note": "The last reviewer found two small gaps: an edited answer to a question, and a rule in an earlier message",
+   "stageNote": "The last reviewer found two small gaps: an edited answer to a question, and a rule in an earlier message",
    "issues": [
     {
      "n": 798,
@@ -2395,13 +2395,13 @@
     }
    ],
    "reviews": [
-    "review 1: 1 harmful, 6 minor"
+    "last review: 2 harmful, 3 minor"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T19:15:00+05:30",
    "step": 5,
    "stepState": "review",
-   "round": "review 1: 1 harmful, 6 minor"
+   "round": "last review: 2 harmful, 3 minor"
   },
   {
    "id": "same-plan",
