@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:43 PM IST",
+ "updated": "29/12, 1:46 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -1261,27 +1261,29 @@
   {
    "level": "L3",
    "confidence": [],
-   "reviews": [],
+   "reviews": [
+    "Third look"
+   ],
    "id": "pr-facts",
    "name": "Darzi answers about any PR from facts read just now",
    "branch": "feat/pr-facts",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Second look done; the builder fixes 5 points",
-   "stageNote": "Second look done; the builder fixes 5 points",
+   "note": "Five fixes done; the reviewer checks only the fixes",
+   "stageNote": "Five fixes done; the reviewer checks only the fixes",
    "issues": [
     {
      "n": 759,
      "t": "Darzi answers about any PR from facts read just now",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
     }
    ],
-   "step": 3,
-   "stepState": "fixing",
-   "round": ""
+   "step": 1,
+   "stepState": "review",
+   "round": "Third look"
   },
   {
    "level": "L3",
