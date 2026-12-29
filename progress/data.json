@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 4:46 PM IST",
+ "updated": "29/12, 4:48 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1323,15 +1323,15 @@
    "name": "Read forwarded messages, tables, links and pictures in team channels",
    "branch": "feat/team-forwards",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All 11 points fixed; the fresh final review and the wide tests run",
-   "stageNote": "All 11 points fixed; the fresh final review and the wide tests run",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "The final review found 4 points, one in how a store's forwarded table is saved; small fixes",
+   "stageNote": "The final review found 4 points, one in how a store's forwarded table is saved; small fixes",
    "issues": [
     {
      "n": 797,
      "t": "Read forwarded messages, tables, links and pictures in team channels",
-     "s": "signoff",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
     }
