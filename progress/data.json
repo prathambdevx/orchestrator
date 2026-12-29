@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 5:41 AM IST",
+ "updated": "29/12, 5:48 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1012,14 +1012,14 @@
    "id": "short-pr-posts",
    "name": "Shorter PR messages in Slack, tag only who must act",
    "branch": "feat/short-pr-posts",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Final check: 3 small faults, being fixed",
-   "stageNote": "Final check: 3 small faults, being fixed",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Signed off; waits for the owner to read the texts",
+   "stageNote": "Signed off; waits for the owner to read the texts",
    "issues": [],
    "step": 4,
-   "stepState": "fixing",
+   "stepState": "merged",
    "round": ""
   },
   {
