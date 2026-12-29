@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:04 PM IST.
+Last update: 29/12/2026, 5:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1496,6 +1496,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:58 PM | Inventory | Janak fixes, replay | 12 of 12 real and Hinglish messages understood right in the live-model replay (nothing posted). Before sign-off: no repeated list when nothing changes, one code format, real UAT code match. Ready about 7:30 PM, then the Darzi release yes. |
 | 29/12, 5:02 PM | Inventory | Vendor report design | Plan v1 ready: one saved profile per vendor, same steps for every report, 6 slices, about 32 h by Inventory estimate. Architect review runs; then one build question for Pratham. No build before his yes. |
 | 29/12, 5:04 PM | Inventory | Vendor report design | Part 1 ready about midday 30/12 if he says yes tonight; UAT needs a Darzi release. 32 h is a planner estimate, not measured. Part 4 is required: R.P reports hold Reid & Taylor fabrics that Enigma keeps under NAYSHA FABRICS. HTML page and architect verdict to come. |
+| 29/12, 5:06 PM | Inventory | Janak fixes, review | Opus review: 3 harmful, 10 minor; all in repair with the 3 Orchestrator points. Final check moves from 7:30 to about 8:15 PM, then the Darzi release question for Pratham. |
 
 ## Heavy jobs
 
