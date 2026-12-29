@@ -2147,8 +2147,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Old faults fixed, but the fix went too far: some real outages did not ring. Being fixed",
-   "stageNote": "Old faults fixed, but the fix went too far: some real outages did not ring. Being fixed",
+   "note": "Real outages that stayed silent are being fixed; fixed version about 4:00 PM, then check and sign-off",
+   "stageNote": "Real outages that stayed silent are being fixed; fixed version about 4:00 PM, then check and sign-off",
    "issues": [
     {
      "n": 782,
@@ -2160,7 +2160,7 @@
     "round 2: 4 harmful"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T16:30:00+05:30",
+   "etaAt": "2026-12-29T17:15:00+05:30",
    "round": "round 2: 4 harmful"
   },
   {
