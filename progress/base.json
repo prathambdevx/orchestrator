@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:44 PM IST",
+ "updated": "29/12, 2:48 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -1917,26 +1917,26 @@
    "title": "Only admins and teachers, no owner (#771, #772, #765)",
    "branch": "feat/no-owner",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Fixed and joined with main; all checks of the joined code run now",
-   "stageNote": "Fixed and joined with main; all checks of the joined code run now",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 771,
      "t": "Remove the owner: only admins, and the setup person is always one",
-     "s": "fixing"
+     "s": "merged"
     },
     {
      "n": 772,
      "t": "One idea: teachers, no settings for messages and documents",
-     "s": "fixing"
+     "s": "merged"
     },
     {
      "n": 765,
      "t": "Settings answers: names in the refusal, no \"a new entry\"",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1945,7 +1945,6 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T15:30:00+05:30",
    "round": "sign-off point fixed"
   },
   {
