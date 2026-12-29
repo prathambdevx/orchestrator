@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:04 PM IST.
+Last update: 29/12/2026, 11:39 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1700,6 +1700,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:58 PM | Base | AWS rights in the shared account (Eume, Comet) | Eume gets a narrow policy: log text only from its own log group. Comet's server has the wide one since 28/12 (read in its pull request 14, not on AWS). Two messages wait for Pratham's yes: Rachit for Eume, Kaushal for Comet. |
 | 29/12, 10:59 PM | Base | AWS rights in the shared account (Eume, Comet) | Two messages wait for Pratham's yes: Rachit for Eume (369), Kaushal for Comet. Comet's wide policy came from our own message of 25/12, so the message to Kaushal is a correction. Eume gets the narrow policy from the start. (Withdrawn: question 370.) |
 | 29/12, 11:04 PM | Base | Client website addresses | Design ready, issue #828: https://github.com/devx-commerce/companyOS-base/issues/828 . Base proposes to build it right after 0.3.46. Release: not before 3:30 AM; the review of #820 found six blocking faults, two fixed, four being fixed. Also new for after the release: #829 (wide AWS log rights in the setup guide) and #830 (Excel file read with parts missing on a very busy computer). |
+| 29/12, 11:39 PM | Inventory | Sheet faults and the Excel reader | Fixed and signed off (4 review rounds, no harmful finding left), handed to Darzi for its next release. 'Forget the X sheet' and 'read all sheets' work; an Excel or Word file is read completely or refused with a message. After the release Inventory clears the small R.P.Enterprises leftover through Darzi and checks that it is empty. |
 
 ## Heavy jobs
 
