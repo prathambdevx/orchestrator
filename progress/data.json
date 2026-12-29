@@ -620,7 +620,8 @@
    "confidence": [],
    "reviews": [],
    "step": 1,
-   "stepState": "idle"
+   "stepState": "idle",
+   "eta": "comes with the move to Base's code"
   },
   {
    "id": "platform-db",
@@ -1157,7 +1158,8 @@
    ],
    "step": 3,
    "stepState": "idle",
-   "round": ""
+   "round": "",
+   "eta": "waits for you: read the 81 texts"
   },
   {
    "level": "L3",
@@ -1592,7 +1594,8 @@
    ],
    "step": 1,
    "stepState": "idle",
-   "round": ""
+   "round": "",
+   "eta": "starts after the first release is live, which waits for your yes"
   },
   {
    "level": "L4",
@@ -1617,7 +1620,8 @@
    ],
    "step": 1,
    "stepState": "idle",
-   "round": ""
+   "round": "",
+   "eta": "starts the day after Base release 0.3.46"
   }
  ],
  "later": [],
