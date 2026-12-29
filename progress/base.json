@@ -1836,8 +1836,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Two reviews found 16 points, several the same; the new conversations work, old proposals and the board words get fixed",
-   "stageNote": "Two reviews found 16 points, several the same; the new conversations work, old proposals and the board words get fixed",
+   "note": "Fixes are in; the reviewers check them and 51 runs with the real model run now",
+   "stageNote": "Fixes are in; the reviewers check them and 51 runs with the real model run now",
    "issues": [
     {
      "n": 800,
@@ -1846,13 +1846,13 @@
     }
    ],
    "reviews": [
-    "round 1: 16 harmful, being fixed"
+    "round 1: 16 harmful, fixes being checked"
    ],
    "confidence": [],
    "step": 0,
    "stepState": "building",
-   "round": "round 1: 16 harmful, being fixed",
-   "etaAt": "2026-12-29T18:30:00+05:30"
+   "round": "round 1: 16 harmful, fixes being checked",
+   "etaAt": "2026-12-29T18:15:00+05:30"
   },
   {
    "id": "pr-facts",
