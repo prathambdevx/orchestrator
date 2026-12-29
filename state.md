@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:43 PM IST.
+Last update: 29/12/2026, 8:45 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,6 +62,7 @@ Last update: 29/12/2026, 8:43 PM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
+| 360 | UPI paid, ask Mittal | Darzi | You asked what Darzi would ask Mittal, and what happens after the reply. draft 68 shows the talk for the Inorbit case. Mittal says yes: Darzi asks the store to close the bill in cash and send the order number, a POS approver still clicks Approve (the card tags Jinang), the bill is changed to UPI, and the store is told. Mittal says no: nothing is changed, the store is told, and Darzi asks Mittal what the store should do for the customer, who has paid. Mittal asks something: Darzi answers, and nothing changes before a clear yes. No reply: nothing changes and the bill stays a draft; whether Darzi reminds Mittal by itself is not checked. It needs a new rule in Darzi's brain and no code, so it fits the freeze. Shall Darzi work like this? | Yes, ask Mittal first | Darzi | How Darzi handles the next such request | *Yes, ask Mittal first // Keep it as it is // Refuse such requests |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -526,6 +527,16 @@ Last update: 29/12/2026, 8:43 PM IST.
 >
 > Post 2, a reply in the same thread:
 > TEST (UAT): @Darzi approve v1
+
+### Draft 68, UPI paid, ask Mittal (NOT sent)
+
+> Darzi to the store:
+> @Inorbit, why was the bill not closed in the POS after the customer paid? Please also send the payment slip. Please don't charge the customer again.
+>
+> The store answers with its reason.
+>
+> Darzi to Mittal, in the same thread:
+> @Mittal, the customer paid ₹13,960 by UPI, but the bill is still a draft. The store says: (its reason). May the store close the bill in cash, and may we then correct it to UPI?
 
 ## Decisions log
 
@@ -1574,6 +1585,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:41 PM | Inventory | Vendor stock UAT test | Pratham chose Yes, after the third release is live, and wrote: post whatever it wants for testing. Inventory runs it in one test thread, marked TEST (UAT), never in Janak's thread. |
 | 29/12, 8:42 PM | Darzi | Darzi freeze | Pratham chose Yes, freeze (8:41 PM). The releases in progress and the vendor plan still go out. After that Darzi changes only for wrong data, untrue words to a store, a leak or a stop. New work goes into Base. |
 | 29/12, 8:43 PM | Darzi | UPI paid, draft bill | Pratham asked for an example of the talk with Mittal, and what happens after the reply (question 355, 8:42 PM). Darzi prepares it after its second release; then a new question with the example goes on the page. Nothing changes until then. |
+| 29/12, 8:45 PM | Darzi | Darzi releases | Second release live since 8:42 PM (899df27f, Darzi's report: healthy, safe to click). Third about 11:00 PM: the PR post knows its ticket, and PR reading. Fourth: the vendor plan. The store's reply after a go-live is stopped, because Base has it. |
 
 ## Heavy jobs
 
