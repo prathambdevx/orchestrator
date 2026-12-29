@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:46 PM IST.
+Last update: 29/12/2026, 9:11 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1596,6 +1596,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:43 PM | Darzi | UPI paid, draft bill | Pratham asked for an example of the talk with Mittal, and what happens after the reply (question 355, 8:42 PM). Darzi prepares it after its second release; then a new question with the example goes on the page. Nothing changes until then. |
 | 29/12, 8:45 PM | Darzi | Darzi releases | Second release live since 8:42 PM (899df27f, Darzi's report: healthy, safe to click). Third about 11:00 PM: the PR post knows its ticket, and PR reading. Fourth: the vendor plan. The store's reply after a go-live is stopped, because Base has it. |
 | 29/12, 8:46 PM | Darzi | Tell two stores the fix is live | Sarani (PR #402) and Pune (PR #399) are both open and wait for a person's merge. Darzi posts by hand after each go-live, if Pratham says yes. |
+| 29/12, 9:11 PM | Base | Release 0.3.46 | On hold for Pratham's yes; ready for that question at about 12:30 AM (estimate). #782: one-line fix in its last check, main about 9:35 PM. New: #820, untrue words to a store around a go-live, three builders, main about 11:15 PM. Then the last full test run. The prod cherry-pick design review comes at about 9:40 PM; it is built only after his yes to the design. |
 
 ## Heavy jobs
 
