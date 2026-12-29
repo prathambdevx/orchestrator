@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:33 AM IST.
+Last update: 29/12/2026, 11:36 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,6 @@ Last update: 29/12/2026, 11:33 AM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 340 | AWS sign-in when you wake | Base | Please sign in to AWS again (test server and DevX), about 1 minute each. Base needs it to test and sign release 0.3.46. Are you here? | Yes, open both sign-in tabs now | Base | Release 0.3.46 | *I am here, open both sign-in tabs // Later |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -861,6 +860,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:16 AM | Night work | "now im sleeping make sure eveyrthing is done" | Sessions finish what needs no yes; questions are held; no release, prod write or message without him. |
 | 29/12, 3:15 AM | Release 0.3.46, Eume first (question 338) | "I choose: Yes, Eume first, then roll out to all if healthy" | His answer on the page, sent to Base |
 | 29/12, 3:46 AM | Late item in 0.3.46 | "all the current work we do go in next relase which is .46" | Base waits for #756/#757 instead of asking; he can still cut it. |
+| 29/12, 11:36 AM | AWS sign-in when you wake (question 340) | "its done i think" | His answer on the page, sent to Base |
 
 Answers I gave (my reading, not his words):
 
