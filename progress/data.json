@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 11:29 AM IST",
+ "updated": "29/12, 11:31 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1131,6 +1131,23 @@
    "id": "team-forwards",
    "name": "Read forwarded messages, tables, links and pictures in team channels",
    "branch": "feat/team-forwards",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Port from Base; the builder works",
+   "stageNote": "Port from Base; the builder works",
+   "issues": [],
+   "step": 2,
+   "stepState": "building",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "existing-fix",
+   "name": "Knows its own PRs and the staging code before it offers a build",
+   "branch": "feat/existing-fix",
    "active": true,
    "state": "building",
    "stage": "Build",
