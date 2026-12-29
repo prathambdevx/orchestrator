@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:10 PM IST",
+ "updated": "29/12, 3:15 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left (one is done, one is new), then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -1954,26 +1954,26 @@
    "title": "What the agent cannot do becomes a GitHub issue by itself (#573, #774)",
    "branch": "feat/auto-primitives",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Signed off with 0 harmful points and joined with main; all checks of the joined code run now",
-   "stageNote": "Signed off with 0 harmful points and joined with main; all checks of the joined code run now",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "signoff"
+     "s": "merged"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "signoff"
+     "s": "merged"
     },
     {
      "n": 802,
      "t": "A note about a ticket of a private channel stays in that channel",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1982,7 +1982,6 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T16:15:00+05:30",
    "round": "last check: 0 harmful, 3 minor"
   },
   {
