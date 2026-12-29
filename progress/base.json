@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 12:04 AM IST",
+ "updated": "30/12, 12:15 AM IST",
  "release": "v0.3.45 is out. v0.3.46: five parts are left (#820, #821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2435,16 +2435,16 @@
    "title": "Around a fix that goes live, nobody reads something untrue (#820)",
    "branch": "fix/live-*",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "All six findings are fixed; the last checks on the joined code run",
-   "stageNote": "All six findings are fixed; the last checks on the joined code run",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 820,
      "t": "Told twice, told too early, a skipped deploy counts as live, a lost click",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -2453,8 +2453,7 @@
    "confidence": [],
    "step": 3,
    "stepState": "fixing",
-   "round": "3",
-   "etaAt": "2026-12-30T00:35:00+05:30"
+   "round": "3"
   },
   {
    "id": "pr-asked",
