@@ -1537,6 +1537,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:16 PM | Inventory | Vendor design, simpler | Approved by Pratham at 6:14 PM in a page message to Inventory. Part 1 first (5 h, Inventory's estimate), then parts 2 to 4. UAT only. (Withdrawn: question 352.) |
 | 29/12, 6:36 PM | Darzi | Darzi second release | Pratham chose Yes, after the first runs well (his click went to Darzi). It waits for the first release to run well. |
 | 29/12, 6:54 PM | Inventory | Vendor design, simpler | Parts 1 (memory) and 3 (colour PDF) built, reviews running. Inventory reports the consistency replay passed: 3 live-model runs on the real files, no word read two ways. Parts 2 and 4 started. All reviewed about 11:30 PM (Inventory's estimate), then one full run and a fresh sign-off. UAT only. |
+| 29/12, 6:54 PM | Darzi | Darzi releases | First about 7:05 PM if the click fix review passes, waits for 351. Second has his yes, after the first runs well. Third not before 10:00 PM: 4 blocking points each in already-built and PR answers. |
 
 ## Heavy jobs
 
