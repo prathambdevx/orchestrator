@@ -1633,6 +1633,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:28 PM | Base | Approval thread and automatic retry | Pratham said to build it. Base finishes its check, opens the issue, then builds; it goes into 0.3.46, new ready time to come. Darzi deletes its 10:19 PM error post in #bsc-devs, as he asked. |
 | 29/12, 10:34 PM | Base | Approval thread and automatic retry | Issue #825 is open and two builders work on it: https://github.com/devx-commerce/companyOS-base/issues/825 . v0.3.46 is now ready for Pratham's yes at about 3:15 AM IST on 30/12 (Base's estimate, was 1:45 AM). Base's choice, told to Pratham: where approvals have their own channel, one post in the developers' channel stays as a pointer to the card, edited in place. |
 | 29/12, 10:41 PM | Base | Pull request messages stay in the thread of the yes | Issue #826, being built for 0.3.46: https://github.com/devx-commerce/companyOS-base/issues/826 . Ready for Pratham's yes at about 3:30 AM IST on 30/12 (Base's estimate). |
+| 29/12, 10:41 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Eshopbox prepares it, reads only. The ticket is the Orchestrator's guess (thread of 8:19 PM in #technology-questions), because the screenshot showed another thread. One question for Pratham's yes follows, then the writes and the reply in the thread. |
 
 ## Heavy jobs
 
