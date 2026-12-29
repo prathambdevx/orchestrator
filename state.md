@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:53 PM IST.
+Last update: 29/12/2026, 10:56 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1659,6 +1659,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:52 PM | Base | Eume database alarms | Pratham said yes (365), same as Comet. Agents - Client prepares a pull request in Eume's repo for Pratham to merge; then Rachit checks the names on live AWS and attaches the read-only policy. |
 | 29/12, 10:53 PM | Base | Client website addresses | Pratham expects Base to find a client's website address by itself, so no pull requests in the 5 client repos. Today the site-down check only knows addresses written in the client's alerts file (read in the code). Base sends a design and its size. |
 | 29/12, 10:53 PM | Darzi | Replies to the two stores (Sarani, Pune) | Pratham said yes (361): Darzi posts each reply as soon as its fix is live. Both fixes still wait for a person's merge. |
+| 29/12, 10:56 PM | Base | Eume database alarms | Draft pull request is ready: https://github.com/devx-commerce/companyOS-eume-brain/pull/11 (one file, not to be merged yet). Before Rachit gets the message, Agents - Client narrows the AWS policy: as written, it would also allow Eume's server to read the logs of the other clients in the shared account. The merge waits for 0.3.46 on Eume. |
 
 ## Heavy jobs
 
