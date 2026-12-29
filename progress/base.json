@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:02 PM IST",
+ "updated": "29/12, 2:06 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 8:00 PM IST), then all clients (about 9:00 PM). Estimates",
  "stages": [
   "Plan",
@@ -2231,8 +2231,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "New design: a run that reads an email can only answer. Being built",
-   "stageNote": "New design: a run that reads an email can only answer. Being built",
+   "note": "A run that reads an email can only answer. Built about 5:00 PM, then security review and sign-off",
+   "stageNote": "A run that reads an email can only answer. Built about 5:00 PM, then security review and sign-off",
    "issues": [
     {
      "n": 770,
@@ -2244,7 +2244,7 @@
     "new design"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T17:30:00+05:30",
+   "etaAt": "2026-12-29T18:15:00+05:30",
    "round": "new design"
   },
   {
