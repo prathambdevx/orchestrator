@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:25 PM IST.
+Last update: 29/12/2026, 12:33 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1409,6 +1409,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 12:14 PM | Darzi | Darzi on base code: porting plan | Darzi and Base are deciding the strategy; Darzi writes the plan. No function may be lost. They may start porting now only if it saves time and tokens; 0.3.46 keeps its time. |
 | 29/12, 12:15 PM | Darzi | Darzi on base code: porting plan | Comparing two ways: copy base files into Darzi part by part, or take base 0.3.46 whole and keep only Darzi own code on top (about 18,000 lines, first count). Building starts after 0.3.46; Darzi holds its waiting ports until the plan is agreed. |
 | 29/12, 12:18 PM | Darzi | Two Darzi helpers started | Darzi Learn Words (#798, #799) and Darzi Last Look (#767), because Darzi had no free agent place. They report to Darzi; only Darzi merges. |
+| 29/12, 12:33 PM | Darzi | Darzi on base code: porting plan | Draft: take base whole after 0.3.46, in stages, Darzi parts on top. Possible: yes. Same behaviour: not today (33 differences to keep and prove). Base has not agreed yet; then 5 decisions for you. Plan file: enigma-ticket-desk .claude/loops/pr-flow-from-base.md |
 
 ## Heavy jobs
 
