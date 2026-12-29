@@ -2519,8 +2519,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "One builder: from the yes until it is live, one thread",
-   "stageNote": "One builder: from the yes until it is live, one thread",
+   "note": "Code and tests are written; the simulated runs are going",
+   "stageNote": "Code and tests are written; the simulated runs are going",
    "issues": [
     {
      "n": 826,
@@ -2530,7 +2530,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 4,
    "stepState": "building",
    "etaAt": "2026-12-30T02:40:00+05:30"
   },
