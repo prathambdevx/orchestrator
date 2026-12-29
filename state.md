@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:22 PM IST.
+Last update: 29/12/2026, 10:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1627,6 +1627,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:13 PM | Inventory | Final message to Janak | Posted at 10:13 PM in #vendor-stock, top level, tagging Janak (I read it back): https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798562599158099 . Next: Janak posts the Nandlal report again; Inventory watches it. The two sheet faults are being fixed, then a Darzi release and the R.P.Enterprises leftover is cleared. |
 | 29/12, 10:21 PM | Darzi | Failed plan: retry by itself | Asked Base if it is built; Darzi retries the one ticket from 10:19 PM and posts the state in the approval thread. No build in Darzi yet (freeze). |
 | 29/12, 10:22 PM | Darzi | Customer email ticket of 10:19 PM | Settled: the store had changed the email in Shopify by hand at 11:00 AM, so there was nothing left to merge. Darzi changed nothing; the state is in the approval card's thread (I read it). Enigma still has the old email. |
+| 29/12, 10:23 PM | Darzi | Customer email ticket of 10:19 PM | Closed on the board (through Pratham's signed-in tab), nothing posted to the store. The old post in #bsc-devs still says press Retry; Darzi edits it only if Pratham asks. Question 366 (old email in Enigma) is open. |
 
 ## Heavy jobs
 
