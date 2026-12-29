@@ -2145,8 +2145,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The last two faults are fixed. Both reviewers check only this change",
-   "stageNote": "The last two faults are fixed. Both reviewers check only this change",
+   "note": "The last fault is fixed (a second siren gave the first outage's time). One reviewer checks that line",
+   "stageNote": "The last fault is fixed (a second siren gave the first outage's time). One reviewer checks that line",
    "issues": [
     {
      "n": 782,
@@ -2158,7 +2158,7 @@
     "Last round"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T21:45:00+05:30",
+   "etaAt": "2026-12-29T21:35:00+05:30",
    "round": "Last round",
    "step": 3,
    "stepState": "building"
