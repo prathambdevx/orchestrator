@@ -1810,8 +1810,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Record, state and live message built; the line for the store is being added. Part 1 comes from Darzi",
-   "stageNote": "Record, state and live message built; the line for the store is being added. Part 1 comes from Darzi",
+   "note": "Record, state, live message and the line for the store are built; last checks. Part 1 comes from Darzi",
+   "stageNote": "Record, state, live message and the line for the store are built; last checks. Part 1 comes from Darzi",
    "issues": [
     {
      "n": 796,
@@ -1821,7 +1821,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 0,
+   "step": 4,
    "stepState": "building",
    "round": "",
    "etaAt": "2026-12-29T17:00:00+05:30"
