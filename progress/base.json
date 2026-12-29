@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:32 PM IST",
+ "updated": "29/12, 2:34 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -1784,8 +1784,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Three wrong sentences about a deploy are being fixed; the second reviewer still checks who is tagged",
-   "stageNote": "Three wrong sentences about a deploy are being fixed; the second reviewer still checks who is tagged",
+   "note": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged when one request has several PRs",
+   "stageNote": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged when one request has several PRs",
    "issues": [
     {
      "n": 761,
@@ -1794,13 +1794,13 @@
     }
    ],
    "reviews": [
-    "sign-off: 3 harmful, 5 minor"
+    "two reviews: 8 harmful, 8 minor"
    ],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "sign-off: 3 harmful, 5 minor",
-   "etaAt": "2026-12-29T16:45:00+05:30"
+   "round": "two reviews: 8 harmful, 8 minor",
+   "etaAt": "2026-12-29T17:30:00+05:30"
   },
   {
    "id": "work-elsewhere",
