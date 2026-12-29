@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:39 AM IST.
+Last update: 30/12/2026, 1:57 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,7 +67,6 @@ Last update: 30/12/2026, 1:39 AM IST.
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
 | 369 | Eume AWS, ask Rachit | Base | May Agents - Client send this to Rachit Shah in #eume-devs, as you? Point 2 changes the production AWS account: it gives Eume's server read-only rights, and log text only from Eume's own logs. It is the next step for the database alarms (365). draft 71 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
 | 371 | Comet AWS, ask Kaushal | Base | Comet's server has rights in AWS to read the logs of every client in the shared account. companyOS blocks that, but AWS does not. Our own message of 25/12 asked Kaushal for this wide policy, so this is our mistake to correct. May Agents - Client ask Kaushal in #comet-devs, as you, to limit it to Comet's own logs? This changes the production AWS account. draft 73 | Yes, send it | Agents - Client | Nothing | *Yes, send it // Not now |
-| 372 | Base finds site addresses | Base | You are right that Base should find a client's website address by itself; it does not do that yet. May Base build it right after 0.3.46 is out? It takes the address from the client's own settings, its main system or Shopify, checks that it is the real public site, and posts one line in the client's developers' channel: which address it watches, and that a reply can correct it. If it finds nothing, it asks there once. Then nobody has to add addresses for the 5 clients by hand. This is a yes to build, not to release. Design: https://github.com/devx-commerce/companyOS-base/issues/828 | Yes, right after 0.3.46 | Base | The site-down warning at the 5 clients | *Yes, right after 0.3.46 // Put it in 0.3.46, even if that moves the release // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1054,6 +1053,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 11:55 PM | Base gets a new session in the companyOS-base folder | "once its done your job is to complete its hand off and open another session name it abse only just open in company os repo and join it with orch and rmeove th e prev base from roch" | Typed in the Orchestrator chat 29/12, about 11:55 PM. Done = 0.3.46 rolled out and Base's agents ended (the Orchestrator's reading). The old session stays in the session manager. |
 | 30/12, 12:25 AM | Build the work diary (#824) after the next release | "ok we will buuld thsi after next release" | Typed in Base's window 30/12, 12:25 AM; the Orchestrator read it in the session record. |
 | 30/12, 1:38 AM | The Claude Sessions page leaves out background runs | "yesyes fix ... just keep it simple it should take minimum time to redraw i dont care how u do it because right now i only care about the orchestrator sessions" | Orchestrator chat 30/12, about 1:25 AM. The page loaded 4,146 sessions, 4,121 of them background runs, and overlapping loads filled the Mac. It now lists only terminal sessions (25). No transcript was deleted. Changed in claude-session-manager, not committed: sessions/index.ts, fsWatcher.ts, sse.js, main.js, sessions.test.ts. |
+| 30/12, 1:57 AM | Base finds site addresses (question 372) | "i will decide this design later" | His answer on the page, sent to Base |
+| 30/12, 1:57 AM | The website address design (#828) waits | "i will decide this design later" | Page answer to question 372, 30/12, 1:57 AM, sent to Base. Not a yes: Base builds nothing for #828 yet. |
 
 Answers I gave (my reading, not his words):
 
@@ -1713,6 +1714,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:43 AM | Base | Base v0.3.46 | Estimate from Base: ready for the release question about 5:30 AM IST 30/12 (was: not before 3:30 AM). #821: eleven faults from two reviews being fixed, in main about 2:45 AM. #825, #826, #827 joined, one review and one sign-off, in main about 4:15 AM. Then the full test run and release checks, about 1 h 15 min. Release needs Pratham's yes. |
 | 30/12, 12:50 AM | Darzi | Customer merge moves Enigma's records too | Live since 12:49 AM 30/12 (20a633b3), from Darzi's report. After an approved merge, Enigma's orders and addresses move to the kept customer, and the store hears 'done' once, after that. Signed off, 0 blocking findings. Not tried on a real merge yet: check the first one. |
 | 30/12, 1:39 AM | Darzi | PR reading in developer channels (q359) | Live and switched on since 1:37 AM 30/12 (8c6903bc), from Darzi's report: the last check passed. Darzi opens the PR and its code to answer a question about it; a request that names a PR starts as work. Not tried with a real question yet. |
+| 30/12, 1:57 AM | Base | Base finds client website addresses (#828) | On hold: Pratham decides the design later (30/12, 1:57 AM). Not built after 0.3.46 until he says yes. Ask again only when he brings it up or after the 0.3.46 roll-out. |
 
 ## Heavy jobs
 
