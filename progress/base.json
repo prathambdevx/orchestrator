@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 7:16 PM IST",
+ "updated": "29/12, 7:32 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 2 parts are left (#796 and #782), then one full test run. After it Eume first (about 10:30 PM IST), then all clients (about 11:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -2146,8 +2146,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The ring rule held in every test; seven faults around it get small fixes",
-   "stageNote": "The ring rule held in every test; seven faults around it get small fixes",
+   "note": "The ring rule holds; the last six faults are wrong words after a fault returns",
+   "stageNote": "The ring rule holds; the last six faults are wrong words after a fault returns",
    "issues": [
     {
      "n": 782,
@@ -2156,11 +2156,11 @@
     }
    ],
    "reviews": [
-    "Smaller form, round 1"
+    "Smaller form, last round"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T21:05:00+05:30",
-   "round": "Smaller form, round 1",
+   "etaAt": "2026-12-29T21:35:00+05:30",
+   "round": "Smaller form, last round",
    "step": 3,
    "stepState": "building"
   },
