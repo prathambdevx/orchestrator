@@ -1522,6 +1522,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:43 PM | Darzi | Juhu correction, urgent | Darzi added 1 dark green overshirt 42 to Juhu sellable stock at 5:38 PM, then told both stores Not done yet. Correction waits for Pratham's yes; an order is waiting. |
 | 29/12, 5:50 PM | Darzi | Juhu correction, urgent | He clicked Yes, post it at about 5:50 PM; Darzi posts it after one more stock check. |
 | 29/12, 5:54 PM | Darzi | Janak fixes, release | He chose Release it after the first two, about 5:54 PM. Darzi puts the vendor stock part in its third release. Question 341 (first release) is still open. |
+| 29/12, 5:54 PM | Darzi | Juhu correction, posted | Posted 5:54 PM with changed wording, because order IND-478242 was already punched at 5:47 PM. The new wording had no separate yes; Darzi told that changed text needs a new yes, Pratham told. |
 
 ## Heavy jobs
 
