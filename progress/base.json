@@ -1637,22 +1637,22 @@
    "branch": "plan-layout",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "",
-   "stageNote": "last scenario runs, then the review",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "4 points of the review",
+   "stageNote": "4 points of the review",
    "issues": [
     {
      "n": "new",
      "t": "Problem, plan steps, what it touches, not included, who can say yes",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T06:00:00+05:30"
+   "etaAt": "2026-12-29T07:00:00+05:30"
   },
   {
    "id": "write-hang",
