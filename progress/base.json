@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 8:16 AM IST",
+ "updated": "29/12, 8:17 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1774,6 +1774,32 @@
    "stepState": "signoff",
    "round": "round 4, new plan",
    "etaAt": "2026-12-29T09:10:00+05:30"
+  },
+  {
+   "id": "short-pr",
+   "badge": "761",
+   "name": "Short messages about a pull request, only the person who must act is tagged (#761)",
+   "title": "Short messages about a pull request, only the person who must act is tagged (#761)",
+   "branch": "short-pr",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "texts approved, build started",
+   "stageNote": "texts approved, build started",
+   "issues": [
+    {
+     "n": 761,
+     "t": "Short pull request messages",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 0,
+   "stepState": "building",
+   "round": "",
+   "etaAt": "2026-12-29T12:30:00+05:30"
   },
   {
    "id": "pr-facts",
