@@ -5,6 +5,7 @@ import unittest
 spec = importlib.util.spec_from_file_location("rh", os.path.join(os.path.dirname(__file__), "..", "hooks", "route-heavy.py"))
 rh = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(rh)
+rh.MODE_FILE = "/nonexistent"  # not this Mac's test-where setting
 BASE = os.path.expanduser("~/Desktop/Repos/companyOS-base")
 
 

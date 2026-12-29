@@ -1,6 +1,9 @@
 #!/bin/bash
 # The release run for Base on the test server. Usage: final-run <output folder> [folders for a short trial]. Run from the companyOS-base checkout.
 set -u
+if [ "$(cat "$HOME/.config/remote-test/mode" 2>/dev/null)" = mac ]; then
+  echo "final-run needs the test server, and test-where is mac: nothing ran" >&2; exit 75
+fi
 OUT=$1; shift; ONLY="$*"; HERE=$(cd "$(dirname "$0")" && pwd); mkdir -p "$OUT"
 B64=$(base64 < "$HERE/final_run.py" | tr -d '\n')
 "$HOME/.local/bin/remote-test" --timeout 7200 --setup '(bun install --frozen-lockfile >/dev/null 2>&1 || bun install >/dev/null 2>&1)' -- \

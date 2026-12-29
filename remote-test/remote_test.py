@@ -215,6 +215,38 @@ def local_bun_version():
     return v if re.fullmatch(r"\d+\.\d+\.\d+", v) else None
 
 
+def mac_mode():
+    path = os.environ.get("REMOTE_TEST_MODE_FILE") or os.path.expanduser("~/.config/remote-test/mode")
+    try:
+        return open(path).read().strip() == "mac"
+    except OSError:
+        return False
+
+
+SERVER_ONLY = re.compile(r"/srv/|\bflock\b|\bgit(\s+-[Cc]\s+\S+)*\s+(init|add|commit|checkout|switch|restore|reset|clean|stash)\b")
+
+
+def inside_mac_run():
+    pid = os.getppid()
+    while pid > 1:
+        out = subprocess.run(["ps", "-o", "ppid=,command=", "-p", str(pid)], capture_output=True, text=True).stdout.split(None, 1)
+        if len(out) < 2:
+            return False
+        if re.match(r"\S*[Pp]ython\S*(\s+-\S+)*\s+\S*mac-run\.py(\s|$)", out[1]):  # the script itself, not a shell naming it
+            return True
+        pid = int(out[0])
+    return False
+
+
+def mac_run(cmd, cwd):
+    """Run on the Mac through mac-run's queue and limits; a call already inside mac-run holds its slot."""
+    argv = ["bash", "-lc", cmd]
+    if not inside_mac_run():
+        path = os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "hooks", "mac-run.py")
+        argv = [sys.executable, path, "--", *argv]
+    return subprocess.call(argv, cwd=cwd)
+
+
 def mac_limits():
     """mac-guard's disk, load, memory and job checks, for a run that falls back to the Mac (mac-guard let it pass because
     it was meant for the server). Returns mac-guard's refusal text, or None. A guard that cannot be read never blocks."""
@@ -253,6 +285,9 @@ class Remote:
         t0 = time.time()
         while time.time() - t0 < wait:
             st = self.ec2.describe_instances(InstanceIds=[iid])["Reservations"][0]["Instances"][0]["State"]["Name"]
+            if mac_mode():  # switched while this client waited: do not start the server again
+                log("test-where is now mac: not using the server")
+                return False
             if st == "stopped":
                 log("server is stopped: starting it (about 1-2 minutes)")
                 self.ec2.start_instances(InstanceIds=[iid])
@@ -284,7 +319,7 @@ def run(argv=None):
     ap.add_argument("--timeout", type=int, default=7200, help="seconds before the remote command is stopped (default 7200, max 14400)")
     ap.add_argument("--fallback-local", action="store_true", help="run the command on this Mac when the server is unavailable")
     ap.add_argument("--dry-run", action="store_true", help="list what would be copied; touch nothing remote")
-    ap.add_argument("--shard", type=int, default=0, help="run the `bun test` command as N parallel groups (Mac fallback: at most 4)")
+    ap.add_argument("--shard", type=int, default=0, help="run the `bun test` command as N parallel groups (on the Mac: at most 2)")
     ap.add_argument("--setup", default="", help="shell step run before the command, on the server only (e.g. bun install)")
     ap.add_argument("command", nargs=argparse.REMAINDER, help="-- <command ...> (run with bash -lc in the repo copy)")
     a = ap.parse_args(argv)
@@ -318,6 +353,14 @@ def run(argv=None):
             log("running on this Mac instead")
             return subprocess.call(["bash", "-lc", local_cmd], cwd=a.repo)
         return EX_UNAVAILABLE
+
+    if mac_mode() and not a.dry_run:  # `test-where mac`: never contact (and so never start) the server
+        if SERVER_ONLY.search(local_cmd):  # written for the server's throwaway copy: here it would act on the live checkout
+            log("refused: test-where is mac, and this command is written for the server's copy (git writes, flock or /srv). "
+                "Nothing ran.")
+            return EX_REFUSED
+        log("test-where is mac: running on this Mac")
+        return mac_run(local_cmd, a.repo)
 
     root = repo_root(a.repo)
     if not root:

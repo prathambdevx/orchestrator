@@ -20,12 +20,13 @@ owned by root. Unverified whether all are Linux-only or partly caused by the cop
 
 ```bash
 test-where server   # Base heavy runs go to the test server (default)
-test-where mac      # everything on the Mac; the server gets no jobs and stops itself after 15 minutes
+test-where mac      # everything on the Mac, direct remote-test calls too; the server gets no jobs
 test-where status
 ```
 Server mode: the full suite runs in 8 parallel groups (`shard_test.py`), `bun test` with a folder or 3+ files goes too; 1-2 files,
-lint, typecheck and Base's repo-wide checks stay on the Mac. Mac mode: the full suite runs in 4 groups on the Mac; the rest as typed.
-A server run that falls back to the Mac also uses 4 groups and obeys mac-guard's limits.
+lint, typecheck and Base's repo-wide checks stay on the Mac. Mac mode: the full suite runs in 2 groups on the Mac; the rest as typed. A direct `remote-test` call waits in `mac-run`'s queue;
+commands with git writes, `flock` or `/srv` are refused, and `final-run` does not run.
+A server run that falls back to the Mac also uses 2 groups and obeys mac-guard's limits.
 
 ## Use
 

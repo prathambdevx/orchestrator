@@ -7,6 +7,8 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 import remote_test as rt  # noqa: E402
 
+os.environ["REMOTE_TEST_MODE_FILE"] = "/nonexistent"  # not this Mac's test-where setting
+
 
 def sh(cwd, *args):
     subprocess.run(args, cwd=cwd, check=True, capture_output=True)
@@ -176,6 +178,46 @@ class FallbackRespectsMacLimits(unittest.TestCase):
         code = rt.run(["--repo", self.d, "--fallback-local", "--", f"touch {self.marker}"])
         self.assertEqual(code, 0)
         self.assertTrue(os.path.exists(self.marker))
+
+
+class MacMode(unittest.TestCase):
+    """`test-where mac`: a direct remote-test call runs here and never touches the server."""
+
+    def setUp(self):
+        self.d = tempfile.mkdtemp()
+        sh(self.d, "git", "init", "-q")
+        mode = os.path.join(self.d, "mode")
+        open(mode, "w").write("mac\n")
+        ps = os.path.join(self.d, "ps")
+        open(ps, "w").close()
+        os.environ.update(REMOTE_TEST_MODE_FILE=mode, MAC_GUARD_LOAD="0.5", MAC_GUARD_PS_FILE=ps)
+        self.calls, self.mac_run = [], rt.mac_run
+        rt.mac_run = lambda cmd, cwd: self.calls.append(cmd) or subprocess.call(["bash", "-c", cmd], cwd=cwd)
+        self.real, rt.Remote = rt.Remote, lambda cfg: self.fail("the server was contacted")
+
+    def tearDown(self):
+        rt.Remote, rt.mac_run = self.real, self.mac_run
+        os.environ["REMOTE_TEST_MODE_FILE"] = "/nonexistent"
+        for k in ("MAC_GUARD_LOAD", "MAC_GUARD_PS_FILE"):
+            os.environ.pop(k, None)
+
+    def test_runs_on_the_mac_with_the_command_exit_code(self):
+        self.assertEqual(rt.run(["--repo", self.d, "--", "exit 3"]), 3)
+
+    def test_goes_through_the_mac_queue(self):
+        rt.run(["--repo", self.d, "--", "exit 0"])
+        self.assertEqual(self.calls, ["exit 0"])
+
+    def test_a_shell_line_that_only_names_mac_run_is_not_inside_it(self):
+        code = "import sys; sys.path.insert(0, %r); import remote_test as r; print(r.inside_mac_run())" % os.path.dirname(rt.__file__)
+        line = 'echo see mac-run.py >/dev/null; "%s" -c "$1"; true' % sys.executable
+        out = subprocess.run(["bash", "-c", line, "x", code], capture_output=True, text=True).stdout
+        self.assertEqual(out.strip(), "False")
+
+    def test_server_only_commands_do_not_run_in_the_live_checkout(self):
+        for cmd in ("git init -q && git add -A && git commit -qm x", "git -C . reset --hard", "flock 9 true", "ls /srv/cache"):
+            self.assertEqual(rt.run(["--repo", self.d, "--", cmd]), rt.EX_REFUSED, cmd)
+        self.assertEqual(self.calls, [])
 
 
 if __name__ == "__main__":
