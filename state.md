@@ -1560,6 +1560,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:10 PM | Darzi | Darzi releases | First is live since 8:01 PM at de47c204 (Darzi's report). Second goes out once the first runs well. Third: all merged except two parts he asked for tonight (the PR post knows its ticket; a question under it opens the PR); wide test runs, new time after it. (Withdrawn: question 351.) |
 | 29/12, 8:22 PM | Inventory | Vendor stock UAT test | Stopped before the first post: a Nandlal test would post in Janak's open thread. New test uses R.P.Enterprises, which has no pending list. Waits for Pratham. |
 | 29/12, 8:36 PM | Inventory | Vendor design, simpler | Signed off at 92541aba (606 vendor stock tests pass, old vs new no differences, 3 replays of the real files the same). Handed to Darzi as its fourth release, after the third. Not verified: real Slack and Enigma, and the server's PDF tool version. Then the UAT test (356) and the final message draft for Janak. |
+| 29/12, 8:36 PM | Base | Release 0.3.46 | Only #782 is left, two small faults being fixed. Early full test run: 27,284 pass, nothing unexpected failed. Estimates: #782 in main 9:45 PM, Eume 10:45 PM, all clients 11:45 PM. Signature made; no AWS sign-in needed. |
 
 ## Heavy jobs
 
