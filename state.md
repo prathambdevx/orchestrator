@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:06 PM IST.
+Last update: 29/12/2026, 5:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,8 @@ Last update: 29/12/2026, 5:06 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
+| 347 | Build the vendor design | Inventory | Build the general vendor report design now: part 1 first (Darzi saves, shows and drops a rule per vendor), then parts 2, 3 and 4 side by side? A yes also accepts these rules: low stock (amber) stays available and is marked; 0 metres means 0 and hold; an unknown word gets one question, never a silent hold; a fabric missing from a report is not changed, only listed; WhatsApp reports are forwarded to #vendor-stock; email reports go to one mailbox that Darzi reads (part 5, later); any member of #vendor-stock can approve a rule. UAT only; each Darzi release asks you again. Plan: ~/Desktop/Repos/bsc-enigma/docs/html/inventory/vendor-profiles-plan.html | Yes, build it with these rules | Eshopbox Inventory | Vendor design build | *Yes, build it with these rules // Yes, but change a rule (type it) // Wait |
+| 348 | Ask Janak one vendor fact | Inventory | May I have this one question sent to Janak in #vendor-stock now? draft 65. You said he gets one final message when all is done; this is not a status reply, but only the metres part (part 2) waits for it. | Send it | Eshopbox Inventory | Part 2, metres rules | *Send it // I ask Janak myself // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -505,6 +507,14 @@ Last update: 29/12/2026, 5:06 PM IST.
 > To exclude them, add these IDs to `EXCLUDED_PRODUCT_GIDS` in `config-defaults.ts`: 8262517457059, 8262521323683, 8262521782435, 8262522011811.
 >
 > This also stops the employee, friends and family, and membership discounts on them. Please confirm with BSC that alterations should get no offers.
+
+### Draft 65, Ask Janak one vendor fact (NOT sent)
+
+> <@U05J13WTARJ> One question for the vendors who send metres (New Diamond and R.P Enterprises).
+>
+> Does the quantity in their report still include metres they already hold for our open orders, or have they taken those out?
+>
+> Please check with both, because the answer can differ. It decides if Darzi must subtract our reserved metres.
 
 ## Decisions log
 
@@ -1497,6 +1507,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:02 PM | Inventory | Vendor report design | Plan v1 ready: one saved profile per vendor, same steps for every report, 6 slices, about 32 h by Inventory estimate. Architect review runs; then one build question for Pratham. No build before his yes. |
 | 29/12, 5:04 PM | Inventory | Vendor report design | Part 1 ready about midday 30/12 if he says yes tonight; UAT needs a Darzi release. 32 h is a planner estimate, not measured. Part 4 is required: R.P reports hold Reid & Taylor fabrics that Enigma keeps under NAYSHA FABRICS. HTML page and architect verdict to come. |
 | 29/12, 5:06 PM | Inventory | Janak fixes, review | Opus review: 3 harmful, 10 minor; all in repair with the 3 Orchestrator points. Final check moves from 7:30 to about 8:15 PM, then the Darzi release question for Pratham. |
+| 29/12, 5:08 PM | Inventory | Vendor report design | Architect review done: sound with changes, plan v2 holds them. Build question and one vendor fact on Pratham's page. Part 1 about midday 30/12 if he says yes tonight. |
 
 ## Heavy jobs
 
