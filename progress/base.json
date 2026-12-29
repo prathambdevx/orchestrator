@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:01 PM IST",
+ "updated": "29/12, 2:02 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 8:00 PM IST), then all clients (about 9:00 PM). Estimates",
  "stages": [
   "Plan",
@@ -1915,34 +1915,34 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Security check clean; the code reviewer checks the fixes, then the fresh sign-off",
-   "stageNote": "Security check clean; the code reviewer checks the fixes, then the fresh sign-off",
+   "state": "fixing",
+   "note": "One false sentence after an undo is being fixed, then join and merge",
+   "stageNote": "One false sentence after an undo is being fixed, then join and merge",
    "issues": [
     {
      "n": 771,
      "t": "Remove the owner: only admins, and the setup person is always one",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 772,
      "t": "One idea: teachers, no settings for messages and documents",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 765,
      "t": "Settings answers: names in the refusal, no \"a new entry\"",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "security: 0 harmful, 4 minor"
+    "sign-off: 1 harmful, 5 minor"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-29T15:30:00+05:30",
-   "round": "security: 0 harmful, 4 minor"
+   "round": "sign-off: 1 harmful, 5 minor"
   },
   {
    "id": "auto-gaps",
