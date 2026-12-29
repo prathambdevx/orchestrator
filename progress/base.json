@@ -1951,11 +1951,11 @@
    "title": "What the agent cannot do becomes a GitHub issue by itself (#573, #774)",
    "branch": "feat/auto-primitives",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "All points fixed and joined with main; waits for a free reviewer",
-   "stageNote": "All points fixed and joined with main; waits for a free reviewer",
+   "note": "The reviewer checks the last four points and #802",
+   "stageNote": "The reviewer checks the last four points and #802",
    "issues": [
     {
      "n": 573,
