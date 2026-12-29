@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 10:35 PM IST",
- "release": "v0.3.45 is out. v0.3.46: three parts are left (#820, #821 and #825), then one last full test run. The release waits for your yes on the page",
+ "updated": "29/12, 10:38 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: four parts are left (#820, #821, #825 and #826), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
   "Build",
@@ -2508,9 +2508,34 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-30T02:25:00+05:30"
+  },
+  {
+   "id": "yes-thread",
+   "badge": "826",
+   "name": "After a yes to build, all PR news stays in that thread",
+   "title": "After a yes to build, all PR news stays in that thread (#826)",
+   "branch": "fix/yes-thread",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "One builder: from the yes until it is live, one thread",
+   "stageNote": "One builder: from the yes until it is live, one thread",
+   "issues": [
+    {
+     "n": 826,
+     "t": "UAT and production pull requests, stops and live in the thread of the yes",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2026-12-30T02:40:00+05:30"
   }
  ],
- "eta": "Ready for your yes about 3:15 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
+ "eta": "Ready for your yes about 3:30 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
  "released": [
   {
    "id": "578",
@@ -3263,5 +3288,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-30T03:15:00+05:30"
+ "etaAt": "2026-12-30T03:30:00+05:30"
 }
