@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:21 PM IST.
+Last update: 29/12/2026, 10:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,6 +67,7 @@ Last update: 29/12/2026, 10:21 PM IST.
 | 363 | Client website addresses | Base | May Agents - Client prepare one pull request in each of the 5 client repos that adds the client's website address? From v0.3.46 the agent can tell us when a client's site is down or its certificate is about to end, but only when it knows the address, and today none of the 5 repos has one. It shows you the 5 addresses first, you merge, and nothing changes on a client's server before you roll out. | Yes, show me the addresses, then the pull requests | Agents - Client | Website alarms for all 5 clients | *Yes, show me the addresses, then the pull requests // Only Eume first // Not now |
 | 364 | Save two test files | Base | May Agents - Client commit and push its latest changes in two files to our private companyOS-notes repo? They are the client bot test (tests/client-bot-test.md) and the AWS access test (tests/aws-access-test.md). They say how we test a new client's agent, and now also the server alarms. The changes since the last commit exist only on this Mac. I read them: no passwords and no customer data. | Yes, commit and push | Agents - Client | Nothing urgent; the files have no backup | *Yes, commit and push // Not now |
 | 365 | Eume database alarms | Base | Not urgent, and it does not hold back 0.3.46. May Eume's agent read AWS, so that it can warn when Eume's database is down? Eume shares its database server (devx-prod-postgres) with other clients. Eume's agent would see the health of that server for all of them together: status, size and type, CPU, storage, number of connections and similar server numbers, and AWS events. It shows no client names, no orders and no customer data. Please note: companyOS sets this limit, not AWS. The AWS policy itself allows these reads for the whole shared account, and companyOS refuses every name outside Eume's list. Comet already has the same setup, with your yes. After your yes, Agents - Client prepares a pull request in Eume's repo for you to merge. Then Rachit, who owns Eume, checks the names on live AWS and attaches the read-only policy to Eume's server. | Yes, same as Comet | Agents - Client | Database alarms for Eume | *Yes, same as Comet // No |
+| 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1625,6 +1626,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:12 PM | Inventory | Final message to Janak | All live tests passed, also the rule in words and 'use only this sheet'. Inventory posts now, after it confirms the template dropdown. Two faults found and being fixed: 'forget the X sheet' does the opposite, and 'read all sheets' in a reply does nothing. A small leftover for R.P.Enterprises stays in Darzi's staging memory until that fix. |
 | 29/12, 10:13 PM | Inventory | Final message to Janak | Posted at 10:13 PM in #vendor-stock, top level, tagging Janak (I read it back): https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798562599158099 . Next: Janak posts the Nandlal report again; Inventory watches it. The two sheet faults are being fixed, then a Darzi release and the R.P.Enterprises leftover is cleared. |
 | 29/12, 10:21 PM | Darzi | Failed plan: retry by itself | Asked Base if it is built; Darzi retries the one ticket from 10:19 PM and posts the state in the approval thread. No build in Darzi yet (freeze). |
+| 29/12, 10:22 PM | Darzi | Customer email ticket of 10:19 PM | Settled: the store had changed the email in Shopify by hand at 11:00 AM, so there was nothing left to merge. Darzi changed nothing; the state is in the approval card's thread (I read it). Enigma still has the old email. |
 
 ## Heavy jobs
 
