@@ -1639,8 +1639,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "4 points of the review",
-   "stageNote": "4 points of the review",
+   "note": "one point of the last check",
+   "stageNote": "one point of the last check",
    "issues": [
     {
      "n": "new",
@@ -1652,7 +1652,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T07:00:00+05:30"
+   "etaAt": "2026-12-29T08:15:00+05:30"
   },
   {
    "id": "write-hang",
