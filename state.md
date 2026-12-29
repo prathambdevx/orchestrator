@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 9:13 PM IST.
+Last update: 29/12/2026, 9:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1602,6 +1602,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:12 PM | Darzi | Darzi releases | Second live since 8:42 PM. Third: about 11:30 PM at the earliest with the cherry-pick fix; I advised to release the joined parts (2aaa9eda, with Janak's fixes) first, and the cherry-pick after Pratham approves its design. Fourth: the vendor plan. No restart while the nightly exam runs (about 11:00 PM). |
 | 29/12, 9:12 PM | Darzi | Darzi releases | Second live since 8:42 PM. Third (joined parts, 2aaa9eda, with Janak's fixes): aimed for before 11:00 PM, else after the nightly exam; one review and one wide test run left. Then the cherry-pick fix after Pratham approves the design (name in that question: for a brand-new change the uat PR comes first and the prod PR follows; that is Darzi's own suggestion). Then the vendor plan. |
 | 29/12, 9:13 PM | Base | Prod cherry-pick on request | Issue #821, design reviewed by Base: the idea is right, with three changes. Waits for Pratham's yes; the build takes about 3 hours. It goes into 0.3.46, which is then ready for his release yes at about 1:30 AM if he approves by 10 PM (12:30 AM without it). |
+| 29/12, 9:17 PM | Base | Release 0.3.46 | #782 (server alarms) is in main since 9:15 PM (1e766956a). Left: #820 (untrue words to a store), then the last full test run. Ready for Pratham's release yes at about 12:30 AM, or about 1:30 AM with the cherry-pick (question 362). Base Alerts and Base Reviews are free; closing them waits for his word. Agents - Client checks its skill and test file against #782. |
 
 ## Heavy jobs
 
