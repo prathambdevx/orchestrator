@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:43 PM IST.
+Last update: 29/12/2026, 5:50 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -66,7 +66,6 @@ Last update: 29/12/2026, 5:43 PM IST.
 | 347 | Build the vendor design | Inventory | Build the general vendor report design now: part 1 first (Darzi saves, shows and drops a rule per vendor), then parts 2, 3 and 4 side by side? A yes also accepts these rules: low stock (amber) stays available and is marked; 0 metres means 0 and hold; an unknown word gets one question, never a silent hold; a fabric missing from a report is not changed, only listed; WhatsApp reports are forwarded to #vendor-stock; email reports go to one mailbox that Darzi reads (part 5, later); any member of #vendor-stock can approve a rule. UAT only; each Darzi release asks you again. Plan: ~/Desktop/Repos/bsc-enigma/docs/html/inventory/vendor-profiles-plan.html | Yes, build it with these rules | Eshopbox Inventory | Vendor design build | *Yes, build it with these rules // Yes, but change a rule (type it) // Wait |
 | 348 | Ask Janak one vendor fact | Inventory | May I have this one question sent to Janak in #vendor-stock now? draft 65. You said he gets one final message when all is done; this is not a status reply, but only the metres part (part 2) waits for it. | Send it | Eshopbox Inventory | Part 2, metres rules | *Send it // I ask Janak myself // Wait |
 | 349 | Release Janak's fixes | Inventory | Release Darzi's vendor stock fixes for Janak? They go out in Darzi's third release, only after the first (question 341) and the second run well. The third release is not finished (Darzi's estimate: about 9 PM, then tests); this yes covers only the vendor stock part, and Darzi asks you again with the full list. Darzi has one server, so this is live for prod reports too; a change in Enigma still needs an approve in the thread. | Release it after the first two | Darzi | Janak's test and the final message | *Release it after the first two // Wait |
-| 350 | Correct Juhu thread | Darzi | URGENT: may Darzi post this correction in the Juhu thread? draft 66. An order is waiting: Darzi added the shirt at 5:38 PM, but told both stores it was not done. Thread: https://bombayshirts.slack.com/archives/G643UH2MT/p1798545097292669 | Yes, post it | Darzi | Urgent: a store cannot punch an order | *Yes, post it // Change it // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -949,6 +948,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 4:49 PM | One final message to Janak | "we wills end a final message to janak after eveyrhign he has asked for is done" | Typed to the Orchestrator, 29/12 about 5 PM. No interim replies; open rule questions go to Pratham, not to Janak. |
 | 29/12, 4:49 PM | 6+1 answer to Jinang (question 346) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
 | 29/12, 5:41 PM | UAT tests in #vendor-stock | "onde its built and merged in uat test it in vendor stock channel itself u can use my profiel to send msg there and test" | His page message to Inventory, 28/12 7:49 PM, read in the transcript. Covers test posts as him, UAT only. |
+| 29/12, 5:50 PM | Correct Juhu thread (question 350) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1520,6 +1520,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:41 PM | Inventory | Janak fixes, signed off | Signed off 29/12 (commit 62e7d3df), 0 blocking. Handed to Darzi for its third release; waits for Pratham's yes on the page. Vendor rules per range wait on question 347. |
 | 29/12, 5:41 PM | Inventory | UAT test in #vendor-stock | Planned after Darzi release 3: 4 posts as Pratham marked TEST (UAT), with Janak's file; the last one approves 2 holds on UAT only. |
 | 29/12, 5:43 PM | Darzi | Juhu correction, urgent | Darzi added 1 dark green overshirt 42 to Juhu sellable stock at 5:38 PM, then told both stores Not done yet. Correction waits for Pratham's yes; an order is waiting. |
+| 29/12, 5:50 PM | Darzi | Juhu correction, urgent | He clicked Yes, post it at about 5:50 PM; Darzi posts it after one more stock check. |
 
 ## Heavy jobs
 
