@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 8:15 AM IST",
+ "updated": "29/12, 8:18 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1064,13 +1064,13 @@
    "name": "Test builds of code fixes run in a closed box",
    "branch": "fix/build-box",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "All points fixed; first real Enigma service is being built in the box on Darzi's server",
-   "stageNote": "All points fixed; first real Enigma service is being built in the box on Darzi's server",
+   "note": "Six real services build in the box; one last list of small points",
+   "stageNote": "Six real services build in the box; one last list of small points",
    "issues": [],
-   "step": 3,
-   "stepState": "review",
+   "step": 2,
+   "stepState": "fixing",
    "round": ""
   },
   {
