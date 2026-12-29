@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 7:37 PM IST.
+Last update: 29/12/2026, 7:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1547,6 +1547,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 7:20 PM | Base | AWS sign-in | Both missing at 7:20 PM (Base). Test server needed by about 9:00 PM, release signature by about 9:45 PM. Base opens both pages when Pratham clicks Open new pages in 354. |
 | 29/12, 7:27 PM | Darzi | UPI paid, bill still a draft | Mittal wrote at 11:10 AM that such requests are not accepted; Darzi's rule still accepts them. Waits for Pratham's choice. No Slack message goes out. |
 | 29/12, 7:37 PM | Base | Release 0.3.46 | Only #782 (server alarms) is left; all others are in main. Estimates: #782 in main 10:00 PM, Eume 11:10 PM, all clients 12:10 AM. Both AWS sign-ins needed by about 9:45 PM. |
+| 29/12, 7:42 PM | Inventory | Vendor design, simpler | All 4 parts built and reviewed, 0 harmful points left (Inventory's report). Now joined into one branch, then one full run with the real files and a fresh sign-off, about 1:30 AM 30/12 (estimate). Goes out as Darzi's fourth release, after the third, with Pratham's yes. UAT only. |
 
 ## Heavy jobs
 
