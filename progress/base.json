@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 9:42 PM IST",
+ "updated": "29/12, 9:49 PM IST",
  "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2436,15 +2436,15 @@
    "branch": "fix/live-*",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Two of three parts are built and in review. The third (told twice, lost click) is being built",
-   "stageNote": "Two of three parts are built and in review. The third (told twice, lost click) is being built",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Review of two parts: four faults, being fixed now. The third part is being built",
+   "stageNote": "Review of two parts: four faults, being fixed now. The third part is being built",
    "issues": [
     {
      "n": 820,
      "t": "Told twice, told too early, a skipped deploy counts as live, a lost click",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [
@@ -2454,7 +2454,7 @@
    "step": 5,
    "stepState": "review",
    "round": "Round 1",
-   "etaAt": "2026-12-29T23:15:00+05:30"
+   "etaAt": "2026-12-29T23:30:00+05:30"
   }
  ],
  "eta": "Ready for your yes about 10:20 PM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
