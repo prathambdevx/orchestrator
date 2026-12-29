@@ -1,8 +1,8 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 9:14 PM IST",
- "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
+ "updated": "30/12, 2:04 AM IST",
+ "release": "Seven releases are live; the last one at 1:37 AM, 30/12. No new features: next is the move to Base's code, which starts the day after Base's 0.3.46 is out.",
  "stages": [
   "Plan",
   "Build",
@@ -1039,24 +1039,23 @@
    "id": "issue-yes",
    "name": "GitHub issues: a developer says yes, Darzi builds",
    "branch": "feat/issue-yes",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All 7 points fixed and checked; merged into the third release, switched off",
-   "stageNote": "All 7 points fixed and checked; merged into the third release, switched off",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the live code, switched off. It is switched on after the move to Base",
+   "stageNote": "In the live code, switched off. It is switched on after the move to Base",
    "issues": [
     {
      "n": "•",
      "t": "GitHub issues: a developer says yes, Darzi builds",
-     "s": "signoff",
+     "s": "merged",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "fixing",
-   "round": "",
-   "etaAt": "2026-12-29T22:15:00+05:30"
+   "stepState": "merged",
+   "round": ""
   },
   {
    "level": "L3",
@@ -1218,24 +1217,23 @@
    "id": "build-box",
    "name": "Test builds of code fixes run in a closed box",
    "branch": "fix/build-box",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Checked, in the third release; waits for a yes to test on the live server",
-   "stageNote": "Checked, in the third release; waits for a yes to test on the live server",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the live code since 29/12. Not yet checked: one real test build on the live server",
+   "stageNote": "In the live code since 29/12. Not yet checked: one real test build on the live server",
    "issues": [
     {
      "n": "•",
      "t": "Test builds of code fixes run in a closed box",
-     "s": "signoff",
+     "s": "merged",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "signoff",
-   "round": "",
-   "etaAt": "2026-12-29T23:00:00+05:30"
+   "stepState": "merged",
+   "round": ""
   },
   {
    "level": "L3",
@@ -1271,24 +1269,23 @@
    "id": "pr-facts",
    "name": "Darzi answers about any PR from facts read just now",
    "branch": "feat/pr-facts",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Stays switched off. One reading by the model replaces the word lists",
-   "stageNote": "Stays switched off. One reading by the model replaces the word lists",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
+   "stageNote": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
    "issues": [
     {
      "n": 759,
      "t": "Darzi answers about any PR from facts read just now",
-     "s": "fixing",
+     "s": "merged",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
     }
    ],
    "step": 1,
-   "stepState": "fixing",
-   "round": "Third look",
-   "etaAt": "2026-12-29T23:45:00+05:30"
+   "stepState": "merged",
+   "round": "Third look"
   },
   {
    "level": "L3",
@@ -1575,10 +1572,10 @@
    "name": "One admin list, no owner (#763)",
    "branch": "",
    "active": false,
-   "state": "idle",
+   "state": "planning",
    "stage": "Build",
-   "note": "Not started: comes after the first release",
-   "stageNote": "Not started: comes after the first release",
+   "note": "Done in Base. Comes to Darzi with the move to Base",
+   "stageNote": "Done in Base. Comes to Darzi with the move to Base",
    "issues": [
     {
      "n": 763,
@@ -1591,7 +1588,7 @@
    "step": 1,
    "stepState": "idle",
    "round": "",
-   "eta": "starts after the first release is live, which waits for your yes"
+   "eta": "comes with the move to Base's code"
   },
   {
    "level": "L4",
@@ -1618,9 +1615,84 @@
    "stepState": "idle",
    "round": "",
    "eta": "starts the day after Base release 0.3.46"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "prod-pick",
+   "name": "The PR a person asks for is the PR they get (cherry-pick too)",
+   "branch": "fix/prod-pick",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 11:55 PM, 29/12",
+   "stageNote": "Live since 11:55 PM, 29/12",
+   "issues": [
+    {
+     "n": 821,
+     "t": "The PR a person asks for is the PR they get (cherry-pick too)",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/821"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "sheet-reader",
+   "name": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
+   "branch": "vs-forget-sheet",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
+   "stageNote": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "merge-enigma",
+   "name": "A customer merge also moves Enigma's records",
+   "branch": "fix/merge-enigma",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
+   "stageNote": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A customer merge also moves Enigma's records",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
   }
  ],
  "later": [],
  "notPicked": [],
- "etaAt": "2026-12-29T23:45:00+05:30"
+ "eta": "Nothing is being built. The move to Base starts the day after 0.3.46"
 }

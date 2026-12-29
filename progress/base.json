@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 1:44 AM IST",
- "release": "v0.3.45 is out. v0.3.46: five parts are left (#820, #821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
+ "updated": "30/12, 2:04 AM IST",
+ "release": "v0.3.45 is out. v0.3.46: #820 is in main. Four parts are left (#821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
   "Build",
@@ -2559,7 +2559,7 @@
    "etaAt": "2026-12-30T04:15:00+05:30"
   }
  ],
- "eta": "Ready for your yes not before 3:30 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
+ "eta": "Ready for your yes at about 5:30 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
  "released": [
   {
    "id": "578",
@@ -3310,7 +3310,115 @@
    "stage": "Build",
    "stageNote": "Parked for the next release",
    "issues": []
+  },
+  {
+   "id": "815",
+   "name": "A named procedure must be opened first",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Signed off by Base Keep; joins right after 0.3.46",
+   "issues": [
+    {
+     "n": 815,
+     "t": "A named procedure must be opened first",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "829",
+   "name": "Narrow AWS log rights in the guide",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Starts after 0.3.46",
+   "issues": [
+    {
+     "n": 829,
+     "t": "Narrow AWS log rights in the guide",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "824",
+   "name": "Work diary",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "You said yes; starts after 0.3.46",
+   "issues": [
+    {
+     "n": 824,
+     "t": "Work diary",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "830",
+   "name": "Excel and Word files read in full under load",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "Port from Darzi, after 0.3.46",
+   "issues": [
+    {
+     "n": 830,
+     "t": "Excel and Word files read in full under load",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "831",
+   "name": "Rare points left after #820",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "After 0.3.46",
+   "issues": [
+    {
+     "n": 831,
+     "t": "Rare points left after #820",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "828",
+   "name": "Agent finds the website address itself",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "stageNote": "On hold: you decide the design later",
+   "issues": [
+    {
+     "n": 828,
+     "t": "Agent finds the website address itself",
+     "s": "planning"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
   }
  ],
- "etaAt": "2026-12-30T03:30:00+05:30"
+ "etaAt": "2026-12-30T05:30:00+05:30"
 }
