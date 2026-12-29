@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 7:34 PM IST",
+ "updated": "29/12, 7:59 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1422,24 +1422,23 @@
    "id": "last-look",
    "name": "A store message at the last second stops the run",
    "branch": "fix/last-look",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "One small fix left, then merge",
-   "stageNote": "One small fix left, then merge",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Merged into the third release; tests on the merged result run",
+   "stageNote": "Merged into the third release; tests on the merged result run",
    "issues": [
     {
      "n": 767,
      "t": "A store message at the last second stops the run",
-     "s": "fixing",
+     "s": "merged",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/767"
     }
    ],
    "step": 5,
    "stepState": "building",
-   "round": "",
-   "etaAt": "2026-12-29T21:00:00+05:30"
+   "round": ""
   },
   {
    "level": "L3",
