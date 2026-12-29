@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:28 PM IST.
+Last update: 29/12/2026, 10:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1630,6 +1630,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:22 PM | Darzi | Customer email ticket of 10:19 PM | Settled: the store had changed the email in Shopify by hand at 11:00 AM, so there was nothing left to merge. Darzi changed nothing; the state is in the approval card's thread (I read it). Enigma still has the old email. |
 | 29/12, 10:23 PM | Darzi | Customer email ticket of 10:19 PM | Closed on the board (through Pratham's signed-in tab), nothing posted to the store. The old post in #bsc-devs still says press Retry; Darzi edits it only if Pratham asks. Question 366 (old email in Enigma) is open. |
 | 29/12, 10:28 PM | Base | Approval thread and automatic retry | Pratham said to build it. Base finishes its check, opens the issue, then builds; it goes into 0.3.46, new ready time to come. Darzi deletes its 10:19 PM error post in #bsc-devs, as he asked. |
+| 29/12, 10:34 PM | Base | Approval thread and automatic retry | Issue #825 is open and two builders work on it: https://github.com/devx-commerce/companyOS-base/issues/825 . v0.3.46 is now ready for Pratham's yes at about 3:15 AM IST on 30/12 (Base's estimate, was 1:45 AM). Base's choice, told to Pratham: where approvals have their own channel, one post in the developers' channel stays as a pointer to the card, edited in place. |
 
 ## Heavy jobs
 
