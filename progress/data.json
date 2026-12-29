@@ -2,7 +2,7 @@
  "title": "Darzi loops · progress",
  "issueUrl": "",
  "updated": "29/12, 2:30 PM IST",
- "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Tests run one at a time on the Mac again, so times can move later. Times are estimates from the last 7 days.",
+ "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
   "Build",
