@@ -1525,6 +1525,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:54 PM | Darzi | Juhu correction, posted | Posted 5:54 PM with changed wording, because order IND-478242 was already punched at 5:47 PM. The new wording had no separate yes; Darzi told that changed text needs a new yes, Pratham told. |
 | 29/12, 5:55 PM | Darzi | Juhu correction, posted | Correction of my entry before: Pratham did approve the new wording, in the Darzi window at 5:53 PM (after editing and sending correc msg in that thread). Posted 5:54 PM as shown to him. |
 | 29/12, 5:55 PM | Inventory | Janak metres question | Not sent. Pratham: it does not matter, staging data is made up. Part 2 no longer waits; the vendor fact must be known before metres go live on prod. |
+| 29/12, 5:55 PM | Darzi | Darzi plan ran without its click | Juhu, 29/12 5:38 PM: a status question made Darzi write the same plan again; that dropped the needs a click mark, so the stock change ran by itself, and the saved Done reply became Not done yet. Fix on fix/same-plan, planned for the third release (Base: #812, in review). Asked Darzi how often a mark was lost and if the fix can go earlier. |
 
 ## Heavy jobs
 
