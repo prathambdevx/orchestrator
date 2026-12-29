@@ -2165,8 +2165,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "simpler and safer: a run that reads a mail can only answer",
-   "stageNote": "simpler and safer: a run that reads a mail can only answer",
+   "note": "new safer design, waits for the pull request part",
+   "stageNote": "new safer design, waits for the pull request part",
    "issues": [
     {
      "n": 770,
@@ -2178,7 +2178,7 @@
     "New design"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T12:00:00+05:30",
+   "etaAt": "2026-12-29T15:30:00+05:30",
    "round": "New design"
   }
  ],
