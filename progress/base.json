@@ -2229,22 +2229,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "The three faults are fixed; the security reviewer checks them, then one fresh last review",
-   "stageNote": "The three faults are fixed; the security reviewer checks them, then one fresh last review",
+   "state": "fixing",
+   "note": "The rest of a request could be dropped when a mail is read; a small fix",
+   "stageNote": "The rest of a request could be dropped when a mail is read; a small fix",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "check 2: 3 harmful, 4 minor"
+    "last review: 1 harmful, 4 minor"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T19:15:00+05:30",
-   "round": "check 2: 3 harmful, 4 minor"
+   "round": "last review: 1 harmful, 4 minor"
   },
   {
    "id": "edited-message",
