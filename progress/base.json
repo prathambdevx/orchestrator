@@ -2494,8 +2494,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Two builders: where the news goes and what the card shows; the retry by the agent itself",
-   "stageNote": "Two builders: where the news goes and what the card shows; the retry by the agent itself",
+   "note": "Code and tests are written; the simulated runs are going",
+   "stageNote": "Code and tests are written; the simulated runs are going",
    "issues": [
     {
      "n": 825,
@@ -2505,7 +2505,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 4,
    "stepState": "building",
    "etaAt": "2026-12-30T02:25:00+05:30"
   },
