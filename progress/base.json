@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "29/12, 7:37 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 2 parts are left (#796 and #782), then one full test run. After it Eume first (about 10:30 PM IST), then all clients (about 11:30 PM). Estimates",
+ "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one full test run. After it Eume first (about 11:10 PM IST), then all clients (about 12:10 AM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -2145,8 +2145,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The ring rule holds; the last six faults are wrong words after a fault returns",
-   "stageNote": "The ring rule holds; the last six faults are wrong words after a fault returns",
+   "note": "Last round: nine small faults, mostly late numbers and wrong words after a fault returns",
+   "stageNote": "Last round: nine small faults, mostly late numbers and wrong words after a fault returns",
    "issues": [
     {
      "n": 782,
@@ -2158,7 +2158,7 @@
     "Smaller form, last round"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T21:35:00+05:30",
+   "etaAt": "2026-12-29T22:00:00+05:30",
    "round": "Smaller form, last round",
    "step": 3,
    "stepState": "building"
@@ -2430,7 +2430,7 @@
    "round": "Round 1"
   }
  ],
- "eta": "All parts in main about 9:05 PM, then a full test run of about 35 minutes (estimates)",
+ "eta": "All parts in main about 10:00 PM, then a full test run of about 35 minutes (estimates)",
  "released": [
   {
    "id": "578",
@@ -3183,5 +3183,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-29T22:30:00+05:30"
+ "etaAt": "2026-12-29T23:10:00+05:30"
 }
