@@ -2519,22 +2519,25 @@
    "branch": "fix/yes-thread",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Built and tested; waits for the join with #825, then one review",
-   "stageNote": "Built and tested; waits for the join with #825, then one review",
+   "stage": "Review",
+   "state": "review",
+   "note": "Read together with the approval thread change",
+   "stageNote": "Read together with the approval thread change",
    "issues": [
     {
      "n": 826,
      "t": "UAT and production pull requests, stops and live in the thread of the yes",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
-   "step": 5,
-   "stepState": "building",
-   "etaAt": "2026-12-30T04:15:00+05:30"
+   "step": 1,
+   "stepState": "review",
+   "etaAt": "2026-12-30T04:30:00+05:30",
+   "round": "1"
   },
   {
    "id": "one-dev-post",
