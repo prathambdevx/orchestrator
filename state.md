@@ -64,7 +64,6 @@ Last update: 29/12/2026, 5:55 PM IST.
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
 | 347 | Build the vendor design | Inventory | Build the general vendor report design now: part 1 first (Darzi saves, shows and drops a rule per vendor), then parts 2, 3 and 4 side by side? A yes also accepts these rules: low stock (amber) stays available and is marked; 0 metres means 0 and hold; an unknown word gets one question, never a silent hold; a fabric missing from a report is not changed, only listed; WhatsApp reports are forwarded to #vendor-stock; email reports go to one mailbox that Darzi reads (part 5, later); any member of #vendor-stock can approve a rule. UAT only; each Darzi release asks you again. Plan: ~/Desktop/Repos/bsc-enigma/docs/html/inventory/vendor-profiles-plan.html | Yes, build it with these rules | Eshopbox Inventory | Vendor design build | *Yes, build it with these rules // Yes, but change a rule (type it) // Wait |
-| 348 | Ask Janak one vendor fact | Inventory | May I have this one question sent to Janak in #vendor-stock now? draft 65. You said he gets one final message when all is done; this is not a status reply, but only the metres part (part 2) waits for it. | Send it | Eshopbox Inventory | Part 2, metres rules | *Send it // I ask Janak myself // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -949,6 +948,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 5:41 PM | UAT tests in #vendor-stock | "onde its built and merged in uat test it in vendor stock channel itself u can use my profiel to send msg there and test" | His page message to Inventory, 28/12 7:49 PM, read in the transcript. Covers test posts as him, UAT only. |
 | 29/12, 5:50 PM | Correct Juhu thread (question 350) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
 | 29/12, 5:54 PM | Release Janak's fixes (question 349) | "I choose: Release it after the first two" | His answer on the page, sent to Darzi |
+| 29/12, 5:54 PM | Ask Janak one vendor fact (question 348) | "i dont think it matters because this is just staging made up data" | His answer on the page, sent to Eshopbox Inventory |
 
 Answers I gave (my reading, not his words):
 
@@ -1524,6 +1524,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:54 PM | Darzi | Janak fixes, release | He chose Release it after the first two, about 5:54 PM. Darzi puts the vendor stock part in its third release. Question 341 (first release) is still open. |
 | 29/12, 5:54 PM | Darzi | Juhu correction, posted | Posted 5:54 PM with changed wording, because order IND-478242 was already punched at 5:47 PM. The new wording had no separate yes; Darzi told that changed text needs a new yes, Pratham told. |
 | 29/12, 5:55 PM | Darzi | Juhu correction, posted | Correction of my entry before: Pratham did approve the new wording, in the Darzi window at 5:53 PM (after editing and sending correc msg in that thread). Posted 5:54 PM as shown to him. |
+| 29/12, 5:55 PM | Inventory | Janak metres question | Not sent. Pratham: it does not matter, staging data is made up. Part 2 no longer waits; the vendor fact must be known before metres go live on prod. |
 
 ## Heavy jobs
 
