@@ -2549,8 +2549,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "The security review found three faults in the automatic retry; the general review still runs",
-   "stageNote": "The security review found three faults in the automatic retry; the general review still runs",
+   "note": "Both reviews are in; their faults are being fixed",
+   "stageNote": "Both reviews are in; their faults are being fixed",
    "issues": [
     {
      "n": 827,
@@ -2564,7 +2564,7 @@
    "confidence": [],
    "step": 2,
    "stepState": "fixing",
-   "etaAt": "2026-12-30T05:15:00+05:30",
+   "etaAt": "2026-12-30T05:30:00+05:30",
    "round": "1"
   }
  ],
