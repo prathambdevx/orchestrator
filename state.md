@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 12:50 AM IST.
+Last update: 30/12/2026, 1:38 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1053,6 +1053,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 11:51 PM | Opus at medium effort everywhere, except the Orchestrator | "make all my open session switch to opus medium except this one and new ones also should open in that( the builder stays sonnet, and reviewer become opus medium too) basicall ywehrever opus high is used use opus medium" | Typed in the Orchestrator chat 29/12, about 11:48 PM. Done: sessions that ran Opus high, the three reviewer agents, new terminals of the session manager. Sonnet sessions were left on Sonnet. |
 | 29/12, 11:55 PM | Base gets a new session in the companyOS-base folder | "once its done your job is to complete its hand off and open another session name it abse only just open in company os repo and join it with orch and rmeove th e prev base from roch" | Typed in the Orchestrator chat 29/12, about 11:55 PM. Done = 0.3.46 rolled out and Base's agents ended (the Orchestrator's reading). The old session stays in the session manager. |
 | 30/12, 12:25 AM | Build the work diary (#824) after the next release | "ok we will buuld thsi after next release" | Typed in Base's window 30/12, 12:25 AM; the Orchestrator read it in the session record. |
+| 30/12, 1:38 AM | The Claude Sessions page leaves out background runs | "yesyes fix ... just keep it simple it should take minimum time to redraw i dont care how u do it because right now i only care about the orchestrator sessions" | Orchestrator chat 30/12, about 1:25 AM. The page loaded 4,146 sessions, 4,121 of them background runs, and overlapping loads filled the Mac. It now lists only terminal sessions (25). No transcript was deleted. Changed in claude-session-manager, not committed: sessions/index.ts, fsWatcher.ts, sse.js, main.js, sessions.test.ts. |
 
 Answers I gave (my reading, not his words):
 
