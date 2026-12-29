@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:46 PM IST",
+ "updated": "29/12, 1:56 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -1493,21 +1493,21 @@
    "name": "\"Done\" only when it is true; private data stays out of lessons",
    "branch": "fix/true-done",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Three fixes committed; one review runs, and a check on real past tickets",
-   "stageNote": "Three fixes committed; one review runs, and a check on real past tickets",
+   "note": "Review: the privacy check refused too many normal edits; 4 fixes with the builder",
+   "stageNote": "Review: the privacy check refused too many normal edits; 4 fixes with the builder",
    "issues": [
     {
      "n": 663,
      "t": "\"Done\" only when it is true; private data stays out of lessons",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/663"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": ""
   },
   {
