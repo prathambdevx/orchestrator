@@ -92,6 +92,15 @@
         "companyOS-base"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Darzi Learn Words",
+      "sessionId": "630d06c0-08d0-4a5b-a7cd-d61e11ff149f",
+      "owns": "temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges",
+      "repos": [
+        "td-learn-words"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
