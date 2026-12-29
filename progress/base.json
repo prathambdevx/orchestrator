@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "29/12, 1:37 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 8 parts are left, then one full test run. After it Eume first (about 8:00 PM IST), then all clients (about 9:00 PM). Estimates",
+ "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 8:00 PM IST), then all clients (about 9:00 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -2343,6 +2343,32 @@
    "reviews": [],
    "confidence": [],
    "round": ""
+  },
+  {
+   "id": "confirmed",
+   "badge": "805",
+   "name": "\"Still not working\" never closes a ticket",
+   "title": "\"Still not working\" never closes a ticket (#805)",
+   "branch": "fix/confirmed-by-the-run",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Found by Darzi; being built",
+   "stageNote": "Found by Darzi; being built",
+   "issues": [
+    {
+     "n": 805,
+     "t": "The run says if a person confirms, not a word list",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 0,
+   "stepState": "building",
+   "round": "",
+   "etaAt": "2026-12-29T16:30:00+05:30"
   }
  ],
  "eta": "All parts in main about 6:30 PM, then a 35 minute full test run (estimates)",
