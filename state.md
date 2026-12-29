@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 6:54 PM IST.
+Last update: 29/12/2026, 6:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 29/12/2026, 6:54 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 351 | First Darzi release | Darzi | Release the first new Darzi version (this replaces question 341)? Darzi is away about 1 minute. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. The click fix is not tested yet: Darzi expects it about 6:45 PM and releases only after its test and review pass. | Yes, once the click fix passes | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, once the click fix passes // Wait |
+| 354 | AWS sign-in codes | Base | Approve both AWS sign-in pages in your work Chrome, before about 7:05 PM. Approve only if the code matches. Test server (bsc-dev-admin): NXGG-JTWR. Release signature (devx-consultancy-admin): CDNX-XLHX. If a page has ended, choose Open new pages when you are ready, and Base opens both with new codes. | Both approved | Base | Tests on the test server, and the signature of release 0.3.46 | *Both approved // Open new pages |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1538,6 +1539,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:36 PM | Darzi | Darzi second release | Pratham chose Yes, after the first runs well (his click went to Darzi). It waits for the first release to run well. |
 | 29/12, 6:54 PM | Inventory | Vendor design, simpler | Parts 1 (memory) and 3 (colour PDF) built, reviews running. Inventory reports the consistency replay passed: 3 live-model runs on the real files, no word read two ways. Parts 2 and 4 started. All reviewed about 11:30 PM (Inventory's estimate), then one full run and a fresh sign-off. UAT only. |
 | 29/12, 6:54 PM | Darzi | Darzi releases | First about 7:05 PM if the click fix review passes, waits for 351. Second has his yes, after the first runs well. Third not before 10:00 PM: 4 blocking points each in already-built and PR answers. |
+| 29/12, 6:55 PM | Base | AWS sign-in | New codes since 6:55 PM, valid until about 7:05 PM. Waits for Pratham's approval in the work Chrome. |
 
 ## Heavy jobs
 
