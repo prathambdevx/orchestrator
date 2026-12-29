@@ -2516,16 +2516,16 @@
    "title": "After a yes to build, all PR news stays in that thread (#826)",
    "branch": "fix/yes-thread",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "One fresh sign-off reads the joined code; all checks run",
-   "stageNote": "One fresh sign-off reads the joined code; all checks run",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main, goes out with v0.3.46",
+   "stageNote": "In main, goes out with v0.3.46",
    "issues": [
     {
      "n": 826,
      "t": "UAT and production pull requests, stops and live in the thread of the yes",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -2534,7 +2534,6 @@
    "confidence": [],
    "step": 1,
    "stepState": "signoff",
-   "etaAt": "2026-12-30T06:15:00+05:30",
    "round": "1"
   },
   {
