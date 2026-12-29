@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 12:43 AM IST",
+ "updated": "30/12, 1:36 AM IST",
  "release": "v0.3.45 is out. v0.3.46: five parts are left (#820, #821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2464,24 +2464,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Two reviews found eleven faults; both builders fix them",
-   "stageNote": "Two reviews found eleven faults; both builders fix them",
+   "state": "review",
+   "note": "The eleven faults are fixed; both reviewers check the fixes",
+   "stageNote": "The eleven faults are fixed; both reviewers check the fixes",
    "issues": [
     {
      "n": 821,
      "t": "Prod cherry-pick on request, once, with the same commits",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
-   "step": 2,
-   "stepState": "fixing",
-   "round": "1",
-   "etaAt": "2026-12-30T02:45:00+05:30"
+   "step": 1,
+   "stepState": "review",
+   "round": "2",
+   "etaAt": "2026-12-30T02:50:00+05:30"
   },
   {
    "id": "card-thread",
