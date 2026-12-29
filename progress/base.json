@@ -2354,8 +2354,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Found by Darzi; being built",
-   "stageNote": "Found by Darzi; being built",
+   "note": "Tests and code are written; the real model is asked next",
+   "stageNote": "Tests and code are written; the real model is asked next",
    "issues": [
     {
      "n": 805,
@@ -2365,7 +2365,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 0,
+   "step": 3,
    "stepState": "building",
    "round": "",
    "etaAt": "2026-12-29T16:30:00+05:30"
