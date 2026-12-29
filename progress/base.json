@@ -2009,22 +2009,22 @@
    "branch": "feat/repo-update-dry",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "small points, then the pull request part",
-   "stageNote": "small points, then the pull request part",
+   "stage": "Build",
+   "state": "building",
+   "note": "first part in main, second part builds",
+   "stageNote": "first part in main, second part builds",
    "issues": [
     {
      "n": 744,
      "t": "The server prepares and checks the update of the client repo; nothing is written yet",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T09:45:00+05:30"
+   "etaAt": "2026-12-29T10:30:00+05:30"
   },
   {
    "id": "post-list",
