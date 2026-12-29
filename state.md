@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:59 PM IST.
+Last update: 29/12/2026, 11:04 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -67,6 +67,7 @@ Last update: 29/12/2026, 10:59 PM IST.
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
 | 369 | Eume AWS, ask Rachit | Base | May Agents - Client send this to Rachit Shah in #eume-devs, as you? Point 2 changes the production AWS account: it gives Eume's server read-only rights, and log text only from Eume's own logs. It is the next step for the database alarms (365). draft 71 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
 | 371 | Comet AWS, ask Kaushal | Base | Comet's server has rights in AWS to read the logs of every client in the shared account. companyOS blocks that, but AWS does not. Our own message of 25/12 asked Kaushal for this wide policy, so this is our mistake to correct. May Agents - Client ask Kaushal in #comet-devs, as you, to limit it to Comet's own logs? This changes the production AWS account. draft 73 | Yes, send it | Agents - Client | Nothing | *Yes, send it // Not now |
+| 372 | Base finds site addresses | Base | You are right that Base should find a client's website address by itself; it does not do that yet. May Base build it right after 0.3.46 is out? It takes the address from the client's own settings, its main system or Shopify, checks that it is the real public site, and posts one line in the client's developers' channel: which address it watches, and that a reply can correct it. If it finds nothing, it asks there once. Then nobody has to add addresses for the 5 clients by hand. This is a yes to build, not to release. Design: https://github.com/devx-commerce/companyOS-base/issues/828 | Yes, right after 0.3.46 | Base | The site-down warning at the 5 clients | *Yes, right after 0.3.46 // Put it in 0.3.46, even if that moves the release // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1698,6 +1699,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:56 PM | Base | Eume database alarms | Draft pull request is ready: https://github.com/devx-commerce/companyOS-eume-brain/pull/11 (one file, not to be merged yet). Before Rachit gets the message, Agents - Client narrows the AWS policy: as written, it would also allow Eume's server to read the logs of the other clients in the shared account. The merge waits for 0.3.46 on Eume. |
 | 29/12, 10:58 PM | Base | AWS rights in the shared account (Eume, Comet) | Eume gets a narrow policy: log text only from its own log group. Comet's server has the wide one since 28/12 (read in its pull request 14, not on AWS). Two messages wait for Pratham's yes: Rachit for Eume, Kaushal for Comet. |
 | 29/12, 10:59 PM | Base | AWS rights in the shared account (Eume, Comet) | Two messages wait for Pratham's yes: Rachit for Eume (369), Kaushal for Comet. Comet's wide policy came from our own message of 25/12, so the message to Kaushal is a correction. Eume gets the narrow policy from the start. (Withdrawn: question 370.) |
+| 29/12, 11:04 PM | Base | Client website addresses | Design ready, issue #828: https://github.com/devx-commerce/companyOS-base/issues/828 . Base proposes to build it right after 0.3.46. Release: not before 3:30 AM; the review of #820 found six blocking faults, two fixed, four being fixed. Also new for after the release: #829 (wide AWS log rights in the setup guide) and #830 (Excel file read with parts missing on a very busy computer). |
 
 ## Heavy jobs
 
