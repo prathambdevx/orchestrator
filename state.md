@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 7:08 PM IST.
+Last update: 29/12/2026, 7:12 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,7 @@ Last update: 29/12/2026, 7:08 PM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 351 | First Darzi release | Darzi | Release the first new Darzi version (this replaces question 341)? Darzi is away about 1 minute. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. The click fix is not tested yet: Darzi expects it about 6:45 PM and releases only after its test and review pass. | Yes, once the click fix passes | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, once the click fix passes // Wait |
+| 351 | First Darzi release | Darzi | Release the first new Darzi version now? It is tested and reviewed. Darzi needs about 10 minutes and is away for about 1 of them. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. One rare case can still lose the click mark (a reply without a new plan, then a third message that makes one). It is in the live version too, and its fix comes in the third release. | Yes, release it now | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, release it now // Wait |
 | 354 | AWS sign-in codes | Base | Test server sign-in (bsc-dev-admin): in your work Chrome, use the newest AWS tab, opened at 7:08 PM. Press Confirm and continue, then Allow. This one has no code to compare. Close the older AWS tabs with a code: they have ended. The release sign-in (devx-consultancy-admin) is still needed by about 9:45 PM. Choose Open new pages when you are ready, and Base opens fresh pages for what is still missing. | Open new pages | Base | Tests on the test server, and the signature of release 0.3.46 | *Open new pages // Both approved |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
@@ -1541,6 +1541,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:54 PM | Darzi | Darzi releases | First about 7:05 PM if the click fix review passes, waits for 351. Second has his yes, after the first runs well. Third not before 10:00 PM: 4 blocking points each in already-built and PR answers. |
 | 29/12, 6:55 PM | Base | AWS sign-in | New codes since 6:55 PM, valid until about 7:05 PM. Waits for Pratham's approval in the work Chrome. |
 | 29/12, 7:08 PM | Darzi | AWS sign-in | The test server sign-in ended at 7:05 PM without an approval. Darzi opened a new page at 7:08 PM; its tests on the server wait. The release sign-in (devx-consultancy-admin) has ended too and is needed by about 9:45 PM. |
+| 29/12, 7:12 PM | Darzi | Darzi first release | Ready at c5bb740c: click fix tested and reviewed, 0 blocking. Waits for Pratham's yes on 351, then about 10 minutes. Known gap for the third release: a reply-only answer to a status question, then a third message that makes a new plan, can still lose the click mark. |
 
 ## Heavy jobs
 
