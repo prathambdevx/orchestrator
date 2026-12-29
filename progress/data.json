@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 6:00 AM IST",
+ "updated": "29/12, 6:10 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1029,14 +1029,14 @@
    "id": "write-hang",
    "name": "A database change that cannot start ends with a clear error",
    "branch": "fix/write-begin-in-time",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All points fixed; final sign-off runs",
-   "stageNote": "All points fixed; final sign-off runs",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Signed off; goes out after the morning release",
+   "stageNote": "Signed off; goes out after the morning release",
    "issues": [],
    "step": 4,
-   "stepState": "signoff",
+   "stepState": "merged",
    "round": ""
   },
   {
