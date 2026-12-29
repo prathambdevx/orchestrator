@@ -2086,8 +2086,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "all review points fixed; last check",
-   "stageNote": "all review points fixed; last check",
+   "note": "Fixed after the sign-off; last tests run",
+   "stageNote": "Fixed after the sign-off; last tests run",
    "issues": [
     {
      "n": 744,
@@ -2099,7 +2099,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T14:00:00+05:30"
+   "etaAt": "2026-12-29T13:30:00+05:30"
   },
   {
    "id": "post-list",
