@@ -2148,8 +2148,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Each fault gets its own record and its own ring, by one table of ten rules (work goes on after the Mac restart)",
-   "stageNote": "Each fault gets its own record and its own ring, by one table of ten rules (work goes on after the Mac restart)",
+   "note": "The new rule table is built and joined with main; the last tests run, then the reviewer looks",
+   "stageNote": "The new rule table is built and joined with main; the last tests run, then the reviewer looks",
    "issues": [
     {
      "n": 782,
@@ -2161,7 +2161,7 @@
     "check 3: 7 harmful, one cause"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T18:30:00+05:30",
+   "etaAt": "2026-12-29T19:00:00+05:30",
    "round": "check 3: 7 harmful, one cause"
   },
   {
