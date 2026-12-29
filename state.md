@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:03 PM IST.
+Last update: 29/12/2026, 12:05 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1401,6 +1401,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 11:33 AM | Base | Release 0.3.46 | 11:40 AM Base estimate: Eume about 5:30 PM IST, all clients about 6:30 PM if Eume is healthy. Test server sign-in ends about 7:05 PM. For you, no hurry: how the agent answers before and after no owner, in companyOS-base .claude/loops/no-owner-voice/before-after-0516.md. |
 | 29/12, 11:49 AM | Base | Release 0.3.46 | Moved: Eume about 7:00 PM IST, all clients about 8:00 PM (Base estimate). Added: #796 (other threads and work by people) and small fixes #797 to #799. Test server sign-in ends about 7:05 PM, so one more sign-in is needed around 6:45 PM. |
 | 29/12, 12:03 PM | Darzi | Can Darzi just use the base code? | Asked Darzi and Base to talk; Darzi sends one joint answer today. Question only, no build. |
+| 29/12, 12:05 PM | Darzi | Can Darzi just use the base code? | Yes, but not today and not in one step (Darzi and Base joint answer). Missing in base: two Slack workspaces, two database servers, Enigma parts. Recommended: after both releases, list every Darzi feature first, then you decide. |
 
 ## Heavy jobs
 
