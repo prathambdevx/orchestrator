@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 5:04 PM IST",
+ "updated": "29/12, 5:16 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 6 parts are left, then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
  "stages": [
   "Plan",
@@ -2380,27 +2380,30 @@
    "branch": "feat/learn-words",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Built; the last checks run, then one review",
-   "stageNote": "Built; the last checks run, then one review",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built and joined with main; one reviewer looks at it now",
+   "stageNote": "Built and joined with main; one reviewer looks at it now",
    "issues": [
     {
      "n": 798,
      "t": "An edited lesson is saved with its new words",
-     "s": "building"
+     "s": "review"
     },
     {
      "n": 799,
      "t": "After a refusal the agent gives the true reason",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "review 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-29T19:00:00+05:30",
-   "step": 4,
-   "stepState": "building"
+   "etaAt": "2026-12-29T19:15:00+05:30",
+   "step": 5,
+   "stepState": "review",
+   "round": "review 1"
   }
  ],
  "eta": "All parts in main about 8:45 PM, then a full test run of about 35 minutes (estimates). A usage limit stopped the work from 4:12 to 4:46 PM",
