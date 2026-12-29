@@ -2380,30 +2380,30 @@
    "branch": "feat/learn-words",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The last reviewer found two small gaps: an edited answer to a question, and a rule in an earlier message",
-   "stageNote": "The last reviewer found two small gaps: an edited answer to a question, and a rule in an earlier message",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Both faults of the sign-off are fixed; the reviewer checks the fixes",
+   "stageNote": "Both faults of the sign-off are fixed; the reviewer checks the fixes",
    "issues": [
     {
      "n": 798,
      "t": "An edited lesson is saved with its new words",
-     "s": "fixing"
+     "s": "signoff"
     },
     {
      "n": 799,
      "t": "After a refusal the agent gives the true reason",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "last review: 2 harmful, 3 minor"
+    "Sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T19:15:00+05:30",
+   "etaAt": "2026-12-29T19:10:00+05:30",
    "step": 5,
    "stepState": "review",
-   "round": "last review: 2 harmful, 3 minor"
+   "round": "Sign-off"
   },
   {
    "id": "same-plan",
