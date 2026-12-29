@@ -1982,15 +1982,15 @@
    "branch": "fix/late-message",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "one rare case left: a slow Slack",
-   "stageNote": "one rare case left: a slow Slack",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "last check of the whole change",
+   "stageNote": "last check of the whole change",
    "issues": [
     {
      "n": 767,
      "t": "An automatic run looks for a new message once more before its first change",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -1999,7 +1999,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T09:15:00+05:30",
+   "etaAt": "2026-12-29T08:30:00+05:30",
    "round": "round 1"
   },
   {
