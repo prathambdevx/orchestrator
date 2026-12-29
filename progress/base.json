@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 7:37 PM IST",
+ "updated": "29/12, 8:10 PM IST",
  "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one full test run. After it Eume first (about 11:10 PM IST), then all clients (about 12:10 AM). Estimates",
  "stages": [
   "Plan",
@@ -2144,22 +2144,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Last round: nine small faults, mostly late numbers and wrong words after a fault returns",
-   "stageNote": "Last round: nine small faults, mostly late numbers and wrong words after a fault returns",
+   "state": "review",
+   "note": "The last fixes are built, 50 minutes early. Two reviewers check them now",
+   "stageNote": "The last fixes are built, 50 minutes early. Two reviewers check them now",
    "issues": [
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "Smaller form, last round"
+    "Last round"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T22:00:00+05:30",
-   "round": "Smaller form, last round",
+   "etaAt": "2026-12-29T21:15:00+05:30",
+   "round": "Last round",
    "step": 3,
    "stepState": "building"
   },
