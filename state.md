@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:39 PM IST.
+Last update: 29/12/2026, 11:51 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1050,6 +1050,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 10:52 PM | Client website addresses (question 363) | "do we need thsi if we release the latest version shouldnt our base be able to find addresses by itself" | His answer on the page, sent to Agents - Client |
 | 29/12, 10:52 PM | Tell two stores (question 361) | "I choose: Yes, post each one when it is live" | His answer on the page, sent to Darzi |
 | 29/12, 10:53 PM | Base finds a client's website address by itself | "do we need thsi if we release the latest version shouldnt our base be able to find addresses by itself" | Answer to question 363, 29/12, 10:52 PM. No pull request per client; Base finds the address, says which one it watches, and asks once if it is not sure. |
+| 29/12, 11:51 PM | Opus at medium effort everywhere, except the Orchestrator | "make all my open session switch to opus medium except this one and new ones also should open in that( the builder stays sonnet, and reviewer become opus medium too) basicall ywehrever opus high is used use opus medium" | Typed in the Orchestrator chat 29/12, about 11:48 PM. Done: sessions that ran Opus high, the three reviewer agents, new terminals of the session manager. Sonnet sessions were left on Sonnet. |
 
 Answers I gave (my reading, not his words):
 
