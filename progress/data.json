@@ -605,7 +605,7 @@
    "branch": "fix/lost-answer",
    "level": "L3",
    "active": false,
-   "state": "review",
+   "state": "idle",
    "stage": "Review",
    "note": "Paused: comes with the move to Base's code. Nobody works on it",
    "stageNote": "Paused: comes with the move to Base's code. Nobody works on it",
@@ -613,14 +613,14 @@
     {
      "n": 685,
      "t": "A run that ends without its last line keeps its answer",
-     "s": "review",
+     "s": "paused",
      "url": "#"
     }
    ],
    "confidence": [],
    "reviews": [],
    "step": 1,
-   "stepState": "review"
+   "stepState": "idle"
   },
   {
    "id": "platform-db",
@@ -1141,7 +1141,7 @@
    "name": "Shorter PR messages in Slack, tag only who must act",
    "branch": "feat/short-pr-posts",
    "active": false,
-   "state": "signoff",
+   "state": "idle",
    "stage": "Sign-off",
    "note": "Signed off, in no release yet: waits for you to read the 81 texts",
    "stageNote": "Signed off, in no release yet: waits for you to read the 81 texts",
@@ -1149,13 +1149,13 @@
     {
      "n": 761,
      "t": "Shorter PR messages in Slack, tag only who must act",
-     "s": "signoff",
+     "s": "signed",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/761"
     }
    ],
    "step": 3,
-   "stepState": "signoff",
+   "stepState": "idle",
    "round": ""
   },
   {
@@ -1566,7 +1566,7 @@
    "name": "One admin list, no owner (#763)",
    "branch": "",
    "active": false,
-   "state": "building",
+   "state": "idle",
    "stage": "Build",
    "note": "Not started: comes after the first release",
    "stageNote": "Not started: comes after the first release",
@@ -1574,13 +1574,13 @@
     {
      "n": 763,
      "t": "One admin list, no owner (#763)",
-     "s": "building",
+     "s": "planning",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/763"
     }
    ],
    "step": 1,
-   "stepState": "building",
+   "stepState": "idle",
    "round": ""
   },
   {
@@ -1591,21 +1591,21 @@
    "name": "Darzi runs on Base's code",
    "branch": "",
    "active": false,
-   "state": "building",
-   "stage": "Build",
+   "state": "idle",
+   "stage": "Plan",
    "note": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
    "stageNote": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
    "issues": [
     {
      "n": "•",
      "t": "Darzi runs on Base's code",
-     "s": "building",
+     "s": "planning",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "building",
+   "stepState": "idle",
    "round": ""
   }
  ],
