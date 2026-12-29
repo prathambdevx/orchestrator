@@ -1947,20 +1947,20 @@
    "branch": "feat/auto-primitives",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The sign-off reviewer checks the last fixes",
-   "stageNote": "The sign-off reviewer checks the last fixes",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Four small points of the last check",
+   "stageNote": "Four small points of the last check",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "signoff"
+     "s": "fixing"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
@@ -1969,7 +1969,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T13:30:00+05:30",
+   "etaAt": "2026-12-29T14:30:00+05:30",
    "round": "sign-off: 3 harmful, 7 minor"
   },
   {
