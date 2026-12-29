@@ -2084,19 +2084,19 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "fixes are being checked",
-   "stageNote": "fixes are being checked",
+   "state": "fixing",
+   "note": "one last point",
+   "stageNote": "one last point",
    "issues": [
     {
      "n": 756,
      "t": "Side effects on money, data or access are shown first",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 757,
      "t": "A list of effects that are never minor",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
