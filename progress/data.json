@@ -1322,24 +1322,23 @@
    "id": "team-forwards",
    "name": "Read forwarded messages, tables, links and pictures in team channels",
    "branch": "feat/team-forwards",
-   "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "All points fixed and checked; in the third release, last wide test runs",
-   "stageNote": "All points fixed and checked; in the third release, last wide test runs",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the third release, wide test clean",
+   "stageNote": "In the third release, wide test clean",
    "issues": [
     {
      "n": 797,
      "t": "Read forwarded messages, tables, links and pictures in team channels",
-     "s": "signoff",
+     "s": "merged",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
     }
    ],
    "step": 1,
    "stepState": "fixing",
-   "round": "",
-   "etaAt": "2026-12-29T18:15:00+05:30"
+   "round": ""
   },
   {
    "level": "L3",
