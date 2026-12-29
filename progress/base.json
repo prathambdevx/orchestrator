@@ -2452,7 +2452,7 @@
    ],
    "confidence": [],
    "step": 5,
-   "stepState": "review",
+   "stepState": "building",
    "round": "Round 1 done for two parts",
    "etaAt": "2026-12-30T00:20:00+05:30"
   },
