@@ -2548,23 +2548,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Read together with the approval thread change",
-   "stageNote": "Read together with the approval thread change",
+   "state": "fixing",
+   "note": "The security review found three faults in the automatic retry; the general review still runs",
+   "stageNote": "The security review found three faults in the automatic retry; the general review still runs",
    "issues": [
     {
      "n": 827,
      "t": "Hand-off, error, build question and sheet notice in one thread",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "1"
    ],
    "confidence": [],
-   "step": 1,
-   "stepState": "review",
-   "etaAt": "2026-12-30T04:30:00+05:30",
+   "step": 2,
+   "stepState": "fixing",
+   "etaAt": "2026-12-30T05:15:00+05:30",
    "round": "1"
   }
  ],
