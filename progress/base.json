@@ -1904,22 +1904,22 @@
    "branch": "fix/asked-while-waiting",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "2 points of the review",
-   "stageNote": "2 points of the review",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "last check runs",
+   "stageNote": "last check runs",
    "issues": [
     {
      "n": 764,
      "t": "A store that asks for an update while its fix waits gets no answer",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
     "round 1: 2 harmful, 5 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T06:15:00+05:30",
+   "etaAt": "2026-12-29T08:15:00+05:30",
    "round": "round 1: 2 harmful, 5 minor"
   },
   {
