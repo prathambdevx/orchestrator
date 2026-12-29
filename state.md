@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:55 PM IST.
+Last update: 29/12/2026, 6:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,7 +63,6 @@ Last update: 29/12/2026, 5:55 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
-| 347 | Build the vendor design | Inventory | Build the general vendor report design now: part 1 first (Darzi saves, shows and drops a rule per vendor), then parts 2, 3 and 4 side by side? A yes also accepts these rules: low stock (amber) stays available and is marked; 0 metres means 0 and hold; an unknown word gets one question, never a silent hold; a fabric missing from a report is not changed, only listed; WhatsApp reports are forwarded to #vendor-stock; email reports go to one mailbox that Darzi reads (part 5, later); any member of #vendor-stock can approve a rule. UAT only; each Darzi release asks you again. Plan: ~/Desktop/Repos/bsc-enigma/docs/html/inventory/vendor-profiles-plan.html | Yes, build it with these rules | Eshopbox Inventory | Vendor design build | *Yes, build it with these rules // Yes, but change a rule (type it) // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -949,6 +948,8 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 5:50 PM | Correct Juhu thread (question 350) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
 | 29/12, 5:54 PM | Release Janak's fixes (question 349) | "I choose: Release it after the first two" | His answer on the page, sent to Darzi |
 | 29/12, 5:54 PM | Ask Janak one vendor fact (question 348) | "i dont think it matters because this is just staging made up data" | His answer on the page, sent to Eshopbox Inventory |
+| 29/12, 5:55 PM | Build the vendor design (question 347) | "open html to show me plan and also before vs after slck converastion how it would look like aftr your decidedplam" | His answer on the page, sent to Eshopbox Inventory |
+| 29/12, 6:00 PM | Vendor reports: no Save rule | "remove that save rule logic because its too compliacte, agent should just undestand janak's intentin because most of words that he mention not aviaalbe,etc just basically means on hold its simple no need for saving rule agent should understand intentio nonce told" | No Save rule button or rule approval. The agent reads the meaning of the words and remembers what it was told. My reading: the change list still needs an approve before Enigma changes. |
 
 Answers I gave (my reading, not his words):
 
@@ -1526,6 +1527,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:55 PM | Darzi | Juhu correction, posted | Correction of my entry before: Pratham did approve the new wording, in the Darzi window at 5:53 PM (after editing and sending correc msg in that thread). Posted 5:54 PM as shown to him. |
 | 29/12, 5:55 PM | Inventory | Janak metres question | Not sent. Pratham: it does not matter, staging data is made up. Part 2 no longer waits; the vendor fact must be known before metres go live on prod. |
 | 29/12, 5:55 PM | Darzi | Darzi plan ran without its click | Juhu, 29/12 5:38 PM: a status question made Darzi write the same plan again; that dropped the needs a click mark, so the stock change ran by itself, and the saved Done reply became Not done yet. Fix on fix/same-plan, planned for the third release (Base: #812, in review). Asked Darzi how often a mark was lost and if the fix can go earlier. |
+| 29/12, 6:00 PM | Inventory | Vendor design, simpler | Pratham: no Save rule step, the agent understands Janak's intention once told. Inventory rewrites the plan and the Slack preview, then a new question replaces 347. Nothing is built. |
 
 ## Heavy jobs
 
