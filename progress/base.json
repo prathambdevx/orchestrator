@@ -2229,23 +2229,23 @@
    "branch": "fix/mail-store-only",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "A run that reads an email can only answer. Built about 5:00 PM, then security review and sign-off",
-   "stageNote": "A run that reads an email can only answer. Built about 5:00 PM, then security review and sign-off",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built, also for direct messages; security review runs, then sign-off",
+   "stageNote": "Built, also for direct messages; security review runs, then sign-off",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [
-    "new design"
+    "security review runs"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T18:15:00+05:30",
-   "round": "new design"
+   "etaAt": "2026-12-29T17:30:00+05:30",
+   "round": "security review runs"
   },
   {
    "id": "edited-message",
