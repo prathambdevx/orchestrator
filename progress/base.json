@@ -2141,20 +2141,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "only admins and developers, never stores",
-   "stageNote": "only admins and developers, never stores",
+   "state": "review",
+   "note": "code and security review",
+   "stageNote": "code and security review",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "fixing"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "Review 1"
+   ],
    "confidence": [],
-   "etaAt": "2026-12-29T09:30:00+05:30",
-   "round": ""
+   "etaAt": "2026-12-29T09:45:00+05:30",
+   "round": "Review 1"
   }
  ],
  "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
