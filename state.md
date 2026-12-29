@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:55 PM IST.
+Last update: 29/12/2026, 11:57 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1704,6 +1704,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 11:04 PM | Base | Client website addresses | Design ready, issue #828: https://github.com/devx-commerce/companyOS-base/issues/828 . Base proposes to build it right after 0.3.46. Release: not before 3:30 AM; the review of #820 found six blocking faults, two fixed, four being fixed. Also new for after the release: #829 (wide AWS log rights in the setup guide) and #830 (Excel file read with parts missing on a very busy computer). |
 | 29/12, 11:39 PM | Inventory | Sheet faults and the Excel reader | Fixed and signed off (4 review rounds, no harmful finding left), handed to Darzi for its next release. 'Forget the X sheet' and 'read all sheets' work; an Excel or Word file is read completely or refused with a message. After the release Inventory clears the small R.P.Enterprises leftover through Darzi and checks that it is empty. |
 | 29/12, 11:55 PM | Base | Move Base to a new session | After 0.3.46 is out at all clients: Base completes its handoff file, the Orchestrator opens a new session named Base in the companyOS-base folder, joins it to the team and takes the old one out. Base has been asked to write the handoff now. |
+| 29/12, 11:57 PM | Darzi | Darzi release of 11:55 PM | Live (85a9eb4d), from Darzi's report: a pull request asked for is the one given (prod, uat or cherry-pick), 'forget the sheet' and 'read all sheets', and the Excel reader fix. Inventory now clears the R.P.Enterprises leftover. Next: after a customer merge, Enigma's records move too (in review, asked by Pratham at 10:40 PM). |
 
 ## Heavy jobs
 
