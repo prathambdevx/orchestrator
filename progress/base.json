@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 6:31 PM IST",
+ "updated": "29/12, 6:37 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 5 parts are left (one is done, one is new), then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
  "stages": [
   "Plan",
@@ -2229,23 +2229,22 @@
    "title": "Email text is added only to messages in store channels (#770)",
    "branch": "fix/mail-store-only",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "One more fault: a question only about a mail could also start a ticket. One sentence fixes it",
-   "stageNote": "One more fault: a question only about a mail could also start a ticket. One sentence fixes it",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
     "Sign-off"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T19:15:00+05:30",
    "round": "Sign-off"
   },
   {
