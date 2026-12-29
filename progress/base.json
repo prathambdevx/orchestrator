@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 1:37 PM IST",
+ "updated": "29/12, 1:47 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 8:00 PM IST), then all clients (about 9:00 PM). Estimates",
  "stages": [
   "Plan",
@@ -1953,34 +1953,34 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "The reviewer checks the last four points and #802",
-   "stageNote": "The reviewer checks the last four points and #802",
+   "state": "fixing",
+   "note": "New rule: every report is checked as strictly as a private one, so private words cannot leave by another way",
+   "stageNote": "New rule: every report is checked as strictly as a private one, so private words cannot leave by another way",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 802,
      "t": "A note about a ticket of a private channel stays in that channel",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "4 last points, 1 more fault (#802)"
+    "check: 4 harmful, design changed"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T14:45:00+05:30",
-   "round": "4 last points, 1 more fault (#802)"
+   "etaAt": "2026-12-29T16:00:00+05:30",
+   "round": "check: 4 harmful, design changed"
   },
   {
    "id": "asked-waiting",
