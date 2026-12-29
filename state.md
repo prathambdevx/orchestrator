@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:57 AM IST.
+Last update: 29/12/2026, 6:34 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1395,6 +1395,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:47 AM | Base | When you wake: sign in before the release | Test server sign-in (final full test run), DevX AWS sign-in if after about 11:18 AM, npm key can come later. Release and Eume rollout follow. |
 | 29/12, 4:43 AM | Base | FIRST when you wake: sign in to AWS again | Test server (ends 10:16 AM) and DevX (about 11:18 AM), about 1 minute each. Then release, Eume rollout about 11 AM to noon (estimate). |
 | 29/12, 5:57 AM | Darzi | Darzi release ready | Waits for your click. 6,602 tests pass; 103 also fail on the live version today. |
+| 29/12, 6:34 AM | Base | Mac ran low on memory about 6:30 AM | Page server and watchers were stopped and restarted. Eshopbox ELK tunnel stopped, not restarted. Base told to run one local test at a time. |
 
 ## Heavy jobs
 
