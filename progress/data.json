@@ -1054,7 +1054,8 @@
    ],
    "step": 1,
    "stepState": "fixing",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T17:45:00+05:30"
   },
   {
    "level": "L3",
@@ -1231,7 +1232,8 @@
    ],
    "step": 1,
    "stepState": "review",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T17:45:00+05:30"
   },
   {
    "level": "L3",
@@ -1283,7 +1285,8 @@
    ],
    "step": 1,
    "stepState": "review",
-   "round": "Third look"
+   "round": "Third look",
+   "etaAt": "2026-12-29T17:45:00+05:30"
   },
   {
    "level": "L3",
@@ -1333,7 +1336,8 @@
    ],
    "step": 1,
    "stepState": "fixing",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T18:00:00+05:30"
   },
   {
    "level": "L3",
@@ -1358,7 +1362,8 @@
    ],
    "step": 4,
    "stepState": "building",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T17:45:00+05:30"
   },
   {
    "level": "L2",
@@ -1408,7 +1413,8 @@
    ],
    "step": 1,
    "stepState": "fixing",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T18:15:00+05:30"
   },
   {
    "level": "L3",
@@ -1433,7 +1439,8 @@
    ],
    "step": 2,
    "stepState": "building",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T20:15:00+05:30"
   },
   {
    "level": "L3",
@@ -1483,7 +1490,8 @@
    ],
    "step": 3,
    "stepState": "fixing",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T15:30:00+05:30"
   },
   {
    "level": "L3",
@@ -1508,7 +1516,8 @@
    ],
    "step": 1,
    "stepState": "fixing",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-29T18:15:00+05:30"
   },
   {
    "level": "L1",
@@ -1612,5 +1621,6 @@
   }
  ],
  "later": [],
- "notPicked": []
+ "notPicked": [],
+ "etaAt": "2026-12-29T20:15:00+05:30"
 }
