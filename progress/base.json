@@ -2233,8 +2233,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Five security points are being fixed",
-   "stageNote": "Five security points are being fixed",
+   "note": "The last two points are fixed; tests run, then the same reviewer looks",
+   "stageNote": "The last two points are fixed; tests run, then the same reviewer looks",
    "issues": [
     {
      "n": 770,
@@ -2243,11 +2243,11 @@
     }
    ],
    "reviews": [
-    "security review: 5 harmful, 2 minor"
+    "check: 2 harmful left, both fixed"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T20:00:00+05:30",
-   "round": "security review: 5 harmful, 2 minor"
+   "round": "check: 2 harmful left, both fixed"
   },
   {
    "id": "edited-message",
