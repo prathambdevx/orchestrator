@@ -2465,8 +2465,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Reading what a person asks for is built and joined; making the PR is being finished. One review and one sign-off follow",
-   "stageNote": "Reading what a person asks for is built and joined; making the PR is being finished. One review and one sign-off follow",
+   "note": "Both parts are done; they are joined with the newest main, then the review starts",
+   "stageNote": "Both parts are done; they are joined with the newest main, then the review starts",
    "issues": [
     {
      "n": 821,
@@ -2478,7 +2478,7 @@
     "Round 1"
    ],
    "confidence": [],
-   "step": 4,
+   "step": 5,
    "stepState": "building",
    "round": "Round 1",
    "etaAt": "2026-12-30T02:10:00+05:30"
