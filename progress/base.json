@@ -1980,15 +1980,15 @@
    "branch": "fix/asked-while-waiting",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "last fix, then a short check",
-   "stageNote": "last fix, then a short check",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The sign-off reviewer checks the last fix",
+   "stageNote": "The sign-off reviewer checks the last fix",
    "issues": [
     {
      "n": 764,
      "t": "A store that asks for an update while its fix waits gets no answer",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
