@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 12:25 AM IST.
+Last update: 30/12/2026, 12:43 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1709,6 +1709,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 11:59 PM | Inventory | Vendor sheet and file reader fix | Live since 11:55 PM 29/12 (85a9eb4d), from Inventory's report. The R.P.Enterprises leftover sheet on UAT is cleared and checked in the store. Three test lists stay open on UAT, none approved: Italiano, R.P v2, New Diamond (waits for a vendor name). Inventory watches for Janak's next report. |
 | 30/12, 12:25 AM | Base | Work diary (#824) | Approved by Pratham. Base starts it after v0.3.46 is out; it goes into the Base handoff file. |
 | 30/12, 12:25 AM | Base | Base v0.3.46 | #820 is in main (2f5d1835f). #821 is in review, five security faults are being fixed, expected in main about 2:20 AM. #825, #826, #827 are still being built. The real ready time follows. Release needs Pratham's yes. |
+| 30/12, 12:43 AM | Base | Base v0.3.46 | Estimate from Base: ready for the release question about 5:30 AM IST 30/12 (was: not before 3:30 AM). #821: eleven faults from two reviews being fixed, in main about 2:45 AM. #825, #826, #827 joined, one review and one sign-off, in main about 4:15 AM. Then the full test run and release checks, about 1 h 15 min. Release needs Pratham's yes. |
 
 ## Heavy jobs
 
