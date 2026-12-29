@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:22 PM IST.
+Last update: 29/12/2026, 8:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1559,6 +1559,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 7:56 PM | Base | AWS sign-in | Both sign-ins work since 7:57 PM (Base). Nothing more is needed from Pratham for release 0.3.46 tonight. (Withdrawn: question 354.) |
 | 29/12, 8:10 PM | Darzi | Darzi releases | First is live since 8:01 PM at de47c204 (Darzi's report). Second goes out once the first runs well. Third: all merged except two parts he asked for tonight (the PR post knows its ticket; a question under it opens the PR); wide test runs, new time after it. (Withdrawn: question 351.) |
 | 29/12, 8:22 PM | Inventory | Vendor stock UAT test | Stopped before the first post: a Nandlal test would post in Janak's open thread. New test uses R.P.Enterprises, which has no pending list. Waits for Pratham. |
+| 29/12, 8:36 PM | Inventory | Vendor design, simpler | Signed off at 92541aba (606 vendor stock tests pass, old vs new no differences, 3 replays of the real files the same). Handed to Darzi as its fourth release, after the third. Not verified: real Slack and Enigma, and the server's PDF tool version. Then the UAT test (356) and the final message draft for Janak. |
 
 ## Heavy jobs
 
