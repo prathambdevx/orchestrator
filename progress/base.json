@@ -2438,8 +2438,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Two reviews found six faults; five are fixed, the Approve button and the double news are being fixed",
-   "stageNote": "Two reviews found six faults; five are fixed, the Approve button and the double news are being fixed",
+   "note": "Two reviews found six blocking faults: two are fixed, four are being fixed",
+   "stageNote": "Two reviews found six blocking faults: two are fixed, four are being fixed",
    "issues": [
     {
      "n": 820,
