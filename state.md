@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 9:21 PM IST.
+Last update: 29/12/2026, 9:27 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1610,6 +1610,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:19 PM | Base | Client check for server alarms | Go-live skill and two test files updated for #782; skill page rebuilt. Questions 363 and 364 wait for Pratham. TWT most likely needs the newer AWS policy; Eume has no aws plugin. |
 | 29/12, 9:20 PM | Base | Client check for server alarms | Skill page refreshed. TWT, Mokobara and Sensory most likely lack the same 6 AWS rights (policy from before v0.3.45; not checked on AWS): no CPU, worker, Redis, queue and connection warnings until the new file is attached. Eume and Comet share an AWS account: base does not check the CPU or workers there. None of this holds back v0.3.46. |
 | 29/12, 9:21 PM | Base | Eume database alarms | Question 365 corrected: the agent sees more server numbers than first written, and the limit is set by companyOS, not by AWS. Issue text for CPU and worker alarms in a shared account is with Base, for after 0.3.46. |
+| 29/12, 9:27 PM | Darzi | Darzi releases | Third live since 9:26 PM (b3180b36, Darzi's report: 302 test files with no new failure, button press works). Holds Janak's fixes up to 62e7d3df and posts that know their ticket. PR reading is in it but off: two faults being fixed. Next: fourth with the vendor plan (92541aba), then the cherry-pick after question 362. |
 
 ## Heavy jobs
 
