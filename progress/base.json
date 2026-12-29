@@ -1840,8 +1840,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Two reviewers' last points are being fixed; 60 runs with the real model and the first half of the sign-off run beside it",
-   "stageNote": "Two reviewers' last points are being fixed; 60 runs with the real model and the first half of the sign-off run beside it",
+   "note": "The last repairs and the runs with the real model go on after the Mac restart",
+   "stageNote": "The last repairs and the runs with the real model go on after the Mac restart",
    "issues": [
     {
      "n": 800,
@@ -1856,7 +1856,7 @@
    "step": 0,
    "stepState": "building",
    "round": "check: 3 small harmful, code check runs",
-   "etaAt": "2026-12-29T18:45:00+05:30"
+   "etaAt": "2026-12-29T19:15:00+05:30"
   },
   {
    "id": "pr-facts",
