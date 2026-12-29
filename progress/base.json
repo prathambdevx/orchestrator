@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:02 PM IST",
+ "updated": "29/12, 3:06 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 9 parts are left (one is done, one is new), then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -2043,23 +2043,23 @@
    "branch": "fix/pr-code",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last fix round, 5 points: a second question about pull requests got a wrong answer",
-   "stageNote": "Last fix round, 5 points: a second question about pull requests got a wrong answer",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "All points of the last round are fixed; I read the change, then it is joined with main and checked",
+   "stageNote": "All points of the last round are fixed; I read the change, then it is joined with main and checked",
    "issues": [
     {
      "n": 760,
      "t": "The agent reads the code of any PR and explains it",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
-    "sign-off: 1 harmful, 8 minor"
+    "last round: 7 points fixed"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T17:00:00+05:30",
-   "round": "sign-off: 1 harmful, 8 minor"
+   "round": "last round: 7 points fixed"
   },
   {
    "id": "late-message",
