@@ -1468,21 +1468,21 @@
    "name": "Second release: 9 finished parts together",
    "branch": "release/29-12b",
    "active": true,
-   "state": "signoff",
-   "stage": "Sign-off",
-   "note": "Full test run and a fresh sign-off run now; goes live after the first release",
-   "stageNote": "Full test run and a fresh sign-off run now; goes live after the first release",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Sign-off: 1 very rare blocking point and 6 small ones, all fixed; tests run now",
+   "stageNote": "Sign-off: 1 very rare blocking point and 6 small ones, all fixed; tests run now",
    "issues": [
     {
      "n": "•",
      "t": "Second release: 9 finished parts together",
-     "s": "signoff",
+     "s": "fixing",
      "auto": true,
      "url": "#"
     }
    ],
-   "step": 2,
-   "stepState": "signoff",
+   "step": 3,
+   "stepState": "fixing",
    "round": ""
   },
   {
