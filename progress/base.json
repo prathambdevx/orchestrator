@@ -2544,8 +2544,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "One builder: later news about a ticket goes in the thread of its first post",
-   "stageNote": "One builder: later news about a ticket goes in the thread of its first post",
+   "note": "Code and tests are written; the simulated runs are going",
+   "stageNote": "Code and tests are written; the simulated runs are going",
    "issues": [
     {
      "n": 827,
@@ -2555,7 +2555,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 4,
    "stepState": "building",
    "etaAt": "2026-12-30T02:50:00+05:30"
   }
