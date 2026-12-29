@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 2:52 PM IST",
+ "updated": "29/12, 2:53 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1040,15 +1040,15 @@
    "name": "GitHub issues: a developer says yes, Darzi builds",
    "branch": "feat/issue-yes",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Both reviews done; the builder fixes one list of 7 points",
-   "stageNote": "Both reviews done; the builder fixes one list of 7 points",
+   "note": "All fixes of both reviews are in; the reviewers check only those fixes",
+   "stageNote": "All fixes of both reviews are in; the reviewers check only those fixes",
    "issues": [
     {
      "n": "•",
      "t": "GitHub issues: a developer says yes, Darzi builds",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
