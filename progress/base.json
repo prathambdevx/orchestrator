@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 11:52 AM IST",
+ "updated": "29/12, 11:53 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1826,6 +1826,32 @@
    "stepState": "building",
    "round": "",
    "etaAt": "2026-12-29T17:00:00+05:30"
+  },
+  {
+   "id": "no-proposals",
+   "badge": "800",
+   "name": "The agent decides alone what it learns, no proposals to developers (#800)",
+   "title": "The agent decides alone what it learns, no proposals to developers (#800)",
+   "branch": "no-proposals",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "given to Base Keep",
+   "stageNote": "given to Base Keep",
+   "issues": [
+    {
+     "n": 800,
+     "t": "No proposals to developers",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 0,
+   "stepState": "building",
+   "round": "",
+   "etaAt": "2026-12-29T17:30:00+05:30"
   },
   {
    "id": "pr-facts",
