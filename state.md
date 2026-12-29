@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:38 AM IST.
+Last update: 30/12/2026, 1:39 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1712,6 +1712,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:25 AM | Base | Base v0.3.46 | #820 is in main (2f5d1835f). #821 is in review, five security faults are being fixed, expected in main about 2:20 AM. #825, #826, #827 are still being built. The real ready time follows. Release needs Pratham's yes. |
 | 30/12, 12:43 AM | Base | Base v0.3.46 | Estimate from Base: ready for the release question about 5:30 AM IST 30/12 (was: not before 3:30 AM). #821: eleven faults from two reviews being fixed, in main about 2:45 AM. #825, #826, #827 joined, one review and one sign-off, in main about 4:15 AM. Then the full test run and release checks, about 1 h 15 min. Release needs Pratham's yes. |
 | 30/12, 12:50 AM | Darzi | Customer merge moves Enigma's records too | Live since 12:49 AM 30/12 (20a633b3), from Darzi's report. After an approved merge, Enigma's orders and addresses move to the kept customer, and the store hears 'done' once, after that. Signed off, 0 blocking findings. Not tried on a real merge yet: check the first one. |
+| 30/12, 1:39 AM | Darzi | PR reading in developer channels (q359) | Live and switched on since 1:37 AM 30/12 (8c6903bc), from Darzi's report: the last check passed. Darzi opens the PR and its code to answer a question about it; a request that names a PR starts as work. Not tried with a real question yet. |
 
 ## Heavy jobs
 
