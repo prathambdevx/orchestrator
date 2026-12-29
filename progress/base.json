@@ -2466,8 +2466,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Reading what a person asks for is built and joined; making the PR is being finished",
-   "stageNote": "Reading what a person asks for is built and joined; making the PR is being finished",
+   "note": "Reading what a person asks for is built and joined; making the PR is being finished. One review and one sign-off follow",
+   "stageNote": "Reading what a person asks for is built and joined; making the PR is being finished. One review and one sign-off follow",
    "issues": [
     {
      "n": 821,
@@ -2482,7 +2482,7 @@
    "step": 4,
    "stepState": "building",
    "round": "Round 1",
-   "etaAt": "2026-12-30T01:20:00+05:30"
+   "etaAt": "2026-12-30T02:10:00+05:30"
   },
   {
    "id": "card-thread",
