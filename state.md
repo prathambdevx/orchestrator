@@ -941,6 +941,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 4:48 PM | Vendor report design | "bascilly ask inventory session to not make specific solution to those msgs as well but overall design of your inventory automation so it can be automated nad handled by darzi" | Page message, 29/12 4:47 PM. Inventory designs saved profiles per vendor; no per-vendor code. |
 | 29/12, 4:49 PM | One final message to Janak | "we wills end a final message to janak after eveyrhign he has asked for is done" | Typed to the Orchestrator, 29/12 about 5 PM. No interim replies; open rule questions go to Pratham, not to Janak. |
 | 29/12, 4:49 PM | 6+1 answer to Jinang (question 346) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
+| 29/12, 5:41 PM | UAT tests in #vendor-stock | "onde its built and merged in uat test it in vendor stock channel itself u can use my profiel to send msg there and test" | His page message to Inventory, 28/12 7:49 PM, read in the transcript. Covers test posts as him, UAT only. |
 
 Answers I gave (my reading, not his words):
 
@@ -1510,6 +1511,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:06 PM | Inventory | Janak fixes, review | Opus review: 3 harmful, 10 minor; all in repair with the 3 Orchestrator points. Final check moves from 7:30 to about 8:15 PM, then the Darzi release question for Pratham. |
 | 29/12, 5:08 PM | Inventory | Vendor report design | Architect review done: sound with changes, plan v2 holds them. Build question and one vendor fact on Pratham's page. Part 1 about midday 30/12 if he says yes tonight. |
 | 29/12, 5:41 PM | Inventory | Janak fixes, signed off | Signed off 29/12 (commit 62e7d3df), 0 blocking. Handed to Darzi for its third release; waits for Pratham's yes on the page. Vendor rules per range wait on question 347. |
+| 29/12, 5:41 PM | Inventory | UAT test in #vendor-stock | Planned after Darzi release 3: 4 posts as Pratham marked TEST (UAT), with Janak's file; the last one approves 2 holds on UAT only. |
 
 ## Heavy jobs
 
