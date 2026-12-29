@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 11:57 AM IST",
+ "updated": "29/12, 12:22 PM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -1754,16 +1754,16 @@
    "title": "A fix on staging gets its production PR also when there is a conflict (#753)",
    "branch": "port-conflict",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "joining the newest main",
-   "stageNote": "joining the newest main",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 753,
      "t": "A conflict leaves no production PR",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -1772,8 +1772,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "signoff",
-   "round": "round 4, new plan",
-   "etaAt": "2026-12-29T12:45:00+05:30"
+   "round": "round 4, new plan"
   },
   {
    "id": "short-pr",
