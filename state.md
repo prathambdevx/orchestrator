@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 4:20 PM IST.
+Last update: 29/12/2026, 4:48 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,7 +63,7 @@ Last update: 29/12/2026, 4:20 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
-| 344 | New reply to Janak | Inventory | Send this reply to Janak now, as a new message in #vendor-stock? draft 62. Note: it promises fixes today, and the Darzi part needs your yes on a Darzi release. | Send it | Eshopbox Inventory | Answer to Janak | *Send it // Change it // Wait until the fix is live |
+| 345 | Reply to Janak, updated | Inventory | Send this reply to Janak now, as a new message in #vendor-stock? draft 63. It replaces the older draft: the dropdown is fixed, and it answers his 4:38 PM message. | Send it | Eshopbox Inventory | Answer to Janak and the Low Stock rule | *Send it // Change it // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -480,6 +480,22 @@ Last update: 29/12/2026, 4:20 PM IST.
 > Darzi's replies will also be short, with no long lists of codes.
 >
 > I will tag you when it is live on UAT. Then please post the same file again.
+
+### Draft 63, Reply to Janak, updated (NOT sent)
+
+> <@U05J13WTARJ> Thanks for testing, and for the list of vendor reports.
+>
+> 1. Dropdown error in Google Sheets: fixed on UAT. Please download a fresh sample file, because the old one still has the error.
+>
+> 2. Status rule: "Ready" will mean off hold, anything else on hold. MF1043 and MF1048 should have gone on hold.
+>
+> 3. Sheet: Darzi will read only the sheet you name.
+>
+> 4. Each vendor's logic: we are building one saved rule set per vendor from your sheet (Available / Not available, colour circles, metres, "+ New Stock", "NILL"). Before each change list, Darzi will say how it read the file. You can correct it in a reply.
+>
+> One question: for Lombardo, Borelli and Alumo, should Low Stock (the half amber circle) stay available or go on hold?
+>
+> Points 2 to 4 are not live yet. I will tag you when you can test them on UAT.
 
 ## Decisions log
 
@@ -902,6 +918,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 2:28 PM | Test server until the release | "Yes, until the release, then off" | Question 342, 29/12. Test Server told to switch back, then stop after v0.3.46. |
 | 29/12, 3:36 PM | Page server survives restart | "The page server must start by itself after a restart. Do not start it by hand; launchd job local.orchestrator.board runs it, log in ~/Library/Logs/orchestrator/board.log." | 29/12 after the Mac restart |
 | 29/12, 2:28 PM | Server for release (question 342) | "I choose: Yes, until the release, then off" | His answer on the page, sent to Base |
+| 29/12, 4:48 PM | Vendor report design | "bascilly ask inventory session to not make specific solution to those msgs as well but overall design of your inventory automation so it can be automated nad handled by darzi" | Page message, 29/12 4:47 PM. Inventory designs saved profiles per vendor; no per-vendor code. |
 
 Answers I gave (my reading, not his words):
 
@@ -1458,6 +1475,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 2:36 PM | Eshopbox | Order IND-470574-EX3061 sent to a vendor location | Eshopbox is checking why it was assigned to Infinity-Tirupur and whether the fault is ours |
 | 29/12, 3:48 PM | Inventory | Janak vendor stock fixes | Eshopbox Inventory fixing: Ready means release, only the named sheet, short replies, explain each vendor file, sheet dropdown error. UAT only. (Withdrawn: question 343.) |
 | 29/12, 4:20 PM | Base | Weekly limit, 4:11 PM | Darzi, Base, its helpers and Inventory stopped at the weekly limit; continue message sent about 4:20 PM. |
+| 29/12, 4:48 PM | Inventory | Vendor report design | Pratham wants one general design that Darzi can run on its own. Janak's 4:38 PM vendor rules sent to Inventory as test cases. Template dropdown fix is live on UAT and checked, 4:55 PM. (Withdrawn: question 344.) |
 
 ## Heavy jobs
 
