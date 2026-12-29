@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 4:07 PM IST",
+ "updated": "29/12, 4:08 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 7 parts are left, then one full test run. After it Eume first (about 10:00 PM IST), then all clients (about 11:00 PM). Estimates",
  "stages": [
   "Plan",
@@ -1783,24 +1783,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged (work goes on after the Mac restart)",
-   "stageNote": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged (work goes on after the Mac restart)",
+   "state": "review",
+   "note": "All eight points are fixed; the same two reviewers check them",
+   "stageNote": "All eight points are fixed; the same two reviewers check them",
    "issues": [
     {
      "n": 761,
      "t": "Short pull request messages",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "two reviews: 8 harmful, 8 minor"
+    "check 2 runs"
    ],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "two reviews: 8 harmful, 8 minor",
-   "etaAt": "2026-12-29T18:00:00+05:30"
+   "round": "check 2 runs",
+   "etaAt": "2026-12-29T17:45:00+05:30"
   },
   {
    "id": "work-elsewhere",
