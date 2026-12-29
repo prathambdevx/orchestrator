@@ -1757,8 +1757,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "one small point: never write over a person's PR text",
-   "stageNote": "one small point: never write over a person's PR text",
+   "note": "joining the newest main",
+   "stageNote": "joining the newest main",
    "issues": [
     {
      "n": 753,
@@ -1773,7 +1773,7 @@
    "step": 1,
    "stepState": "signoff",
    "round": "round 4, new plan",
-   "etaAt": "2026-12-29T09:10:00+05:30"
+   "etaAt": "2026-12-29T12:45:00+05:30"
   },
   {
    "id": "short-pr",
