@@ -1637,22 +1637,22 @@
    "branch": "plan-layout",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "one point of the last check",
-   "stageNote": "one point of the last check",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "signed off, joins main",
+   "stageNote": "signed off, joins main",
    "issues": [
     {
      "n": "new",
      "t": "Problem, plan steps, what it touches, not included, who can say yes",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T08:15:00+05:30"
+   "etaAt": "2026-12-29T08:25:00+05:30"
   },
   {
    "id": "write-hang",
