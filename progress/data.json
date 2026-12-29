@@ -1123,6 +1123,23 @@
    "step": 5,
    "stepState": "merged",
    "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "team-forwards",
+   "name": "Read forwarded messages, tables, links and pictures in team channels",
+   "branch": "feat/team-forwards",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "Port from Base; the builder works",
+   "stageNote": "Port from Base; the builder works",
+   "issues": [],
+   "step": 2,
+   "stepState": "building",
+   "round": ""
   }
  ],
  "later": [],
