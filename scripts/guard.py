@@ -3,24 +3,30 @@ import collections, os, subprocess, sys, time
 import common, parallel_check
 
 
-def sessions(names):
-    procs = common.processes()
+BIG_GB = 4  # one process outside the sessions: a stuck Chrome tab reached 7 GB on 30/12
+
+
+def sessions(names, procs):
     kids = common.children(procs)
     live, _, _ = common.live_sessions(procs)
-    out = []
+    out, own = [], set()
     for sid, d in live.items():
         ids = common.tree(d["pid"], procs, kids)
+        own.update(ids)
         out.append((names.get(sid, d.get("name")), sum(procs[i].cpu for i in ids), sum(procs[i].rss for i in ids) / 1048576))
-    return out
+    return out, own
 
 
 def check(swaps):
     load, mem, swap, level = common.read_machine()
-    ss = sessions({s["sessionId"]: s["name"] for s in common.config()["sessions"]})
+    procs = common.processes()
+    ss, own = sessions({s["sessionId"]: s["name"] for s in common.config()["sessions"]}, procs)
     swaps.append(swap)
     bad = {}
     if load > 20:
         bad["load"] = f"load {load:.1f} > 20"
+    if load >= 30:  # its own key, so a load that keeps growing alerts again
+        bad["load30"] = f"load {load:.1f} >= 30"
     if mem < 2:
         bad["mem"] = f"free+inactive {mem:.1f} GB < 2"
     if len(swaps) == 4 and swaps[-1] - swaps[0] > 0.5:
@@ -30,6 +36,9 @@ def check(swaps):
     for n, c, r in ss:
         if r > 6:
             bad["rss:" + str(n)] = f"{n} RSS {r:.1f} GB > 6"
+    for pid, p in procs.items():
+        if pid not in own and p.rss / 1048576 > BIG_GB:
+            bad[f"big:{pid}"] = f"BIG PROCESS pid {pid} {p.rss / 1048576:.1f} GB"
     top = ", ".join(f"{n} {c:.0f}% CPU {r:.1f} GB" for n, c, r in sorted(ss, key=lambda s: -s[1] - s[2] * 50)[:3])
     return bad, f"load {load:.1f}, mem {mem:.1f} GB, swap {swap:.1f} GB | top: {top}"
 

@@ -1,5 +1,6 @@
 """Fixtures copy the real shapes with invented values. No real file, hook or process list is read."""
 import collections, importlib.util, json, os, shutil, subprocess, sys, tempfile, time, unittest
+from unittest import mock
 
 SCRIPTS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, SCRIPTS)
@@ -146,6 +147,18 @@ class Limits(Base):  # 6, 7
                 self.machine(swap=s)
                 bad = guard.check(swaps)[0]
             self.assertEqual("swap" in bad, over)
+
+    def test_guard_alerts_again_at_30_and_sees_a_big_app(self):
+        tab = common.Proc(1422, 1, 490.0, 5 * 1048576, 100, "Chrome")
+        loads = iter([25, 26, 27, 28, 29, 35, 40, 45, 48])
+        with mock.patch.object(common, "read_machine", lambda: (next(loads), 6.0, 3.0, 1)), \
+             mock.patch.object(common, "live_sessions", lambda procs: ({}, [], [])), \
+             mock.patch.object(common, "processes", lambda: {1422: tab}):
+            w = guard.Watch()
+            said = [out for out in (w.step() for _ in range(9)) if out]
+        self.assertEqual(len(said), 2)
+        self.assertIn("BIG PROCESS pid 1422 5.0 GB", said[0])
+        self.assertIn("load 48.0 >= 30", said[1])
 
     def test_guard_three_minute_rule_and_recovery(self):
         os.environ["MON_LOAD"] = "25"
