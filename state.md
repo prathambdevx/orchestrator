@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:10 PM IST.
+Last update: 29/12/2026, 8:22 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,6 +63,7 @@ Last update: 29/12/2026, 8:10 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 355 | UPI paid, draft bill | Darzi | Not urgent. When a customer already paid by UPI but the bill is still a draft, what should Darzi do? Today it tells the store to close the bill in cash, and then changes it to UPI after a developer's approval. It did that for Inorbit Hyderabad on 28 Dec. Mittal wrote to that store today at 11:10 AM: we will not accept such request, why order was not actually punched? With Ask Mittal first, Darzi asks the store why the bill was not punched, tags Mittal, and changes nothing before Mittal's yes. Thread: https://bombayshirts.slack.com/archives/C0CAY8EDGNS/p1798458549177979 | Ask Mittal first | Darzi | Darzi's answer to the next such request | *Ask Mittal first // Keep it as it is // Refuse such requests |
+| 356 | Test in vendor-stock | Inventory | May Inventory post this test in #vendor-stock from your profile? draft 67 It goes in one new thread, tags only Darzi, and writes nothing in Janak's thread. It changes staging (UAT) only: LL1202 and LL1206 go on hold there and stay on hold. The approve is sent only if Darzi's list holds exactly these two. After the third release it tests the version that Janak will use next. | Yes, after the third release is live | Eshopbox Inventory | The live check of Darzi's new vendor stock posts | *Yes, after the third release is live // Yes, now // No test in the channel |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -519,6 +520,14 @@ Last update: 29/12/2026, 8:10 PM IST.
 > @Sarani Kolkata , It's done now, sorry for my last message. The dark green overshirt 42 is in Juhu's sellable stock, it shows 1. You can punch the order.
 >
 > @BSC Juhu , the shirt is in your sellable stock now.
+
+### Draft 67, Test in vendor-stock (NOT sent)
+
+> Post 1, with the file test-uat-29-12.csv (LL1202 Not Available, LL1206 Not Available, LL1208 Available):
+> TEST (UAT): @Darzi Stock update. Vendor - R.P.Enterprises.
+>
+> Post 2, a reply in the same thread:
+> TEST (UAT): @Darzi approve v1
 
 ## Decisions log
 
@@ -1549,6 +1558,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 7:42 PM | Inventory | Vendor design, simpler | All 4 parts built and reviewed, 0 harmful points left (Inventory's report). Now joined into one branch, then one full run with the real files and a fresh sign-off, about 1:30 AM 30/12 (estimate). Goes out as Darzi's fourth release, after the third, with Pratham's yes. UAT only. |
 | 29/12, 7:56 PM | Base | AWS sign-in | Both sign-ins work since 7:57 PM (Base). Nothing more is needed from Pratham for release 0.3.46 tonight. (Withdrawn: question 354.) |
 | 29/12, 8:10 PM | Darzi | Darzi releases | First is live since 8:01 PM at de47c204 (Darzi's report). Second goes out once the first runs well. Third: all merged except two parts he asked for tonight (the PR post knows its ticket; a question under it opens the PR); wide test runs, new time after it. (Withdrawn: question 351.) |
+| 29/12, 8:22 PM | Inventory | Vendor stock UAT test | Stopped before the first post: a Nandlal test would post in Janak's open thread. New test uses R.P.Enterprises, which has no pending list. Waits for Pratham. |
 
 ## Heavy jobs
 
