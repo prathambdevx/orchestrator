@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:56 PM IST",
+ "updated": "29/12, 1:58 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -1393,21 +1393,21 @@
    "name": "An edited lesson counts with its new words; the true reason of a refusal",
    "branch": "fix/learn-words",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built and tested by the helper; one review runs",
-   "stageNote": "Built and tested by the helper; one review runs",
+   "note": "Review: 3 fixes, one of them for lessons from the second workspace",
+   "stageNote": "Review: 3 fixes, one of them for lessons from the second workspace",
    "issues": [
     {
      "n": 798,
      "t": "An edited lesson counts with its new words; the true reason of a refusal",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/798"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": ""
   },
   {
