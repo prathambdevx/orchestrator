@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 6:16 PM IST.
+Last update: 29/12/2026, 6:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,7 +63,6 @@ Last update: 29/12/2026, 6:16 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 351 | First Darzi release | Darzi | Release the first new Darzi version (this replaces question 341)? Darzi is away about 1 minute. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. The click fix is not tested yet: Darzi expects it about 6:45 PM and releases only after its test and review pass. | Yes, once the click fix passes | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, once the click fix passes // Wait |
-| 353 | Second Darzi release | Darzi | Release Darzi's second version, once the first one (question 351) runs well? 1. It learns without posting proposals or I learned messages. 2. Plans in Slack are shorter. 3. Reading your email from any channel is built in, but stays off until you switch it on. 4. Reading pull requests in answers is built in too, but stays off until its last review passes. Darzi is away for about a minute. | Yes, after the first runs well | Darzi | The third release, with Janak's fixes | *Yes, after the first runs well // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -953,6 +952,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 6:00 PM | Vendor reports: no Save rule | "remove that save rule logic because its too compliacte, agent should just undestand janak's intentin because most of words that he mention not aviaalbe,etc just basically means on hold its simple no need for saving rule agent should understand intentio nonce told" | No Save rule button or rule approval. The agent reads the meaning of the words and remembers what it was told. My reading: the change list still needs an approve before Enigma changes. |
 | 29/12, 11:35 AM | Release new Darzi version (question 341) | "how would this ocnversation look like show" | His answer on the page, sent to Darzi |
 | 29/12, 6:16 PM | Vendor plan v3 | "is the plan started i approve this plan i just saw before vs after it looks good" | His yes to build plan v3 (page ref b2289950, sent to Eshopbox Inventory). UAT only; each Darzi release asks again. |
+| 29/12, 6:35 PM | Second Darzi release (question 353) | "I choose: Yes, after the first runs well" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1535,6 +1535,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:02 PM | Inventory | Vendor design, simpler | Plan v3 ready: Darzi reads words by meaning and remembers what Janak said once; no Save rule. About 21 h (Inventory's estimate), part 1 is 5 h. Waits for Pratham's yes on the page; nothing is built. |
 | 29/12, 6:15 PM | Darzi | Darzi second release | Final at 3db62e62, PR reading switched off, review found nothing harmful. Third release: no time yet, the last look before a run was not signed off (an edit by a store during a plan is not noticed). |
 | 29/12, 6:16 PM | Inventory | Vendor design, simpler | Approved by Pratham at 6:14 PM in a page message to Inventory. Part 1 first (5 h, Inventory's estimate), then parts 2 to 4. UAT only. (Withdrawn: question 352.) |
+| 29/12, 6:36 PM | Darzi | Darzi second release | Pratham chose Yes, after the first runs well (his click went to Darzi). It waits for the first release to run well. |
 
 ## Heavy jobs
 
