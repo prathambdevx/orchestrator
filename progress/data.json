@@ -1272,15 +1272,15 @@
    "name": "Darzi answers about any PR from facts read just now",
    "branch": "feat/pr-facts",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Last review: simpler design for two points, being built",
-   "stageNote": "Last review: simpler design for two points, being built",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Changed design built, fresh sign-off runs",
+   "stageNote": "Changed design built, fresh sign-off runs",
    "issues": [
     {
      "n": 759,
      "t": "Darzi answers about any PR from facts read just now",
-     "s": "fixing",
+     "s": "signoff",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
     }
