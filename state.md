@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:28 PM IST.
+Last update: 29/12/2026, 2:36 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1425,6 +1425,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:33 PM | Base | Release 0.3.46 | 1:35 PM Base: 8 parts left, all in main about 6:00 PM. Eume about 7:00 PM, all clients about 8:00 PM; both can move by one hour. Sign in to AWS again about 6:30 PM. |
 | 29/12, 1:34 PM | Darzi | Loop pages | Both current (1:35 PM). Darzi waits for you on two things: the first release (yes or no) and reading the 81 PR message texts. No Darzi ETAs: no measured basis. Porting counts: 12 follow base, 1 same, 20 keep Darzi way. |
 | 29/12, 1:34 PM | Base | Release 0.3.46 | Moved one hour: Eume about 8:00 PM IST, all clients about 9:00 PM (estimates). Reviews of #800 found faults to fix first. AWS sign-in is needed for sure about 6:45 PM; the release is signed after it ends. |
+| 29/12, 2:36 PM | Eshopbox | Order IND-470574-EX3061 sent to a vendor location | Eshopbox is checking why it was assigned to Infinity-Tirupur and whether the fault is ours |
 
 ## Heavy jobs
 
