@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 8:47 PM IST",
+ "updated": "29/12, 9:10 PM IST",
  "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2428,6 +2428,34 @@
    "step": 5,
    "stepState": "review",
    "round": "Round 1"
+  },
+  {
+   "id": "live-words",
+   "badge": "820",
+   "name": "Around a fix that goes live, nobody reads something untrue",
+   "title": "Around a fix that goes live, nobody reads something untrue (#820)",
+   "branch": "fix/live-*",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Three builders: told twice and the lost click; the deploy proof; messages under a PR post",
+   "stageNote": "Three builders: told twice and the lost click; the deploy proof; messages under a PR post",
+   "issues": [
+    {
+     "n": 820,
+     "t": "Told twice, told too early, a skipped deploy counts as live, a lost click",
+     "s": "building"
+    }
+   ],
+   "reviews": [
+    "Round 1"
+   ],
+   "confidence": [],
+   "step": 5,
+   "stepState": "review",
+   "round": "Round 1",
+   "etaAt": "2026-12-29T23:15:00+05:30"
   }
  ],
  "eta": "Ready for your yes about 10:20 PM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
