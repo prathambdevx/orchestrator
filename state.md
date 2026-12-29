@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:12 PM IST.
+Last update: 29/12/2026, 10:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1622,6 +1622,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:01 PM | Inventory | Final message to Janak | Pratham told Inventory at 10:01 PM to post it, tagging Janak, in the channel itself, once the test has passed. I check the facts in the text before it goes out. |
 | 29/12, 10:02 PM | Inventory | Final message to Janak | Second staging test passed: 1,027 colour marks read right, metres saved and read back for 3 fabrics (I read the threads). I held the post for one more live check of the two things Janak hit today: a rule in words and 'use only this sheet'. Then Inventory posts it in the channel. |
 | 29/12, 10:12 PM | Inventory | Final message to Janak | All live tests passed, also the rule in words and 'use only this sheet'. Inventory posts now, after it confirms the template dropdown. Two faults found and being fixed: 'forget the X sheet' does the opposite, and 'read all sheets' in a reply does nothing. A small leftover for R.P.Enterprises stays in Darzi's staging memory until that fix. |
+| 29/12, 10:13 PM | Inventory | Final message to Janak | Posted at 10:13 PM in #vendor-stock, top level, tagging Janak (I read it back): https://bombayshirts.slack.com/archives/C0CUF40LPP0/p1798562599158099 . Next: Janak posts the Nandlal report again; Inventory watches it. The two sheet faults are being fixed, then a Darzi release and the R.P.Enterprises leftover is cleared. |
 
 ## Heavy jobs
 
