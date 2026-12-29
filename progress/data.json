@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 2:09 PM IST",
+ "updated": "29/12, 2:12 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1272,21 +1272,21 @@
    "name": "Darzi answers about any PR from facts read just now",
    "branch": "feat/pr-facts",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Five fixes done; the reviewer checks only the fixes",
-   "stageNote": "Five fixes done; the reviewer checks only the fixes",
+   "note": "Check done: joins the second release, 2 fixes and small ones; last list",
+   "stageNote": "Check done: joins the second release, 2 fixes and small ones; last list",
    "issues": [
     {
      "n": 759,
      "t": "Darzi answers about any PR from facts read just now",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": "Third look",
    "etaAt": "2026-12-29T17:45:00+05:30"
   },
