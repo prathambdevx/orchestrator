@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 6:51 AM IST",
+ "updated": "29/12, 6:54 AM IST",
  "release": "Waiting for you in the Darzi window: gift card click (IND-476554), who gets the @channel request, and whether Strapi starts next",
  "stages": [
   "Plan",
@@ -1081,13 +1081,13 @@
    "name": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
    "branch": "fix/plan-print",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Port from Base; started 5:57 AM",
-   "stageNote": "Port from Base; started 5:57 AM",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built; upgrade tried on a copy of the live tickets: nothing lost. Review runs",
+   "stageNote": "Built; upgrade tried on a copy of the live tickets: nothing lost. Review runs",
    "issues": [],
-   "step": 1,
-   "stepState": "building",
+   "step": 3,
+   "stepState": "review",
    "round": ""
   }
  ],
