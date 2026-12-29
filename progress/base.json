@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 1:23 PM IST",
- "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
+ "updated": "29/12, 1:33 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: 8 parts are left, then one full test run. After it Eume first (about 7:00 PM IST), then all clients (about 8:00 PM). Both can move by one hour (estimates)",
  "stages": [
   "Plan",
   "Build",
@@ -353,19 +353,19 @@
    "title": "Settings from Slack",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "8 of 9 parts in main, 1 being worked on, 0 waiting",
-   "stageNote": "8 of 9 parts in main, 1 being worked on, 0 waiting",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "9 of 9 parts in main, released with v0.3.45",
+   "stageNote": "9 of 9 parts in main, released with v0.3.45",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "tasks": {
     "1-3 Save and read settings": {
      "id": "settings-from-slack",
-     "s": "building",
-     "note": "Plan and scenario table for admins and teachers written"
+     "s": "merged",
+     "note": "In main, released with v0.3.45"
     },
     "Connect states": {
      "id": "slack-connect",
@@ -1110,10 +1110,10 @@
    "branch": "keep-answers",
    "level": "L3",
    "active": false,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All four parts in main (new way for tickets off, #731); last proof 5 of 5; nothing open for 0.3.45",
-   "stageNote": "All four parts in main (new way for tickets off, #731); last proof 5 of 5; nothing open for 0.3.45",
+   "stage": "Merged",
+   "state": "merged",
+   "note": "All four parts in main. The new way for finished tickets stays off until its repair (#731), which waits for your word",
+   "stageNote": "All four parts in main. The new way for finished tickets stays off until its repair (#731), which waits for your word",
    "issues": [
     {
      "n": 676,
@@ -1784,8 +1784,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "texts approved, being built",
-   "stageNote": "texts approved, being built",
+   "note": "Approved texts built, types and lint run now",
+   "stageNote": "Approved texts built, types and lint run now",
    "issues": [
     {
      "n": 761,
@@ -1810,8 +1810,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "part 2 is being built; part 1 comes from Darzi",
-   "stageNote": "part 2 is being built; part 1 comes from Darzi",
+   "note": "Record, state and live message built; the line for the store is being added. Part 1 comes from Darzi",
+   "stageNote": "Record, state and live message built; the line for the store is being added. Part 1 comes from Darzi",
    "issues": [
     {
      "n": 796,
@@ -1836,8 +1836,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Code and security review; five more posts and the model proof still in work",
-   "stageNote": "Code and security review; five more posts and the model proof still in work",
+   "note": "Code and security review run; the test with the real model runs one at a time",
+   "stageNote": "Code and security review run; the test with the real model runs one at a time",
    "issues": [
     {
      "n": 800,
@@ -1852,7 +1852,7 @@
    "step": 0,
    "stepState": "building",
    "round": "1",
-   "etaAt": "2026-12-29T17:00:00+05:30"
+   "etaAt": "2026-12-29T18:00:00+05:30"
   },
   {
    "id": "pr-facts",
@@ -1948,31 +1948,36 @@
    "title": "What the agent cannot do becomes a GitHub issue by itself (#573, #774)",
    "branch": "feat/auto-primitives",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Four small points of the last check",
-   "stageNote": "Four small points of the last check",
+   "state": "review",
+   "note": "All points fixed and joined with main; waits for a free reviewer",
+   "stageNote": "All points fixed and joined with main; waits for a free reviewer",
    "issues": [
     {
      "n": 573,
      "t": "A GitHub issue is raised automatically when the agent cannot do a request",
-     "s": "fixing"
+     "s": "review"
     },
     {
      "n": 774,
      "t": "A system that is only switched off must not be reported as a missing ability",
-     "s": "fixing"
+     "s": "review"
+    },
+    {
+     "n": 802,
+     "t": "A note about a ticket of a private channel stays in that channel",
+     "s": "review"
     }
    ],
    "reviews": [
-    "sign-off: 3 harmful, 7 minor"
+    "4 last points, 1 more fault (#802)"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T14:30:00+05:30",
-   "round": "sign-off: 3 harmful, 7 minor"
+   "etaAt": "2026-12-29T14:45:00+05:30",
+   "round": "4 last points, 1 more fault (#802)"
   },
   {
    "id": "asked-waiting",
@@ -2034,8 +2039,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Security check and fresh sign-off run",
-   "stageNote": "Security check and fresh sign-off run",
+   "note": "Security check done: 1 rare fault, 2 small. The fresh sign-off runs, then one fix round",
+   "stageNote": "Security check done: 1 rare fault, 2 small. The fresh sign-off runs, then one fix round",
    "issues": [
     {
      "n": 760,
@@ -2044,11 +2049,11 @@
     }
    ],
    "reviews": [
-    "New design"
+    "security check: 1 harmful, 2 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T14:30:00+05:30",
-   "round": "New design"
+   "etaAt": "2026-12-29T14:45:00+05:30",
+   "round": "security check: 1 harmful, 2 minor"
   },
   {
    "id": "late-message",
@@ -2081,18 +2086,23 @@
    "id": "repo-update",
    "badge": "REPO",
    "name": "Client repos update by themselves",
-   "title": "Client repos update by themselves, first step (#744)",
+   "title": "Client repos update by themselves: the server prepares the branch and posts a link (#744)",
    "branch": "feat/repo-update-dry",
    "level": "L3",
    "active": false,
    "stage": "Merged",
    "state": "merged",
-   "note": "in main for v0.3.46",
-   "stageNote": "in main for v0.3.46",
+   "note": "both steps in main for v0.3.46; the automatic rollout stays off",
+   "stageNote": "both steps in main for v0.3.46; the automatic rollout stays off",
    "issues": [
     {
      "n": 744,
-     "t": "The server prepares and checks the update of the client repo; nothing is written yet",
+     "t": "The server proves that it could update the client repo",
+     "s": "merged"
+    },
+    {
+     "n": 744,
+     "t": "One day after a good update it prepares the branch and posts one link; a person merges",
      "s": "merged"
     }
    ],
@@ -2134,8 +2144,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "The reviewer checks the seven fixes",
-   "stageNote": "The reviewer checks the seven fixes",
+   "note": "All 7 faults fixed; the reviewer checks them, then the fresh sign-off",
+   "stageNote": "All 7 faults fixed; the reviewer checks them, then the fresh sign-off",
    "issues": [
     {
      "n": 782,
@@ -2143,10 +2153,12 @@
      "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "7 harmful, all fixed"
+   ],
    "confidence": [],
    "etaAt": "2026-12-29T15:30:00+05:30",
-   "round": ""
+   "round": "7 harmful, all fixed"
   },
   {
    "id": "read-first",
@@ -2216,8 +2228,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "new safer design, waits for the pull request part",
-   "stageNote": "new safer design, waits for the pull request part",
+   "note": "New design: a run that reads an email can only answer. Being built",
+   "stageNote": "New design: a run that reads an email can only answer. Being built",
    "issues": [
     {
      "n": 770,
@@ -2226,14 +2238,111 @@
     }
    ],
    "reviews": [
-    "New design"
+    "new design"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T15:30:00+05:30",
-   "round": "New design"
+   "etaAt": "2026-12-29T17:30:00+05:30",
+   "round": "new design"
+  },
+  {
+   "id": "edited-message",
+   "badge": "EDIT",
+   "name": "An edited message stops an automatic fix",
+   "title": "An edited or deleted message stops an automatic fix (#784)",
+   "branch": "fix/edited-message-join2",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
+   "issues": [
+    {
+     "n": 784,
+     "t": "An edit or a deletion after the agent read it makes the plan wait for a person",
+     "s": "merged"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "round": ""
+  },
+  {
+   "id": "forwarded-table",
+   "badge": "FWD",
+   "name": "A forwarded table is read right",
+   "title": "A table in a forwarded message belongs to the forward (#797)",
+   "branch": "fix/forward-table",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
+   "issues": [
+    {
+     "n": 797,
+     "t": "Tickets and team questions read the table one time, as part of the forward",
+     "s": "merged"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "round": ""
+  },
+  {
+   "id": "safe-reader",
+   "badge": "READ",
+   "name": "Reading a command never fails at random",
+   "title": "A server that runs long can always read a command's output (#783)",
+   "branch": "fix/bun-read",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
+   "issues": [
+    {
+     "n": 783,
+     "t": "One safe reader for every command output",
+     "s": "merged"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "round": ""
+  },
+  {
+   "id": "first-start",
+   "badge": "START",
+   "name": "First start of a new version is safe",
+   "title": "Several first starts at once do not delete shared files (#769, #766)",
+   "branch": "fix/first-start",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
+   "issues": [
+    {
+     "n": 769,
+     "t": "The program unpacks its files safely",
+     "s": "merged"
+    },
+    {
+     "n": 766,
+     "t": "The installer test knows the new read rights",
+     "s": "merged"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "round": ""
   }
  ],
- "eta": "About 6:00 PM, then a 35 minute full test run (estimates)",
+ "eta": "All parts in main about 6:00 PM, then a 35 minute full test run (estimates)",
  "released": [
   {
    "id": "578",
@@ -2986,5 +3095,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-28T18:35:00+05:30"
+ "etaAt": "2026-12-29T18:35:00+05:30"
 }
