@@ -64,6 +64,7 @@ Last update: 29/12/2026, 4:48 PM IST.
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
 | 345 | Reply to Janak, updated | Inventory | Send this reply to Janak now, as a new message in #vendor-stock? draft 63. It replaces the older draft: the dropdown is fixed, and it answers his 4:38 PM message. | Send it | Eshopbox Inventory | Answer to Janak and the Low Stock rule | *Send it // Change it // Wait |
+| 346 | 6+1 answer to Jinang | Darzi | May Darzi post this answer in Jinang's 6+1 thread in #pos-darzi-devs? draft 64. Checked in the POS prod code and Shopify; no real bill was tested. Thread: https://bombayshirts.slack.com/archives/C0CT9U5LG4A/p1798539794964689 | Yes, post it | Darzi | Answer to Jinang | *Yes, post it // No // Change it |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -496,6 +497,16 @@ Last update: 29/12/2026, 4:48 PM IST.
 > One question: for Lombardo, Borelli and Alumo, should Low Stock (the half amber circle) stay available or go on hold?
 >
 > Points 2 to 4 are not live yet. I will tag you when you can test them on UAT.
+
+### Draft 64, 6+1 answer to Jinang (NOT sent)
+
+> I missed your picture earlier. It shows four products: Alteration - Part Change, Measurement Change, Monogram Addition and Button Change.
+>
+> None of them is on the exclusion list in the code, so they count towards 6+1. The cheapest item is the free one, so an alteration can become the free item instead of a shirt.
+>
+> To exclude them, add these IDs to `EXCLUDED_PRODUCT_GIDS` in `config-defaults.ts`: 8262517457059, 8262521323683, 8262521782435, 8262522011811.
+>
+> This also stops the employee, friends and family, and membership discounts on them. Please confirm with BSC that alterations should get no offers.
 
 ## Decisions log
 
@@ -1476,6 +1487,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 3:48 PM | Inventory | Janak vendor stock fixes | Eshopbox Inventory fixing: Ready means release, only the named sheet, short replies, explain each vendor file, sheet dropdown error. UAT only. (Withdrawn: question 343.) |
 | 29/12, 4:20 PM | Base | Weekly limit, 4:11 PM | Darzi, Base, its helpers and Inventory stopped at the weekly limit; continue message sent about 4:20 PM. |
 | 29/12, 4:48 PM | Inventory | Vendor report design | Pratham wants one general design that Darzi can run on its own. Janak's 4:38 PM vendor rules sent to Inventory as test cases. Template dropdown fix is live on UAT and checked, 4:55 PM. (Withdrawn: question 344.) |
+| 29/12, 4:48 PM | Darzi | 6+1 answer for Jinang | Draft ready, waits for his yes. All Darzi agents run again since 4:46 PM. |
 
 ## Heavy jobs
 
