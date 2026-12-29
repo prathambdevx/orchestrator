@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 5:43 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 5 parts are left, then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
+ "updated": "29/12, 5:52 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: 5 parts are left (one is done, one is new), then one full test run. After it Eume first (about 10:15 PM IST), then all clients (about 11:15 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -2402,6 +2402,34 @@
    "step": 5,
    "stepState": "review",
    "round": "review 1: 1 harmful, 6 minor"
+  },
+  {
+   "id": "same-plan",
+   "badge": "812",
+   "name": "The store no longer reads \"Not done yet\" after the change is done",
+   "title": "The store no longer reads \"Not done yet\" after the change is done (#812)",
+   "branch": "fix/same-plan",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "state": "review",
+   "note": "Found live at Darzi at 5:38 PM; the fix is written and one reviewer reads it",
+   "stageNote": "Found live at Darzi at 5:38 PM; the fix is written and one reviewer reads it",
+   "issues": [
+    {
+     "n": 812,
+     "t": "A plan that did not change keeps its reply and its wait for a click",
+     "s": "review"
+    }
+   ],
+   "reviews": [
+    "check 1"
+   ],
+   "confidence": [],
+   "etaAt": "2026-12-29T18:45:00+05:30",
+   "step": 5,
+   "stepState": "review",
+   "round": "check 1"
   }
  ],
  "eta": "All parts in main about 8:45 PM, then a full test run of about 35 minutes (estimates). A usage limit stopped the work from 4:12 to 4:46 PM",
