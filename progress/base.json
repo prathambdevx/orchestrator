@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 8:41 PM IST",
+ "updated": "29/12, 8:47 PM IST",
  "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2144,14 +2144,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Two last faults: a lost siren after two Slack faults, and a start time that was too late",
-   "stageNote": "Two last faults: a lost siren after two Slack faults, and a start time that was too late",
+   "state": "review",
+   "note": "The last two faults are fixed. Both reviewers check only this change",
+   "stageNote": "The last two faults are fixed. Both reviewers check only this change",
    "issues": [
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
