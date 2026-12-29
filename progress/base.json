@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 2:27 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run on the Mac. After it Eume first (about 11:30 PM IST), then all clients (about 12:30 AM). Estimates",
+ "updated": "29/12, 2:28 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: 9 parts are left, then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -1800,7 +1800,7 @@
    "step": 4,
    "stepState": "building",
    "round": "two reviews run",
-   "etaAt": "2026-12-29T17:45:00+05:30"
+   "etaAt": "2026-12-29T16:30:00+05:30"
   },
   {
    "id": "work-elsewhere",
@@ -1826,7 +1826,7 @@
    "step": 4,
    "stepState": "building",
    "round": "",
-   "etaAt": "2026-12-29T19:15:00+05:30"
+   "etaAt": "2026-12-29T17:30:00+05:30"
   },
   {
    "id": "no-proposals",
@@ -1854,7 +1854,7 @@
    "step": 0,
    "stepState": "building",
    "round": "round 1: 16 harmful, fixes being checked",
-   "etaAt": "2026-12-29T21:30:00+05:30"
+   "etaAt": "2026-12-29T20:15:00+05:30"
   },
   {
    "id": "pr-facts",
@@ -1943,7 +1943,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T17:00:00+05:30",
+   "etaAt": "2026-12-29T15:30:00+05:30",
    "round": "sign-off point fixed"
   },
   {
@@ -1981,7 +1981,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T18:15:00+05:30",
+   "etaAt": "2026-12-29T17:00:00+05:30",
    "round": "check: 4 harmful, design changed"
   },
   {
@@ -2057,7 +2057,7 @@
     "sign-off: 1 harmful, 8 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T18:45:00+05:30",
+   "etaAt": "2026-12-29T17:00:00+05:30",
    "round": "sign-off: 1 harmful, 8 minor"
   },
   {
@@ -2162,7 +2162,7 @@
     "round 2: 4 harmful"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T20:00:00+05:30",
+   "etaAt": "2026-12-29T18:00:00+05:30",
    "round": "round 2: 4 harmful"
   },
   {
@@ -2246,7 +2246,7 @@
     "security review: 5 harmful, 2 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T20:30:00+05:30",
+   "etaAt": "2026-12-29T19:30:00+05:30",
    "round": "security review: 5 harmful, 2 minor"
   },
   {
@@ -2370,10 +2370,10 @@
    "step": 4,
    "stepState": "building",
    "round": "",
-   "etaAt": "2026-12-29T18:00:00+05:30"
+   "etaAt": "2026-12-29T16:45:00+05:30"
   }
  ],
- "eta": "All parts in main about 9:30 PM, then the full test run on the Mac until about 11:00 PM (estimates)",
+ "eta": "All parts in main about 8:15 PM, then a full test run of about 35 minutes (estimates)",
  "released": [
   {
    "id": "578",
@@ -3126,5 +3126,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-29T23:00:00+05:30"
+ "etaAt": "2026-12-29T21:00:00+05:30"
 }
