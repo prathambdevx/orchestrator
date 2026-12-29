@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 2:21 PM IST.
+Last update: 29/12/2026, 2:28 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -871,6 +871,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 1:23 PM | Small differences use base as it is | "Where Darzi and base differ a bit but the logic is the same, use base as it is. The two sessions decide which." | 29/12, sent to Darzi and Base |
 | 29/12, 1:55 PM | Darzi upgrade check | "One simple check: Darzi own tests run against each new base version before it reaches Darzi. Darzi is not first in the rollout; existing load check and roll-back stay. No ticket replay per release and no new alert." | 29/12, sent to Darzi to put in the plan |
 | 29/12, 2:09 PM | Test server stopped | "Stop the test server and run tests on the Mac again from now. Stop only, not delete. One heavy job at a time on the Mac." | 29/12 from the page, sent to Test Server, Base and Darzi |
+| 29/12, 2:28 PM | Test server until the release | "Yes, until the release, then off" | Question 342, 29/12. Test Server told to switch back, then stop after v0.3.46. |
 
 Answers I gave (my reading, not his words):
 
