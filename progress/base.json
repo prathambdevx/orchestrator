@@ -1982,8 +1982,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "simpler and safer: a run that reads a pull request can only answer",
-   "stageNote": "simpler and safer: a run that reads a pull request can only answer",
+   "note": "proof of the new design",
+   "stageNote": "proof of the new design",
    "issues": [
     {
      "n": 760,
@@ -1995,7 +1995,7 @@
     "New design"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T11:30:00+05:30",
+   "etaAt": "2026-12-29T14:15:00+05:30",
    "round": "New design"
   },
   {
