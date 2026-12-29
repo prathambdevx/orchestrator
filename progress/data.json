@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 8:28 PM IST",
+ "updated": "29/12, 9:03 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1272,20 +1272,20 @@
    "name": "Darzi answers about any PR from facts read just now",
    "branch": "feat/pr-facts",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Signed off 29/12. Adding: a question under a PR post opens that PR and its code",
-   "stageNote": "Signed off 29/12. Adding: a question under a PR post opens that PR and its code",
+   "state": "fixing",
+   "stage": "Review",
+   "note": "One review point: requests like \"can you rebase it?\" were read as questions",
+   "stageNote": "One review point: requests like \"can you rebase it?\" were read as questions",
    "issues": [
     {
      "n": 759,
      "t": "Darzi answers about any PR from facts read just now",
-     "s": "building",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
     }
    ],
-   "step": 1,
+   "step": 2,
    "stepState": "fixing",
    "round": "Third look",
    "etaAt": "2026-12-29T22:30:00+05:30"
