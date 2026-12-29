@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 7:08 PM IST",
+ "updated": "29/12, 7:23 PM IST",
  "release": "Three things wait for you: the first release (yes or no), the second release after it, and the 81 PR message texts. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1347,24 +1347,23 @@
    "id": "existing-fix",
    "name": "Knows its own PRs and the staging code before it offers a build",
    "branch": "feat/existing-fix",
-   "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Sign-off: 4 points go back to the builder",
-   "stageNote": "Sign-off: 4 points go back to the builder",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the third release, tests of the whole follow",
+   "stageNote": "In the third release, tests of the whole follow",
    "issues": [
     {
      "n": 796,
      "t": "Knows its own PRs and the staging code before it offers a build",
-     "s": "fixing",
+     "s": "merged",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/796"
     }
    ],
    "step": 1,
    "stepState": "review",
-   "round": "",
-   "etaAt": "2026-12-29T20:30:00+05:30"
+   "round": ""
   },
   {
    "level": "L2",
