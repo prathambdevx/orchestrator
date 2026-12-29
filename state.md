@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 9:56 PM IST.
+Last update: 29/12/2026, 10:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -993,6 +993,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 8:42 PM | Freeze Darzi, build new things in Base | "I choose: Yes, freeze" | Question 358. In progress and still going out: second and third release, vendor plan, the store's reply after a go-live. Waiting for the move: admin instead of developer, GitHub issues, email reading. |
 | 29/12, 8:42 PM | UPI paid, draft bill (question 355) | "what would it ask mittal show example of that convo, and once mittal rpeleis what will happen" | His answer on the page, sent to Darzi |
 | 29/12, 9:55 PM | Cherry-pick design approved | "ok i approve this deisgn" | Typed in the Orchestrator chat 29/12, about question 362 and issue #821, for Base and Darzi. My reading: it covers the two suggestions named just before (uat PR first for a brand-new change; a prod PR may open before the uat merge when a person asks). It is a yes to build, not to release 0.3.46. |
+| 29/12, 10:01 PM | Message to Janak | "when testing is done and if it passed write a msg tagging janak that its done in ven dor stock channel itself not some thread" | Page message to Eshopbox Inventory, 10:01 PM 29/12 (ref 1a2911f9). Condition: both parts of the second test pass. |
 
 Answers I gave (my reading, not his words):
 
@@ -1618,6 +1619,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:49 PM | Inventory | Vendor design, simpler | Live in Darzi since 9:47 PM. Second staging test now: a colour PDF (list only, no approve) and a metres file, in the same test thread. Then the final message draft for Janak. |
 | 29/12, 9:55 PM | Base | Prod cherry-pick on request | Pratham approved the design (#821) in the Orchestrator chat, right after the issue was opened. Base builds now, about 3 hours; it goes into 0.3.46, which is then ready for the release yes at about 1:30 AM (estimate). Not a yes to release. (Withdrawn: question 362.) |
 | 29/12, 9:56 PM | Base | Release 0.3.46 | On hold for Pratham's yes. #821 (cherry-pick) is being built since about 10 PM by two builders; built about 11 PM, reviewed about 12:45 AM, then the last full test run. #820: two of three parts reviewed, the third being built. Ready for the release question at about 1:45 AM (Base's estimate). |
+| 29/12, 10:01 PM | Inventory | Final message to Janak | Pratham told Inventory at 10:01 PM to post it, tagging Janak, in the channel itself, once the test has passed. I check the facts in the text before it goes out. |
 
 ## Heavy jobs
 
