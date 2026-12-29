@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:46 PM IST.
+Last update: 29/12/2026, 10:47 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -68,6 +68,7 @@ Last update: 29/12/2026, 10:46 PM IST.
 | 364 | Save two test files | Base | May Agents - Client commit and push its latest changes in two files to our private companyOS-notes repo? They are the client bot test (tests/client-bot-test.md) and the AWS access test (tests/aws-access-test.md). They say how we test a new client's agent, and now also the server alarms. The changes since the last commit exist only on this Mac. I read them: no passwords and no customer data. | Yes, commit and push | Agents - Client | Nothing urgent; the files have no backup | *Yes, commit and push // Not now |
 | 365 | Eume database alarms | Base | Not urgent, and it does not hold back 0.3.46. May Eume's agent read AWS, so that it can warn when Eume's database is down? Eume shares its database server (devx-prod-postgres) with other clients. Eume's agent would see the health of that server for all of them together: status, size and type, CPU, storage, number of connections and similar server numbers, and AWS events. It shows no client names, no orders and no customer data. Please note: companyOS sets this limit, not AWS. The AWS policy itself allows these reads for the whole shared account, and companyOS refuses every name outside Eume's list. Comet already has the same setup, with your yes. After your yes, Agents - Client prepares a pull request in Eume's repo for you to merge. Then Rachit, who owns Eume, checks the names on live AWS and attaches the read-only policy to Eume's server. | Yes, same as Comet | Agents - Client | Database alarms for Eume | *Yes, same as Comet // No |
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
+| 368 | Clearer hemming question | Darzi | IND-478120, the two stuck T-shirts: both items have a customer height (185) in the order, so the customer probably expects them hemmed. Eshopbox would ship them without hemming, and Darzi's 8:20 PM question to the inventory team did not say so. May Darzi post this in the same thread? draft 70 Thread: https://bombayshirts.slack.com/archives/G643UH2MT/p1798555745570099 | Yes, post it | Darzi | The order IND-478120 | *Yes, post it // No, keep them at the factory for hemming |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -550,6 +551,18 @@ Last update: 29/12/2026, 10:46 PM IST.
 >
 > Pune, Front and Back Across, after PR #399 is live:
 > @Pune , Fixed. Front Across and Back Across now move with Shoulder, by the same amount. Please try it again.
+
+### Draft 70, Clearer hemming question (NOT sent)
+
+> @Prince Mishra @Vaibhav @Parag One point before you answer on the black XL and navy XL T-shirts of IND-478120.
+>
+> Both have a customer height of 185 in the order. Eshopbox ships them as they are, without hemming.
+>
+> 1. OK to send these two without hemming? Then reply "yes, without hemming".
+>
+> 2. Should they be hemmed? Then reply "hem them", and they stay with the factory.
+>
+> Once we enable these 2 T-shirts for Eshopbox, later orders can also ship from there without hemming.
 
 ## Decisions log
 
@@ -1640,6 +1653,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:43 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Eshopbox checks if RTW is right. If it concludes yes, it converts the two designs, fixes the two stuck lines and replies in the thread, without another question. If not sure, it writes nothing and tells me. |
 | 29/12, 10:45 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Not converted: Eshopbox found that the Luxe Supima T-shirts are a real hemming product (1,578 of 1,666 lines went through production, about 90% sure). Nothing written, no reply in the thread. A smaller fix (send these 2 SKUs to Eshopbox) waits for Pratham and the inventory team. |
 | 29/12, 10:46 PM | Darzi | Two stuck T-shirts of IND-478120 | Darzi owns it: when the inventory team says yes in the thread, it enables the 2 SKUs for Eshopbox, moves the 2 items and replies. No conversion to ready-to-wear. Eshopbox still checks for hemming notes on the 2 items and what the rule does to later orders. (Withdrawn: question 367.) |
+| 29/12, 10:47 PM | Darzi | Two stuck T-shirts of IND-478120 | Both items carry a customer height (185), and Eshopbox would ship them without hemming. Darzi's 8:20 PM question did not say that, so a clearer line for the thread waits for Pratham's OK. No change before the inventory team answers it. |
 
 ## Heavy jobs
 
