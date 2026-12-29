@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 6:36 PM IST.
+Last update: 29/12/2026, 6:54 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1536,6 +1536,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 6:15 PM | Darzi | Darzi second release | Final at 3db62e62, PR reading switched off, review found nothing harmful. Third release: no time yet, the last look before a run was not signed off (an edit by a store during a plan is not noticed). |
 | 29/12, 6:16 PM | Inventory | Vendor design, simpler | Approved by Pratham at 6:14 PM in a page message to Inventory. Part 1 first (5 h, Inventory's estimate), then parts 2 to 4. UAT only. (Withdrawn: question 352.) |
 | 29/12, 6:36 PM | Darzi | Darzi second release | Pratham chose Yes, after the first runs well (his click went to Darzi). It waits for the first release to run well. |
+| 29/12, 6:54 PM | Inventory | Vendor design, simpler | Parts 1 (memory) and 3 (colour PDF) built, reviews running. Inventory reports the consistency replay passed: 3 live-model runs on the real files, no word read two ways. Parts 2 and 4 started. All reviewed about 11:30 PM (Inventory's estimate), then one full run and a fresh sign-off. UAT only. |
 
 ## Heavy jobs
 
