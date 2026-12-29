@@ -1064,13 +1064,13 @@
    "name": "Test builds of code fixes run in a closed box",
    "branch": "fix/build-box",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Reviews: normal builds work; 4 points to close, then a run on the real server",
-   "stageNote": "Reviews: normal builds work; 4 points to close, then a run on the real server",
+   "note": "All points fixed; first real Enigma service is being built in the box on Darzi's server",
+   "stageNote": "All points fixed; first real Enigma service is being built in the box on Darzi's server",
    "issues": [],
    "step": 3,
-   "stepState": "fixing",
+   "stepState": "review",
    "round": ""
   },
   {
