@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:05 PM IST.
+Last update: 29/12/2026, 12:14 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -861,6 +861,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 3:15 AM | Release 0.3.46, Eume first (question 338) | "I choose: Yes, Eume first, then roll out to all if healthy" | His answer on the page, sent to Base |
 | 29/12, 3:46 AM | Late item in 0.3.46 | "all the current work we do go in next relase which is .46" | Base waits for #756/#757 instead of asking; he can still cut it. |
 | 29/12, 11:36 AM | AWS sign-in when you wake (question 340) | "its done i think" | His answer on the page, sent to Base |
+| 29/12, 12:14 PM | Darzi and base code in sync | "Let Darzi and Base decide the fastest way to make Darzi like base with minimum work and no lost function; custom logic such as two workspaces stays. Build after release, or now if they see it saves time and tokens." | 29/12, relayed to both |
 
 Answers I gave (my reading, not his words):
 
@@ -1402,6 +1403,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 11:49 AM | Base | Release 0.3.46 | Moved: Eume about 7:00 PM IST, all clients about 8:00 PM (Base estimate). Added: #796 (other threads and work by people) and small fixes #797 to #799. Test server sign-in ends about 7:05 PM, so one more sign-in is needed around 6:45 PM. |
 | 29/12, 12:03 PM | Darzi | Can Darzi just use the base code? | Asked Darzi and Base to talk; Darzi sends one joint answer today. Question only, no build. |
 | 29/12, 12:05 PM | Darzi | Can Darzi just use the base code? | Yes, but not today and not in one step (Darzi and Base joint answer). Missing in base: two Slack workspaces, two database servers, Enigma parts. Recommended: after both releases, list every Darzi feature first, then you decide. |
+| 29/12, 12:14 PM | Darzi | Darzi on base code: porting plan | Darzi and Base are deciding the strategy; Darzi writes the plan. No function may be lost. They may start porting now only if it saves time and tokens; 0.3.46 keeps its time. |
 
 ## Heavy jobs
 
