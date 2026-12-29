@@ -1658,6 +1658,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:51 PM | Darzi | Two stuck T-shirts of IND-478120 | Pratham said yes to the clearer question (368). Darzi posts it in the thread. Then: 'yes, without hemming' = Darzi prepares the change and a person clicks Approve; 'hem them' = the items stay with the factory. |
 | 29/12, 10:52 PM | Base | Eume database alarms | Pratham said yes (365), same as Comet. Agents - Client prepares a pull request in Eume's repo for Pratham to merge; then Rachit checks the names on live AWS and attaches the read-only policy. |
 | 29/12, 10:53 PM | Base | Client website addresses | Pratham expects Base to find a client's website address by itself, so no pull requests in the 5 client repos. Today the site-down check only knows addresses written in the client's alerts file (read in the code). Base sends a design and its size. |
+| 29/12, 10:53 PM | Darzi | Replies to the two stores (Sarani, Pune) | Pratham said yes (361): Darzi posts each reply as soon as its fix is live. Both fixes still wait for a person's merge. |
 
 ## Heavy jobs
 
