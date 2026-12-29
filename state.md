@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:47 PM IST.
+Last update: 29/12/2026, 10:51 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1654,6 +1654,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:45 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Not converted: Eshopbox found that the Luxe Supima T-shirts are a real hemming product (1,578 of 1,666 lines went through production, about 90% sure). Nothing written, no reply in the thread. A smaller fix (send these 2 SKUs to Eshopbox) waits for Pratham and the inventory team. |
 | 29/12, 10:46 PM | Darzi | Two stuck T-shirts of IND-478120 | Darzi owns it: when the inventory team says yes in the thread, it enables the 2 SKUs for Eshopbox, moves the 2 items and replies. No conversion to ready-to-wear. Eshopbox still checks for hemming notes on the 2 items and what the rule does to later orders. (Withdrawn: question 367.) |
 | 29/12, 10:47 PM | Darzi | Two stuck T-shirts of IND-478120 | Both items carry a customer height (185), and Eshopbox would ship them without hemming. Darzi's 8:20 PM question did not say that, so a clearer line for the thread waits for Pratham's OK. No change before the inventory team answers it. |
+| 29/12, 10:51 PM | Darzi | Two stuck T-shirts of IND-478120 | Pratham said yes to the clearer question (368). Darzi posts it in the thread. Then: 'yes, without hemming' = Darzi prepares the change and a person clicks Approve; 'hem them' = the items stay with the factory. |
 
 ## Heavy jobs
 
