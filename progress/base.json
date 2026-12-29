@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 6:49 PM IST",
+ "updated": "29/12, 7:16 PM IST",
  "release": "v0.3.45 is out. v0.3.46: 2 parts are left (#796 and #782), then one full test run. After it Eume first (about 10:30 PM IST), then all clients (about 11:30 PM). Estimates",
  "stages": [
   "Plan",
@@ -1809,15 +1809,15 @@
    "branch": "work-elsewhere",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "One rare fault is left from the sign-off: the live message could stay out in a thread with two problems",
-   "stageNote": "One rare fault is left from the sign-off: the live message could stay out in a thread with two problems",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The last fault is fixed; I read the fix and join it now",
+   "stageNote": "The last fault is fixed; I read the fix and join it now",
    "issues": [
     {
      "n": 796,
      "t": "No second build offer, true state for the store",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
