@@ -66,7 +66,6 @@ Last update: 29/12/2026, 8:39 PM IST.
 | 356 | Test in vendor-stock | Inventory | May Inventory post this test in #vendor-stock from your profile? draft 67 It goes in one new thread, tags only Darzi, and writes nothing in Janak's thread. It changes staging (UAT) only: LL1202 and LL1206 go on hold there and stay on hold. The approve is sent only if Darzi's list holds exactly these two. After the third release it tests the version that Janak will use next. | Yes, after the third release is live | Eshopbox Inventory | The live check of Darzi's new vendor stock posts | *Yes, after the third release is live // Yes, now // No test in the channel |
 | 357 | Live server check | Darzi | May Darzi run the check for its second release on Darzi's live server? It reads a copy of the tickets, changes nothing live, and deletes the copy afterwards. The second release waits only for this, and the third and fourth come after it. | Yes, run it | Darzi | Darzi's second, third and fourth releases, with Janak's fixes | *Yes, run it // No |
 | 358 | Freeze Darzi | Darzi | Freeze Darzi after the work already in progress, and put everything new into Base? Darzi then changes only if it writes wrong data, tells a store something untrue, leaks private data or stops working. The releases in progress still go out, with the vendor plan. Three items wait for the move to Base: you as admin instead of developer, work from GitHub issues, and reading email from any channel. The move starts the day after 0.3.46 is out, and Darzi expects it to take weeks. | Yes, freeze | Darzi | Darzi's work after tonight | *Yes, freeze // No, keep building in Darzi |
-| 359 | PR reading in Darzi | Darzi | May Darzi switch PR reading on by itself, once its last check passes? Developers can then ask about any PR in our repos, and the answers only explain, they change nothing. It is planned for tonight's third release, but switched off. Its review passed. One addition still needs a check: a question under a PR post opens that PR and its code. Earlier checks had found faults, such as an answer that could show a password; Darzi switches it on only when nothing blocking is left. | Yes, after the last check passes | Darzi | Darzi's answers about pull requests | *Yes, after the last check passes // Ask me again then // Keep it off |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -967,6 +966,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 6:35 PM | Second Darzi release (question 353) | "I choose: Yes, after the first runs well" | His answer on the page, sent to Darzi |
 | 29/12, 7:37 PM | 0.3.46 waits for #782 | "ok pls stop sayign again and again and deciding which thinsg go in which versio... all the current work we do go in next relase which is .46" | Base offered to release without #782 to be faster. Answered from his words: wait for #782. He can still choose the faster way. |
 | 29/12, 8:10 PM | Darzi releases without asking | "You are allowed to relaese things in darzi as u keep on building without asking me as long as loop completed succesfully" | Said in Darzi's window, 7:59 PM 29/12 (read there). Darzi releases need no question any more once the build loop is complete. Darzi tells him before and after. Only Darzi: base releases, client data and other prod writes still need his yes. |
+| 29/12, 8:39 PM | PR reading in Darzi (question 359) | "I choose: Yes, after the last check passes" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1566,6 +1566,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:36 PM | Base | Release 0.3.46 | Only #782 is left, two small faults being fixed. Early full test run: 27,284 pass, nothing unexpected failed. Estimates: #782 in main 9:45 PM, Eume 10:45 PM, all clients 11:45 PM. Signature made; no AWS sign-in needed. |
 | 29/12, 8:38 PM | Darzi | Darzi releases | Second waits for Pratham's yes to one check on Darzi's live server. Third about 11:00 PM, no new test failures so far, two PR thread builds left. Fourth (vendor plan): colour reader tests pass with the server's PDF tool version. |
 | 29/12, 8:39 PM | Darzi | PR reading in Darzi | Planned for the third release, switched off until Pratham's yes and its last check. Its review passed; one addition (a question under a PR post opens that PR) still needs its check. The store's reply after a go-live comes after the third release (3 blocking findings). |
+| 29/12, 8:39 PM | Darzi | PR reading in Darzi | Pratham chose Yes, after the last check passes (8:39 PM, the click went to Darzi). Darzi switches it on after the third release, once the added part has passed its check. |
 
 ## Heavy jobs
 
