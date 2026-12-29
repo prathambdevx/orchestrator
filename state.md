@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 6:00 PM IST.
+Last update: 29/12/2026, 6:01 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,7 @@ Last update: 29/12/2026, 6:00 PM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 341 | Release new Darzi version | Darzi | Release the new Darzi version now? Darzi is away about 1 minute. It adds: a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. | Release it now | Darzi | Darzi release and the Inventory UAT test | *Release it now // Wait |
+| 351 | First Darzi release | Darzi | Release the first new Darzi version (this replaces question 341)? Darzi is away about 1 minute. It adds: a plan that waits for a developer's click keeps waiting when somebody writes in the thread again (the Juhu fault); a true answer to a store asking for an update; a Please read before you merge line on risky PRs; new vendor stock tables; a pasted e-mail subject opens your mailbox only in store channels. The click fix is not tested yet: Darzi expects it about 6:45 PM and releases only after its test and review pass. | Yes, once the click fix passes | Darzi | All Darzi releases, and with them Janak's fixes | *Yes, once the click fix passes // Wait |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -950,6 +950,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 5:54 PM | Ask Janak one vendor fact (question 348) | "i dont think it matters because this is just staging made up data" | His answer on the page, sent to Eshopbox Inventory |
 | 29/12, 5:55 PM | Build the vendor design (question 347) | "open html to show me plan and also before vs after slck converastion how it would look like aftr your decidedplam" | His answer on the page, sent to Eshopbox Inventory |
 | 29/12, 6:00 PM | Vendor reports: no Save rule | "remove that save rule logic because its too compliacte, agent should just undestand janak's intentin because most of words that he mention not aviaalbe,etc just basically means on hold its simple no need for saving rule agent should understand intentio nonce told" | No Save rule button or rule approval. The agent reads the meaning of the words and remembers what it was told. My reading: the change list still needs an approve before Enigma changes. |
+| 29/12, 11:35 AM | Release new Darzi version (question 341) | "how would this ocnversation look like show" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1528,6 +1529,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:55 PM | Inventory | Janak metres question | Not sent. Pratham: it does not matter, staging data is made up. Part 2 no longer waits; the vendor fact must be known before metres go live on prod. |
 | 29/12, 5:55 PM | Darzi | Darzi plan ran without its click | Juhu, 29/12 5:38 PM: a status question made Darzi write the same plan again; that dropped the needs a click mark, so the stock change ran by itself, and the saved Done reply became Not done yet. Fix on fix/same-plan, planned for the third release (Base: #812, in review). Asked Darzi how often a mark was lost and if the fix can go earlier. |
 | 29/12, 6:00 PM | Inventory | Vendor design, simpler | Pratham: no Save rule step, the agent understands Janak's intention once told. Inventory rewrites the plan and the Slack preview, then a new question replaces 347. Nothing is built. |
+| 29/12, 6:01 PM | Darzi | Darzi plan ran without its click | Darzi compared 223 automatic runs of 21 days: Juhu is the only plan found that lost its click mark (one other kind of hold leaves no trace and was not counted). Small fix goes into the first release, about 6:45 PM; the wrong reply text is fixed in the third. |
 
 ## Heavy jobs
 
