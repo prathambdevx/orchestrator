@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 10:42 PM IST",
+ "updated": "29/12, 11:03 PM IST",
  "release": "v0.3.45 is out. v0.3.46: five parts are left (#820, #821, #825, #826 and #827), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2436,25 +2436,25 @@
    "branch": "fix/live-*",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All three parts are built and joined. The last part is in review, and a fresh reviewer checks everything together",
-   "stageNote": "All three parts are built and joined. The last part is in review, and a fresh reviewer checks everything together",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Two reviews found six faults; five are fixed, the Approve button and the double news are being fixed",
+   "stageNote": "Two reviews found six faults; five are fixed, the Approve button and the double news are being fixed",
    "issues": [
     {
      "n": 820,
      "t": "Told twice, told too early, a skipped deploy counts as live, a lost click",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "Round 1 for the last part, final check for all"
+    "round 3"
    ],
    "confidence": [],
-   "step": 1,
-   "stepState": "signoff",
-   "round": "Round 1 for the last part, final check for all",
-   "etaAt": "2026-12-30T00:20:00+05:30"
+   "step": 2,
+   "stepState": "fixing",
+   "round": "round 3",
+   "etaAt": "2026-12-30T00:40:00+05:30"
   },
   {
    "id": "pr-asked",
