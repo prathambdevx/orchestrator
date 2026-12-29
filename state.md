@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:34 PM IST.
+Last update: 29/12/2026, 10:41 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -997,6 +997,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 10:01 PM | Message to Janak | "when testing is done and if it passed write a msg tagging janak that its done in ven dor stock channel itself not some thread" | Page message to Eshopbox Inventory, 10:01 PM 29/12 (ref 1a2911f9). Condition: both parts of the second test pass. |
 | 29/12, 10:21 PM | A failed plan: retry and where to post | "it should retry itself if it faild and then update whatver the current status in that ticket thread itself where i clicked on approve" | Typed in the Orchestrator chat 29/12, about 10:20 PM. No request to a developer to press Retry on the board; every update of a ticket with an approval card goes in that card's thread. |
 | 29/12, 10:28 PM | Everything about an approval ticket goes in its thread | "then ask base to build the thread part, any otherm essages for a specific approval ticket should always go in thraad and ofcouse the approval message should itself be also updated" | Typed in the Orchestrator chat 29/12, about 10:25 PM. For Base. The approval card itself also always shows the last true state. A yes to build, not to release. |
+| 29/12, 10:41 PM | One thread is one conversation | "bsaicallly one thread is supposed to be one convoersatio ntahts why this logic" | Typed in Base's window 29/12, 10:36 PM. After a yes to build, every message about the pull request stays in that thread, for UAT and prod. |
 
 Answers I gave (my reading, not his words):
 
@@ -1631,6 +1632,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:23 PM | Darzi | Customer email ticket of 10:19 PM | Closed on the board (through Pratham's signed-in tab), nothing posted to the store. The old post in #bsc-devs still says press Retry; Darzi edits it only if Pratham asks. Question 366 (old email in Enigma) is open. |
 | 29/12, 10:28 PM | Base | Approval thread and automatic retry | Pratham said to build it. Base finishes its check, opens the issue, then builds; it goes into 0.3.46, new ready time to come. Darzi deletes its 10:19 PM error post in #bsc-devs, as he asked. |
 | 29/12, 10:34 PM | Base | Approval thread and automatic retry | Issue #825 is open and two builders work on it: https://github.com/devx-commerce/companyOS-base/issues/825 . v0.3.46 is now ready for Pratham's yes at about 3:15 AM IST on 30/12 (Base's estimate, was 1:45 AM). Base's choice, told to Pratham: where approvals have their own channel, one post in the developers' channel stays as a pointer to the card, edited in place. |
+| 29/12, 10:41 PM | Base | Pull request messages stay in the thread of the yes | Issue #826, being built for 0.3.46: https://github.com/devx-commerce/companyOS-base/issues/826 . Ready for Pratham's yes at about 3:30 AM IST on 30/12 (Base's estimate). |
 
 ## Heavy jobs
 
