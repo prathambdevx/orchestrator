@@ -2010,22 +2010,22 @@
    "branch": "feat/repo-update-dry",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "started 1:03 AM: the server prepares the update and checks it",
-   "stageNote": "started 1:03 AM: the server prepares the update and checks it",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "small points, then the pull request part",
+   "stageNote": "small points, then the pull request part",
    "issues": [
     {
      "n": 744,
      "t": "The server prepares and checks the update of the client repo; nothing is written yet",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T05:30:00+05:30"
+   "etaAt": "2026-12-29T09:45:00+05:30"
   },
   {
    "id": "post-list",
