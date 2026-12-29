@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:56 PM IST.
+Last update: 29/12/2026, 10:58 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -65,6 +65,8 @@ Last update: 29/12/2026, 10:56 PM IST.
 | 360 | UPI paid, ask Mittal | Darzi | You asked what Darzi would ask Mittal, and what happens after the reply. draft 68 shows the talk for the Inorbit case. Mittal says yes: Darzi asks the store to close the bill in cash and send the order number, a POS approver still clicks Approve (the card tags Jinang), the bill is changed to UPI, and the store is told. Mittal says no: nothing is changed, the store is told, and Darzi asks Mittal what the store should do for the customer, who has paid. Mittal asks something: Darzi answers, and nothing changes before a clear yes. No reply: nothing changes and the bill stays a draft; whether Darzi reminds Mittal by itself is not checked. It needs a new rule in Darzi's brain and no code, so it fits the freeze. Shall Darzi work like this? | Yes, ask Mittal first | Darzi | How Darzi handles the next such request | *Yes, ask Mittal first // Keep it as it is // Refuse such requests |
 | 364 | Save two test files | Base | May Agents - Client commit and push its latest changes in two files to our private companyOS-notes repo? They are the client bot test (tests/client-bot-test.md) and the AWS access test (tests/aws-access-test.md). They say how we test a new client's agent, and now also the server alarms. The changes since the last commit exist only on this Mac. I read them: no passwords and no customer data. | Yes, commit and push | Agents - Client | Nothing urgent; the files have no backup | *Yes, commit and push // Not now |
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
+| 369 | Eume AWS, ask Rachit | Base | May Agents - Client send this to Rachit Shah in #eume-devs, as you? Point 2 changes the production AWS account: it gives Eume's server read-only rights, and log text only from Eume's own logs. It is the next step for the database alarms (365). draft 71 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
+| 370 | Comet AWS, ask Kaushal | Base | Comet's server has rights in AWS to read the logs of every client in the shared account. companyOS blocks that, but AWS does not. May Agents - Client ask Kaushal in #comet-devs, as you, to limit it to Comet's own logs? This changes the production AWS account. draft 72 | Yes, send it | Agents - Client | Nothing | *Yes, send it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -559,6 +561,30 @@ Last update: 29/12/2026, 10:56 PM IST.
 > 2. Should they be hemmed? Then reply "hem them", and they stay with the factory.
 >
 > Once we enable these 2 T-shirts for Eshopbox, later orders can also ship from there without hemming.
+
+### Draft 71, Eume AWS, ask Rachit (NOT sent)
+
+> @Rachit Shah Eume's bot needs read-only AWS access. The PR is ready.
+>
+> 1. Names: in the Eume brain repo, please run `npm run aws-read-access -- names --profile <admin profile> --region ap-south-1 --word eume` and compare the result with the PR. It only reads. Tell me if a name is different.
+>
+> 2. Policy, read only: run `npm run aws-read-access -- plan --profile <admin profile>`. It changes nothing in AWS and writes the policy to `.companyos/local/agent-read-policy.json`. Then run the one `aws iam put-role-policy` command that it prints. Please don't run `apply`, it can also change the login that reads the logs.
+>
+> Please use this file and not `infra-read-policy.json`. That one can read the logs of every client in the account.
+>
+> Please don't merge the PR yet. I will merge it after Eume is on v0.3.46.
+>
+> (second message, same thread) https://github.com/devx-commerce/companyOS-eume-brain/pull/11
+
+### Draft 72, Comet AWS, ask Kaushal (NOT sent)
+
+> @Kaushal The policy `comet-infra-read` on the role `comet-ec2` can read the logs of every client in the shared AWS account. Please narrow it to Comet's two log groups.
+>
+> 1. In the Comet brain repo, run `npm run aws-read-access -- plan --profile <admin profile>`. It changes nothing in AWS and writes the new policy to `.companyos/local/agent-read-policy.json`.
+>
+> 2. Put that file on `comet-ec2` under the same name, so it replaces the old one: `aws iam put-role-policy --role-name comet-ec2 --policy-name comet-infra-read --policy-document file://.companyos/local/agent-read-policy.json --profile <admin profile>`. Please don't run `apply`, it can also change the login that reads the logs.
+>
+> 3. Run `npm run server-check` and tell me if the `aws access` row is OK.
 
 ## Decisions log
 
@@ -1660,6 +1686,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:53 PM | Base | Client website addresses | Pratham expects Base to find a client's website address by itself, so no pull requests in the 5 client repos. Today the site-down check only knows addresses written in the client's alerts file (read in the code). Base sends a design and its size. |
 | 29/12, 10:53 PM | Darzi | Replies to the two stores (Sarani, Pune) | Pratham said yes (361): Darzi posts each reply as soon as its fix is live. Both fixes still wait for a person's merge. |
 | 29/12, 10:56 PM | Base | Eume database alarms | Draft pull request is ready: https://github.com/devx-commerce/companyOS-eume-brain/pull/11 (one file, not to be merged yet). Before Rachit gets the message, Agents - Client narrows the AWS policy: as written, it would also allow Eume's server to read the logs of the other clients in the shared account. The merge waits for 0.3.46 on Eume. |
+| 29/12, 10:58 PM | Base | AWS rights in the shared account (Eume, Comet) | Eume gets a narrow policy: log text only from its own log group. Comet's server has the wide one since 28/12 (read in its pull request 14, not on AWS). Two messages wait for Pratham's yes: Rachit for Eume, Kaushal for Comet. |
 
 ## Heavy jobs
 
