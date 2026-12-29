@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 3:19 PM IST",
- "release": "v0.3.45 is out. v0.3.46: 9 parts are left (one is done, one is new), then one full test run. After it Eume first (about 9:30 PM IST), then all clients (about 10:30 PM). Estimates",
+ "updated": "29/12, 3:41 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: 7 parts are left, then one full test run. After it Eume first (about 10:00 PM IST), then all clients (about 11:00 PM). Estimates",
  "stages": [
   "Plan",
   "Build",
@@ -1784,8 +1784,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged when one request has several PRs",
-   "stageNote": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged when one request has several PRs",
+   "note": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged (work goes on after the Mac restart)",
+   "stageNote": "Eight points are being fixed: wrong sentences about a deploy, and who gets tagged (work goes on after the Mac restart)",
    "issues": [
     {
      "n": 761,
@@ -1800,7 +1800,7 @@
    "step": 4,
    "stepState": "building",
    "round": "two reviews: 8 harmful, 8 minor",
-   "etaAt": "2026-12-29T17:30:00+05:30"
+   "etaAt": "2026-12-29T18:00:00+05:30"
   },
   {
    "id": "work-elsewhere",
@@ -2404,7 +2404,7 @@
    "stepState": "building"
   }
  ],
- "eta": "All parts in main about 8:15 PM, then a full test run of about 35 minutes (estimates)",
+ "eta": "All parts in main about 8:30 PM, then a full test run of about 35 minutes (estimates). The Mac restart at 3:29 PM cost about 25 minutes",
  "released": [
   {
    "id": "578",
@@ -3157,5 +3157,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-29T21:00:00+05:30"
+ "etaAt": "2026-12-29T21:20:00+05:30"
 }
