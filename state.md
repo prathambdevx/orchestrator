@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 2:00 AM IST.
+Last update: 30/12/2026, 3:47 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -68,6 +68,7 @@ Last update: 30/12/2026, 2:00 AM IST.
 | 371 | Comet AWS, ask Kaushal | Base | Comet's server has rights in AWS to read the logs of every client in the shared account. companyOS blocks that, but AWS does not. Our own message of 25/12 asked Kaushal for this wide policy, so this is our mistake to correct. May Agents - Client ask Kaushal in #comet-devs, as you, to limit it to Comet's own logs? This changes the production AWS account. draft 73 | Yes, send it | Agents - Client | Nothing | *Yes, send it // Not now |
 | 373 | Eume AWS, ask Rachit | Base | You said we do not have Eume's AWS access, so someone who has it must do that part. May Agents - Client send this to Rachit Shah in #eume-devs, as you? Compared with the text you saw before, only the two lines about the merge are gone: we merge the PR ourselves after the release. Point 2 changes the production AWS account: Eume's server gets read-only rights, and log text only from Eume's own logs. draft 74 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
 | 374 | TWT AWS read rights | Base | May Agents - Client add 5 missing read-only rights to TWT's server on AWS? Without them, the new 0.3.46 alarms cannot warn TWT about high CPU or stopped workers. It adds cloudwatch:GetMetricData, ecs:ListClusters, ecs:ListServices, ecs:ListTasks and ecs:DescribeTasks by updating the existing policy twt-infra-read. TWT has its own AWS account, so no other client is touched. This changes production: after your yes it shows you the exact change and asks once more. It is quickest while your AWS sign-in of tonight still works. | Yes, prepare it | Agents - Client | TWT CPU and worker alarms | *Yes, prepare it // Not now |
+| 375 | AWS sign-in for the last test | Base | Please sign in to AWS once more (BSC, profile bsc-dev-admin). The sign-in ended at 3:40 AM, and the last full test of v0.3.46 needs the test server. Click yes and Base opens the sign-in page in your work profile; then approve it there. The code on that page works for only a few minutes, so click when you are at the Mac. If you sign in by about 6:00 AM, the release can be ready for your yes at about 7:00 AM. | Yes, open the sign-in page | Base | The last full test of v0.3.46 | *Yes, open the sign-in page // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1734,6 +1735,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:58 AM | Base | Eume database alarms (PR 11, AWS rights) | We do it ourselves, nothing sent to Rachit. Order: DevX AWS sign-in (page open in Pratham's work profile), check the names, put the narrow policy on eume-ec2 (production: Agents - Client asks Pratham twice first), Eume on v0.3.46, then merge PR 11. If the sign-in shows the shared account, Comet's wide policy can be narrowed the same way and 371 is not needed. |
 | 30/12, 1:59 AM | Base | Eume database alarms (PR 11, AWS rights) | No AWS access to Eume's account on our side (Pratham, 30/12, 1:59 AM). Rachit is asked for the AWS part only, after Pratham's click. We merge PR 11 after Eume runs v0.3.46. |
 | 30/12, 2:00 AM | Base | Eume database alarms (PR 11, AWS rights) | PR 11: Agents - Client merges it right after Eume runs v0.3.46. Checked in the code, not run: without the AWS rights the agent stays quiet in Slack, no false alarm, but it logs failed runs and Eume gets no database alarm. Rachit's part waits for question 373. |
+| 30/12, 3:47 AM | Base | Test server sign-in (bsc-dev-admin) | Ended 3:40 AM IST, 30/12. No new test server runs until Pratham signs in. Base tests on the Mac, one at a time. |
 
 ## Heavy jobs
 
