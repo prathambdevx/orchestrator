@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:52 PM IST.
+Last update: 29/12/2026, 10:53 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -63,8 +63,6 @@ Last update: 29/12/2026, 10:52 PM IST.
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 360 | UPI paid, ask Mittal | Darzi | You asked what Darzi would ask Mittal, and what happens after the reply. draft 68 shows the talk for the Inorbit case. Mittal says yes: Darzi asks the store to close the bill in cash and send the order number, a POS approver still clicks Approve (the card tags Jinang), the bill is changed to UPI, and the store is told. Mittal says no: nothing is changed, the store is told, and Darzi asks Mittal what the store should do for the customer, who has paid. Mittal asks something: Darzi answers, and nothing changes before a clear yes. No reply: nothing changes and the bill stays a draft; whether Darzi reminds Mittal by itself is not checked. It needs a new rule in Darzi's brain and no code, so it fits the freeze. Shall Darzi work like this? | Yes, ask Mittal first | Darzi | How Darzi handles the next such request | *Yes, ask Mittal first // Keep it as it is // Refuse such requests |
-| 361 | Tell two stores | Darzi | May Darzi post these two replies, each one as soon as its fix is live? draft 69 has the exact words. Sarani's thread: https://bombayshirts.slack.com/archives/G643UH2MT/p1798549428264719 . You already told Darzi to reply there after the merge; its production PR is now https://github.com/devx-commerce/BSC/pull/405 . Pune's thread: https://bombayshirts.slack.com/archives/C0CAY8EDGNS/p1798465064061859 , after PR #399 is live. Before each post Darzi checks that the deploy passed and that the fix works on the real data. If not, it posts nothing and tells you. | Yes, post each one when it is live | Darzi | The promised replies to Sarani and Pune | *Yes, post each one when it is live // Show me each one again first |
-| 363 | Client website addresses | Base | May Agents - Client prepare one pull request in each of the 5 client repos that adds the client's website address? From v0.3.46 the agent can tell us when a client's site is down or its certificate is about to end, but only when it knows the address, and today none of the 5 repos has one. It shows you the 5 addresses first, you merge, and nothing changes on a client's server before you roll out. | Yes, show me the addresses, then the pull requests | Agents - Client | Website alarms for all 5 clients | *Yes, show me the addresses, then the pull requests // Only Eume first // Not now |
 | 364 | Save two test files | Base | May Agents - Client commit and push its latest changes in two files to our private companyOS-notes repo? They are the client bot test (tests/client-bot-test.md) and the AWS access test (tests/aws-access-test.md). They say how we test a new client's agent, and now also the server alarms. The changes since the last commit exist only on this Mac. I read them: no passwords and no customer data. | Yes, commit and push | Agents - Client | Nothing urgent; the files have no backup | *Yes, commit and push // Not now |
 | 366 | Old email in Enigma | Darzi | Not urgent. The customer email from your 10:19 PM ticket is now right in Shopify, because the store changed it by hand this morning. In Enigma, the profile with both orders still has the old email. Should Darzi change it there too? Not checked: whether Enigma sends anything to that address. A yes means that Darzi prepares a plan, and you still click Approve in the same thread: https://devxconsultancy.slack.com/archives/C0B5LKPC9U3/p1798454959511119 | Leave it | Darzi | Nothing | *Leave it // Change it in Enigma too |
 
@@ -1012,6 +1010,9 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 10:43 PM | Hemming to RTW for IND-478120: no second yes needed | "no need to wait for my yes, if that session thinks its right thing to do thne go ahead" | Typed in the Orchestrator chat 29/12, about 10:44 PM. Only for the two designs of this ticket and only if Eshopbox's own evidence says it is right. |
 | 29/12, 10:51 PM | Eume database alarms (question 365) | "I choose: Yes, same as Comet" | His answer on the page, sent to Agents - Client |
 | 29/12, 10:51 PM | Clearer hemming question (question 368) | "I choose: Yes, post it" | His answer on the page, sent to Darzi |
+| 29/12, 10:52 PM | Client website addresses (question 363) | "do we need thsi if we release the latest version shouldnt our base be able to find addresses by itself" | His answer on the page, sent to Agents - Client |
+| 29/12, 10:52 PM | Tell two stores (question 361) | "I choose: Yes, post each one when it is live" | His answer on the page, sent to Darzi |
+| 29/12, 10:53 PM | Base finds a client's website address by itself | "do we need thsi if we release the latest version shouldnt our base be able to find addresses by itself" | Answer to question 363, 29/12, 10:52 PM. No pull request per client; Base finds the address, says which one it watches, and asks once if it is not sure. |
 
 Answers I gave (my reading, not his words):
 
@@ -1656,6 +1657,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:47 PM | Darzi | Two stuck T-shirts of IND-478120 | Both items carry a customer height (185), and Eshopbox would ship them without hemming. Darzi's 8:20 PM question did not say that, so a clearer line for the thread waits for Pratham's OK. No change before the inventory team answers it. |
 | 29/12, 10:51 PM | Darzi | Two stuck T-shirts of IND-478120 | Pratham said yes to the clearer question (368). Darzi posts it in the thread. Then: 'yes, without hemming' = Darzi prepares the change and a person clicks Approve; 'hem them' = the items stay with the factory. |
 | 29/12, 10:52 PM | Base | Eume database alarms | Pratham said yes (365), same as Comet. Agents - Client prepares a pull request in Eume's repo for Pratham to merge; then Rachit checks the names on live AWS and attaches the read-only policy. |
+| 29/12, 10:53 PM | Base | Client website addresses | Pratham expects Base to find a client's website address by itself, so no pull requests in the 5 client repos. Today the site-down check only knows addresses written in the client's alerts file (read in the code). Base sends a design and its size. |
 
 ## Heavy jobs
 
