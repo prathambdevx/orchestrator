@@ -1316,21 +1316,21 @@
    "name": "Read forwarded messages, tables, links and pictures in team channels",
    "branch": "feat/team-forwards",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built, 19 new tests pass; code and security review run now",
-   "stageNote": "Built, 19 new tests pass; code and security review run now",
+   "note": "Both reviews done; the builder fixes one list of 9 points",
+   "stageNote": "Both reviews done; the builder fixes one list of 9 points",
    "issues": [
     {
      "n": 797,
      "t": "Read forwarded messages, tables, links and pictures in team channels",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": ""
   },
   {
