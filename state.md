@@ -1708,6 +1708,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 11:57 PM | Darzi | Darzi release of 11:55 PM | Live (85a9eb4d), from Darzi's report: a pull request asked for is the one given (prod, uat or cherry-pick), 'forget the sheet' and 'read all sheets', and the Excel reader fix. Inventory now clears the R.P.Enterprises leftover. Next: after a customer merge, Enigma's records move too (in review, asked by Pratham at 10:40 PM). |
 | 29/12, 11:59 PM | Inventory | Vendor sheet and file reader fix | Live since 11:55 PM 29/12 (85a9eb4d), from Inventory's report. The R.P.Enterprises leftover sheet on UAT is cleared and checked in the store. Three test lists stay open on UAT, none approved: Italiano, R.P v2, New Diamond (waits for a vendor name). Inventory watches for Janak's next report. |
 | 30/12, 12:25 AM | Base | Work diary (#824) | Approved by Pratham. Base starts it after v0.3.46 is out; it goes into the Base handoff file. |
+| 30/12, 12:25 AM | Base | Base v0.3.46 | #820 is in main (2f5d1835f). #821 is in review, five security faults are being fixed, expected in main about 2:20 AM. #825, #826, #827 are still being built. The real ready time follows. Release needs Pratham's yes. |
 
 ## Heavy jobs
 
