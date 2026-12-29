@@ -2356,24 +2356,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built and tested, also 117 runs with the real model and none closed a ticket wrongly; one review runs now",
-   "stageNote": "Built and tested, also 117 runs with the real model and none closed a ticket wrongly; one review runs now",
+   "state": "fixing",
+   "note": "The review found one case: a developer's note could close a ticket. It is fixed; the last checks run",
+   "stageNote": "The review found one case: a developer's note could close a ticket. It is fixed; the last checks run",
    "issues": [
     {
      "n": 805,
      "t": "The run says if a person confirms, not a word list",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "review runs"
+    "review: 1 harmful, 1 minor"
    ],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "review runs",
-   "etaAt": "2026-12-29T16:45:00+05:30"
+   "round": "review: 1 harmful, 1 minor",
+   "etaAt": "2026-12-29T16:15:00+05:30"
   },
   {
    "id": "learn-words",
