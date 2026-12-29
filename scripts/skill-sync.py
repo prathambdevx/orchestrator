@@ -5,7 +5,7 @@ import os, re, subprocess, sys
 
 GLOBAL = os.path.expanduser("~/.claude/skills/build-loop-v2/SKILL.md")
 BASE = os.path.expanduser("~/Desktop/Repos/companyOS-base")
-BASE_ONLY = {"Client skills."}  # base ships client skills; no other repo does
+BASE_ONLY = {"Client skills.", "What the base has.", "The lists of what the base has:"}  # about base only
 
 
 def rules(text):
