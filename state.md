@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 4:48 PM IST.
+Last update: 29/12/2026, 4:49 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1488,6 +1488,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 4:20 PM | Base | Weekly limit, 4:11 PM | Darzi, Base, its helpers and Inventory stopped at the weekly limit; continue message sent about 4:20 PM. |
 | 29/12, 4:48 PM | Inventory | Vendor report design | Pratham wants one general design that Darzi can run on its own. Janak's 4:38 PM vendor rules sent to Inventory as test cases. Template dropdown fix is live on UAT and checked, 4:55 PM. (Withdrawn: question 344.) |
 | 29/12, 4:48 PM | Darzi | 6+1 answer for Jinang | Draft ready, waits for his yes. All Darzi agents run again since 4:46 PM. |
+| 29/12, 4:49 PM | Base | Release v0.3.46 times | All agents run again. Estimates: all parts in main about 8:45 PM, Eume about 10:15 PM, all clients about 11:15 PM. #796 has 4 faults in repair and is the most likely to move the time. |
 
 ## Heavy jobs
 
