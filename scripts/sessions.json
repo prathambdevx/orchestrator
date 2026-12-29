@@ -101,6 +101,15 @@
         "td-learn-words"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Darzi Last Look",
+      "sessionId": "dda33a7f-cf9f-482f-aa61-78fd45a86a92",
+      "owns": "temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges",
+      "repos": [
+        "td-last-look"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
