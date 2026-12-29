@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 10:42 PM IST.
+Last update: 29/12/2026, 10:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -998,6 +998,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 10:21 PM | A failed plan: retry and where to post | "it should retry itself if it faild and then update whatver the current status in that ticket thread itself where i clicked on approve" | Typed in the Orchestrator chat 29/12, about 10:20 PM. No request to a developer to press Retry on the board; every update of a ticket with an approval card goes in that card's thread. |
 | 29/12, 10:28 PM | Everything about an approval ticket goes in its thread | "then ask base to build the thread part, any otherm essages for a specific approval ticket should always go in thraad and ofcouse the approval message should itself be also updated" | Typed in the Orchestrator chat 29/12, about 10:25 PM. For Base. The approval card itself also always shows the last true state. A yes to build, not to release. |
 | 29/12, 10:41 PM | One thread is one conversation | "bsaicallly one thread is supposed to be one convoersatio ntahts why this logic" | Typed in Base's window 29/12, 10:36 PM. After a yes to build, every message about the pull request stays in that thread, for UAT and prod. |
+| 29/12, 10:43 PM | Hemming to RTW for IND-478120: no second yes needed | "no need to wait for my yes, if that session thinks its right thing to do thne go ahead" | Typed in the Orchestrator chat 29/12, about 10:44 PM. Only for the two designs of this ticket and only if Eshopbox's own evidence says it is right. |
 
 Answers I gave (my reading, not his words):
 
@@ -1636,6 +1637,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:41 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Eshopbox prepares it, reads only. The ticket is the Orchestrator's guess (thread of 8:19 PM in #technology-questions), because the screenshot showed another thread. One question for Pratham's yes follows, then the writes and the reply in the thread. |
 | 29/12, 10:42 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Pratham wants proof first that RTW is right for these T-shirts. Eshopbox checks the product, past orders, who set the type, the risk, and if the type is really why the lines are stuck. Then the write plan and one question for Pratham's yes. |
 | 29/12, 10:42 PM | Base | One thread is one conversation: other places | Base found 7 more places, by reading the code: https://github.com/devx-commerce/companyOS-base/issues/827 . Three common ones are being built for 0.3.46 (tickets without an approval card, fixes built without a yes, a sheet that waits for approval); four rare ones come later. 0.3.46 is ready not before 3:30 AM IST on 30/12; the real time comes when the four builders report. |
+| 29/12, 10:43 PM | Eshopbox | Hemming to RTW: two T-shirts of IND-478120 | Eshopbox checks if RTW is right. If it concludes yes, it converts the two designs, fixes the two stuck lines and replies in the thread, without another question. If not sure, it writes nothing and tells me. |
 
 ## Heavy jobs
 
