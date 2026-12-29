@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 10:15 PM IST",
- "release": "v0.3.45 is out. v0.3.46: two parts are left (#820 and #821), then one last full test run. The release waits for your yes on the page",
+ "updated": "29/12, 10:33 PM IST",
+ "release": "v0.3.45 is out. v0.3.46: three parts are left (#820, #821 and #825), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
   "Build",
@@ -2483,9 +2483,34 @@
    "stepState": "review",
    "round": "Round 1",
    "etaAt": "2026-12-30T01:00:00+05:30"
+  },
+  {
+   "id": "card-thread",
+   "badge": "825",
+   "name": "All news about an approval stays in its thread",
+   "title": "All news about an approval stays in its thread (#825)",
+   "branch": "fix/card-thread",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Two builders: where the news goes and what the card shows; the retry by the agent itself",
+   "stageNote": "Two builders: where the news goes and what the card shows; the retry by the agent itself",
+   "issues": [
+    {
+     "n": 825,
+     "t": "News in the card's thread, the card shows the true state, retry without a person",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 5,
+   "stepState": "review",
+   "etaAt": "2026-12-30T02:25:00+05:30"
   }
  ],
- "eta": "Ready for your yes about 1:45 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
+ "eta": "Ready for your yes about 3:15 AM (estimate). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
  "released": [
   {
    "id": "578",
@@ -3238,5 +3263,5 @@
    "issues": []
   }
  ],
- "etaAt": "2026-12-30T01:45:00+05:30"
+ "etaAt": "2026-12-30T03:15:00+05:30"
 }
