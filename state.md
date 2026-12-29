@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 8:42 PM IST.
+Last update: 29/12/2026, 8:43 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -62,7 +62,6 @@ Last update: 29/12/2026, 8:42 PM IST.
 | 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
-| 355 | UPI paid, draft bill | Darzi | Not urgent. When a customer already paid by UPI but the bill is still a draft, what should Darzi do? Today it tells the store to close the bill in cash, and then changes it to UPI after a developer's approval. It did that for Inorbit Hyderabad on 28 Dec. Mittal wrote to that store today at 11:10 AM: we will not accept such request, why order was not actually punched? With Ask Mittal first, Darzi asks the store why the bill was not punched, tags Mittal, and changes nothing before Mittal's yes. Thread: https://bombayshirts.slack.com/archives/C0CAY8EDGNS/p1798458549177979 | Ask Mittal first | Darzi | Darzi's answer to the next such request | *Ask Mittal first // Keep it as it is // Refuse such requests |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -969,6 +968,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 8:39 PM | Test in vendor-stock (question 356) | "I choose: Yes, after the third release is live post whatever it wants for testing" | His answer on the page, sent to Eshopbox Inventory |
 | 29/12, 8:41 PM | Freeze Darzi (question 358) | "I choose: Yes, freeze" | His answer on the page, sent to Darzi |
 | 29/12, 8:42 PM | Freeze Darzi, build new things in Base | "I choose: Yes, freeze" | Question 358. In progress and still going out: second and third release, vendor plan, the store's reply after a go-live. Waiting for the move: admin instead of developer, GitHub issues, email reading. |
+| 29/12, 8:42 PM | UPI paid, draft bill (question 355) | "what would it ask mittal show example of that convo, and once mittal rpeleis what will happen" | His answer on the page, sent to Darzi |
 
 Answers I gave (my reading, not his words):
 
@@ -1573,6 +1573,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 8:41 PM | Base | Release 0.3.46 | On hold for Pratham's yes: he wants to be asked before any new version goes out. Base finishes #782 and the last test run, then the question goes on his page. |
 | 29/12, 8:41 PM | Inventory | Vendor stock UAT test | Pratham chose Yes, after the third release is live, and wrote: post whatever it wants for testing. Inventory runs it in one test thread, marked TEST (UAT), never in Janak's thread. |
 | 29/12, 8:42 PM | Darzi | Darzi freeze | Pratham chose Yes, freeze (8:41 PM). The releases in progress and the vendor plan still go out. After that Darzi changes only for wrong data, untrue words to a store, a leak or a stop. New work goes into Base. |
+| 29/12, 8:43 PM | Darzi | UPI paid, draft bill | Pratham asked for an example of the talk with Mittal, and what happens after the reply (question 355, 8:42 PM). Darzi prepares it after its second release; then a new question with the example goes on the page. Nothing changes until then. |
 
 ## Heavy jobs
 
