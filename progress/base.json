@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 8:08 AM IST",
+ "updated": "29/12, 8:15 AM IST",
  "release": "0.3.45 is out. Next release ready to test about 6:00 PM IST on 28/12 (estimate): #738, #733, #735, #736, #368, #734, #739. Not released without your word",
  "stages": [
   "Plan",
@@ -2031,21 +2031,20 @@
    "title": "The list of regular posts names only what can go out (#780)",
    "branch": "fix/post-list",
    "level": "L2",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "all points fixed, last look runs",
-   "stageNote": "all points fixed, last look runs",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 780,
      "t": "The list of regular posts names posts that can never go out",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T09:00:00+05:30",
    "round": ""
   },
   {
