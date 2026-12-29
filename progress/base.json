@@ -2548,23 +2548,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "All faults are fixed; both reviewers check the fixes",
-   "stageNote": "All faults are fixed; both reviewers check the fixes",
+   "state": "fixing",
+   "note": "Last rare points from the check are being fixed",
+   "stageNote": "Last rare points from the check are being fixed",
    "issues": [
     {
      "n": 827,
      "t": "Hand-off, error, build question and sheet notice in one thread",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
     "2"
    ],
    "confidence": [],
-   "step": 1,
-   "stepState": "review",
-   "etaAt": "2026-12-30T05:30:00+05:30",
+   "step": 2,
+   "stepState": "fixing",
+   "etaAt": "2026-12-30T05:45:00+05:30",
    "round": "2"
   }
  ],
