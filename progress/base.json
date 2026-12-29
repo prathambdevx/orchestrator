@@ -2115,24 +2115,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "4 points of the sister product are being compared",
-   "stageNote": "4 points of the sister product are being compared",
+   "state": "fixing",
+   "note": "last points of the check",
+   "stageNote": "last points of the check",
    "issues": [
     {
      "n": 775,
      "t": "Read the changes of a PR; hide secret files",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 779,
      "t": "Know every Atlassian and Bitbucket token",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2026-12-29T06:45:00+05:30",
+   "etaAt": "2026-12-29T07:30:00+05:30",
    "round": ""
   },
   {
