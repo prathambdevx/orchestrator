@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "29/12, 9:10 PM IST",
+ "updated": "29/12, 9:16 PM IST",
  "release": "v0.3.45 is out. v0.3.46: one part is left (#782, server alarms), then one last full test run. The release waits for your yes on the page",
  "stages": [
   "Plan",
@@ -2142,23 +2142,22 @@
    "title": "Only a server incident tags @channel; database and CPU are checked (#782)",
    "branch": "feat/server-incident-siren",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "The last fault is fixed (a second siren gave the first outage's time). One reviewer checks that line",
-   "stageNote": "The last fault is fixed (a second siren gave the first outage's time). One reviewer checks that line",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "in main for v0.3.46",
+   "stageNote": "in main for v0.3.46",
    "issues": [
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
-     "s": "review"
+     "s": "merged"
     }
    ],
    "reviews": [
     "Last round"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T21:35:00+05:30",
    "round": "Last round",
    "step": 3,
    "stepState": "building"
