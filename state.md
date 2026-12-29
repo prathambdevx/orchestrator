@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 11:51 PM IST.
+Last update: 29/12/2026, 11:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1051,6 +1051,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 10:52 PM | Tell two stores (question 361) | "I choose: Yes, post each one when it is live" | His answer on the page, sent to Darzi |
 | 29/12, 10:53 PM | Base finds a client's website address by itself | "do we need thsi if we release the latest version shouldnt our base be able to find addresses by itself" | Answer to question 363, 29/12, 10:52 PM. No pull request per client; Base finds the address, says which one it watches, and asks once if it is not sure. |
 | 29/12, 11:51 PM | Opus at medium effort everywhere, except the Orchestrator | "make all my open session switch to opus medium except this one and new ones also should open in that( the builder stays sonnet, and reviewer become opus medium too) basicall ywehrever opus high is used use opus medium" | Typed in the Orchestrator chat 29/12, about 11:48 PM. Done: sessions that ran Opus high, the three reviewer agents, new terminals of the session manager. Sonnet sessions were left on Sonnet. |
+| 29/12, 11:55 PM | Base gets a new session in the companyOS-base folder | "once its done your job is to complete its hand off and open another session name it abse only just open in company os repo and join it with orch and rmeove th e prev base from roch" | Typed in the Orchestrator chat 29/12, about 11:55 PM. Done = 0.3.46 rolled out and Base's agents ended (the Orchestrator's reading). The old session stays in the session manager. |
 
 Answers I gave (my reading, not his words):
 
@@ -1702,6 +1703,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 10:59 PM | Base | AWS rights in the shared account (Eume, Comet) | Two messages wait for Pratham's yes: Rachit for Eume (369), Kaushal for Comet. Comet's wide policy came from our own message of 25/12, so the message to Kaushal is a correction. Eume gets the narrow policy from the start. (Withdrawn: question 370.) |
 | 29/12, 11:04 PM | Base | Client website addresses | Design ready, issue #828: https://github.com/devx-commerce/companyOS-base/issues/828 . Base proposes to build it right after 0.3.46. Release: not before 3:30 AM; the review of #820 found six blocking faults, two fixed, four being fixed. Also new for after the release: #829 (wide AWS log rights in the setup guide) and #830 (Excel file read with parts missing on a very busy computer). |
 | 29/12, 11:39 PM | Inventory | Sheet faults and the Excel reader | Fixed and signed off (4 review rounds, no harmful finding left), handed to Darzi for its next release. 'Forget the X sheet' and 'read all sheets' work; an Excel or Word file is read completely or refused with a message. After the release Inventory clears the small R.P.Enterprises leftover through Darzi and checks that it is empty. |
+| 29/12, 11:55 PM | Base | Move Base to a new session | After 0.3.46 is out at all clients: Base completes its handoff file, the Orchestrator opens a new session named Base in the companyOS-base folder, joins it to the team and takes the old one out. Base has been asked to write the handoff now. |
 
 ## Heavy jobs
 
