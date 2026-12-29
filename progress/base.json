@@ -1982,8 +1982,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "The sign-off reviewer checks the last fix",
-   "stageNote": "The sign-off reviewer checks the last fix",
+   "note": "Fixed after the check; last tests run",
+   "stageNote": "Fixed after the check; last tests run",
    "issues": [
     {
      "n": 764,
@@ -1995,7 +1995,7 @@
     "round 1: 2 harmful, 5 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T13:00:00+05:30",
+   "etaAt": "2026-12-29T13:15:00+05:30",
    "round": "round 1: 2 harmful, 5 minor"
   },
   {
