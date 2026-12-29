@@ -2520,24 +2520,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Both reviews are in; their faults are being fixed",
-   "stageNote": "Both reviews are in; their faults are being fixed",
+   "state": "review",
+   "note": "All faults are fixed; both reviewers check the fixes",
+   "stageNote": "All faults are fixed; both reviewers check the fixes",
    "issues": [
     {
      "n": 826,
      "t": "UAT and production pull requests, stops and live in the thread of the yes",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
-   "step": 2,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "review",
    "etaAt": "2026-12-30T05:30:00+05:30",
-   "round": "1"
+   "round": "2"
   },
   {
    "id": "one-dev-post",
