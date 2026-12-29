@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 5:54 PM IST.
+Last update: 29/12/2026, 5:55 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1523,6 +1523,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 5:50 PM | Darzi | Juhu correction, urgent | He clicked Yes, post it at about 5:50 PM; Darzi posts it after one more stock check. |
 | 29/12, 5:54 PM | Darzi | Janak fixes, release | He chose Release it after the first two, about 5:54 PM. Darzi puts the vendor stock part in its third release. Question 341 (first release) is still open. |
 | 29/12, 5:54 PM | Darzi | Juhu correction, posted | Posted 5:54 PM with changed wording, because order IND-478242 was already punched at 5:47 PM. The new wording had no separate yes; Darzi told that changed text needs a new yes, Pratham told. |
+| 29/12, 5:55 PM | Darzi | Juhu correction, posted | Correction of my entry before: Pratham did approve the new wording, in the Darzi window at 5:53 PM (after editing and sending correc msg in that thread). Posted 5:54 PM as shown to him. |
 
 ## Heavy jobs
 
