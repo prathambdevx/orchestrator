@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:40 PM IST",
+ "updated": "29/12, 1:43 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -1216,21 +1216,21 @@
    "name": "Test builds of code fixes run in a closed box",
    "branch": "fix/build-box",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Both reviews done; the builder fixes 6 points",
-   "stageNote": "Both reviews done; the builder fixes 6 points",
+   "note": "Six fixes done; both reviewers check only the fixes",
+   "stageNote": "Six fixes done; both reviewers check only the fixes",
    "issues": [
     {
      "n": "•",
      "t": "Test builds of code fixes run in a closed box",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
    ],
-   "step": 2,
-   "stepState": "fixing",
+   "step": 1,
+   "stepState": "review",
    "round": ""
   },
   {
