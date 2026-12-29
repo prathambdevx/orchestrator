@@ -1393,21 +1393,21 @@
    "name": "An edited lesson counts with its new words; the true reason of a refusal",
    "branch": "fix/learn-words",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "A helper session builds it",
-   "stageNote": "A helper session builds it",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built and tested by the helper; one review runs",
+   "stageNote": "Built and tested by the helper; one review runs",
    "issues": [
     {
      "n": 798,
      "t": "An edited lesson counts with its new words; the true reason of a refusal",
-     "s": "building",
+     "s": "review",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/798"
     }
    ],
-   "step": 2,
-   "stepState": "building",
+   "step": 1,
+   "stepState": "review",
    "round": ""
   },
   {
