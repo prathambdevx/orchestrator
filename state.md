@@ -1420,6 +1420,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 1:24 PM | Darzi | Darzi on base code: porting plan | After the move, a base version reaches Darzi like any client. New counts (Darzi proposal, base not answered): 26 functions use base as it is; of 33 differences 13 follow base, 1 same, 19 keep Darzi way. |
 | 29/12, 1:33 PM | Base | Release 0.3.46 | 1:35 PM Base: 8 parts left, all in main about 6:00 PM. Eume about 7:00 PM, all clients about 8:00 PM; both can move by one hour. Sign in to AWS again about 6:30 PM. |
 | 29/12, 1:34 PM | Darzi | Loop pages | Both current (1:35 PM). Darzi waits for you on two things: the first release (yes or no) and reading the 81 PR message texts. No Darzi ETAs: no measured basis. Porting counts: 12 follow base, 1 same, 20 keep Darzi way. |
+| 29/12, 1:34 PM | Base | Release 0.3.46 | Moved one hour: Eume about 8:00 PM IST, all clients about 9:00 PM (estimates). Reviews of #800 found faults to fix first. AWS sign-in is needed for sure about 6:45 PM; the release is signed after it ends. |
 
 ## Heavy jobs
 
