@@ -2144,23 +2144,25 @@
    "branch": "feat/server-incident-siren",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The ring rules get a simpler form: one list of sirens on disk and four questions at every check",
-   "stageNote": "The ring rules get a simpler form: one list of sirens on disk and four questions at every check",
+   "stage": "Build",
+   "state": "building",
+   "note": "The ring rules are written again in a simpler form: one list and four questions",
+   "stageNote": "The ring rules are written again in a simpler form: one list and four questions",
    "issues": [
     {
      "n": 782,
      "t": "Only a server incident rings the siren and tags the channel",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
     "check 4: 7 harmful, 1 minor"
    ],
    "confidence": [],
-   "etaAt": "2026-12-29T20:30:00+05:30",
-   "round": "check 4: 7 harmful, 1 minor"
+   "etaAt": "2026-12-29T20:45:00+05:30",
+   "round": "check 4: 7 harmful, 1 minor",
+   "step": 3,
+   "stepState": "building"
   },
   {
    "id": "read-first",
