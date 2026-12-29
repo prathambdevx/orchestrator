@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 29/12/2026, 12:18 PM IST.
+Last update: 29/12/2026, 12:24 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -863,6 +863,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 29/12, 11:36 AM | AWS sign-in when you wake (question 340) | "its done i think" | His answer on the page, sent to Base |
 | 29/12, 12:14 PM | Darzi and base code in sync | "Let Darzi and Base decide the fastest way to make Darzi like base with minimum work and no lost function; custom logic such as two workspaces stays. Build after release, or now if they see it saves time and tokens." | 29/12, relayed to both |
 | 29/12, 12:16 PM | Whole base under Darzi | "The sessions may take base code whole and put Darzi on top if it is possible, changes no behaviour and is fast. Releases still need your yes." | 29/12, relayed to Darzi and Base |
+| 29/12, 12:24 PM | Helper sessions | "One helper per product with up to 4 agents, only when the main session is full. Ask before closing a finished helper window." | 29/12, said yes to the proposal |
 
 Answers I gave (my reading, not his words):
 
