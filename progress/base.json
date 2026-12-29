@@ -1898,8 +1898,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "sign-off found one leak from a listed private channel; being closed",
-   "stageNote": "sign-off found one leak from a listed private channel; being closed",
+   "note": "closing the private channel leak, then a short check",
+   "stageNote": "closing the private channel leak, then a short check",
    "issues": [
     {
      "n": 573,
@@ -1918,7 +1918,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-29T09:40:00+05:30",
+   "etaAt": "2026-12-29T13:15:00+05:30",
    "round": "sign-off: 3 harmful, 7 minor"
   },
   {
