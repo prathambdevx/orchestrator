@@ -2231,22 +2231,22 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Joined with main, all tests pass; the security reviewer checks the last fixes, then one fresh last review",
-   "stageNote": "Joined with main, all tests pass; the security reviewer checks the last fixes, then one fresh last review",
+   "state": "fixing",
+   "note": "The check found three points, one could stop the server; they are being fixed",
+   "stageNote": "The check found three points, one could stop the server; they are being fixed",
    "issues": [
     {
      "n": 770,
      "t": "Email text only in store channels",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "check of the fixes runs"
+    "check 2: 3 harmful, 4 minor"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T19:15:00+05:30",
-   "round": "check of the fixes runs"
+   "round": "check 2: 3 harmful, 4 minor"
   },
   {
    "id": "edited-message",
