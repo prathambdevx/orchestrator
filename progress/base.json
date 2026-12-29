@@ -2381,29 +2381,29 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built and joined with main; one reviewer looks at it now",
-   "stageNote": "Built and joined with main; one reviewer looks at it now",
+   "state": "fixing",
+   "note": "One small fix: after a question, the answer must show the words that were really learned",
+   "stageNote": "One small fix: after a question, the answer must show the words that were really learned",
    "issues": [
     {
      "n": 798,
      "t": "An edited lesson is saved with its new words",
-     "s": "review"
+     "s": "fixing"
     },
     {
      "n": 799,
      "t": "After a refusal the agent gives the true reason",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "review 1"
+    "review 1: 1 harmful, 6 minor"
    ],
    "confidence": [],
    "etaAt": "2026-12-29T19:15:00+05:30",
    "step": 5,
    "stepState": "review",
-   "round": "review 1"
+   "round": "review 1: 1 harmful, 6 minor"
   }
  ],
  "eta": "All parts in main about 8:45 PM, then a full test run of about 35 minutes (estimates). A usage limit stopped the work from 4:12 to 4:46 PM",
