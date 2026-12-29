@@ -1836,25 +1836,25 @@
    "branch": "feat/no-owner",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "fixes of both reviews are done; joining and testing, ready about 10:30 AM IST (estimate)",
-   "stageNote": "fixes of both reviews are done; joining and testing, ready about 10:30 AM IST (estimate)",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "all review points fixed, join runs",
+   "stageNote": "all review points fixed, join runs",
    "issues": [
     {
      "n": 771,
      "t": "Remove the owner: only admins, and the setup person is always one",
-     "s": "building"
+     "s": "fixing"
     },
     {
      "n": 772,
      "t": "One idea: teachers, no settings for messages and documents",
-     "s": "building"
+     "s": "fixing"
     },
     {
      "n": 765,
      "t": "Settings answers: names in the refusal, no \"a new entry\"",
-     "s": "building"
+     "s": "fixing"
     }
    ],
    "reviews": [],
