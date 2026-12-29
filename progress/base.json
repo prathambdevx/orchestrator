@@ -1809,24 +1809,24 @@
    "branch": "work-elsewhere",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All four points are fixed; the same reviewer and one fresh last reviewer look at it side by side",
-   "stageNote": "All four points are fixed; the same reviewer and one fresh last reviewer look at it side by side",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Four points where a store could read something false; one last fix round",
+   "stageNote": "Four points where a store could read something false; one last fix round",
    "issues": [
     {
      "n": 796,
      "t": "No second build offer, true state for the store",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "check 3 and last review"
+    "last review: 4 harmful, 4 minor"
    ],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "check 3 and last review",
+   "round": "last review: 4 harmful, 4 minor",
    "etaAt": "2026-12-29T20:00:00+05:30"
   },
   {
