@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "29/12, 1:38 PM IST",
+ "updated": "29/12, 1:40 PM IST",
  "release": "Two things wait for you: the first release (yes or no), and the 81 PR message texts",
  "stages": [
   "Plan",
@@ -1540,16 +1540,16 @@
    "id": "overlap-read",
    "name": "A message that comes while Darzi reads the thread is not lost",
    "branch": "fix/overlap-read",
-   "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Fault found in Darzi through Base's fix #784; tests are being written",
-   "stageNote": "Fault found in Darzi through Base's fix #784; tests are being written",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Fixed and tested; joins the second release after its sign-off",
+   "stageNote": "Fixed and tested; joins the second release after its sign-off",
    "issues": [
     {
      "n": 784,
      "t": "A message that comes while Darzi reads the thread is not lost",
-     "s": "building",
+     "s": "merged",
      "auto": true,
      "url": "https://github.com/devx-commerce/companyOS-base/issues/784"
     }
