@@ -1756,15 +1756,15 @@
    "branch": "port-conflict",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "the rule is decided: every change is named before the yes, then the whole staging PR goes",
-   "stageNote": "the rule is decided: every change is named before the yes, then the whole staging PR goes",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "fresh check of the whole change",
+   "stageNote": "fresh check of the whole change",
    "issues": [
     {
      "n": 753,
      "t": "A conflict leaves no production PR",
-     "s": "building"
+     "s": "signoff"
     }
    ],
    "reviews": [
