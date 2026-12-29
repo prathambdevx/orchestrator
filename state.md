@@ -1611,6 +1611,7 @@ Answers I gave (my reading, not his words):
 | 29/12, 9:20 PM | Base | Client check for server alarms | Skill page refreshed. TWT, Mokobara and Sensory most likely lack the same 6 AWS rights (policy from before v0.3.45; not checked on AWS): no CPU, worker, Redis, queue and connection warnings until the new file is attached. Eume and Comet share an AWS account: base does not check the CPU or workers there. None of this holds back v0.3.46. |
 | 29/12, 9:21 PM | Base | Eume database alarms | Question 365 corrected: the agent sees more server numbers than first written, and the limit is set by companyOS, not by AWS. Issue text for CPU and worker alarms in a shared account is with Base, for after 0.3.46. |
 | 29/12, 9:27 PM | Darzi | Darzi releases | Third live since 9:26 PM (b3180b36, Darzi's report: 302 test files with no new failure, button press works). Holds Janak's fixes up to 62e7d3df and posts that know their ticket. PR reading is in it but off: two faults being fixed. Next: fourth with the vendor plan (92541aba), then the cherry-pick after question 362. |
+| 29/12, 9:27 PM | Inventory | Vendor stock UAT test | The third release is live, so the test in #vendor-stock can start (Pratham's yes in 356). |
 
 ## Heavy jobs
 
