@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:07 PM IST.
+Last update: 30/12/2026, 5:16 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -84,6 +84,8 @@ Last update: 30/12/2026, 5:07 PM IST.
 | 392 | Janak reply, revised | Inventory | May Eshopbox Inventory post this revised reply to Janak in #vendor-stock as you? It now has your rule: the sheet only updates existing metafields and never creates a new one. Question 391 is replaced by this one; the UAT build of the 3 fields and SKU optional has started. draft 80 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
 | 394 | Janak reply, my wording (fixed) | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: our understanding is now my understanding (the only our in the text). We are adding and tell us stay, because they mean the team. This replaces question 393, whose draft still said our understanding by my mistake. draft 82 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
 | 395 | Janak reply, Enigma and Shopify | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: point 2 now says the metafield is updated in both Enigma and Shopify, and that no new metafield is created in either. This replaces question 394. draft 83 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
+| 396 | Mail: B2B events do not arrive | Eshopbox | May Eshopbox send this follow-up mail to Eshopbox, as you? It is only about the B2B (outward STO) events: consignment events work, but no b2b_order event has arrived. Correction to question 387: it said only consignment created reaches us. That was partly our fault: later consignment events did reach UAT, and our code dropped them as repeats. The fix is a one-line change on staging (UAT) only, after a clean test run and review. draft 84 | Yes, send it | Eshopbox | Packing test (packed and dispatched events) | *Yes, send it // Change it (write what in the Eshopbox window) // Do not send |
+| 397 | Shorter wording, order drawer | Eshopbox | May Eshopbox use the shorter wording for the 42 texts in the order drawer? Page with all 42 old and new lines: file:///Users/prathambhatia/Desktop/Repos/bsc-enigma/docs/html/eshopbox/order-drawer-short-wording.html . Samples: Waiting for the courier to deliver it to the customer becomes Waiting for delivery to customer. The return is already waiting for a person to review it becomes Return already waiting for review. Delivery attempt failed becomes Could not deliver this time. Two changes go beyond shortening: a split order's step no longer shows the exact Eshopbox stock count, and Coming back (RTO) becomes RTO, coming back, which also changes the status at the top of the drawer. A yes covers building it and putting it on UAT, not production. | Yes, build it on UAT | Eshopbox | Order drawer wording | *Yes, build it on UAT // Not the two bigger changes, only the shortening // No |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -780,6 +782,33 @@ Last update: 30/12/2026, 5:07 PM IST.
 > Please also tell us which metafields you want to update, and if it is for fabrics, designs or both. A sample Excel with 2 or 3 rows would help.
 >
 > 3. SKU optional: we are adding this. If you leave the design to copy empty, only the fabric is created, and you create the SKU later with the preset you want. Is that right?
+
+### Draft 84, Mail: B2B events do not arrive (NOT sent)
+
+> To: Manabendra Paul
+> Cc: Shivani Karwa, Mayur Karwa, Mittal
+> Reply in the same thread. Subject: Re: Sto integration BSC <> Eshopbox, full thread
+>
+> Hi Manabendra,
+>
+> One more point from our QA testing (qa-11470) today.
+>
+> 1. Consignment events: working. They reach our endpoint.
+>
+> 2. B2B order events: not received. We have not received any b2b_order event so far.
+>
+> Example: B2B/26-27/335014 was created at 1:56 PM and confirmed at 1:57 PM IST today. We received neither "created" nor "confirmed".
+>
+> We also cancelled B2B/26-27/276718 at 1:28 PM IST, and "cancelled" did not arrive.
+>
+> 3. Our setup: created, confirmed, picking, packed, dispatched and cancelled are all registered as v1, on the same host as the consignment events. We registered them with externalChannelID CH10307 and also without a channel. The registration ids without a channel are 180556 (created), 180557 (confirmed) and 180558 (cancelled).
+>
+> Could you please check if these events were sent for the two orders, and what response you got from our endpoint? If they were not sent, please tell us what we need to change in the registration.
+>
+> We need these events working before the packing test, so that we can also check "packed" and "dispatched".
+>
+> Regards,
+> Pratham
 
 ## Decisions log
 
@@ -1945,6 +1974,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:05 PM | Inventory | Janak's bulk create asks | 30/12, about 5:12 PM IST: draft reply in my wording (my understanding); question 393 withdrawn because its draft still said our understanding. Waits for his yes; nothing posted. (Withdrawn: question 393.) |
 | 30/12, 5:06 PM | Inventory | Janak's bulk create asks | 30/12, about 5:20 PM IST: draft reply changed on his answer to 394 (point 2 now says updated in both Enigma and Shopify); waits for his yes; nothing posted. |
 | 30/12, 5:07 PM | Inventory | Janak's bulk create asks | Reply posted in #vendor-stock at 5:07 PM IST, 30/12, after his yes to 395 (read back by me: channel post by his account, says both Enigma and Shopify, no our understanding). UAT build of 3 fields and SKU optional runs. Waits for Janak's answer (fields, fabrics or designs, sample Excel). |
+| 30/12, 5:16 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:30 PM IST: two questions on his page. Mail about missing B2B order events (draft; nothing sent) and shorter wording for 42 drawer texts. Found a bug of ours on UAT: later consignment events were dropped as repeats; fix on branch fix/eshopbox-transfer-event-id, one line and 2 tests, goes to UAT only after a clean suite and review. |
 
 ## Heavy jobs
 
