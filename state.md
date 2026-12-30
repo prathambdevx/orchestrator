@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 4:35 PM IST.
+Last update: 30/12/2026, 5:00 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -80,6 +80,7 @@ Last update: 30/12/2026, 4:35 PM IST.
 | 388 | Shorten 42 long texts in order drawer | Eshopbox | May the Eshopbox session shorten the 42 long texts in the live order drawer? It is a separate small change. It shows you the old and the new wording first, and nothing goes live before your yes. | Yes, show me the wording | Eshopbox | Order drawer wording | *Yes, show me the wording // Not now |
 | 389 | Publish 0.3.46 on npm | Base | Please publish the installer devx-companyos 0.3.46 on npm with your security key. npm still has 0.3.45 (checked 4:20 PM IST). Until 0.3.46 is there, no client server can prepare the update PR of its repo; the first is due about 12:45 PM tomorrow. Nothing breaks: each server waits and tries again every hour; the PR only comes later. Click yes when you are at the computer and have your key. Base then starts the publish and tells you when to enter the key. | Yes, I am at the computer | Base | Update PRs to client repos | *Yes, I am at the computer // Not now |
 | 390 | Retry safe writes by itself (#850) | Base | Not urgent. May the agent send a failed write again by itself, when that write is safe to repeat? Example from today in Darzi: refresh the coupons from Shopify got one server error. The agent marked it may have run, and the store waited until a person ran it again. Base has the same rule. A is only for writes that a developer marked as safe to repeat, at most 2 more tries. Never for money, deletes, uploads, messages, or anything that creates a record. Built after the work that runs now. B keeps today's rule: such a write waits for a person. | A: yes, only writes marked safe to repeat, at most 2 more tries | Base | Nothing | *A: yes, only writes marked safe to repeat, at most 2 more tries // B: no, it waits for a person |
+| 391 | Janak: three bulk create asks | Inventory | Janak asked at 4:56 PM for three things in bulk create: all live metafields, a separate bulk update, and SKU creation optional. May Eshopbox Inventory add the 3 missing fields on UAT, build SKU optional on UAT, and post this reply in #vendor-stock as you? Bulk update waits for Janak's answer about the fields. All changes are on UAT only. If you pick the second option, the words we will add are changed before it goes out. draft 79 | Yes to all three: fields, SKU optional and the reply | Eshopbox Inventory | Janak's bulk create changes | *Yes to all three: fields, SKU optional and the reply // Send the reply only, build nothing yet // No, I will answer them myself |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -718,6 +719,16 @@ Last update: 30/12/2026, 4:35 PM IST.
 >
 > Regards,
 > Pratham
+
+### Draft 79, Janak: three bulk create asks (NOT sent)
+
+> <@U05J13WTARJ> On your three points:
+>
+> 1. Metafields: the staging template is missing 3 fabric fields that live has: Minimum order quantity, Swatch Book and Wash Care. We will add them. Do you also need design fields such as Fit and Sleeves in the sheet?
+>
+> 2. Bulk update: we will build this as a separate feature. Which fields do you want to update in bulk, and is it for fabrics, designs or both? A sample Excel with 2 or 3 rows would help.
+>
+> 3. SKU optional: we will add this. If you leave the design to copy empty, only the fabric is created, and you create the SKU later with the preset you want. Is that right?
 
 ## Decisions log
 
@@ -1877,6 +1888,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 3:35 PM | Eshopbox | Eshopbox consignments page on UAT | 30/12, 3:29 PM IST: consignments page, document upload and journey drawer live on UAT (staging only; config #102, production-module #2861, gateway #69, purchase-order-module #261, bsc-admin #3936). Checked with a real run: Eshopbox QA received the packing list link and it opens; a changed link is refused. Production is not asked yet: it needs a load balancer rule, a log setting and the prod settings. |
 | 30/12, 4:20 PM | Base | Publish 0.3.46 on npm | npm has 0.3.45 (checked 4:20 PM IST, 30/12). The publish needs his security key; first update PR is due about 12:45 PM on 31/12. |
 | 30/12, 4:35 PM | Base | Retry of safe writes (#850) | 30/12, about 4:30 PM IST: Base asks whether the agent may send a failed write again by itself when it is safe to repeat (#850). Nothing is blocked. |
+| 30/12, 5:00 PM | Inventory | Janak's bulk create asks | 30/12, 4:56 PM IST: Janak asked for three things in bulk create (all live metafields; a separate bulk update; SKU optional). Not answered yet; nothing posted. UAT template has 33 fields against 35 on prod (missing: Minimum order quantity, Swatch Book, Wash Care). Earlier: Janak ran Nandlal and Italiano on UAT at 3:59 PM and saw the update; no clear prod approval yet. |
 
 ## Heavy jobs
 
