@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 9:03 PM IST",
+ "updated": "30/12, 9:04 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2778,6 +2778,30 @@
    "step": 1,
    "stepState": "building",
    "round": "1"
+  },
+  {
+   "id": "get-write",
+   "badge": "856",
+   "name": "A plan step can be a GET call that changes something",
+   "title": "A plan step can be a GET call that changes something (#856)",
+   "branch": "fix/closed-get-write",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "The builder lets a plan hold a GET call that changes something, always as a write.",
+   "stageNote": "The builder lets a plan hold a GET call that changes something, always as a write.",
+   "issues": [
+    {
+     "n": 856,
+     "t": "A plan step can be a GET call that changes something",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
