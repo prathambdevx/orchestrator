@@ -265,11 +265,11 @@
    "title": "Figma plugin: read a design and compare the page with it (#857)",
    "branch": "feat/figma-plugin",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused: the Mac is short of memory. Work is saved. Next: tests and the client-data scan.",
-   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: tests and the client-data scan.",
+   "note": "Waits for a building place (6). Slice 1a: read a design from a Figma link. Tests and scan are left, then the reviews.",
+   "stageNote": "Waits for a building place (6). Slice 1a: read a design from a Figma link. Tests and scan are left, then the reviews.",
    "issues": [
     {
      "n": 857,
@@ -280,7 +280,8 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T15:00:00+05:30"
   },
   {
    "id": "prflow-plans",
