@@ -183,8 +183,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Review found 4 faults. The worst: a yes for an old plan could run a newer one. The builder fixes them.",
-   "stageNote": "Review found 4 faults. The worst: a yes for an old plan could run a newer one. The builder fixes them.",
+   "note": "Paused: the Mac is short of memory. Work is saved. The 4 faults are fixed, checks must run again.",
+   "stageNote": "Paused: the Mac is short of memory. Work is saved. The 4 faults are fixed, checks must run again.",
    "issues": [
     {
      "n": 852,
