@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:02 PM IST.
+Last update: 30/12/2026, 5:04 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -82,6 +82,7 @@ Last update: 30/12/2026, 5:02 PM IST.
 | 390 | Retry safe writes by itself (#850) | Base | Not urgent. May the agent send a failed write again by itself, when that write is safe to repeat? Example from today in Darzi: refresh the coupons from Shopify got one server error. The agent marked it may have run, and the store waited until a person ran it again. Base has the same rule. A is only for writes that a developer marked as safe to repeat, at most 2 more tries. Never for money, deletes, uploads, messages, or anything that creates a record. Built after the work that runs now. B keeps today's rule: such a write waits for a person. | A: yes, only writes marked safe to repeat, at most 2 more tries | Base | Nothing | *A: yes, only writes marked safe to repeat, at most 2 more tries // B: no, it waits for a person |
 | 391 | Janak: three bulk create asks | Inventory | Janak asked at 4:56 PM for three things in bulk create: all live metafields, a separate bulk update, and SKU creation optional. May Eshopbox Inventory add the 3 missing fields on UAT, build SKU optional on UAT, and post this reply in #vendor-stock as you? Bulk update waits for Janak's answer about the fields. All changes are on UAT only. If you pick the second option, the words we will add are changed before it goes out. draft 79 | Yes to all three: fields, SKU optional and the reply | Eshopbox Inventory | Janak's bulk create changes | *Yes to all three: fields, SKU optional and the reply // Send the reply only, build nothing yet // No, I will answer them myself |
 | 392 | Janak reply, revised | Inventory | May Eshopbox Inventory post this revised reply to Janak in #vendor-stock as you? It now has your rule: the sheet only updates existing metafields and never creates a new one. Question 391 is replaced by this one; the UAT build of the 3 fields and SKU optional has started. draft 80 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
+| 393 | Janak reply, my wording | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: our understanding is now my understanding (the only our in the text). We are adding and tell us stay, because they mean the team. Question 392 is replaced by this one. draft 81 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -732,6 +733,18 @@ Last update: 30/12/2026, 5:02 PM IST.
 > 3. SKU optional: we will add this. If you leave the design to copy empty, only the fabric is created, and you create the SKU later with the preset you want. Is that right?
 
 ### Draft 80, Janak reply, revised (NOT sent)
+
+> <@U05J13WTARJ> On your three points:
+>
+> 1. Metafields: the staging template is missing 3 fabric fields that live has: Minimum order quantity, Swatch Book and Wash Care. We are adding them. Do you also need design fields such as Fit and Sleeves in the sheet?
+>
+> 2. Bulk update: our understanding is that you upload a sheet with the fabric code or SKU, and each metafield is updated to the value in the sheet. It only updates metafields that already exist in Enigma. No new metafield is created from the sheet. An empty cell changes nothing. Is that correct?
+>
+> Please also tell us which metafields you want to update, and if it is for fabrics, designs or both. A sample Excel with 2 or 3 rows would help.
+>
+> 3. SKU optional: we are adding this. If you leave the design to copy empty, only the fabric is created, and you create the SKU later with the preset you want. Is that right?
+
+### Draft 81, Janak reply, my wording (NOT sent)
 
 > <@U05J13WTARJ> On your three points:
 >
@@ -1903,6 +1916,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 4:35 PM | Base | Retry of safe writes (#850) | 30/12, about 4:30 PM IST: Base asks whether the agent may send a failed write again by itself when it is safe to repeat (#850). Nothing is blocked. |
 | 30/12, 5:00 PM | Inventory | Janak's bulk create asks | 30/12, 4:56 PM IST: Janak asked for three things in bulk create (all live metafields; a separate bulk update; SKU optional). Not answered yet; nothing posted. UAT template has 33 fields against 35 on prod (missing: Minimum order quantity, Swatch Book, Wash Care). Earlier: Janak ran Nandlal and Italiano on UAT at 3:59 PM and saw the update; no clear prod approval yet. |
 | 30/12, 5:02 PM | Inventory | Janak's bulk create asks | 30/12, about 5:05 PM IST: yes to question 391 (start the UAT build); revised draft reply with his rule (bulk update only updates existing metafields) waits for his yes; nothing posted. |
+| 30/12, 5:04 PM | Inventory | Janak's bulk create asks | 30/12, about 5:05 PM IST: yes to question 391 (start the UAT build); revised draft reply with his rule (bulk update only updates existing metafields) waits for his yes; nothing posted. |
 
 ## Heavy jobs
 
