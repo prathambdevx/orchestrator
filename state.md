@@ -2058,6 +2058,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 10:21 PM | Base | Test server | Question 330 (test server size) was answered on 29/12 and the server was deleted on 30/12; closed so that Test Server can leave the team. |
 | 30/12, 10:22 PM | Base | PR flow work (PR Flow session) | 31/12, about 10:30 PM IST (my clock: 30/12): PR Flow session (companyos-base-fa) read its brief; slices A (Opus plans, plan review) and E (documents) start first. Figma question on his page. The Shopify CLI sign-in question is not needed: the sign-in already worked and the first upload is done. |
 | 30/12, 10:23 PM | Base | PR flow work (PR Flow session) | 30/12, about 10:30 PM IST: question 408 (central Figma account) put on hold, not to be asked again until he says. His words in Base's chat: 'no not right now i dont have answer when i have ill let u know'. Nothing waits for it: the plugin build goes on and a client's own token works without the central account. (Withdrawn: question 408.) |
+| 30/12, 10:23 PM | Base | PR flow work (PR Flow session) | 30/12, about 10:35 PM IST: cards prflow-plans (#859, slice A) and prflow-docs (#860, slice E) added to the Base page; PR Flow updates them with stage.py --page base. |
 
 ## Heavy jobs
 
