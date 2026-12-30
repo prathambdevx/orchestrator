@@ -18,11 +18,11 @@
    "title": "A request for work in the developers' channel becomes a ticket (#838)",
    "branch": "fix/dev-request-ticket",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Running now: joined with main, then old against new behaviour. Then review, sign-off, merge.",
-   "stageNote": "Running now: joined with main, then old against new behaviour. Then review, sign-off, merge.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 838,
@@ -36,8 +36,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "review",
-   "round": "3",
-   "etaAt": "2026-12-31T06:30:00+05:30"
+   "round": "3"
   },
   {
    "id": "push-keys",
@@ -46,11 +45,11 @@
    "title": "No push with a GitHub, Stripe, Google or npm key (#832)",
    "branch": "fix/push-check-keys",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "Running now: tests of the last fix. Then two reviewers check only that fix, a fresh sign-off, and the merge.",
-   "stageNote": "Running now: tests of the last fix. Then two reviewers check only that fix, a fresh sign-off, and the merge.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 832,
@@ -64,8 +63,7 @@
    "confidence": [],
    "step": 5,
    "stepState": "review",
-   "round": "3",
-   "etaAt": "2026-12-31T05:00:00+05:30"
+   "round": "3"
   },
   {
    "id": "shared-aws",
@@ -128,11 +126,11 @@
    "title": "One request can tag several people and hold several messages (#844)",
    "branch": "feat/say-several",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "Running now: finds out why three old scenarios fail on this branch, then the full comparison and the last review.",
-   "stageNote": "Running now: finds out why three old scenarios fail on this branch, then the full comparison and the last review.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 844,
@@ -146,8 +144,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2",
-   "etaAt": "2026-12-31T09:00:00+05:30"
+   "round": "2"
   },
   {
    "id": "auto-settings",
@@ -159,8 +156,8 @@
    "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "Waits for a building place (3) and for #832. Sign-off found 1 fault: a separate approvals channel gets the developers' role.",
-   "stageNote": "Waits for a building place (3) and for #832. Sign-off found 1 fault: a separate approvals channel gets the developers' role.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 842,
@@ -174,8 +171,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2",
-   "etaAt": "2026-12-31T10:30:00+05:30"
+   "round": "2"
   },
   {
    "id": "card-chat",
@@ -187,8 +183,8 @@
    "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "Waits for a building place (4). The 4 faults are fixed, the checks must run again.",
-   "stageNote": "Waits for a building place (4). The 4 faults are fixed, the checks must run again.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 852,
@@ -202,8 +198,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1",
-   "etaAt": "2026-12-31T11:30:00+05:30"
+   "round": "1"
   },
   {
    "id": "hold-post",
@@ -212,11 +207,11 @@
    "title": "A post for the developers stays open until the store has its answer (#854)",
    "branch": "fix/closed-hold-post",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
-   "note": "Check 2 found 2 faults: a post can close while developers still have the matter. Being fixed, then the check and a fresh sign-off",
-   "stageNote": "Check 2 found 2 faults: a post can close while developers still have the matter. Being fixed, then the check and a fresh sign-off",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 854,
@@ -230,8 +225,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2",
-   "etaAt": "2026-12-31T08:00:00+05:30"
+   "round": "2"
   },
   {
    "id": "get-write",
@@ -243,8 +237,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Waits for a building place (5). Code is done, old against new must run again, then the review.",
-   "stageNote": "Waits for a building place (5). Code is done, old against new must run again, then the review.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 856,
@@ -255,8 +249,7 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2026-12-31T12:30:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "figma",
@@ -268,8 +261,8 @@
    "active": false,
    "stage": "Build",
    "state": "building",
-   "note": "Waits for a building place (6). Slice 1a: read a design from a Figma link. Tests and scan are left, then the reviews.",
-   "stageNote": "Waits for a building place (6). Slice 1a: read a design from a Figma link. Tests and scan are left, then the reviews.",
+   "note": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 857,
@@ -280,8 +273,7 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2026-12-31T15:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "prflow-plans",
@@ -398,7 +390,7 @@
    "level": "L4",
    "active": false,
    "stage": "Build",
-   "stageNote": "Waits for a building place (2). Plan checked by the Architect reviewer. The time is for part 1 of 5, the design page.",
+   "stageNote": "Paused 31/12, continue later. All work is saved.",
    "issues": [
     {
      "n": 864,
@@ -409,10 +401,9 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Waits for a building place (2). Plan checked by the Architect reviewer. The time is for part 1 of 5, the design page.",
+   "note": "Paused 31/12, continue later. All work is saved.",
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2026-12-31T16:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "alerts-noise",
@@ -421,12 +412,12 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Base Alerts: compares designs on real alerts. Time is for the comparison table. Estimate.",
+   "stageNote": "Base Alerts: paused 31/12, continue later. Next: finish the design comparison. Branch fix/alerts-one-error, no code yet",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Base Alerts: compares designs on real alerts. Time is for the comparison table. Estimate.",
+   "note": "Base Alerts: paused 31/12, continue later. Next: finish the design comparison. Branch fix/alerts-one-error, no code yet",
    "step": 1,
    "stepState": "building",
    "etaAt": "2026-12-31T05:00:00+05:30"
