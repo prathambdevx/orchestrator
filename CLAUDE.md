@@ -25,6 +25,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Base Keep** | `f270b91d-4396-4291-b73b-ac65ac30c7ca` | `companyos-base-98` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (27/12): builds #675 and #676; reports to Base, only Base merges |
 | **Shopify Theme Test** | `b14baa8f-f430-4d3d-9ebd-1151d84d8fac` | `shopify-theme-test-be` | `~/Desktop/Repos/shopify-theme-test` | temporary helper for Base (30/12): tests if a Shopify theme can be changed, uploaded unpublished and previewed on a test store of Pratham's; reports to Base and the Orchestrator |
 | **PR Flow** | `08be2fa0-5cbc-4f32-9f58-295be3ce5e98` | `companyos-base-fa` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (30/12): the better PR flow (brief-pr-flow.md): Opus plans and better reviews, message kinds and tables, memory rules, the database gate, the document sites; pushes nothing to main, Base merges |
+| **company OS v2** | `b4614b5a-71a0-4de1-8e3e-77655b70191c` | `companyos-base-7d` | `~/Desktop/Repos/companyOS-base` | helper for Base (30/12): checks Rachit's two artifacts against companyOS and drafts the missing points (brief-rachit-missing-points.md); only reads and drafts, sends nothing to Rachit without Pratham's yes in its own window |
 
 Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 

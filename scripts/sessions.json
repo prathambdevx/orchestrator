@@ -85,6 +85,15 @@
         "companyOS-base"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "company OS v2",
+      "sessionId": "b4614b5a-71a0-4de1-8e3e-77655b70191c",
+      "owns": "helper for Base (30/12): checks Rachit's two artifacts against companyOS and drafts the missing points (brief-rachit-missing-points.md); only reads and drafts, sends nothing to Rachit without Pratham's yes in its own window",
+      "repos": [
+        "companyOS-base"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
