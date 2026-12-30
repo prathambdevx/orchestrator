@@ -93,3 +93,7 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 ## 30/12 12:07 PM: temporary Linux machine is UP for Base's v0.3.46 checks
 - `i-02e9eed2612787cd0` (t3a.medium, 20 GB, BSC dev). Yes: page question 376 (ref a20c40f4). The setup script worked on the first start.
 - TERMINATE it when Base writes "done" (pass or fail), then check its volume is gone. Config: `~/.config/remote-test/lin46/`.
+
+## 30/12 12:17 PM: temporary machine deleted
+- Base's Linux checks passed (12:16 PM). `i-02e9eed2612787cd0` terminated; volume `vol-0fd7ee199fa0d8e74` gone; no `remote-test` instance or volume left. `~/.config/remote-test/lin46/` removed.
+- No test server exists now. `test-where` is `mac`.
