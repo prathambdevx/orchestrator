@@ -32,7 +32,7 @@
     },
     {
       "name": "Base",
-      "sessionId": "a7ce2687-5302-4833-ae42-301583c6a69e",
+      "sessionId": "27611535-6720-4536-814e-4469e5e7bf08",
       "owns": "companyOS-base, its issues, PRs and releases",
       "repos": [
         "companyOS-base"
