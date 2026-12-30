@@ -1852,8 +1852,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "The review found 5 problems. Being fixed; then a final review",
-   "stageNote": "The review found 5 problems. Being fixed; then a final review",
+   "note": "Paused 31/12, continue later. Review fixes are part done",
+   "stageNote": "Paused 31/12, continue later. Review fixes are part done",
    "issues": [
     {
      "n": "•",
