@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 1:06 AM IST",
+ "updated": "31/12, 1:07 AM IST",
  "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1826,21 +1826,21 @@
    "name": "All fix and approval news stays in the thread (port of Base #825 to #827)",
    "branch": "feat/news-in-thread",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Review fixes done, main merged in. Next: a fresh sign-off. Not pushed yet",
-   "stageNote": "Review fixes done, main merged in. Next: a fresh sign-off. Not pushed yet",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Review fixes done, one more case added (IND-476410). The final review runs now; not live yet",
+   "stageNote": "Review fixes done, one more case added (IND-476410). The final review runs now; not live yet",
    "issues": [
     {
      "n": "•",
      "t": "All fix and approval news stays in the thread (port of Base #825 to #827)",
-     "s": "review",
+     "s": "signoff",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "signoff",
    "round": "",
    "etaAt": "2026-12-31T04:00:00+05:30"
   },
