@@ -30,6 +30,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Darzi Learn Words** | `630d06c0-08d0-4a5b-a7cd-d61e11ff149f` | `td-learn-words-39` | `~/Desktop/Repos/td-learn-words` | temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges |
 | **Darzi Last Look** | `dda33a7f-cf9f-482f-aa61-78fd45a86a92` | `td-last-look-c8` | `~/Desktop/Repos/td-last-look` | temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges |
 | **Shopify Theme Test** | `b14baa8f-f430-4d3d-9ebd-1151d84d8fac` | `shopify-theme-test-be` | `~/Desktop/Repos/shopify-theme-test` | temporary helper for Base (30/12): tests if a Shopify theme can be changed, uploaded unpublished and previewed on a test store of Pratham's; reports to Base and the Orchestrator |
+| **PR Flow** | `08be2fa0-5cbc-4f32-9f58-295be3ce5e98` | `companyos-base-fa` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (30/12): the better PR flow (brief-pr-flow.md): Opus plans and better reviews, message kinds and tables, memory rules, the database gate, the document sites; pushes nothing to main, Base merges |
 
 Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 

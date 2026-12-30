@@ -119,6 +119,15 @@
         "shopify-theme-test"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "PR Flow",
+      "sessionId": "08be2fa0-5cbc-4f32-9f58-295be3ce5e98",
+      "owns": "temporary helper for Base (30/12): the better PR flow (brief-pr-flow.md): Opus plans and better reviews, message kinds and tables, memory rules, the database gate, the document sites; pushes nothing to main, Base merges",
+      "repos": [
+        "companyOS-base"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
