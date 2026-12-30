@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 1:24 AM IST",
+ "updated": "31/12, 1:32 AM IST",
  "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1850,23 +1850,23 @@
    "name": "A finished card is not reopened by chat between developers",
    "branch": "fix/closed-card-chat",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Built, 43 tests pass. The first review runs now; then fixes and a final review",
-   "stageNote": "Built, 43 tests pass. The first review runs now; then fixes and a final review",
+   "note": "The review found 5 problems. Being fixed; then a final review",
+   "stageNote": "The review found 5 problems. Being fixed; then a final review",
    "issues": [
     {
      "n": "•",
      "t": "A finished card is not reopened by chat between developers",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "fixing",
    "round": "",
-   "etaAt": "2026-12-31T07:00:00+05:30"
+   "etaAt": "2026-12-31T09:00:00+05:30"
   },
   {
    "level": "L3",
