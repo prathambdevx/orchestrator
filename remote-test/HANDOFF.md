@@ -76,3 +76,10 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - AWS showed `stopped` at 11:24 AM (stopped by the server itself, last start 29/12 7:40 PM). `test-where` set to `mac`. Nothing deleted.
 - Cost while stopped: the 50 GB gp3 disk `vol-08fac8e750895a667`, about USD 4.56 a month. No elastic IP, no NAT gateway.
 - Base needs Linux once more (sandbox check + one run of the program) after Pratham's yes to question 376. This session starts it, sets `test-where server`, and stops it after.
+
+## 30/12 11:27 AM: the server is DELETED (instance and disk)
+- Done by the Orchestrator on Pratham's word. Kept: VPC, security group, role `remote-test`. Saved server files: `server-disk-30-12/server-files.tgz`. `test-where` stays `mac`.
+- `~/.config/remote-test/config.json` still names the deleted instance; `create` writes the new id.
+- Rebuild: `RT_PROFILE=bsc-dev-admin RT_TYPE=<size> python3 infra/infra.py create` (needs boto3: `~/.local/share/remote-test/venv/bin/python`). `bootstrap.sh` now has `/tmp` 10G, the sampler and `ClientAliveInterval 60`; not yet run on a real server.
+- Job places are 6 in `job.sh`, sized for c7i.4xlarge. Set fewer for a smaller machine.
+- Base's v0.3.46 Linux checks: create nothing before Pratham's yes to question 376. Run them with `REMOTE_TEST_MODE_FILE=<file holding "server">` so the global switch stays `mac`. Delete the machine and disk right after.

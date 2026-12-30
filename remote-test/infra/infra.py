@@ -5,6 +5,7 @@ Isolation: its own VPC (no peering), a security group with no inbound rules, an 
 output go over SSH inside an SSM session (no open port). IMDSv2, encrypted disk, stops itself when idle.
 """
 import base64
+import gzip
 import json
 import os
 import subprocess
@@ -94,7 +95,7 @@ def user_data():
     b = lambda p: base64.b64encode(open(os.path.join(HERE, "..", "server", p), "rb").read()).decode()
     pub = open(KEY + ".pub").read().strip()
     return (open(os.path.join(HERE, "..", "server", "bootstrap.sh")).read()
-            .replace("__JOB__", b("job.sh")).replace("__IDLE_STOP__", b("idle-stop.sh")).replace("__PUBKEY__", pub))
+            .replace("__JOB__", b("job.sh")).replace("__IDLE_STOP__", b("idle-stop.sh")).replace("__SAMPLE__", b("sample.sh")).replace("__PUBKEY__", pub))
 
 
 def ensure_key():
@@ -114,7 +115,7 @@ def create():
     ami = ssm.get_parameter(Name="/aws/service/canonical/ubuntu/server/24.04/stable/current/amd64/hvm/ebs-gp3/ami-id")["Parameter"]["Value"]
     r = ec2.run_instances(
         ImageId=ami, InstanceType=TYPE, MinCount=1, MaxCount=1, SubnetId=sub, SecurityGroupIds=[sg],
-        IamInstanceProfile={"Name": prof}, UserData=user_data(), InstanceInitiatedShutdownBehavior="stop",
+        IamInstanceProfile={"Name": prof}, UserData=gzip.compress(user_data().encode()), InstanceInitiatedShutdownBehavior="stop",
         MetadataOptions={"HttpTokens": "required", "HttpEndpoint": "enabled", "HttpPutResponseHopLimit": 1},
         BlockDeviceMappings=[{"DeviceName": "/dev/sda1", "Ebs": {"VolumeSize": DISK_GB, "VolumeType": "gp3", "Encrypted": True, "DeleteOnTermination": True}}],
         TagSpecifications=tagspec("instance") + tagspec("volume"))
