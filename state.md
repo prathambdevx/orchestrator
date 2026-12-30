@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 7:06 AM IST.
+Last update: 30/12/2026, 9:25 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1740,6 +1740,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:12 AM | Base | Test server sign-in (bsc-dev-admin) | All planned parts of v0.3.46 are in main (2b71f8a10, 5:11 AM IST, 30/12). The last full test waits only for Pratham's AWS sign-in (375); ready about 40 minutes after it. #827 places 4 to 7 come later. |
 | 30/12, 5:28 AM | Base | Test server sign-in (bsc-dev-admin) | The last full test of v0.3.46 (main 2b71f8a10) runs on the Mac since about 5:30 AM IST, 30/12; no end time known. The AWS sign-in (375) is still needed before the release: one run of the Linux program on a Linux machine. Heavy-job slot: Base. |
 | 30/12, 7:06 AM | Base | Test server sign-in (bsc-dev-admin) | Full test ended. v0.3.46 is ready to ask (810bbf7b4). Still needed: the AWS sign-in (375) for the Linux checks, and his yes on the release question. The Mac's heavy-job slot is free. |
+| 30/12, 9:25 AM | Darzi | Tell two stores the fix is live | Sarani told at 9:24 AM IST, 30/12 (read back in the thread, one message). PR #405 merged to prod and #402 to uat by Jinang, about 9:16 AM. Live POS shows Eshopbox stock 1,317 for the black socks (Darzi's report); not checked: a real bill. Pune still waits: PR #399 is open. |
 
 ## Heavy jobs
 
