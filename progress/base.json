@@ -375,7 +375,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Waits for a building place. The join waits for #854, expected in main at 5:30 AM. No code yet. Estimate.",
+   "stageNote": "Waits for a building place. The join waits for #854, expected in main at 8:00 AM. No code yet. Estimate.",
    "issues": [
     {
      "n": 861,
@@ -386,10 +386,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Waits for a building place. The join waits for #854, expected in main at 5:30 AM. No code yet. Estimate.",
+   "note": "Waits for a building place. The join waits for #854, expected in main at 8:00 AM. No code yet. Estimate.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-31T11:30:00+05:30"
+   "etaAt": "2026-12-31T14:00:00+05:30"
   },
   {
    "id": "design-talk",
