@@ -240,11 +240,11 @@
    "title": "A plan step can be a GET call that changes something (#856)",
    "branch": "fix/closed-get-write",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
-   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
+   "note": "Waits for a building place (5). Code is done, old against new must run again, then the review.",
+   "stageNote": "Waits for a building place (5). Code is done, old against new must run again, then the review.",
    "issues": [
     {
      "n": 856,
@@ -255,7 +255,8 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T12:30:00+05:30"
   },
   {
    "id": "figma",
