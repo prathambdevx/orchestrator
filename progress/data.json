@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 1:07 AM IST",
+ "updated": "31/12, 1:23 AM IST",
  "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1876,21 +1876,21 @@
    "name": "A developers post says Fixed only when that fault is really over",
    "branch": "fix/not-fixed-yet",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "Being built, with one more case: no untrue Waiting on a developer. Then a review and a final review",
-   "stageNote": "Being built, with one more case: no untrue Waiting on a developer. Then a review and a final review",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built, 25 new tests pass. The first review runs now; then fixes and a final review",
+   "stageNote": "Built, 25 new tests pass. The first review runs now; then fixes and a final review",
    "issues": [
     {
      "n": "•",
      "t": "A developers post says Fixed only when that fault is really over",
-     "s": "building",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
    ],
-   "step": 3,
-   "stepState": "building",
+   "step": 1,
+   "stepState": "review",
    "round": "",
    "etaAt": "2026-12-31T09:00:00+05:30"
   }
