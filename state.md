@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:20 PM IST.
+Last update: 30/12/2026, 1:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1867,6 +1867,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:16 PM | Base | Auto updater converts settings files (#842) | 30/12, about 1:30 PM IST: on his words (auto updater must also change the files into the new shape) Base wrote the design as issue #842 (enhancement, high). Nothing built. Two questions wait for him. Known gap: today's proof does not compare shared and scope of the aws entry; closing it is slice 1. |
 | 30/12, 1:19 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:45 PM IST: revised reply draft with the section Still open from earlier (invoice PDFs, B2B events, callback bodies, status list), on his words in answer 382. Waits for his yes; nothing sent. |
 | 30/12, 1:20 PM | Base | Auto updater converts settings files (#842) | 30/12, about 1:50 PM IST: yes to build #842 (383) and his answer to 384: the update PR that also changes the JSON files should merge by itself when everything looks good; the goal is that clients do not have to maintain their repo. Landed in Base's window. |
+| 30/12, 1:21 PM | Eshopbox | Eshopbox PO and STO | Reply sent once at 1:21 PM IST, 30/12, after his yes to 385 (read back, same text): reply-all in the STO thread to Manabendra Paul, Cc Shivani, Mayur, Mittal; 10 points incl. the section Still open from earlier. Waits for their answer. Run (1) purchase-order-module verify started 1:19 PM. |
 
 ## Heavy jobs
 
