@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 1:06 AM IST",
+ "updated": "31/12, 1:07 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -128,7 +128,7 @@
    "title": "One request can tag several people and hold several messages (#844)",
    "branch": "feat/say-several",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
    "note": "Waits for a building place, next in line (1). Three old scenarios fail only on this branch.",
@@ -156,7 +156,7 @@
    "title": "An update also moves the client's settings files to the new form (#842)",
    "branch": "feat/shapes-kind",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
    "note": "Waits for a building place (3) and for #832. Sign-off found 1 fault: a separate approvals channel gets the developers' role.",
@@ -184,7 +184,7 @@
    "title": "People can talk under a finished approval card without the agent acting (#852)",
    "branch": "fix/closed-card-chat",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Review",
    "state": "fixing",
    "note": "Waits for a building place (4). The 4 faults are fixed, the checks must run again.",
@@ -240,7 +240,7 @@
    "title": "A plan step can be a GET call that changes something (#856)",
    "branch": "fix/closed-get-write",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
    "state": "building",
    "note": "Waits for a building place (5). Code is done, old against new must run again, then the review.",
@@ -265,7 +265,7 @@
    "title": "Figma plugin: read a design and compare the page with it (#857)",
    "branch": "feat/figma-plugin",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Build",
    "state": "building",
    "note": "Waits for a building place (6). Slice 1a: read a design from a Figma link. Tests and scan are left, then the reviews.",
@@ -312,7 +312,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Code is committed. Waits for a building place; then the client-data scan, tests and the old-against-new run.",
+   "stageNote": "Last tests and the old-against-new run. Then code review, security review, sign-off. Estimate.",
    "issues": [
     {
      "n": 860,
@@ -323,9 +323,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Code is committed. Waits for a building place; then the client-data scan, tests and the old-against-new run.",
-   "step": 3,
-   "stepState": "building"
+   "note": "Last tests and the old-against-new run. Then code review, security review, sign-off. Estimate.",
+   "step": 4,
+   "stepState": "building",
+   "etaAt": "2026-12-31T05:00:00+05:30"
   },
   {
    "id": "815",
@@ -393,7 +394,7 @@
    "name": "Design talk: one design page and talk with the developer",
    "branch": "",
    "level": "L4",
-   "active": true,
+   "active": false,
    "stage": "Build",
    "stageNote": "Waits for a building place (2). Plan checked by the Architect reviewer. The time is for part 1 of 5, the design page.",
    "issues": [
@@ -412,7 +413,7 @@
    "etaAt": "2026-12-31T16:00:00+05:30"
   }
  ],
- "eta": "Next release: no date yet. It needs a new yes from Pratham",
+ "eta": "Next release: no date. The cards here must be merged first, then one full test run, then a new yes from Pratham. All times on the cards are estimates for the merge into main; the shared test queue can move them",
  "released": [
   {
    "id": "578",
