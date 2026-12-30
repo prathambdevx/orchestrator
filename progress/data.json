@@ -1474,8 +1474,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "Tested and ready. Goes live after the first release, on your yes",
-   "stageNote": "Tested and ready. Goes live after the first release, on your yes",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
    "issues": [
     {
      "n": "•",
