@@ -421,14 +421,15 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Comparing ways to cut noise on recorded days; no engine code until the numbers pick one",
+   "stageNote": "Base Alerts: compares designs on real alerts. Time is for the comparison table. Estimate.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Comparing ways to cut noise on recorded days; no engine code until the numbers pick one",
+   "note": "Base Alerts: compares designs on real alerts. Time is for the comparison table. Estimate.",
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T05:00:00+05:30"
   }
  ],
  "eta": "Next release: no date. The cards here must be merged first, then one full test run, then a new yes from Pratham. All times on the cards are estimates for the merge into main; the shared test queue can move them",
