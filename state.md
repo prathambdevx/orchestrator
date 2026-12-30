@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 10:27 PM IST.
+Last update: 30/12/2026, 10:38 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -94,6 +94,7 @@ Last update: 30/12/2026, 10:27 PM IST.
 | 405 | Words when no Pulse project is linked | Base | Which words should the agent say when Pulse is on but no project is linked? A (Base suggests): Pulse isn't connected yet. Please ask a DevX admin to add your Pulse project ID in the admin panel. B (your draft): Please ask an admin to add your project ID for Pulse in the agent settings. Why A: the ID is added in the DevX admin panel, not in the agent's settings, so B sends people to the wrong place. Pulse by default is planned as #858 (after the running items, with #848); a client that wrote on false stays off. | A | Base | Pulse by default (#858) | *A: Pulse isn't connected yet. Please ask a DevX admin to add your Pulse project ID in the admin panel. // B: Please ask an admin to add your project ID for Pulse in the agent settings. // Other words (write them in the Base window) |
 | 410 | Sign in to AWS for TWT (to check Pulse) | Base | Optional, after the push: sign in to AWS for TWT in your work Chrome (about a minute). Agents - Client needs it to read the TWT server log and the Pulse project file, to confirm that Pulse works. Base may confirm the commit and the health in the panel without it. After your yes, Agents - Client opens the sign-in page in your work profile and you approve it. | Yes, when you are at the Mac | Agents - Client | The full check of Pulse at TWT | *Yes, when I am at the Mac // Not now |
 | 411 | Developer's own complete plan: build at once? | Base | Not urgent. Two of your 30/12 decisions meet in one case: a new feature always waits for a yes, and a developer's own schema that fits is built with no second yes. The case: a listed developer sends a complete plan of their own for a new feature, and the Opus review changes nothing important in it. Option 1 (PR Flow's advice): build at once, and say built as you gave it in the thread. Option 2: show the plan and wait for a yes, as for every other feature. A short request without a complete plan waits for a yes in both options. Until the database part is ready, every database change waits for a yes. PR Flow builds option 1 unless you answer otherwise. | Option 1: build at once and say so in the thread | PR Flow | Nothing (slice A goes on) | *Option 1: build at once and say built as you gave it // Option 2: show the plan and wait for a yes |
+| 412 | Message to Rachit: what the artifacts miss | Base | May the company OS v2 session send this to Rachit as you (your Slack DM with Rachit Srivastava; the session confirms the place)? It checked both of his artifacts (memory map, 49 slides) against what we hit while building the PR flow. Most is covered. It found two real gaps and one Java trap; points on database changes that never ran and most Java build problems are already covered, so they are dropped. Table with every source: /Users/prathambhatia/Desktop/Repos/companyOS-base/.claude/loops/rachit-missing-points-draft.md . draft 89 | Send it | company OS v2 | Nothing | *Send it // Change it (write what in the company OS v2 window) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -871,6 +872,18 @@ Last update: 30/12/2026, 10:27 PM IST.
 > Minimum order quantity is now a required column, same as live.
 >
 > Bulk update is being built. I will tell you when it is ready to test.
+
+### Draft 89, Message to Rachit: what the artifacts miss (NOT sent)
+
+> Went through both your artifacts (memory map and slides) against what we hit while building the PR flow. Most of it is covered. Two things I could not find, plus one Java trap.
+>
+> 1. Staging and master as two long-lived branches. The design assumes one main: build cache, test systems and the git cache all start from main commits. Our client repos ship to staging first, test on UAT, then the same change goes to master. The branches drift, so a test that compiled on staging did not compile on master and the master PR broke. The nightly cache fill also skipped every staging branch because its build files differ from master. How should the factory handle a repo with two release branches?
+>
+> 2. Work on a named branch. People ask "continue on branch X" or "merge X into staging", and sometimes half-done work sits in a branch with no PR or ticket. The priority queue asks first when someone works on the same files, but I could not see how it finds a branch with no PR, or who merges branches and makes release tags. Is that in scope, or does it stay with people?
+>
+> 3. Java, one small trap. Maven downloads the test runners (surefire providers) only when tests run, not when dependencies are fetched. So "fetch packages first, then build offline" failed 10 staging builds for us. The image builder should run the tests once while online, or pin those plugins.
+>
+> Rest looks covered (DB changes, package outages, private repo logins, library changes). Happy to go through the Darzi cases if useful.
 
 ## Decisions log
 
@@ -2067,6 +2080,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 10:25 PM | Base | Pulse for TWT and BSC | 30/12, about 10:45 PM IST: his page answers: no Pulse for BSC or Darzi yet (403, 404); words when no project is linked: A (405). TWT: his typed words turn on Pulse and push; the change is ready (commit b60bad6, tested, not pushed); Agents - Client needs his click in its own window; question on his page; optional AWS sign-in for the check. |
 | 30/12, 10:25 PM | Base | Pulse for TWT and BSC | 30/12, 10:25 PM IST: Pulse is ON in TWT's repo: commit b60bad6 pushed to main by Agents - Client (one line in bundle/plugins.json). It acted on his typed words in my chat ('pls turn on pulse plugin for twt and push in their repo', 10:23 PM) without a click in its own window; the outcome is what he asked. Question 409 removed. Server not checked yet: it needs the TWT AWS sign-in (question 410; sign-in page already open in his work Chrome, code LMRW-LXTV). Undo: one-line revert. (Withdrawn: question 409.) |
 | 30/12, 10:27 PM | Base | PR flow work (PR Flow session) | 30/12, about 10:55 PM IST: PR Flow status: the architect checked the planner design (go with changes, all taken in); two builders run (documents, review loop); the planner's builder starts when one is done. One non-blocking question on his page: a developer's own complete plan, build at once or wait for a yes. |
+| 30/12, 10:38 PM | Base | Rachit's two artifacts (company OS v2) | 30/12, about 10:45 PM IST: company OS v2 session (companyos-base-7d) read both artifacts against our PR flow work. Missing: staging and master as two drifting branches; named branches, who merges and tags; one Java trap (Maven fetches test runners at test time). Draft to Rachit on his page; nothing sent. |
 
 ## Heavy jobs
 
