@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 12:52 PM IST.
+Last update: 30/12/2026, 12:59 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1780,6 +1780,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:43 PM | Base | Release v0.3.46 | 12:42 PM IST: his words 'yes retry' typed in Base's window; one Retry for Mokobara started (question 378 taken off the page). Comet, Sensory and TWT run 0.3.46; their last start checks still ran at 12:42 PM. New Base session waits until the roll-out ends. (Withdrawn: question 378.) |
 | 30/12, 12:50 PM | Base | New Base session | 12:50 PM IST, 30/12: Base now runs in a new session in the companyOS-base folder (companyos-base-64, Opus). The old session is renamed Base - old, out of the team, kept in the session manager. The new Base read the handoff and starts: merge #815, #838, #832. |
 | 30/12, 12:52 PM | Eshopbox | Eshopbox PO and STO | 30/12, 12:33 PM IST: Manabendra Paul (Eshopbox) answered only the URL length point: fixed on QA. Retest 12:51 PM: createB2BOrder 200 for 257, 2,048 and a real 1,636 character S3 link; not tested: Eshopbox reading the CSV. The GRN test, packing test, callback bodies and B2B event names are unanswered. Draft reply waits for his yes. |
+| 30/12, 12:59 PM | Base | New Base session | 12:57 PM IST, 30/12: #815 merged into Base main (321ab39e3) and closed. Now starting #838, #832, #829 and #824 slice 1a side by side. Nothing released. |
 
 ## Heavy jobs
 
