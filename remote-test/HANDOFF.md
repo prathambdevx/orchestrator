@@ -71,3 +71,8 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - Server, switch and idle timer fine. No local watcher or daemon of the test server exists, so nothing to restart.
 - Two uploads cut off by the restart left `job.sh` stuck in `tar` (no slot held), which blocks the idle stop. Stopped both by PID.
 - Cause, not fixed: sshd `ClientAliveInterval 0`, and `tar` in `server/job.sh` has no time limit. After a Mac crash, check `ps -eo etimes,args | grep job.sh`.
+
+## 30/12 11:25 AM: server off, tests on the Mac
+- AWS showed `stopped` at 11:24 AM (stopped by the server itself, last start 29/12 7:40 PM). `test-where` set to `mac`. Nothing deleted.
+- Cost while stopped: the 50 GB gp3 disk `vol-08fac8e750895a667`, about USD 4.56 a month. No elastic IP, no NAT gateway.
+- Base needs Linux once more (sandbox check + one run of the program) after Pratham's yes to question 376. This session starts it, sets `test-where server`, and stops it after.
