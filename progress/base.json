@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 12:42 AM IST",
+ "updated": "31/12, 12:44 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). Cards below are for the next release",
  "stages": [
   "Plan",
@@ -18,11 +18,11 @@
    "title": "A request for work in the developers' channel becomes a ticket (#838)",
    "branch": "fix/dev-request-ticket",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
-   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
+   "note": "Running again: joining it with main, then old against new behaviour.",
+   "stageNote": "Running again: joining it with main, then old against new behaviour.",
    "issues": [
     {
      "n": 838,
