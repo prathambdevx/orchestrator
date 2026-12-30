@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 6:35 PM IST.
+Last update: 30/12/2026, 6:42 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -89,6 +89,7 @@ Last update: 30/12/2026, 6:35 PM IST.
 | 398 | Mail with curl file | Eshopbox | May Eshopbox send this follow-up mail, as you? It is the mail of question 396 with one change you asked for: the Word file of the curl commands is attached, and one line says so. Correction to my first check: the Word file does show our UAT webhook key (key=esb_stg_..., inside the webhookUrl of the 2 registration commands). Eshopbox already holds this key, because it is part of the webhook address registered with them. It is UAT only. Everyone on the mail, Mittal included, would see it. Say so in the Eshopbox window if you want it hidden; it takes seconds. The access token is a placeholder (QA_ACCESS_TOKEN). File: /Users/prathambhatia/Desktop/Docs/B2B-Order-Events-QA-Curl-Commands.docx . This replaces question 396. draft 85 | Yes, send it with the file | Eshopbox | B2B events at Eshopbox | *Yes, send it with the file // Change it (write what in the Eshopbox window) // Do not send |
 | 399 | Build Bulk Update on UAT | Inventory | May Eshopbox Inventory build Bulk Update on UAT with this plan? Janak uses a new CMS page: choose Fabric or Design, download the sheet, fill only what changes, Check (shows old and new value), Upload, then a result file. An unknown code or a value that is not in Enigma is refused. An empty cell changes nothing. Name, vendor, hold, price and stock are never touched. Built in four steps: (1) fabric fields that live only in Enigma (TAT, Cost per Unit); (2) fabric fields that are also in Shopify, after fixing the job that sends them, because today it hides Shopify errors; (3) design fields (Color, One line description and the others); (4) design preset. Good to know: TAT and Cost per Unit have no Shopify metafield today, so they change in Enigma only. Our message to Janak said both Enigma and Shopify, which is true only for fields that Shopify has. Fabric CPM is taken as Cost per Unit, not confirmed by Janak. A new preset changes what new orders of that design use; the effect on existing orders is checked before step 4. If Shopify fails for a row, Enigma keeps the new value, the result file says so, and we retry. UAT only; nothing is built or posted before your yes. | Yes, build all four steps | Eshopbox Inventory | Janak's bulk update | *Yes, build all four steps // Steps 1 to 3 only, preset later // Not now |
 | 400 | Reply to Janak: bulk update fields | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? It corrects our earlier message: TAT and cost per unit change in Enigma only, because Shopify has no field for them. It also asks whether Fabric CPM is Cost per Unit. Send it only if you said yes to the build above. draft 86 | Send it | Eshopbox Inventory | Janak's bulk update | *Send it // Change it (write what in the Inventory window) // Do not send |
+| 401 | Reply to Janak: Fabric CPM | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: it is now one statement, with no question and no correction about Shopify. It replaces question 400. draft 87 | Send it | Eshopbox Inventory | Janak's bulk update | *Send it // Change it (write what in the Inventory window) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -850,6 +851,10 @@ Last update: 30/12/2026, 6:35 PM IST.
 > 1. TAT and cost per unit exist only in Enigma, not in Shopify. The sheet will update them in Enigma. Fields that Shopify also has, such as Color, will be updated in both.
 >
 > 2. Is "Fabric CPM" the "Cost per Unit" field in Enigma?
+
+### Draft 87, Reply to Janak: Fabric CPM (NOT sent)
+
+> <@U05J13WTARJ> For the bulk update, I am taking "Fabric CPM" as the "Cost per Unit" field in Enigma. The sheet will update that field.
 
 ## Decisions log
 
@@ -2020,6 +2025,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:18 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:20 PM IST: question 397 answered no: the order drawer lines stay as they are ('no neeed current lines already look short'). Nothing built. Mail about the missing B2B events: yes to 396, Eshopbox session sends and reads it back. |
 | 30/12, 5:19 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:30 PM IST: the mail about the missing B2B events is not sent yet: after his yes to 396 he asked in the Eshopbox window to attach a Word file of the curl commands we used. New question with the final text and the file. I checked the file: the token is a placeholder. |
 | 30/12, 6:35 PM | Inventory | Janak's bulk create asks | 30/12, about 6:35 PM IST: Janak agreed to all three points at 6:17 PM. Fabric fields done on UAT; SKU optional waits for a last sign-off; design columns in review. Bulk update plan ready: two questions on his page (build on UAT in four steps; a correction reply to Janak about Enigma-only fields). Nothing posted. |
+| 30/12, 6:42 PM | Inventory | Janak's bulk create asks | 30/12, about 6:45 PM IST: yes to 399 (build all four steps of Bulk Update on UAT), found in the Inventory window. Answer to 400: no correction message to Janak; Fabric CPM is stated, not asked. New one-line draft waits for his yes; nothing posted. |
 
 ## Heavy jobs
 
