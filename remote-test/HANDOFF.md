@@ -89,3 +89,7 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 2. Wait for `/var/lib/remote-test/bootstrap-done` (SSM).
 3. Send Base: mode file `~/.config/remote-test/lin46/mode`, config file `~/.config/remote-test/lin46/config.json` (absolute paths).
 4. On Base's "done" (pass or fail): terminate that instance (its disk goes with it) and check the volume is gone.
+
+## 30/12 12:07 PM: temporary Linux machine is UP for Base's v0.3.46 checks
+- `i-02e9eed2612787cd0` (t3a.medium, 20 GB, BSC dev). Yes: page question 376 (ref a20c40f4). The setup script worked on the first start.
+- TERMINATE it when Base writes "done" (pass or fail), then check its volume is gone. Config: `~/.config/remote-test/lin46/`.
