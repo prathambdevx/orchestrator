@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 3:27 PM IST",
+ "updated": "30/12, 3:41 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2649,21 +2649,21 @@
    "branch": "feat/work-diary-1a",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Comparison run ended; the result is read",
-   "stageNote": "Comparison run ended; the result is read",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built and tested; one review runs",
+   "stageNote": "Built and tested; one review runs",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, slice 1a: missing steps and the guard test",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "step": 5,
-   "stepState": "building"
+   "step": 6,
+   "stepState": "review"
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
