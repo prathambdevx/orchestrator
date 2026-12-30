@@ -21,8 +21,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Running again: joining it with main, then old against new behaviour.",
-   "stageNote": "Running again: joining it with main, then old against new behaviour.",
+   "note": "Running now: joined with main, then old against new behaviour. Then review, sign-off, merge.",
+   "stageNote": "Running now: joined with main, then old against new behaviour. Then review, sign-off, merge.",
    "issues": [
     {
      "n": 838,
@@ -36,7 +36,8 @@
    "confidence": [],
    "step": 5,
    "stepState": "review",
-   "round": "3"
+   "round": "3",
+   "etaAt": "2026-12-31T06:30:00+05:30"
   },
   {
    "id": "push-keys",
