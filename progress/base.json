@@ -282,7 +282,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Review loop is being built. Planner design checked and corrected, its builder waits for a free place",
+   "stageNote": "Review loop: test failures checked one by one, then the Security reviewer row in the board drawer. The planner has no code yet.",
    "issues": [
     {
      "n": 859,
@@ -293,8 +293,8 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Review loop is being built. Planner design checked and corrected, its builder waits for a free place",
-   "step": 1,
+   "note": "Review loop: test failures checked one by one, then the Security reviewer row in the board drawer. The planner has no code yet.",
+   "step": 3,
    "stepState": "building"
   },
   {
