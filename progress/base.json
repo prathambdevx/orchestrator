@@ -305,7 +305,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Last tests, slow because of the Mac's test queue. Shopify app store added. Then code review, security review, sign-off. Estimate.",
+   "stageNote": "Paused 31/12, continue later. Next: lint, sandbox check with the PDF, then reviews.",
    "issues": [
     {
      "n": 860,
@@ -316,7 +316,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Last tests, slow because of the Mac's test queue. Shopify app store added. Then code review, security review, sign-off. Estimate.",
+   "note": "Paused 31/12, continue later. Next: lint, sandbox check with the PDF, then reviews.",
    "step": 4,
    "stepState": "building",
    "etaAt": "2026-12-31T06:30:00+05:30"
