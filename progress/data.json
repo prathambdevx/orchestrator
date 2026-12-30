@@ -1826,8 +1826,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "The final review passed the PR part and found 2 problems in the approval message. Being fixed; then the reviewer checks them",
-   "stageNote": "The final review passed the PR part and found 2 problems in the approval message. Being fixed; then the reviewer checks them",
+   "note": "Paused 31/12, continue later. Review fixes are part done",
+   "stageNote": "Paused 31/12, continue later. Review fixes are part done",
    "issues": [
     {
      "n": "•",
