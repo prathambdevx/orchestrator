@@ -23,7 +23,6 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Agents - Client** | `3da5d528-18ea-41bc-b1c0-7821e9a68391` | `companyos-notes-b3` | `~/Desktop/Repos/companyOS-notes` | all live client agents: questions about them, their repos and brains, and testing them (not base code) |
 | **Base Alerts** | `c4efd2f5-04a7-43f5-a5ae-957f4346dc38` | `companyos-base-53` | `~/Desktop/Repos/companyOS-base` | alerts and incidents in companyOS-base (#636) |
 | **Base Keep** | `f270b91d-4396-4291-b73b-ac65ac30c7ca` | `companyos-base-98` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (27/12): builds #675 and #676; reports to Base, only Base merges |
-| **Darzi Learn Words** | `630d06c0-08d0-4a5b-a7cd-d61e11ff149f` | `td-learn-words-39` | `~/Desktop/Repos/td-learn-words` | temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges |
 | **Shopify Theme Test** | `b14baa8f-f430-4d3d-9ebd-1151d84d8fac` | `shopify-theme-test-be` | `~/Desktop/Repos/shopify-theme-test` | temporary helper for Base (30/12): tests if a Shopify theme can be changed, uploaded unpublished and previewed on a test store of Pratham's; reports to Base and the Orchestrator |
 | **PR Flow** | `08be2fa0-5cbc-4f32-9f58-295be3ce5e98` | `companyos-base-fa` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (30/12): the better PR flow (brief-pr-flow.md): Opus plans and better reviews, message kinds and tables, memory rules, the database gate, the document sites; pushes nothing to main, Base merges |
 
