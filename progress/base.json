@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 7:14 PM IST",
+ "updated": "30/12, 7:32 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2652,15 +2652,15 @@
    "branch": "feat/work-diary-1a",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "A new reviewer gives the final sign-off",
-   "stageNote": "A new reviewer gives the final sign-off",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Sign-off: one point left, an incident that closed without a fix is logged as fixed; then I verify and merge",
+   "stageNote": "Sign-off: one point left, an incident that closed without a fix is logged as fixed; then I verify and merge",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, slice 1a: missing steps and the guard test",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
