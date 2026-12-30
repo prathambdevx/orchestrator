@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:02 PM IST.
+Last update: 30/12/2026, 1:13 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1795,6 +1795,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:59 PM | Base | New Base session | 12:57 PM IST, 30/12: #815 merged into Base main (321ab39e3) and closed. Now starting #838, #832, #829 and #824 slice 1a side by side. Nothing released. |
 | 30/12, 1:00 PM | Base | Eume database alarms (PR 11, AWS rights) | 12:57 PM IST, 30/12: Eume PR 11 merged. TWT alarms row has data (26 reads answered); the check pushed TWT's CPU to about 100% from 12:51 to about 1 PM, service stayed active. Eume's database alarm still waits for Rachit's policy (373). Mokobara question replaced by a new one with the exact text. (Withdrawn: question 379.) |
 | 30/12, 1:02 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:05 PM IST: Eshopbox session found the right CSV format itself and Pratham told it to start the outward test; the draft reply (question 380) is withdrawn. A new draft follows after the test. (Withdrawn: question 380.) |
+| 30/12, 1:13 PM | Darzi | Darzi releases of 30/12 | Three releases live, healthy, 0 errors at 1:12 PM IST (Darzi's report): 12:28 PM f00e351b (a request in a dev channel does what a ticket can; screenshots read at full size); 12:44 PM e864c0ca (a Google link copied from a screenshot opens even with one look-alike letter misread); 1:11 PM 1daddad4 (the Shopify order lookup shows each item's properties, e.g. pos_ship_to_type, checked live on three orders). |
 
 ## Heavy jobs
 
