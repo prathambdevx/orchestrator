@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 3:52 AM IST",
+ "updated": "31/12, 3:54 AM IST",
  "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are being finished after their reviews (show the reply, news in the thread, a finished card is not reopened, Fixed only when the fault is over). No release time yet: each needs a clean final review. The move to Base's code is planned, not started.",
  "stages": [
   "Plan",
@@ -1800,8 +1800,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "The final review found 5 problems (a reply could go to a store twice). Being fixed; then the reviewer checks the fixes",
-   "stageNote": "The final review found 5 problems (a reply could go to a store twice). Being fixed; then the reviewer checks the fixes",
+   "note": "Paused 31/12, continue later. Review fixes are part done",
+   "stageNote": "Paused 31/12, continue later. Review fixes are part done",
    "issues": [
     {
      "n": "•",
