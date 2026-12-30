@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 9:21 PM IST",
+ "updated": "30/12, 9:24 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2795,6 +2795,30 @@
     {
      "n": 856,
      "t": "A plan step can be a GET call that changes something",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "figma",
+   "badge": "857",
+   "name": "Figma plugin: read a design and compare the page with it",
+   "title": "Figma plugin: read a design and compare the page with it (#857)",
+   "branch": "feat/figma-plugin",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Slice 1a: read a design from a Figma link.",
+   "stageNote": "Slice 1a: read a design from a Figma link.",
+   "issues": [
+    {
+     "n": 857,
+     "t": "Figma plugin: read a design and compare the page with it",
      "s": "building"
     }
    ],
