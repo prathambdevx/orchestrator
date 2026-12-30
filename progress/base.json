@@ -2623,14 +2623,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "The code review found 4 faults; the security review still runs",
-   "stageNote": "The code review found 4 faults; the security review still runs",
+   "state": "fixing",
+   "note": "Four faults from the reviews; the fixes run",
+   "stageNote": "Four faults from the reviews; the fixes run",
    "issues": [
     {
      "n": 829,
      "t": "In a shared AWS account a client's server reads only its own logs",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
