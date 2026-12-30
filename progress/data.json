@@ -1880,8 +1880,8 @@
    "active": true,
    "state": "building",
    "stage": "Build",
-   "note": "A builder is running. Found on two real tickets on 30/12",
-   "stageNote": "A builder is running. Found on two real tickets on 30/12",
+   "note": "Being built, with one more case: no untrue Waiting on a developer. Then a review and a final review",
+   "stageNote": "Being built, with one more case: no untrue Waiting on a developer. Then a review and a final review",
    "issues": [
     {
      "n": "•",
@@ -1891,7 +1891,7 @@
      "url": "#"
     }
    ],
-   "step": 1,
+   "step": 3,
    "stepState": "building",
    "round": "",
    "etaAt": "2026-12-31T09:00:00+05:30"
