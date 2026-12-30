@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 8:22 PM IST",
+ "updated": "30/12, 8:26 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2624,16 +2624,16 @@
    "title": "In a shared AWS account a client's server reads only its own logs (#829)",
    "branch": "fix/shared-aws-policy",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Verified; the last checks run on the merged result",
-   "stageNote": "Verified; the last checks run on the merged result",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "In main (f78d8564f), not released. Not tested in real AWS.",
+   "stageNote": "In main (f78d8564f), not released. Not tested in real AWS.",
    "issues": [
     {
      "n": 829,
      "t": "In a shared AWS account a client's server reads only its own logs",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
