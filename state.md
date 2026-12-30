@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:05 PM IST.
+Last update: 30/12/2026, 5:06 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -83,6 +83,7 @@ Last update: 30/12/2026, 5:05 PM IST.
 | 391 | Janak: three bulk create asks | Inventory | Janak asked at 4:56 PM for three things in bulk create: all live metafields, a separate bulk update, and SKU creation optional. May Eshopbox Inventory add the 3 missing fields on UAT, build SKU optional on UAT, and post this reply in #vendor-stock as you? Bulk update waits for Janak's answer about the fields. All changes are on UAT only. If you pick the second option, the words we will add are changed before it goes out. draft 79 | Yes to all three: fields, SKU optional and the reply | Eshopbox Inventory | Janak's bulk create changes | *Yes to all three: fields, SKU optional and the reply // Send the reply only, build nothing yet // No, I will answer them myself |
 | 392 | Janak reply, revised | Inventory | May Eshopbox Inventory post this revised reply to Janak in #vendor-stock as you? It now has your rule: the sheet only updates existing metafields and never creates a new one. Question 391 is replaced by this one; the UAT build of the 3 fields and SKU optional has started. draft 80 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
 | 394 | Janak reply, my wording (fixed) | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: our understanding is now my understanding (the only our in the text). We are adding and tell us stay, because they mean the team. This replaces question 393, whose draft still said our understanding by my mistake. draft 82 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
+| 395 | Janak reply, Enigma and Shopify | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: point 2 now says the metafield is updated in both Enigma and Shopify, and that no new metafield is created in either. This replaces question 394. draft 83 | Send it | Eshopbox Inventory | Janak's bulk create reply | *Send it // Change it (write what in the Inventory window) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -763,6 +764,18 @@ Last update: 30/12/2026, 5:05 PM IST.
 > 1. Metafields: the staging template is missing 3 fabric fields that live has: Minimum order quantity, Swatch Book and Wash Care. We are adding them. Do you also need design fields such as Fit and Sleeves in the sheet?
 >
 > 2. Bulk update: my understanding is that you upload a sheet with the fabric code or SKU, and each metafield is updated to the value in the sheet. It only updates metafields that already exist in Enigma. No new metafield is created from the sheet. An empty cell changes nothing. Is that correct?
+>
+> Please also tell us which metafields you want to update, and if it is for fabrics, designs or both. A sample Excel with 2 or 3 rows would help.
+>
+> 3. SKU optional: we are adding this. If you leave the design to copy empty, only the fabric is created, and you create the SKU later with the preset you want. Is that right?
+
+### Draft 83, Janak reply, Enigma and Shopify (NOT sent)
+
+> <@U05J13WTARJ> On your three points:
+>
+> 1. Metafields: the staging template is missing 3 fabric fields that live has: Minimum order quantity, Swatch Book and Wash Care. We are adding them. Do you also need design fields such as Fit and Sleeves in the sheet?
+>
+> 2. Bulk update: my understanding is that you upload a sheet with the fabric code or SKU, and each metafield is updated to the value in the sheet, in both Enigma and Shopify. It only updates metafields that already exist. No new metafield is created in Enigma or Shopify from the sheet. An empty cell changes nothing. Is that correct?
 >
 > Please also tell us which metafields you want to update, and if it is for fabrics, designs or both. A sample Excel with 2 or 3 rows would help.
 >
@@ -1930,6 +1943,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:02 PM | Inventory | Janak's bulk create asks | 30/12, about 5:05 PM IST: yes to question 391 (start the UAT build); revised draft reply with his rule (bulk update only updates existing metafields) waits for his yes; nothing posted. |
 | 30/12, 5:04 PM | Inventory | Janak's bulk create asks | 30/12, about 5:05 PM IST: yes to question 391 (start the UAT build); revised draft reply with his rule (bulk update only updates existing metafields) waits for his yes; nothing posted. |
 | 30/12, 5:05 PM | Inventory | Janak's bulk create asks | 30/12, about 5:12 PM IST: draft reply in my wording (my understanding); question 393 withdrawn because its draft still said our understanding. Waits for his yes; nothing posted. (Withdrawn: question 393.) |
+| 30/12, 5:06 PM | Inventory | Janak's bulk create asks | 30/12, about 5:20 PM IST: draft reply changed on his answer to 394 (point 2 now says updated in both Enigma and Shopify); waits for his yes; nothing posted. |
 
 ## Heavy jobs
 
