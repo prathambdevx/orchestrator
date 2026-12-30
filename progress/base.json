@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 1:25 AM IST",
+ "updated": "31/12, 1:45 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -214,24 +214,24 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Running now: the reviewer checks the fixes. All six scenarios match the old behaviour. Then a fresh sign-off and the merge.",
-   "stageNote": "Running now: the reviewer checks the fixes. All six scenarios match the old behaviour. Then a fresh sign-off and the merge.",
+   "state": "fixing",
+   "note": "Check 2 found 2 faults: a post can close while developers still have the matter. Being fixed, then the check and a fresh sign-off",
+   "stageNote": "Check 2 found 2 faults: a post can close while developers still have the matter. Being fixed, then the check and a fresh sign-off",
    "issues": [
     {
      "n": 854,
      "t": "A post for the developers stays open until the store has its answer",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1",
-   "etaAt": "2026-12-31T05:00:00+05:30"
+   "round": "2",
+   "etaAt": "2026-12-31T08:00:00+05:30"
   },
   {
    "id": "get-write",
