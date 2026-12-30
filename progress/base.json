@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 9:08 PM IST",
+ "updated": "30/12, 9:21 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2734,14 +2734,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Reviewer checks that talk stays quiet, and that no yes or answer is ignored",
-   "stageNote": "Reviewer checks that talk stays quiet, and that no yes or answer is ignored",
+   "state": "fixing",
+   "note": "Review found 4 faults. The worst: a yes for an old plan could run a newer one. The builder fixes them.",
+   "stageNote": "Review found 4 faults. The worst: a yes for an old plan could run a newer one. The builder fixes them.",
    "issues": [
     {
      "n": 852,
      "t": "People can talk under a finished approval card without the agent acting",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
