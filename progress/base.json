@@ -2681,8 +2681,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Fix round 1 is done. The same two reviewers check only the fixes.",
-   "stageNote": "Fix round 1 is done. The same two reviewers check only the fixes.",
+   "note": "The security check found two ways a sheet can go to the wrong person. A fix follows after the code reviewer.",
+   "stageNote": "The security check found two ways a sheet can go to the wrong person. A fix follows after the code reviewer.",
    "issues": [
     {
      "n": 844,
