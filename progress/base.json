@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 3:49 AM IST",
- "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
+ "updated": "31/12, 3:52 AM IST",
+ "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). TWT has Pulse on, and its new AWS rights work. The cards below are for the next release; three are merged into main since 0.3.46 (#815, #829, the Shopify standards). The release has no date yet: first the cards merge, then one full test run, then your new yes",
  "stages": [
   "Plan",
   "Build",

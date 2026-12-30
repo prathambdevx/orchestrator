@@ -1,8 +1,8 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 3:24 AM IST",
- "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
+ "updated": "31/12, 3:52 AM IST",
+ "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are being finished after their reviews (show the reply, news in the thread, a finished card is not reopened, Fixed only when the fault is over). No release time yet: each needs a clean final review. The move to Base's code is planned, not started.",
  "stages": [
   "Plan",
   "Build",
