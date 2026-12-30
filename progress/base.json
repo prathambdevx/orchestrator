@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 7:33 PM IST",
+ "updated": "30/12, 7:40 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2679,21 +2679,24 @@
    "branch": "feat/say-several",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "The test cases are written first, then the code",
-   "stageNote": "The test cases are written first, then the code",
+   "stage": "Review",
+   "state": "review",
+   "note": "Reviewer checks people, places and rights",
+   "stageNote": "Reviewer checks people, places and rights",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "1"
   },
   {
    "id": "auto-settings",
