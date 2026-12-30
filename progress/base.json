@@ -2597,8 +2597,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Code written; checks wait for a quiet Mac",
-   "stageNote": "Code written; checks wait for a quiet Mac",
+   "note": "Tests run on the old and the new code",
+   "stageNote": "Tests run on the old and the new code",
    "issues": [
     {
      "n": 832,
