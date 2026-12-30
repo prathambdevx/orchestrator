@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:13 PM IST.
+Last update: 30/12/2026, 1:15 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -71,6 +71,7 @@ Last update: 30/12/2026, 1:13 PM IST.
 | 376 | Release v0.3.46 | Base | Urgent: may Base release v0.3.46 (commit 810bbf7b4)? The Linux checks are still open. You had the test server deleted on 30/12, so after your yes Base sets up a small temporary Linux machine in the BSC dev AWS account (a few cents an hour, only while the checks run), runs the checks, and deletes it again with its disk. They also test that one agent run cannot lock the temporary folder of the others, which was never tested on Linux. Only if they pass: it makes the release public, updates Eume, watches it for about 30 minutes, then rolls out to all clients. If a check fails or Eume does not look healthy, it stops and tells you. WHAT CLIENTS GET: (1) One thread is one conversation: approval news stays under its card, and PR news stays under the yes. (2) Ask for a pull request and you get that one, never a new build. (3) The agent tries an approved plan again by itself when a system was away. (4) Only a real server incident tags the whole channel. (5) The agent learns by itself without proposals, and says Live or Done only with proof. TESTS: 28,498 passed and 432 failed in the full run on the Mac, in 68 files. Run alone, 62 of those files pass. 3 had real faults, now fixed; only their tests ran again, not the whole suite. 3 fail only on this Mac, and also on an older commit of this release. NOT CHECKED YET: the finished program on Linux, the new threads in a real Slack, the update of a real client server, and how many extra small model runs TWT gets. TIME: after it is public, Eume takes about 25 minutes and all clients about 1 hour after Eume. TO KNOW: Sensory is on v0.3.43 and has no admins in its settings. | Yes, after the Linux checks pass | Base | The release to all clients | *Yes, after the Linux checks pass // Not now |
 | 377 | TWT AWS, second yes | Base | Second and last yes: this changes TWT's production AWS account. Agents - Client updates one policy, twt-infra-read, on TWT's server role twt-ec2. Before: 20 read rights. After: 26. Nothing is removed, and no right can write. Added: cloudwatch:GetMetricData, ecs:ListClusters, ecs:ListServices, ecs:DescribeServices, ecs:ListTasks, ecs:DescribeTasks. (The server already has ecs:DescribeServices from another policy, so 5 are new for it.) The rights cover TWT's whole AWS account, which only TWT uses. ecs:DescribeTasks can also return settings that were given to a task at its start; companyOS does not ask for or keep those. Undo: the old policy is kept and can be put back with one command. Do it now? | Yes, change it on production | Agents - Client | TWT CPU and worker alarms | *Yes, change it on production // No |
 | 381 | Mokobara, ask Rachit | Base | Urgent: may Agents - Client send this to Rachit Shah in #mokobara-devs, as you? Mokobara could not take v0.3.46 (issue #840). A read-only login would not be enough: reading a file on a server needs the right to run a command there, so Rachit runs two read-only commands and sends the output. The path and service names are from TWT's server; not checked on Mokobara's. draft 76 | Yes, send it | Agents - Client | v0.3.46 at Mokobara | *Yes, send it // Not now |
+| 382 | Send reply to Eshopbox | Eshopbox | Send this reply to Eshopbox? It is a reply-all in the STO thread to Manabendra Paul, Cc Shivani, Mayur and Mittal, as you. It is also in the Eshopbox window; whichever yes comes first counts, and it goes out once. The outward STO test is not urgent beyond the agreed order. draft 77 | Yes, send it | Eshopbox | Eshopbox QA tests (GRN, packing) | *Yes, send it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -647,6 +648,33 @@ Last update: 30/12/2026, 1:13 PM IST.
 > sudo cat /srv/companyos/base-upgrade-failed.json
 > sudo journalctl -u ticket-desk -u ticket-desk-update --since "2026-12-30 07:05 UTC" --until "2026-12-30 07:20 UTC" --no-pager | grep -iE "\[loop\]|\[boot\]|health|exit|memory|killed"
 > ```
+
+### Draft 77, Send reply to Eshopbox (NOT sent)
+
+> Hi Manabendra,
+>
+> Thank you for the fix. We retested on QA (qa-11470) today.
+>
+> 1. B2B order creation (filePath length): working. createB2BOrder accepted a pre-signed S3 URL of 1,636 characters. Confirm, schedule and cancel also work.
+>
+> 2. Consignment document link (document_url): working. The link is saved on the consignment when we schedule it.
+>
+> We need your help with these to finish QA testing:
+>
+> 3. B2B stock: every B2B order shows fulfillableQty 0. Order B2B/26-27/145909 (Eshop_XMUM2) needs 2 of BOM-SHI-RE-7900-WHITE-36, and inventoryListing shows 20 sellable there. Order B2B/26-27/590924 (warehouse 4641) also shows 0 for BOM-SHI-RE-6510-WHITE-36, with 9,824 sellable. Could you please check why?
+>
+> 4. Packing test (outward): once point 3 is solved, could your team pack and dispatch B2B/26-27/145909 on QA? It is already confirmed.
+>
+> 5. GRN test (inward): consignment CON/26-27/925941 is scheduled on QA, with 3 units each of 2 SKUs. Could your team complete its GRN? Please receive only 2 units of BOM-SHI-RE-7900-WHITE-36 (1 short), and reject 1 unit of BOM-SHI-RE-7901-WHITE-38.
+>
+> 6. Callbacks: for both tests, please share the full callback bodies for "consignment completed" and "b2b_order packed".
+>
+> 7. B2B shipped and delivered events: if these are available on QA, please share the event names.
+>
+> 8. Box-wise quantity: the consignment API takes only the number of boxes and one document. Is a packing list at document_url enough for your team to receive box by box, or do you need the quantity per box in another way?
+>
+> Regards,
+> Pratham
 
 ## Decisions log
 
@@ -1796,6 +1824,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:00 PM | Base | Eume database alarms (PR 11, AWS rights) | 12:57 PM IST, 30/12: Eume PR 11 merged. TWT alarms row has data (26 reads answered); the check pushed TWT's CPU to about 100% from 12:51 to about 1 PM, service stayed active. Eume's database alarm still waits for Rachit's policy (373). Mokobara question replaced by a new one with the exact text. (Withdrawn: question 379.) |
 | 30/12, 1:02 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:05 PM IST: Eshopbox session found the right CSV format itself and Pratham told it to start the outward test; the draft reply (question 380) is withdrawn. A new draft follows after the test. (Withdrawn: question 380.) |
 | 30/12, 1:13 PM | Darzi | Darzi releases of 30/12 | Three releases live, healthy, 0 errors at 1:12 PM IST (Darzi's report): 12:28 PM f00e351b (a request in a dev channel does what a ticket can; screenshots read at full size); 12:44 PM e864c0ca (a Google link copied from a screenshot opens even with one look-alike letter misread); 1:11 PM 1daddad4 (the Shopify order lookup shows each item's properties, e.g. pos_ship_to_type, checked live on three orders). |
+| 30/12, 1:15 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:25 PM IST: new reply draft to Eshopbox (retest results, B2B stock shows 0, assisted GRN and packing tests, callbacks). Waits for his yes; nothing sent. |
 
 ## Heavy jobs
 
