@@ -2645,8 +2645,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Old behaviour is recorded in the simulator for the comparison",
-   "stageNote": "Old behaviour is recorded in the simulator for the comparison",
+   "note": "Comparison ended; types and lint run",
+   "stageNote": "Comparison ended; types and lint run",
    "issues": [
     {
      "n": 824,
@@ -2656,7 +2656,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 4,
+   "step": 5,
    "stepState": "building"
   }
  ],
