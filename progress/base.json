@@ -261,8 +261,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Slice 1a: read a design from a Figma link.",
-   "stageNote": "Slice 1a: read a design from a Figma link.",
+   "note": "Paused: the Mac is short of memory. Work is saved. Next: tests and the client-data scan.",
+   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: tests and the client-data scan.",
    "issues": [
     {
      "n": 857,
