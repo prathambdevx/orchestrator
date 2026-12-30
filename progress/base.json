@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 12:46 AM IST",
+ "updated": "31/12, 1:02 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -347,10 +347,10 @@
    "branch": "feat/shop-skills, feat/shop-pack",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "3a and 3b committed, builders finish their last run. On hold: the Mac is short of disk and memory. Reviews start when the Orchestrator says go",
-   "stageNote": "3a and 3b committed, builders finish their last run. On hold: the Mac is short of disk and memory. Reviews start when the Orchestrator says go",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "3a reviewed: 0 harmful, 9 minor, all fixed, checks in the queue. Guide being written. 3b waits for its last run",
+   "stageNote": "3a reviewed: 0 harmful, 9 minor, all fixed, checks in the queue. Guide being written. 3b waits for its last run",
    "issues": [],
    "reviews": [],
    "confidence": [],
