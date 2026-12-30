@@ -51,13 +51,6 @@
       "worktreePrefixes": []
     },
     {
-      "name": "Test Server",
-      "sessionId": "a18cb0bd-9b99-495a-b4df-6dbe64ca7d5d",
-      "owns": "the test server (BSC dev), remote-test and its hook, the tests and hardware deck",
-      "repos": [],
-      "worktreePrefixes": []
-    },
-    {
       "name": "Base Alerts",
       "sessionId": "c4efd2f5-04a7-43f5-a5ae-957f4346dc38",
       "owns": "alerts and incidents in companyOS-base (#636)",
@@ -166,6 +159,13 @@
       "repos": [
         "td-last-look"
       ],
+      "worktreePrefixes": []
+    },
+    {
+      "name": "Test Server",
+      "sessionId": "a18cb0bd-9b99-495a-b4df-6dbe64ca7d5d",
+      "owns": "the test server (BSC dev), remote-test and its hook, the tests and hardware deck",
+      "repos": [],
       "worktreePrefixes": []
     }
   ]
