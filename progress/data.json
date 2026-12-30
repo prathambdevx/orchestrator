@@ -1323,8 +1323,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "In the third release, wide test clean",
-   "stageNote": "In the third release, wide test clean",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
    "issues": [
     {
      "n": 797,
