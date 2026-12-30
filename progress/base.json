@@ -282,18 +282,18 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Security review passed. 3 faults and small points go to the builder when a building place is free. Needs #832 for the planner. Estimate.",
+   "stageNote": "Paused 31/12, continue later. Next: the fix list from both reviews.",
    "issues": [
     {
      "n": 859,
      "t": "PR flow: Opus plans, plan review, a plan waits for a yes",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "review",
-   "note": "Security review passed. 3 faults and small points go to the builder when a building place is free. Needs #832 for the planner. Estimate.",
+   "state": "fixing",
+   "note": "Paused 31/12, continue later. Next: the fix list from both reviews.",
    "step": 5,
    "stepState": "review",
    "etaAt": "2026-12-31T14:00:00+05:30"
