@@ -2653,23 +2653,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "The review found two wrong facts in the new records; the fixes run",
-   "stageNote": "The review found two wrong facts in the new records; the fixes run",
+   "state": "review",
+   "note": "Reviewer checks the fixes of review 1",
+   "stageNote": "Reviewer checks the fixes of review 1",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, slice 1a: missing steps and the guard test",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
    "step": 6,
    "stepState": "review",
-   "round": "1"
+   "round": "2"
   },
   {
    "id": "say-several",
