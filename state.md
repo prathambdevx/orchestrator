@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 10:17 PM IST.
+Last update: 30/12/2026, 10:21 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -59,7 +59,6 @@ Last update: 30/12/2026, 10:17 PM IST.
 | 320 | admin-add | Base | Add you as admin in TWT, Comet, Mokobara and Eume, beside today's admin? You can then change settings from Slack, teach the agent and get sheets without approval; in Comet, Eume and Mokobara it also reads your normal messages for new rules. You stay a developer until admins can approve. Sensory waits for a release. | Yes, add and merge | Agents - Client | settings changes from Slack | *Yes, add and merge // No |
 | 322 | moko-admin | Base | Add you as admin in the Mokobara client repo, beside Rachit, and push to main? It reaches the live agent. You can then change settings from Slack, teach it, and get sheets without approval. You stay a developer. | Yes, push it | Agents - Client | Mokobara admin | *Yes, push it // No |
 | 324 | moko-format2 | Base | Push the Mokobara format changes: teach as one part (all developers, plus Nikhil), sheet approval written out, empty write lists removed? Everyone keeps the rights they have today, and new developers can teach automatically. | Yes, merge | Agents - Client | Mokobara format | *Yes, merge // No |
-| 330 | Full size till release | Base | Put the test server back to full size until 0.3.46 is released, then half again? About USD 4 more, and ready about noon instead of about 2 PM. | Full size until the release | Test Server | release time | *full size until the release, then half // keep half size |
 | 331 | Mittal mail choice | Darzi | When you ask Darzi to check the mail from Mittal and there are several, should it open the newest one? The reply is posted in the thread where you asked, so everyone there can read it. | Yes, open the newest, showing subject, sender and date | Darzi | nothing | *yes, open the newest // no, list up to 5 and ask me which |
 | 335 | More incident checks | Base | Should Base also build alerts for: very slow pages, Redis down, and the agent server itself being down? None of these is noticed today. | Yes, but as a later part after 0.3.46 | Base | Nothing now | *Yes, after 0.3.46 // Yes, in 0.3.46 // No |
 | 360 | UPI paid, ask Mittal | Darzi | You asked what Darzi would ask Mittal, and what happens after the reply. draft 68 shows the talk for the Inorbit case. Mittal says yes: Darzi asks the store to close the bill in cash and send the order number, a POS approver still clicks Approve (the card tags Jinang), the bill is changed to UPI, and the store is told. Mittal says no: nothing is changed, the store is told, and Darzi asks Mittal what the store should do for the customer, who has paid. Mittal asks something: Darzi answers, and nothing changes before a clear yes. No reply: nothing changes and the bill stays a draft; whether Darzi reminds Mittal by itself is not checked. It needs a new rule in Darzi's brain and no code, so it fits the freeze. Shall Darzi work like this? | Yes, ask Mittal first | Darzi | How Darzi handles the next such request | *Yes, ask Mittal first // Keep it as it is // Refuse such requests |
@@ -1339,6 +1338,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 1:20 PM | The update PR with settings files merges by itself when all checks are good | "update PR which also update json file should auto merge if eveythign looks good, basically goal is to make thigns automatic for client so they dont hav to maintian cloient rpeo much" | Page answer to question 384, 30/12 about 1:50 PM IST, session Base. Base's rule stays: a change of meaning never merges by itself, it asks an admin. |
 | 30/12, 5:18 PM | Order drawer wording stays as it is | "no neeed current lines already look short" | Page answer to question 397, 30/12 about 5:20 PM IST, session Eshopbox |
 | 30/12, 10:02 PM | Pulse in shared channels is not a privacy concern; no channel limit needed | "please do not worry about the shared channel being able to read everything in Pulse. It is not an issue. It is not a privacy concern so don't worry about it." | Orchestrator chat, 30/12 about 10:25 PM IST. Replaces the channel limit asked in #858; the rule to check a project's client by ID stays. |
+| 29/12, 2:36 AM | Full size till release (question 330) | "I choose: full size until the release, then half" | His answer on the page, sent to Test Server |
 
 Answers I gave (my reading, not his words):
 
@@ -2054,6 +2054,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 9:54 PM | Base | Pulse for TWT and BSC | 30/12, 9:54 PM IST (Base): TWT linked in the panel (Dedicated Developer, client The whole truth, read back); Pulse stays off for TWT until the one-line plugins.json change is merged. Panel links: Sensory Retail OS Setup (since 25/12, working), Eume/Comet/Mokobara/BSC none. #858 (Pulse by default) planned for the next release, not built, now with a channel limit. Questions 403 and 406 on his page. |
 | 30/12, 10:02 PM | Base | Pulse for TWT and BSC | 30/12, about 10:25 PM IST: his words: the shared channel reading Pulse is not a privacy concern. So #858 needs no channel limit; question 407 withdrawn; 403 rewritten: merge TWT's one-line repo change and link BSC. (Withdrawn: question 407.) |
 | 30/12, 10:17 PM | Base | Shopify theme test session | 30/12, about 11:25 PM IST: on Pratham's words in Base's chat (checked: 'u can ask orch to start another session to test this and tell u results') the Orchestrator started session Shopify Theme Test (folder ~/Desktop/Repos/shopify-theme-test, Opus). Test: change a Shopify theme, upload it unpublished to a test store of his, preview with pictures. Known: the Shopify CLI on this Mac is broken (missing libsimdjson). It stops at any password, code, payment or terms page and tells the Orchestrator. |
+| 30/12, 10:21 PM | Base | Test server | Question 330 (test server size) was answered on 29/12 and the server was deleted on 30/12; closed so that Test Server can leave the team. |
 
 ## Heavy jobs
 
