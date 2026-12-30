@@ -2571,24 +2571,24 @@
    "branch": "fix/dev-request-ticket",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Fix 2 is done: a reminder in the first message of a ticket is kept. The reviewer checks it.",
-   "stageNote": "Fix 2 is done: a reminder in the first message of a ticket is kept. The reviewer checks it.",
+   "stage": "Build",
+   "state": "building",
+   "note": "Third review found a request that is lost after a restart. New design: the ticket stores which requests were handled.",
+   "stageNote": "Third review found a request that is lost after a restart. New design: the ticket stores which requests were handled.",
    "issues": [
     {
      "n": 838,
      "t": "A request for work in the developers' channel becomes a ticket",
-     "s": "review"
+     "s": "building"
     }
    ],
    "reviews": [
-    "2"
+    "3"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "review",
-   "round": "2"
+   "round": "3"
   },
   {
    "id": "push-keys",
