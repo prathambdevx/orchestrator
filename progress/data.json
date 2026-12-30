@@ -801,8 +801,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "In the second release, not live yet; stays off until you say",
-   "stageNote": "In the second release, not live yet; stays off until you say",
+   "note": "Built, not live. Comes with the move to Base's code",
+   "stageNote": "Built, not live. Comes with the move to Base's code",
    "issues": [
     {
      "n": 770,
@@ -1145,8 +1145,8 @@
    "active": false,
    "state": "idle",
    "stage": "Sign-off",
-   "note": "Signed off, in no release yet: waits for you to read the 81 texts",
-   "stageNote": "Signed off, in no release yet: waits for you to read the 81 texts",
+   "note": "Signed off, not live. Comes with the move to Base's code",
+   "stageNote": "Signed off, not live. Comes with the move to Base's code",
    "issues": [
     {
      "n": 761,
@@ -1461,8 +1461,7 @@
    ],
    "step": 1,
    "stepState": "merged",
-   "round": "",
-   "eta": "waits for your yes; then about a minute away"
+   "round": ""
   },
   {
    "level": "L3",
@@ -1487,8 +1486,7 @@
    ],
    "step": 3,
    "stepState": "fixing",
-   "round": "",
-   "eta": "waits for your yes, after the first release"
+   "round": ""
   },
   {
    "level": "L3",
@@ -1601,8 +1599,8 @@
    "active": false,
    "state": "idle",
    "stage": "Plan",
-   "note": "Plan written 30/12 (Darzi on top of Base v0.3.46). Nothing built yet. Pulse stays off for Darzi, on Pratham's word",
-   "stageNote": "Plan written 30/12 (Darzi on top of Base v0.3.46). Nothing built yet. Pulse stays off for Darzi, on Pratham's word",
+   "note": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
+   "stageNote": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
    "issues": [
     {
      "n": "•",
