@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 4:21 PM IST",
+ "updated": "30/12, 4:22 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2667,6 +2667,30 @@
    "step": 6,
    "stepState": "review",
    "round": "1"
+  },
+  {
+   "id": "say-several",
+   "badge": "844",
+   "name": "One request can tag several people and hold several messages",
+   "title": "One request can tag several people and hold several messages (#844)",
+   "branch": "feat/say-several",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "The test cases are written first, then the code",
+   "stageNote": "The test cases are written first, then the code",
+   "issues": [
+    {
+     "n": 844,
+     "t": "One request can tag several people and hold several messages",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
