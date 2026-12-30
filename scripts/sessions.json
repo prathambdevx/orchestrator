@@ -85,15 +85,6 @@
       "worktreePrefixes": []
     },
     {
-      "name": "Base Reviews",
-      "sessionId": "a1bc6dbf-a7a6-4732-b886-a1962f1a6b0d",
-      "owns": "temporary helper for Base (29/12): runs review agents only; reports to Base, only Base merges",
-      "repos": [
-        "companyOS-base"
-      ],
-      "worktreePrefixes": []
-    },
-    {
       "name": "Darzi Learn Words",
       "sessionId": "630d06c0-08d0-4a5b-a7cd-d61e11ff149f",
       "owns": "temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges",
@@ -165,6 +156,15 @@
       "owns": "converting Darzi procedures to tree format (helper of Darzi)",
       "repos": [
         "bsc-enigma"
+      ],
+      "worktreePrefixes": []
+    },
+    {
+      "name": "Base Reviews",
+      "sessionId": "a1bc6dbf-a7a6-4732-b886-a1962f1a6b0d",
+      "owns": "temporary helper for Base (29/12): runs review agents only; reports to Base, only Base merges",
+      "repos": [
+        "companyOS-base"
       ],
       "worktreePrefixes": []
     }
