@@ -2597,8 +2597,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Tests run on the old and the new code",
-   "stageNote": "Tests run on the old and the new code",
+   "note": "Last groups of tests run",
+   "stageNote": "Last groups of tests run",
    "issues": [
     {
      "n": 832,
@@ -2608,7 +2608,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 3,
+   "step": 4,
    "stepState": "building"
   },
   {
