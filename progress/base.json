@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 4:40 PM IST",
+ "updated": "30/12, 5:01 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2735,6 +2735,30 @@
     {
      "n": 852,
      "t": "People can talk under a finished approval card without the agent acting",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "hold-post",
+   "badge": "854",
+   "name": "A post for the developers stays open until the store has its answer",
+   "title": "A post for the developers stays open until the store has its answer (#854)",
+   "branch": "fix/closed-hold-post",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Builder started; the fault is shown in the simulator",
+   "stageNote": "Builder started; the fault is shown in the simulator",
+   "issues": [
+    {
+     "n": 854,
+     "t": "A post for the developers stays open until the store has its answer",
      "s": "building"
     }
    ],
