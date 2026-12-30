@@ -1398,8 +1398,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "Signed off and in the third release; not live",
-   "stageNote": "Signed off and in the third release; not live",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
    "issues": [
     {
      "n": 798,
