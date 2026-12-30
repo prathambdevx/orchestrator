@@ -1550,8 +1550,8 @@
    "active": false,
    "state": "merged",
    "stage": "Merged",
-   "note": "Fixed and tested; joins the second release after its sign-off",
-   "stageNote": "Fixed and tested; joins the second release after its sign-off",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
    "issues": [
     {
      "n": 784,
