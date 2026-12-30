@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 10:27 PM IST",
+ "updated": "30/12, 10:40 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2706,15 +2706,15 @@
    "branch": "feat/shapes-kind",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "The fresh sign-off runs.",
-   "stageNote": "The fresh sign-off runs.",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Sign-off found 1 fault: a separate approvals channel gets the developers' role. Fix waits for a free agent place.",
+   "stageNote": "Sign-off found 1 fault: a separate approvals channel gets the developers' role. Fix waits for a free agent place.",
    "issues": [
     {
      "n": 842,
      "t": "An update also moves the client's settings files to the new form",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
