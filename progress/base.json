@@ -2707,23 +2707,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Fix 1 is done: a lost switch-off now asks a person, and /update no longer complains about a correct hand change. The reviewer checks it.",
-   "stageNote": "Fix 1 is done: a lost switch-off now asks a person, and /update no longer complains about a correct hand change. The reviewer checks it.",
+   "state": "fixing",
+   "note": "The earlier faults are fixed. One rare gap in the proof is left: a removed setting that a client's own plugin reads.",
+   "stageNote": "The earlier faults are fixed. One rare gap in the proof is left: a removed setting that a client's own plugin reads.",
    "issues": [
     {
      "n": 842,
      "t": "An update also moves the client's settings files to the new form",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1"
+   "round": "2"
   },
   {
    "id": "card-chat",
