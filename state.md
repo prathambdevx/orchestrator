@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:28 AM IST.
+Last update: 30/12/2026, 7:06 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -69,6 +69,7 @@ Last update: 30/12/2026, 5:28 AM IST.
 | 373 | Eume AWS, ask Rachit | Base | You said we do not have Eume's AWS access, so someone who has it must do that part. May Agents - Client send this to Rachit Shah in #eume-devs, as you? Compared with the text you saw before, only the two lines about the merge are gone: we merge the PR ourselves after the release. Point 2 changes the production AWS account: Eume's server gets read-only rights, and log text only from Eume's own logs. draft 74 | Yes, send it | Agents - Client | Eume database alarms | *Yes, send it // Not now |
 | 374 | TWT AWS read rights | Base | May Agents - Client add 5 missing read-only rights to TWT's server on AWS? Without them, the new 0.3.46 alarms cannot warn TWT about high CPU or stopped workers. It adds cloudwatch:GetMetricData, ecs:ListClusters, ecs:ListServices, ecs:ListTasks and ecs:DescribeTasks by updating the existing policy twt-infra-read. TWT has its own AWS account, so no other client is touched. This changes production: after your yes it shows you the exact change and asks once more. It is quickest while your AWS sign-in of tonight still works. | Yes, prepare it | Agents - Client | TWT CPU and worker alarms | *Yes, prepare it // Not now |
 | 375 | AWS sign-in for the last test | Base | Urgent: please sign in to AWS once more (BSC, profile bsc-dev-admin). v0.3.46 cannot go out without it: the Linux program must run once on a Linux machine before it goes public. The last full test no longer waits for this; it runs on the Mac now. Click yes and Base opens the sign-in page in your work profile; then approve it there. The code on that page works for only a few minutes, so click when you are at the Mac. | Yes, open the sign-in page | Base | The last full test of v0.3.46 | *Yes, open the sign-in page // Not now |
+| 376 | Release v0.3.46 | Base | Urgent: may Base release v0.3.46 (commit 810bbf7b4)? The Linux checks are still open, because they need your AWS sign-in (question 375). After your yes and the sign-in, Base runs them first. Only if they pass: it makes the release public, updates Eume, watches it for about 30 minutes, then rolls out to all clients. If a check fails or Eume does not look healthy, it stops and tells you. WHAT CLIENTS GET: (1) One thread is one conversation: approval news stays under its card, and PR news stays under the yes. (2) Ask for a pull request and you get that one, never a new build. (3) The agent tries an approved plan again by itself when a system was away. (4) Only a real server incident tags the whole channel. (5) The agent learns by itself without proposals, and says Live or Done only with proof. TESTS: 28,498 passed and 432 failed in the full run on the Mac, in 68 files. Run alone, 62 of those files pass. 3 had real faults, now fixed; only their tests ran again, not the whole suite. 3 fail only on this Mac, and also on an older commit of this release. NOT CHECKED YET: the finished program on Linux, the new threads in a real Slack, the update of a real client server, and how many extra small model runs TWT gets. TIME: after it is public, Eume takes about 25 minutes and all clients about 1 hour after Eume. TO KNOW: Sensory is on v0.3.43 and has no admins in its settings. | Yes, after the Linux checks pass | Base | The release to all clients | *Yes, after the Linux checks pass // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1738,6 +1739,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 3:47 AM | Base | Test server sign-in (bsc-dev-admin) | Ended 3:40 AM IST, 30/12. No new test server runs until Pratham signs in. Base tests on the Mac, one at a time. |
 | 30/12, 5:12 AM | Base | Test server sign-in (bsc-dev-admin) | All planned parts of v0.3.46 are in main (2b71f8a10, 5:11 AM IST, 30/12). The last full test waits only for Pratham's AWS sign-in (375); ready about 40 minutes after it. #827 places 4 to 7 come later. |
 | 30/12, 5:28 AM | Base | Test server sign-in (bsc-dev-admin) | The last full test of v0.3.46 (main 2b71f8a10) runs on the Mac since about 5:30 AM IST, 30/12; no end time known. The AWS sign-in (375) is still needed before the release: one run of the Linux program on a Linux machine. Heavy-job slot: Base. |
+| 30/12, 7:06 AM | Base | Test server sign-in (bsc-dev-admin) | Full test ended. v0.3.46 is ready to ask (810bbf7b4). Still needed: the AWS sign-in (375) for the Linux checks, and his yes on the release question. The Mac's heavy-job slot is free. |
 
 ## Heavy jobs
 
