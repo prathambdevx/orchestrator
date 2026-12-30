@@ -184,11 +184,11 @@
    "title": "People can talk under a finished approval card without the agent acting (#852)",
    "branch": "fix/closed-card-chat",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Paused: the Mac is short of memory. Work is saved. The 4 faults are fixed, checks must run again.",
-   "stageNote": "Paused: the Mac is short of memory. Work is saved. The 4 faults are fixed, checks must run again.",
+   "note": "Waits for a building place (4). The 4 faults are fixed, the checks must run again.",
+   "stageNote": "Waits for a building place (4). The 4 faults are fixed, the checks must run again.",
    "issues": [
     {
      "n": 852,
@@ -202,7 +202,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1"
+   "round": "1",
+   "etaAt": "2026-12-31T11:30:00+05:30"
   },
   {
    "id": "hold-post",
