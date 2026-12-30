@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 8:48 PM IST",
+ "updated": "30/12, 8:52 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2761,14 +2761,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Reviewer checks that a post never says Fixed while the store waits, and never stays open for good",
-   "stageNote": "Reviewer checks that a post never says Fixed while the store waits, and never stays open for good",
+   "state": "fixing",
+   "note": "Review 1 found 3 faults: a post that never closes after a follow-on ticket, 'Fixed' still shown on an error post, and two problems on one ticket. The builder...",
+   "stageNote": "Review 1 found 3 faults: a post that never closes after a follow-on ticket, 'Fixed' still shown on an error post, and two problems on one ticket. The builder...",
    "issues": [
     {
      "n": 854,
      "t": "A post for the developers stays open until the store has its answer",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
