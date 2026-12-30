@@ -1852,21 +1852,21 @@
    "name": "A finished card is not reopened by chat between developers",
    "branch": "fix/closed-card-chat",
    "active": true,
-   "state": "building",
-   "stage": "Build",
-   "note": "A builder is running. A tagged new requirement still reopens the ticket",
-   "stageNote": "A builder is running. A tagged new requirement still reopens the ticket",
+   "state": "review",
+   "stage": "Review",
+   "note": "Built, 43 tests pass. The first review runs now; then fixes and a final review",
+   "stageNote": "Built, 43 tests pass. The first review runs now; then fixes and a final review",
    "issues": [
     {
      "n": "•",
      "t": "A finished card is not reopened by chat between developers",
-     "s": "building",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "building",
+   "stepState": "review",
    "round": "",
    "etaAt": "2026-12-31T07:00:00+05:30"
   },
