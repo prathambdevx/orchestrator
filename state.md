@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:19 PM IST.
+Last update: 30/12/2026, 1:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1179,6 +1179,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 11:27 AM | Delete the test server with its disk | "it should be stoppedc completely along with disk" | Orchestrator chat, 30/12, 11:24 AM; before it: if base is done put thtat test server down 1st priority |
 | 30/12, 12:05 PM | Release v0.3.46 (commit 810bbf7b4) after the Linux checks pass | "I choose: Yes, after the Linux checks pass" | Page answer to question 376, 30/12 12:04:28 PM IST, session Base |
 | 30/12, 12:05 PM | TWT policy twt-infra-read: 20 to 26 read-only rights | "I choose: Yes, change it on production" | Page answer to question 377, 30/12 about 12:05 PM IST, session Agents - Client (after 374) |
+| 30/12, 1:20 PM | The update PR with settings files merges by itself when all checks are good | "update PR which also update json file should auto merge if eveythign looks good, basically goal is to make thigns automatic for client so they dont hav to maintian cloient rpeo much" | Page answer to question 384, 30/12 about 1:50 PM IST, session Base. Base's rule stays: a change of meaning never merges by itself, it asks an admin. |
 
 Answers I gave (my reading, not his words):
 
@@ -1865,6 +1866,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:15 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:25 PM IST: new reply draft to Eshopbox (retest results, B2B stock shows 0, assisted GRN and packing tests, callbacks). Waits for his yes; nothing sent. |
 | 30/12, 1:16 PM | Base | Auto updater converts settings files (#842) | 30/12, about 1:30 PM IST: on his words (auto updater must also change the files into the new shape) Base wrote the design as issue #842 (enhancement, high). Nothing built. Two questions wait for him. Known gap: today's proof does not compare shared and scope of the aws entry; closing it is slice 1. |
 | 30/12, 1:19 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:45 PM IST: revised reply draft with the section Still open from earlier (invoice PDFs, B2B events, callback bodies, status list), on his words in answer 382. Waits for his yes; nothing sent. |
+| 30/12, 1:20 PM | Base | Auto updater converts settings files (#842) | 30/12, about 1:50 PM IST: yes to build #842 (383) and his answer to 384: the update PR that also changes the JSON files should merge by itself when everything looks good; the goal is that clients do not have to maintain their repo. Landed in Base's window. |
 
 ## Heavy jobs
 
