@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 1:59 AM IST",
+ "updated": "31/12, 2:20 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -357,10 +357,10 @@
    "branch": "feat/shop-skills, feat/shop-pack",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Theme rules are in main (not released). Weekly guide check being built. Upload and pictures come next",
-   "stageNote": "Theme rules are in main (not released). Weekly guide check being built. Upload and pictures come next",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "3a merged. 3b reviewed: 4 harmful, being fixed; a theme can be added as read-only only until the lane is ready. Guide check: last checks",
+   "stageNote": "3a merged. 3b reviewed: 4 harmful, being fixed; a theme can be added as read-only only until the lane is ready. Guide check: last checks",
    "issues": [],
    "reviews": [],
    "confidence": [],
