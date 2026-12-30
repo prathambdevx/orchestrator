@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 8:27 PM IST",
+ "updated": "30/12, 8:38 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2680,14 +2680,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Security review found 3 points; the code review still runs, then one fix round",
-   "stageNote": "Security review found 3 points; the code review still runs, then one fix round",
+   "state": "fixing",
+   "note": "Both reviews done: wrong people or places in some requests, sheet to the wrong person; 8 points in one round",
+   "stageNote": "Both reviews done: wrong people or places in some requests, sheet to the wrong person; 8 points in one round",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
