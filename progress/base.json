@@ -375,7 +375,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Scenario matrix written. Code starts when a building place is free. The join waits for #854.",
+   "stageNote": "Plan is ready. Code starts after the document list is built. The time holds only if #854 is in main by 5 AM. Estimate.",
    "issues": [
     {
      "n": 861,
@@ -386,9 +386,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Scenario matrix written. Code starts when a building place is free. The join waits for #854.",
+   "note": "Plan is ready. Code starts after the document list is built. The time holds only if #854 is in main by 5 AM. Estimate.",
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T11:00:00+05:30"
   },
   {
    "id": "design-talk",
