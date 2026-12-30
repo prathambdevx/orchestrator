@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 1:45 AM IST",
+ "updated": "31/12, 1:59 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -359,8 +359,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Theme rules are merged on this Mac; last checks before the push. Weekly guide check being built. Upload and pictures come next",
-   "stageNote": "Theme rules are merged on this Mac; last checks before the push. Weekly guide check being built. Upload and pictures come next",
+   "note": "Theme rules are in main (not released). Weekly guide check being built. Upload and pictures come next",
+   "stageNote": "Theme rules are in main (not released). Weekly guide check being built. Upload and pictures come next",
    "issues": [],
    "reviews": [],
    "confidence": [],
