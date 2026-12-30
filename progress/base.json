@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 10:24 PM IST",
+ "updated": "30/12, 10:27 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2834,7 +2834,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Review loop part is being built. The planner design is with the architect",
+   "stageNote": "Review loop is being built. Planner design checked and corrected, its builder waits for a free place",
    "issues": [
     {
      "n": 859,
@@ -2845,7 +2845,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Review loop part is being built. The planner design is with the architect",
+   "note": "Review loop is being built. Planner design checked and corrected, its builder waits for a free place",
    "step": 1,
    "stepState": "building"
   },
