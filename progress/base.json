@@ -290,7 +290,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Review loop: test failures checked one by one, then the Security reviewer row in the board drawer. The planner has no code yet.",
+   "stageNote": "Review loop: last tests, then the board drawer. The planner starts after it. The time is for both parts and needs #832 in main. Estimate.",
    "issues": [
     {
      "n": 859,
@@ -301,9 +301,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Review loop: test failures checked one by one, then the Security reviewer row in the board drawer. The planner has no code yet.",
+   "note": "Review loop: last tests, then the board drawer. The planner starts after it. The time is for both parts and needs #832 in main. Estimate.",
    "step": 3,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T12:30:00+05:30"
   },
   {
    "id": "prflow-docs",
