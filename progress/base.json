@@ -128,11 +128,11 @@
    "title": "One request can tag several people and hold several messages (#844)",
    "branch": "feat/say-several",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Waits for a building place, next in line (1). Three old scenarios fail only on this branch.",
-   "stageNote": "Waits for a building place, next in line (1). Three old scenarios fail only on this branch.",
+   "note": "Running now: finds out why three old scenarios fail on this branch, then the full comparison and the last review.",
+   "stageNote": "Running now: finds out why three old scenarios fail on this branch, then the full comparison and the last review.",
    "issues": [
     {
      "n": 844,
@@ -147,7 +147,7 @@
    "step": 1,
    "stepState": "building",
    "round": "2",
-   "etaAt": "2026-12-31T09:30:00+05:30"
+   "etaAt": "2026-12-31T09:00:00+05:30"
   },
   {
    "id": "auto-settings",
