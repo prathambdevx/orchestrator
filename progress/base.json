@@ -211,8 +211,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Running again: the client-data scan and six scenarios.",
-   "stageNote": "Running again: the client-data scan and six scenarios.",
+   "note": "Running now: the client-data scan and six scenarios. Then the reviewer checks the fixes, sign-off, merge.",
+   "stageNote": "Running now: the client-data scan and six scenarios. Then the reviewer checks the fixes, sign-off, merge.",
    "issues": [
     {
      "n": 854,
@@ -226,7 +226,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1"
+   "round": "1",
+   "etaAt": "2026-12-31T05:30:00+05:30"
   },
   {
    "id": "get-write",
