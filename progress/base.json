@@ -2834,7 +2834,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Slice A of the PR Flow brief: the planner (design first, one architect pass) and the shorter review loop",
+   "stageNote": "Review loop part is being built. The planner design is with the architect",
    "issues": [
     {
      "n": 859,
@@ -2843,7 +2843,11 @@
     }
    ],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "state": "building",
+   "note": "Review loop part is being built. The planner design is with the architect",
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "prflow-docs",
