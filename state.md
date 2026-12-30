@@ -1075,6 +1075,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 1:59 AM | Client pull requests are merged by us after the 0.3.46 release | "u can merge those prs after ourrelease its fine" | Orchestrator chat 30/12, about 2 AM, right after 'we donthave eume aws access'. Read as: Eume PR 11, by Agents - Client. It does not cover an AWS change. |
 | 30/12, 11:27 AM | Delete the test server with its disk | "it should be stoppedc completely along with disk" | Orchestrator chat, 30/12, 11:24 AM; before it: if base is done put thtat test server down 1st priority |
 | 30/12, 12:05 PM | Release v0.3.46 (commit 810bbf7b4) after the Linux checks pass | "I choose: Yes, after the Linux checks pass" | Page answer to question 376, 30/12 12:04:28 PM IST, session Base |
+| 30/12, 12:05 PM | TWT policy twt-infra-read: 20 to 26 read-only rights | "I choose: Yes, change it on production" | Page answer to question 377, 30/12 about 12:05 PM IST, session Agents - Client (after 374) |
 
 Answers I gave (my reading, not his words):
 
@@ -1746,6 +1747,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 11:27 AM | Base | Test server deleted | 11:27 AM IST, 30/12: server i-00b2d013f3fcbb46c and its 50 GB disk are deleted and checked. It had already stopped itself (idle). The few files that existed only there are in remote-test/server-disk-30-12. Tests run on the Mac. For the Linux checks of v0.3.46, Base sets up a temporary machine after his yes to 376. (Withdrawn: question 375.) |
 | 30/12, 11:34 AM | Base | Shared temporary folder locked for under 2 minutes | 11:30 AM IST, 30/12: a scratch test of Base locked /private/tmp/claude-501 and stopped watchers in other sessions. Repaired. The test now refuses to run on a Mac. On a Mac, Base's sandbox allows it (#729, raised to medium). On Linux not proven: the 0.3.46 Linux checks now test it, and the release stops if it fails. |
 | 30/12, 12:05 PM | Base | Release v0.3.46 | His yes came at 12:04 PM IST, 30/12 (page click, landed in Base's window): Linux checks first on a small temporary machine, public only if they pass, then Eume, 30 minutes, all clients. Base starts now. |
+| 30/12, 12:05 PM | Base | Eume database alarms (PR 11, AWS rights) | TWT policy twt-infra-read: both yeses are in (374 at 12:04 PM IST and 377 at about 12:05 PM, 30/12, page clicks landed in Agents - Client). Agents - Client applies it now and reports the read-back of all 26 rights. |
 
 ## Heavy jobs
 
