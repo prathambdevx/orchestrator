@@ -2623,23 +2623,23 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Four faults from the reviews; the fixes run",
-   "stageNote": "Four faults from the reviews; the fixes run",
+   "state": "review",
+   "note": "Fixes done; both reviewers check them",
+   "stageNote": "Fixes done; both reviewers check them",
    "issues": [
     {
      "n": 829,
      "t": "In a shared AWS account a client's server reads only its own logs",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [
-    "1"
+    "2"
    ],
    "confidence": [],
    "step": 5,
    "stepState": "review",
-   "round": "1"
+   "round": "2"
   },
   {
    "id": "work-diary-1a",
