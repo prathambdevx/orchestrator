@@ -2621,8 +2621,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "building",
-   "stageNote": "building",
+   "note": "Builder at work since 1:00 PM",
+   "stageNote": "Builder at work since 1:00 PM",
    "issues": [
     {
      "n": 829,
@@ -2631,7 +2631,9 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
   },
   {
    "id": "work-diary-1a",
