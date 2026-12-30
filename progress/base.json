@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 5:28 AM IST",
- "release": "v0.3.45 is out. v0.3.46: all planned parts are in main. The last full test runs on the Mac. Then the release needs your AWS sign-in and your yes, both on the page",
+ "updated": "30/12, 7:06 AM IST",
+ "release": "v0.3.45 is out. v0.3.46: all planned parts are in main. The full test on the Mac has ended. The Linux checks need your AWS sign-in, and the release needs your yes; both are on the page",
  "stages": [
   "Plan",
   "Build",
@@ -2564,7 +2564,7 @@
    "round": "1"
   }
  ],
- "eta": "The last full test runs on the Mac now; no end time known yet. The release also needs your AWS sign-in (question 375). After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
+ "eta": "Waits for two things from you: the AWS sign-in (question 375) and your yes to the release. After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
  "released": [
   {
    "id": "578",
