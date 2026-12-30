@@ -2,7 +2,7 @@
  "title": "Darzi loops · progress",
  "issueUrl": "",
  "updated": "31/12, 12:46 AM IST",
- "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started.",
+ "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
   "Build",
@@ -814,7 +814,8 @@
    ],
    "step": 3,
    "stepState": "fixing",
-   "round": "Review 4: 10 harmful, 7 minor; design replaced"
+   "round": "Review 4: 10 harmful, 7 minor; design replaced",
+   "eta": "comes with the move to Base's code"
   },
   {
    "level": "L3",
@@ -1158,7 +1159,7 @@
    "step": 3,
    "stepState": "idle",
    "round": "",
-   "eta": "waits for you: read the 81 texts"
+   "eta": "comes with the move to Base's code"
   },
   {
    "level": "L3",
@@ -1614,7 +1615,7 @@
    "step": 1,
    "stepState": "idle",
    "round": "",
-   "eta": "starts the day after Base release 0.3.46"
+   "eta": "step 1 starts today, 31/12; no finish time yet"
   },
   {
    "level": "L3",
@@ -1814,7 +1815,8 @@
    ],
    "step": 1,
    "stepState": "review",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-31T04:00:00+05:30"
   },
   {
    "level": "L3",
@@ -1839,7 +1841,8 @@
    ],
    "step": 1,
    "stepState": "review",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-31T04:00:00+05:30"
   },
   {
    "level": "L3",
@@ -1864,7 +1867,8 @@
    ],
    "step": 1,
    "stepState": "building",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-31T07:00:00+05:30"
   },
   {
    "level": "L3",
@@ -1889,10 +1893,12 @@
    ],
    "step": 1,
    "stepState": "building",
-   "round": ""
+   "round": "",
+   "etaAt": "2026-12-31T09:00:00+05:30"
   }
  ],
  "later": [],
  "notPicked": [],
- "eta": "No release time yet: each fix needs a clean sign-off first"
+ "eta": "No release time yet: each fix needs a clean sign-off first",
+ "etaAt": "2026-12-31T09:00:00+05:30"
 }
