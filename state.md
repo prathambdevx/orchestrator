@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 10:22 PM IST.
+Last update: 30/12/2026, 10:23 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -92,7 +92,6 @@ Last update: 30/12/2026, 10:22 PM IST.
 | 403 | Link Pulse projects to TWT and BSC | Base | TWT is linked to Pulse in the admin panel (Dedicated Developer, client The whole truth, read back by Base). Pulse stays off for TWT until its repo has one line: the pulse entry in plugins.json. You said the shared channel risk is not a privacy concern, so there is no channel limit to wait for. Two steps are left. (1) May the one-line TWT change be merged in TWT's repo? It changes the live agent: Pulse turns on for TWT within about 15 minutes of the merge, in every channel where the bot answers. (2) May Agents - Client link BSC's AMC - Enigma 2 in the panel? Darzi has no Pulse code yet, so the BSC link does nothing until the move to Base. The link is checked by project ID and client, never only by name (six projects are called Dedicated Developer, each for another client). | A: Merge TWT's change and link BSC | Agents - Client | TWT and BSC agents reading their own Pulse project | *A: Merge TWT's change and link BSC // B: Link BSC only, TWT later // C: Not now |
 | 404 | Who may get Pulse answers in Darzi | Base | Darzi answers developers and also stores. Once it has Pulse (after the move to Base), who may get answers from Pulse? Darzi suggests: developers and the developers' channels only, never store channels. Pulse holds project cards and plans that stores should not see. Not checked yet: whether Base can limit Pulse answers by channel. | Developers and developers' channels only | Darzi | Pulse for BSC in the move to Base | *Developers and developers' channels only // Everyone Darzi answers // Not now |
 | 405 | Words when no Pulse project is linked | Base | Which words should the agent say when Pulse is on but no project is linked? A (Base suggests): Pulse isn't connected yet. Please ask a DevX admin to add your Pulse project ID in the admin panel. B (your draft): Please ask an admin to add your project ID for Pulse in the agent settings. Why A: the ID is added in the DevX admin panel, not in the agent's settings, so B sends people to the wrong place. Pulse by default is planned as #858 (after the running items, with #848); a client that wrote on false stays off. | A | Base | Pulse by default (#858) | *A: Pulse isn't connected yet. Please ask a DevX admin to add your Pulse project ID in the admin panel. // B: Please ask an admin to add your project ID for Pulse in the agent settings. // Other words (write them in the Base window) |
-| 408 | Central Figma account for the agent | Base | Is there a central DevX Figma account with a Dev or Full seat? The agent needs one to read designs for all clients. A: Yes, and I create the token. B: No, please create one. C: Use each client's own token for now. It blocks only the live test and the admin panel part, not the plugin build. Base suggests A if the account exists, else C. | A, if the account exists; else C | Base | Live Figma test and the admin panel part | *A: Yes, and I create the token // B: No, please create one // C: Use each client's own token for now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1340,6 +1339,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 5:18 PM | Order drawer wording stays as it is | "no neeed current lines already look short" | Page answer to question 397, 30/12 about 5:20 PM IST, session Eshopbox |
 | 30/12, 10:02 PM | Pulse in shared channels is not a privacy concern; no channel limit needed | "please do not worry about the shared channel being able to read everything in Pulse. It is not an issue. It is not a privacy concern so don't worry about it." | Orchestrator chat, 30/12 about 10:25 PM IST. Replaces the channel limit asked in #858; the rule to check a project's client by ID stays. |
 | 29/12, 2:36 AM | Full size till release (question 330) | "I choose: full size until the release, then half" | His answer on the page, sent to Test Server |
+| 30/12, 10:23 PM | Central DevX Figma account: on hold, do not ask again | "no not right now i dont have answer when i have ill let u know" | Typed in Base's chat, 30/12 about 10:30 PM IST (as reported by Base); he will tell us when he has the answer |
 
 Answers I gave (my reading, not his words):
 
@@ -2057,6 +2057,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 10:17 PM | Base | Shopify theme test session | 30/12, about 11:25 PM IST: on Pratham's words in Base's chat (checked: 'u can ask orch to start another session to test this and tell u results') the Orchestrator started session Shopify Theme Test (folder ~/Desktop/Repos/shopify-theme-test, Opus). Test: change a Shopify theme, upload it unpublished to a test store of his, preview with pictures. Known: the Shopify CLI on this Mac is broken (missing libsimdjson). It stops at any password, code, payment or terms page and tells the Orchestrator. |
 | 30/12, 10:21 PM | Base | Test server | Question 330 (test server size) was answered on 29/12 and the server was deleted on 30/12; closed so that Test Server can leave the team. |
 | 30/12, 10:22 PM | Base | PR flow work (PR Flow session) | 31/12, about 10:30 PM IST (my clock: 30/12): PR Flow session (companyos-base-fa) read its brief; slices A (Opus plans, plan review) and E (documents) start first. Figma question on his page. The Shopify CLI sign-in question is not needed: the sign-in already worked and the first upload is done. |
+| 30/12, 10:23 PM | Base | PR flow work (PR Flow session) | 30/12, about 10:30 PM IST: question 408 (central Figma account) put on hold, not to be asked again until he says. His words in Base's chat: 'no not right now i dont have answer when i have ill let u know'. Nothing waits for it: the plugin build goes on and a client's own token works without the central account. (Withdrawn: question 408.) |
 
 ## Heavy jobs
 
