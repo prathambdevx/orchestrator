@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "31/12, 12:46 AM IST",
+ "updated": "31/12, 1:06 AM IST",
  "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started. Times are estimates from the last 7 days.",
  "stages": [
   "Plan",
@@ -1800,21 +1800,21 @@
    "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
    "branch": "feat/show-the-reply",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Built and fix round done. Next: a fresh sign-off. Not pushed yet",
-   "stageNote": "Built and fix round done. Next: a fresh sign-off. Not pushed yet",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Review fixes done, 33 new tests pass. The final review runs now; not live yet",
+   "stageNote": "Review fixes done, 33 new tests pass. The final review runs now; not live yet",
    "issues": [
     {
      "n": "•",
      "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-     "s": "review",
+     "s": "signoff",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 1,
-   "stepState": "review",
+   "stepState": "signoff",
    "round": "",
    "etaAt": "2026-12-31T04:00:00+05:30"
   },
