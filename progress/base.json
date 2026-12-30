@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 2:20 AM IST",
+ "updated": "31/12, 2:33 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -313,7 +313,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Last tests and the old-against-new run. Then code review, security review, sign-off. Estimate.",
+   "stageNote": "Last tests, slow because of the Mac's test queue. Shopify app store added. Then code review, security review, sign-off. Estimate.",
    "issues": [
     {
      "n": 860,
@@ -324,10 +324,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Last tests and the old-against-new run. Then code review, security review, sign-off. Estimate.",
+   "note": "Last tests, slow because of the Mac's test queue. Shopify app store added. Then code review, security review, sign-off. Estimate.",
    "step": 4,
    "stepState": "building",
-   "etaAt": "2026-12-31T05:00:00+05:30"
+   "etaAt": "2026-12-31T06:30:00+05:30"
   },
   {
    "id": "815",
