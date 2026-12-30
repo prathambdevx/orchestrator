@@ -359,14 +359,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Guide text done. Weekly check being built. 3a: last short test in the queue. 3b: last long run. Self-updating guide: plan reviewed twice, panel part goes to ...",
-   "stageNote": "Guide text done. Weekly check being built. 3a: last short test in the queue. 3b: last long run. Self-updating guide: plan reviewed twice, panel part goes to ...",
+   "note": "Theme rules are merged on this Mac; last checks before the push. Weekly guide check being built. Upload and pictures come next",
+   "stageNote": "Theme rules are merged on this Mac; last checks before the push. Weekly guide check being built. Upload and pictures come next",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2026-12-31T05:00:00+05:30"
+   "etaAt": "2026-12-31T07:00:00+05:30"
   },
   {
    "id": "prflow-card",
