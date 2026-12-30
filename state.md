@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 6:42 PM IST.
+Last update: 30/12/2026, 7:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -90,6 +90,7 @@ Last update: 30/12/2026, 6:42 PM IST.
 | 399 | Build Bulk Update on UAT | Inventory | May Eshopbox Inventory build Bulk Update on UAT with this plan? Janak uses a new CMS page: choose Fabric or Design, download the sheet, fill only what changes, Check (shows old and new value), Upload, then a result file. An unknown code or a value that is not in Enigma is refused. An empty cell changes nothing. Name, vendor, hold, price and stock are never touched. Built in four steps: (1) fabric fields that live only in Enigma (TAT, Cost per Unit); (2) fabric fields that are also in Shopify, after fixing the job that sends them, because today it hides Shopify errors; (3) design fields (Color, One line description and the others); (4) design preset. Good to know: TAT and Cost per Unit have no Shopify metafield today, so they change in Enigma only. Our message to Janak said both Enigma and Shopify, which is true only for fields that Shopify has. Fabric CPM is taken as Cost per Unit, not confirmed by Janak. A new preset changes what new orders of that design use; the effect on existing orders is checked before step 4. If Shopify fails for a row, Enigma keeps the new value, the result file says so, and we retry. UAT only; nothing is built or posted before your yes. | Yes, build all four steps | Eshopbox Inventory | Janak's bulk update | *Yes, build all four steps // Steps 1 to 3 only, preset later // Not now |
 | 400 | Reply to Janak: bulk update fields | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? It corrects our earlier message: TAT and cost per unit change in Enigma only, because Shopify has no field for them. It also asks whether Fabric CPM is Cost per Unit. Send it only if you said yes to the build above. draft 86 | Send it | Eshopbox Inventory | Janak's bulk update | *Send it // Change it (write what in the Inventory window) // Do not send |
 | 401 | Reply to Janak: Fabric CPM | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Changed as you asked: it is now one statement, with no question and no correction about Shopify. It replaces question 400. draft 87 | Send it | Eshopbox Inventory | Janak's bulk update | *Send it // Change it (write what in the Inventory window) // Do not send |
+| 402 | Tell Janak: points 1 and 3 ready | Inventory | May Eshopbox Inventory post this to Janak in #vendor-stock as you? Two of his three points are live on UAT and tested through the real CMS page at about 7:45 PM: (1) two rows with no SKU created only the fabrics, and the hold was saved; (2) one row with an SKU to copy from and all 12 design columns filled created the fabric, the SKU and the Shopify product, and all 12 values are right in Enigma and in the staging Shopify store. Bulk update is still being built. draft 88 | Send it | Eshopbox Inventory | Janak's test of bulk create | *Send it // Change it (write what in the Inventory window) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -855,6 +856,18 @@ Last update: 30/12/2026, 6:42 PM IST.
 ### Draft 87, Reply to Janak: Fabric CPM (NOT sent)
 
 > <@U05J13WTARJ> For the bulk update, I am taking "Fabric CPM" as the "Cost per Unit" field in Enigma. The sheet will update that field.
+
+### Draft 88, Tell Janak: points 1 and 3 ready (NOT sent)
+
+> <@U05J13WTARJ> Two of your three points are ready to test on staging:
+>
+> 1. Metafields: the bulk create sheet now has all the fabric fields, and 12 design fields such as Color, Benefit and One line description. An empty design cell keeps the value of the design you copy. Please download a fresh template.
+>
+> 2. SKU optional: leave the design SKU empty and click Check File. Only the fabrics are created. If you upload the same sheet again with an SKU, it does not add SKUs to those fabrics.
+>
+> Minimum order quantity is now a required column, same as live.
+>
+> Bulk update is being built. I will tell you when it is ready to test.
 
 ## Decisions log
 
@@ -2026,6 +2039,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:19 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:30 PM IST: the mail about the missing B2B events is not sent yet: after his yes to 396 he asked in the Eshopbox window to attach a Word file of the curl commands we used. New question with the final text and the file. I checked the file: the token is a placeholder. |
 | 30/12, 6:35 PM | Inventory | Janak's bulk create asks | 30/12, about 6:35 PM IST: Janak agreed to all three points at 6:17 PM. Fabric fields done on UAT; SKU optional waits for a last sign-off; design columns in review. Bulk update plan ready: two questions on his page (build on UAT in four steps; a correction reply to Janak about Enigma-only fields). Nothing posted. |
 | 30/12, 6:42 PM | Inventory | Janak's bulk create asks | 30/12, about 6:45 PM IST: yes to 399 (build all four steps of Bulk Update on UAT), found in the Inventory window. Answer to 400: no correction message to Janak; Fabric CPM is stated, not asked. New one-line draft waits for his yes; nothing posted. |
+| 30/12, 7:17 PM | Inventory | Janak's bulk create asks | 30/12, about 7:50 PM IST: points 1 (all metafields, 12 design columns) and 3 (SKU optional) are live on UAT and tested through the real CMS page (Inventory session's report). Draft message to Janak waits for his yes; bulk update in build. |
 
 ## Heavy jobs
 
