@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 31/12/2026, 1:40 AM IST.
+Last update: 31/12/2026, 2:13 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -97,8 +97,7 @@ Last update: 31/12/2026, 1:40 AM IST.
 | 412 | Message to Rachit: what the artifacts miss | Base | May the company OS v2 session send this to Rachit as you (your Slack DM with Rachit Srivastava in the devxconsultancy workspace; the session looks up his user id there first and tells me if he is not found)? It checked both of his artifacts (memory map, 49 slides) against what we hit while building the PR flow. Most is covered. It found two real gaps and one Java trap; points on database changes that never ran and most Java build problems are already covered, so they are dropped. Table with every source: /Users/prathambhatia/Desktop/Repos/companyOS-base/.claude/loops/rachit-missing-points-draft.md . draft 89 | Send it | company OS v2 | Nothing | *Send it // Change it (write what in the company OS v2 window) // Do not send |
 | 413 | Read the test store's visitor password | Base | May the Shopify Theme Test session read the visitor password of your test store pratham-bhatia.myshopify.com from its admin page (Online Store, Preferences) and keep it in the macOS Keychain? The store shows a password page to every visitor; our server needs that password to take pictures of a preview by itself. It is the store's shared visitor password, not your own login. The session types it only on that store's password page and never shows it in chat, a file or a log. Without it the picture step cannot be tested on a server. The other work goes on meanwhile. Only your test store, no client store. | Yes, read it and keep it in the Keychain | Shopify Theme Test | Testing the preview pictures on a server | *Yes, read it and keep it in the Keychain // Not now |
 | 414 | Test TWT's Pulse with a real question | Base | May Agents - Client post this in #twt-bot-test as you, to test that TWT's agent reads a real Pulse card? The text: @Truth Bot which cards are in progress on our Pulse board? It is a read-only question in the test channel. Pulse is on at TWT's live server and linked to the right project (checked read only), but a real question is not tested yet. | Yes, post it | Agents - Client | Proof that Pulse works for TWT | *Yes, post it // Not now |
-| 415 | Bulk update: what happens to the old preset | Inventory | Most designs have 5 presets, and the first one is the default (counted on live today: 7,009 of the 7,317 designs that have a preset have more than one, and 6,514 have exactly 5). When the bulk update sheet gives a preset for a design, what should happen? A (advice): that preset becomes the default. All presets already on the design stay. If it is not on the design yet, it is added. B: that preset replaces the current default one, which is removed from the design. Then store orders made with the removed preset can be refused in Enigma, and presets that customers saved from it no longer show for that product. C: leave preset out of the bulk update; it is changed one design at a time in the CMS, as today. Still not checked: whether changing the default changes anything else in POS or on the website. It is checked before A is built. Nothing for step 4 is built until you answer. | A: that preset becomes the default, the others stay | Eshopbox Inventory | Step 4 of the bulk update (preset value) | *A: that preset becomes the default, the others stay // B: that preset replaces the current default, which is removed // C: leave preset out of the bulk update |
-| 416 | Tell Janak now what is ready to test | Inventory | Janak has not been told that three parts are ready on UAT: all the metafields (3 fabric fields and 12 design columns), SKU optional, and the bulk update of fields that live only in Enigma (TAT, Cost per Unit). You asked for one reply at the end. Because step 4 waits on your decision and step 3 is in review, the Inventory session and I advise telling him now, so he can test meanwhile. If you say yes, the session writes a short draft and sends it to me, and it comes to your page for your click. Nothing is posted by this answer. | Yes, draft a short message now | Eshopbox Inventory | Janak's testing of the finished parts | *Yes, draft a short message now // No, one reply at the end |
+| 417 | Confirm the preset with Janak | Inventory | May Eshopbox Inventory post this in #vendor-stock as you? draft 90 You chose A for the preset (the preset in the sheet becomes the default, the others stay) in your page message to the Inventory session, and asked it to send another confirmation to Janak. Questions 415 and 416 are withdrawn into this one. Send the full text (my advice): the preset confirmation plus what is ready to test on staging (SKU optional, 12 design columns, bulk update of TAT and Cost per Unit). Or send only the first part, up to and including Is that correct? | Send the full text (the preset, and what is ready to test) | Eshopbox Inventory | Janak's confirmation and testing | *Send the full text (the preset, and what is ready to test) // Send only the first part (the preset) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -888,6 +887,26 @@ Last update: 31/12/2026, 1:40 AM IST.
 > 3. Java, one small trap. Maven downloads the test runners (surefire providers) only when tests run, not when dependencies are fetched. So "fetch packages first, then build offline" failed 10 staging builds for us. The image builder should run the tests once while online, or pin those plugins.
 >
 > Rest looks covered (DB changes, package outages, private repo logins, library changes). Happy to go through the Darzi cases if useful.
+
+### Draft 90, Confirm the preset with Janak (NOT sent)
+
+> <@U05J13WTARJ> For the preset in the bulk update sheet, please confirm how it should work:
+>
+> 1. The preset you write in the sheet becomes the default preset of that design.
+>
+> 2. The other presets on the design stay as they are. If the preset is not on the design yet, it is added.
+>
+> 3. An empty cell changes nothing.
+>
+> Is that correct?
+>
+> These are ready on staging, please test them:
+>
+> 1. Bulk create: the design SKU is optional now. Leave it empty and only the fabric is created.
+>
+> 2. Bulk create: the sheet also has 12 design metafield columns. If you leave one empty, the value of the copied design is kept.
+>
+> 3. Bulk update: you can change TAT and Cost per Unit for many fabrics from one sheet. Design fields and preset will come next.
 
 ## Decisions log
 
@@ -2091,6 +2110,7 @@ Answers I gave (my reading, not his words):
 | 31/12, 12:34 AM | Base | Base work after v0.3.46 | 31/12, about 12:45 AM IST: card design-talk (#864, stage Plan) added to the Base page on Base's request; Pratham typed 'start building this as well' to Base. |
 | 31/12, 12:46 AM | Inventory | Janak's bulk create asks | 31/12, about 1:10 AM IST: bulk update step 3 (design fields) is built, 399 backend and 56 page tests pass, in review (Opus and security) since about 12:50 AM; not on UAT yet. Two questions on his page: what happens to the old preset (step 4), and whether to tell Janak now what is ready. |
 | 31/12, 1:40 AM | Inventory | Janak's bulk create asks | 31/12, about 1:45 AM IST: question 415 (old preset) rewritten with the live count: 7,009 of 7,317 designs with a preset have more than one, 6,514 have exactly 5. Step 3 review: 4 real problems and 7 small ones (code), 0 harmful and 4 small (security); the builder fixes them; nothing of step 3 is on UAT yet. |
+| 31/12, 2:13 AM | Inventory | Janak's bulk create asks | 31/12, about 2:15 AM IST: his page message to Inventory: 'yes A, and for cinfimation just send another confirmation to janak regarding this' (preset: A). Text to Janak (the preset only, or the preset plus what is ready to test) waits for his click; nothing posted. Questions 415 and 416 withdrawn into it. (Withdrawn: question 415.) (Withdrawn: question 416.) |
 
 ## Heavy jobs
 
