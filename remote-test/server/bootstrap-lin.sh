@@ -1,0 +1,60 @@
+#!/bin/bash
+# EC2 user-data for a short-lived small Linux check machine (Ubuntu 24.04): /tmp on disk, Bun 1.3.6, no Java/Playwright. __JOB__, __IDLE_STOP__ and __PUBKEY__ are filled in by infra.py.
+set -eux
+export DEBIAN_FRONTEND=noninteractive
+echo iptables-persistent iptables-persistent/autosave_v4 boolean true | debconf-set-selections
+mkdir -p /opt/remote-test /srv/jobs /var/lib/remote-test
+echo '__JOB__' | base64 -d > /opt/remote-test/job.sh
+echo '__IDLE_STOP__' | base64 -d > /opt/remote-test/idle-stop.sh
+chmod 755 /opt/remote-test/*.sh
+touch /var/lib/remote-test/last-activity
+cat > /etc/systemd/system/remote-test-idle.service <<'U'
+[Unit]
+Description=remote-test idle stop
+[Service]
+Type=oneshot
+ExecStart=/opt/remote-test/idle-stop.sh
+
+U
+cat > /etc/systemd/system/remote-test-idle.timer <<'U'
+[Unit]
+Description=remote-test idle stop every 2 minutes
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=2min
+[Install]
+WantedBy=timers.target
+U
+cat > /etc/systemd/system/remote-test-clean.service <<'U'
+[Unit]
+Description=remote-test: remove job folders left by a stop
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'rm -rf /srv/jobs/* /srv/cache/homes/*'
+[Install]
+WantedBy=multi-user.target
+U
+systemctl daemon-reload
+systemctl enable remote-test-clean.service
+systemctl enable --now remote-test-idle.timer
+id runner || useradd -m -s /bin/bash runner
+chown runner:runner /srv/jobs /var/lib/remote-test; chmod 755 /srv/jobs
+chown runner:runner /var/lib/remote-test/last-activity
+install -d -m 755 /etc/ssh/authorized_keys
+echo '__PUBKEY__' > /etc/ssh/authorized_keys/runner; chmod 644 /etc/ssh/authorized_keys/runner
+printf 'PasswordAuthentication no\nPermitRootLogin no\nAllowUsers runner\nAuthorizedKeysFile /etc/ssh/authorized_keys/%%u\nAllowAgentForwarding no\nAllowTcpForwarding no\nX11Forwarding no\nClientAliveInterval 60\n' > /etc/ssh/sshd_config.d/remote-test.conf
+install -d -m 755 -o runner -g runner /srv/cache
+# Base's shadow harness denies network with `unshare -rn`; Ubuntu 24.04 blocks user namespaces by default.
+echo 'kernel.apparmor_restrict_unprivileged_userns=0' > /etc/sysctl.d/60-remote-test-userns.conf
+sysctl -p /etc/sysctl.d/60-remote-test-userns.conf || true
+# Jobs must not reach the instance metadata service (role credentials).
+iptables -C OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT 2>/dev/null || iptables -A OUTPUT -d 169.254.169.254 -m owner --uid-owner runner -j REJECT
+
+systemctl restart ssh || true
+apt-get update
+apt-get install -y git curl unzip jq python3 ca-certificates iptables-persistent bubblewrap socat
+netfilter-persistent save
+curl -fsSL https://deb.nodesource.com/setup_22.x | bash -
+apt-get install -y nodejs
+sudo -u runner -H bash -c 'curl -fsSL https://bun.sh/install | bash -s bun-v1.3.6'
+echo done > /var/lib/remote-test/bootstrap-done

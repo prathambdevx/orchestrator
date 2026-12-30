@@ -83,3 +83,9 @@ Skill `technical-deck`. Facts already measured: one Base test group = one bun pr
 - Rebuild: `RT_PROFILE=bsc-dev-admin RT_TYPE=<size> python3 infra/infra.py create` (needs boto3: `~/.local/share/remote-test/venv/bin/python`). `bootstrap.sh` now has `/tmp` 10G, the sampler and `ClientAliveInterval 60`; not yet run on a real server.
 - Job places are 6 in `job.sh`, sized for c7i.4xlarge. Set fewer for a smaller machine.
 - Base's v0.3.46 Linux checks: create nothing before Pratham's yes to question 376. Run them with `REMOTE_TEST_MODE_FILE=<file holding "server">` so the global switch stays `mac`. Delete the machine and disk right after.
+
+## Ready for Base's Linux check (create only after Pratham's yes to question 376 and Base's "built")
+1. `RT_PROFILE=bsc-dev-admin RT_TYPE=t3a.medium RT_DISK_GB=20 RT_BOOTSTRAP=bootstrap-lin.sh RT_CONFIG=~/.config/remote-test/lin46/config.json ~/.local/share/remote-test/venv/bin/python infra/infra.py create`
+2. Wait for `/var/lib/remote-test/bootstrap-done` (SSM).
+3. Send Base: mode file `~/.config/remote-test/lin46/mode`, config file `~/.config/remote-test/lin46/config.json` (absolute paths).
+4. On Base's "done" (pass or fail): terminate that instance (its disk goes with it) and check the volume is gone.

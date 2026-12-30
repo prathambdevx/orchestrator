@@ -22,7 +22,8 @@ NAME = "remote-test"
 TAGS = [{"Key": "Name", "Value": NAME}, {"Key": "purpose", "Value": "remote test runs - Pratham 25-12-2026"},
         {"Key": "Environment", "Value": "test"}, {"Key": "Department", "Value": "companyOS"}, {"Key": "CreatedBy", "Value": "pratham"}]  # org policy needs the last three
 HERE = os.path.dirname(os.path.abspath(__file__))
-CONFIG = os.path.expanduser("~/.config/remote-test/config.json")
+CONFIG = os.path.expanduser(os.environ.get("RT_CONFIG", "~/.config/remote-test/config.json"))
+BOOTSTRAP = os.environ.get("RT_BOOTSTRAP", "bootstrap.sh")
 
 s = boto3.Session(profile_name=PROFILE, region_name=REGION)
 ec2, iam, s3, ssm = s.client("ec2"), s.client("iam"), s.client("s3"), s.client("ssm")
@@ -94,7 +95,7 @@ def role():
 def user_data():
     b = lambda p: base64.b64encode(open(os.path.join(HERE, "..", "server", p), "rb").read()).decode()
     pub = open(KEY + ".pub").read().strip()
-    return (open(os.path.join(HERE, "..", "server", "bootstrap.sh")).read()
+    return (open(os.path.join(HERE, "..", "server", BOOTSTRAP)).read()
             .replace("__JOB__", b("job.sh")).replace("__IDLE_STOP__", b("idle-stop.sh")).replace("__SAMPLE__", b("sample.sh")).replace("__PUBKEY__", pub))
 
 
