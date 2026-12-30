@@ -29,6 +29,7 @@ The live SendMessage name changes when a session restarts. Look it up each time 
 | **Base Reviews** | `a1bc6dbf-a7a6-4732-b886-a1962f1a6b0d` | `companyos-base-6c` | `~/Desktop/Repos/companyOS-base` | temporary helper for Base (29/12): runs review agents only; reports to Base, only Base merges |
 | **Darzi Learn Words** | `630d06c0-08d0-4a5b-a7cd-d61e11ff149f` | `td-learn-words-39` | `~/Desktop/Repos/td-learn-words` | temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges |
 | **Darzi Last Look** | `dda33a7f-cf9f-482f-aa61-78fd45a86a92` | `td-last-look-c8` | `~/Desktop/Repos/td-last-look` | temporary helper for Darzi (29/12): one build each; reports to Darzi, only Darzi merges |
+| **Shopify Theme Test** | `b14baa8f-f430-4d3d-9ebd-1151d84d8fac` | `shopify-theme-test-be` | `~/Desktop/Repos/shopify-theme-test` | temporary helper for Base (30/12): tests if a Shopify theme can be changed, uploaded unpublished and previewed on a test store of Pratham's; reports to Base and the Orchestrator |
 
 Other sessions that you do **not** manage: "Passport" (`desktop-0a`) and "Enigma Migration" (Pratham took it off on 24/12). Don't route work to them unless Pratham names them.
 
