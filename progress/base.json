@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 7:45 PM IST",
+ "updated": "30/12, 8:13 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2757,21 +2757,24 @@
    "branch": "fix/closed-hold-post",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Builder started; the fault is shown in the simulator",
-   "stageNote": "Builder started; the fault is shown in the simulator",
+   "stage": "Review",
+   "state": "review",
+   "note": "Reviewer checks that a post never says Fixed while the store waits, and never stays open for good",
+   "stageNote": "Reviewer checks that a post never says Fixed while the store waits, and never stays open for good",
    "issues": [
     {
      "n": 854,
      "t": "A post for the developers stays open until the store has its answer",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "1"
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
