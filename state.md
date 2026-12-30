@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 12:19 PM IST.
+Last update: 30/12/2026, 12:34 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1750,6 +1750,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:05 PM | Base | Eume database alarms (PR 11, AWS rights) | TWT policy twt-infra-read: both yeses are in (374 at 12:04 PM IST and 377 at about 12:05 PM, 30/12, page clicks landed in Agents - Client). Agents - Client applies it now and reports the read-back of all 26 rights. |
 | 30/12, 12:05 PM | Base | Eume database alarms (PR 11, AWS rights) | TWT policy done at 12:05 PM IST, 30/12 (Agents - Client): read back equal to the approved text, 26 of 26 rights allowed in the AWS simulator. Undo file: Desktop/Docs/aws-undo/twt-infra-read-before-2026-12-30.json. Not tested yet: the alarms themselves; they need v0.3.46 on TWT's server. |
 | 30/12, 12:19 PM | Base | Release v0.3.46 | v0.3.46 is public since 12:18 PM IST, 30/12 (release commit bbb95bc1b on 810bbf7b4). Linux checks passed at 12:16 PM (sandbox, real shell, finished program 7 of 7, folder-lock test); the temporary machine was deleted at 12:17 PM, checked on AWS. Next: Eume, about 30 minutes of watching, then all clients. |
+| 30/12, 12:34 PM | Base | Release v0.3.46 | Roll-out to all clients started 12:34 PM IST, 30/12, on his words 'no just rleaes by 12 34' (my chat 12:29 PM). Eume healthy before it (10 runs ok, no alert). Panel touched Comet, Mokobara and TWT (from 0.3.45) and Sensory (from 0.3.43); Darzi skipped, it is locked. Base reports when each runs 0.3.46. |
 
 ## Heavy jobs
 
