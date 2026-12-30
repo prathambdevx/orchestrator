@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 12:50 PM IST.
+Last update: 30/12/2026, 12:52 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -71,6 +71,7 @@ Last update: 30/12/2026, 12:50 PM IST.
 | 376 | Release v0.3.46 | Base | Urgent: may Base release v0.3.46 (commit 810bbf7b4)? The Linux checks are still open. You had the test server deleted on 30/12, so after your yes Base sets up a small temporary Linux machine in the BSC dev AWS account (a few cents an hour, only while the checks run), runs the checks, and deletes it again with its disk. They also test that one agent run cannot lock the temporary folder of the others, which was never tested on Linux. Only if they pass: it makes the release public, updates Eume, watches it for about 30 minutes, then rolls out to all clients. If a check fails or Eume does not look healthy, it stops and tells you. WHAT CLIENTS GET: (1) One thread is one conversation: approval news stays under its card, and PR news stays under the yes. (2) Ask for a pull request and you get that one, never a new build. (3) The agent tries an approved plan again by itself when a system was away. (4) Only a real server incident tags the whole channel. (5) The agent learns by itself without proposals, and says Live or Done only with proof. TESTS: 28,498 passed and 432 failed in the full run on the Mac, in 68 files. Run alone, 62 of those files pass. 3 had real faults, now fixed; only their tests ran again, not the whole suite. 3 fail only on this Mac, and also on an older commit of this release. NOT CHECKED YET: the finished program on Linux, the new threads in a real Slack, the update of a real client server, and how many extra small model runs TWT gets. TIME: after it is public, Eume takes about 25 minutes and all clients about 1 hour after Eume. TO KNOW: Sensory is on v0.3.43 and has no admins in its settings. | Yes, after the Linux checks pass | Base | The release to all clients | *Yes, after the Linux checks pass // Not now |
 | 377 | TWT AWS, second yes | Base | Second and last yes: this changes TWT's production AWS account. Agents - Client updates one policy, twt-infra-read, on TWT's server role twt-ec2. Before: 20 read rights. After: 26. Nothing is removed, and no right can write. Added: cloudwatch:GetMetricData, ecs:ListClusters, ecs:ListServices, ecs:DescribeServices, ecs:ListTasks, ecs:DescribeTasks. (The server already has ecs:DescribeServices from another policy, so 5 are new for it.) The rights cover TWT's whole AWS account, which only TWT uses. ecs:DescribeTasks can also return settings that were given to a task at its start; companyOS does not ask for or keep those. Undo: the old policy is kept and can be put back with one command. Do it now? | Yes, change it on production | Agents - Client | TWT CPU and worker alarms | *Yes, change it on production // No |
 | 379 | Mokobara AWS login | Base | Urgent: Mokobara cannot get v0.3.46, and we need a login to its AWS account to read why. The update failed twice at the start check and went back to v0.3.45 by itself; it works there. The reason is only in a file on Mokobara's server, and this Mac has no login for that account (248108944482). Rachit Shah owns Mokobara. May Agents - Client ask Rachit in #mokobara-devs for a read-only login, or ask him to read one file for us? Issue #840. | Yes, ask Rachit | Agents - Client | v0.3.46 at Mokobara | *Yes, ask Rachit // Not now |
+| 380 | Eshopbox STO reply | Eshopbox | May Eshopbox send this reply-all in the STO thread (Cc Shivani, Mayur, Mittal), as you? Manabendra Paul answered at 12:33 PM that the URL length limit is fixed on QA. Eshopbox retested at 12:51 PM: it works. Nothing is sent before your yes. draft 75 | Yes, send it | Eshopbox | Outward STO test | *Yes, send it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -611,6 +612,29 @@ Last update: 30/12/2026, 12:50 PM IST.
 > Please use this file and not `infra-read-policy.json`. That one can read the logs of every client in the account.
 >
 > (second message, same thread) https://github.com/devx-commerce/companyOS-eume-brain/pull/11
+
+### Draft 75, Eshopbox STO reply (NOT sent)
+
+> Hi Manabendra,
+>
+> Thank you for the fix. We retested on QA (qa-11470) today.
+>
+> 1. B2B order creation (filePath length): working. createB2BOrder accepted a pre-signed S3 URL of 1,636 characters, and also 2,048 characters.
+>
+> To finish our QA testing, we need your help with these:
+>
+> 2. CSV columns for the B2B order: our file has the headers "B2B order ID, From location, To location, Product ID, Quantity, Expected RTS". Could you please confirm that the header text and order match your template? We will start our outward STO test after this.
+>
+> 3. Assisted GRN test (inward): we can send you a QA consignment number now. Could your team complete its GRN on QA, with one line marked short and one line rejected?
+>
+> 4. Assisted packing test (outward): we will send a confirmed B2B order id after our first outward STO. Could your team pack and dispatch it on QA?
+>
+> 5. Callbacks: for both tests, please share the full callback bodies for "consignment completed" and "b2b_order packed".
+>
+> 6. B2B shipped and delivered events: if these are available on QA, please share the event names.
+>
+> Regards,
+> Pratham
 
 ## Decisions log
 
@@ -1755,6 +1779,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 12:40 PM | Base | Release v0.3.46 | 12:39 PM IST: Mokobara update failed (boot health check), went back to v0.3.45 by itself, healthy. Comet runs 0.3.46 since 12:39 PM. Sensory and TWT still updating. One Retry for Mokobara waits for his yes (question on the page). New Base session waits until the roll-out ends. |
 | 30/12, 12:43 PM | Base | Release v0.3.46 | 12:42 PM IST: his words 'yes retry' typed in Base's window; one Retry for Mokobara started (question 378 taken off the page). Comet, Sensory and TWT run 0.3.46; their last start checks still ran at 12:42 PM. New Base session waits until the roll-out ends. (Withdrawn: question 378.) |
 | 30/12, 12:50 PM | Base | New Base session | 12:50 PM IST, 30/12: Base now runs in a new session in the companyOS-base folder (companyos-base-64, Opus). The old session is renamed Base - old, out of the team, kept in the session manager. The new Base read the handoff and starts: merge #815, #838, #832. |
+| 30/12, 12:52 PM | Eshopbox | Eshopbox PO and STO | 30/12, 12:33 PM IST: Manabendra Paul (Eshopbox) answered only the URL length point: fixed on QA. Retest 12:51 PM: createB2BOrder 200 for 257, 2,048 and a real 1,636 character S3 link; not tested: Eshopbox reading the CSV. The GRN test, packing test, callback bodies and B2B event names are unanswered. Draft reply waits for his yes. |
 
 ## Heavy jobs
 
