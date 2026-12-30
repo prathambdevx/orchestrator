@@ -2621,8 +2621,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Builder at work since 1:00 PM",
-   "stageNote": "Builder at work since 1:00 PM",
+   "note": "Code and guides written; checks wait for a quiet Mac",
+   "stageNote": "Code and guides written; checks wait for a quiet Mac",
    "issues": [
     {
      "n": 829,
@@ -2632,7 +2632,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "step": 1,
+   "step": 3,
    "stepState": "building"
   },
   {
