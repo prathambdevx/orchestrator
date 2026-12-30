@@ -237,8 +237,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The builder lets a plan hold a GET call that changes something, always as a write.",
-   "stageNote": "The builder lets a plan hold a GET call that changes something, always as a write.",
+   "note": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
+   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: compare old and new behaviour.",
    "issues": [
     {
      "n": 856,
