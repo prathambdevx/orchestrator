@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 2:57 AM IST",
+ "updated": "31/12, 3:25 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
@@ -289,22 +289,22 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Review loop: last tests, then the board drawer. The planner starts after it. The time is for both parts and needs #832 in main. Estimate.",
+   "stage": "Review",
+   "stageNote": "Review loop is built; the code review runs. The planner starts when a building place is free. Needs #832 in main. Estimate.",
    "issues": [
     {
      "n": 859,
      "t": "PR flow: Opus plans, plan review, a plan waits for a yes",
-     "s": "building"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "building",
-   "note": "Review loop: last tests, then the board drawer. The planner starts after it. The time is for both parts and needs #832 in main. Estimate.",
-   "step": 3,
-   "stepState": "building",
-   "etaAt": "2026-12-31T12:30:00+05:30"
+   "state": "review",
+   "note": "Review loop is built; the code review runs. The planner starts when a building place is free. Needs #832 in main. Estimate.",
+   "step": 5,
+   "stepState": "review",
+   "etaAt": "2026-12-31T14:00:00+05:30"
   },
   {
    "id": "prflow-docs",
