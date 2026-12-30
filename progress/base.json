@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 12:45 AM IST",
- "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). Cards below are for the next release",
+ "updated": "31/12, 12:46 AM IST",
+ "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840, waits for AWS access). TWT has Pulse on. The cards below are for the next release",
  "stages": [
   "Plan",
   "Build",

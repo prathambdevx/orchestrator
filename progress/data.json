@@ -1,8 +1,8 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "30/12, 2:04 AM IST",
- "release": "Seven releases are live; the last one at 1:37 AM, 30/12. No new features: next is the move to Base's code, which starts the day after Base's 0.3.46 is out.",
+ "updated": "31/12, 12:46 AM IST",
+ "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are in build or review. Darzi is frozen for new features except wrong data, untrue words to a store, a leak or a stop. The move to Base's code is planned, not started.",
  "stages": [
   "Plan",
   "Build",
@@ -1600,8 +1600,8 @@
    "active": false,
    "state": "idle",
    "stage": "Plan",
-   "note": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
-   "stageNote": "Plan agreed with Base; step 1 starts after Base release 0.3.46",
+   "note": "Plan written 30/12 (Darzi on top of Base v0.3.46). Nothing built yet. Pulse stays off for Darzi, on Pratham's word",
+   "stageNote": "Plan written 30/12 (Darzi on top of Base v0.3.46). Nothing built yet. Pulse stays off for Darzi, on Pratham's word",
    "issues": [
     {
      "n": "•",
@@ -1690,9 +1690,209 @@
    "step": 1,
    "stepState": "merged",
    "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "dev-request-ticket",
+   "name": "A request in a developers channel does what a ticket can",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
+   "stageNote": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A request in a developers channel does what a ticket can",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "screenshot-link",
+   "name": "A Google link copied from a screenshot opens even if a letter was misread",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:44 PM, 30/12 (e864c0ca)",
+   "stageNote": "Live since 12:44 PM, 30/12 (e864c0ca)",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A Google link copied from a screenshot opens even if a letter was misread",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "order-properties",
+   "name": "The order lookup shows each item's properties (for example ship to store)",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
+   "stageNote": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The order lookup shows each item's properties (for example ship to store)",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "approval-link-thread",
+   "name": "The approval link stays in the asker's thread, with no extra wait post",
+   "branch": "feat/approval-link-thread",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
+   "stageNote": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The approval link stays in the asker's thread, with no extra wait post",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "show-reply",
+   "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
+   "branch": "feat/show-the-reply",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Built and fix round done. Next: a fresh sign-off. Not pushed yet",
+   "stageNote": "Built and fix round done. Next: a fresh sign-off. Not pushed yet",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
+     "s": "review",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "review",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "news-in-thread",
+   "name": "All fix and approval news stays in the thread (port of Base #825 to #827)",
+   "branch": "feat/news-in-thread",
+   "active": true,
+   "state": "review",
+   "stage": "Review",
+   "note": "Review fixes done, main merged in. Next: a fresh sign-off. Not pushed yet",
+   "stageNote": "Review fixes done, main merged in. Next: a fresh sign-off. Not pushed yet",
+   "issues": [
+    {
+     "n": "•",
+     "t": "All fix and approval news stays in the thread (port of Base #825 to #827)",
+     "s": "review",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "review",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "closed-card-chat",
+   "name": "A finished card is not reopened by chat between developers",
+   "branch": "fix/closed-card-chat",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "A builder is running. A tagged new requirement still reopens the ticket",
+   "stageNote": "A builder is running. A tagged new requirement still reopens the ticket",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A finished card is not reopened by chat between developers",
+     "s": "building",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "building",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "not-fixed-yet",
+   "name": "A developers post says Fixed only when that fault is really over",
+   "branch": "fix/not-fixed-yet",
+   "active": true,
+   "state": "building",
+   "stage": "Build",
+   "note": "A builder is running. Found on two real tickets on 30/12",
+   "stageNote": "A builder is running. Found on two real tickets on 30/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A developers post says Fixed only when that fault is really over",
+     "s": "building",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "building",
+   "round": ""
   }
  ],
  "later": [],
  "notPicked": [],
- "eta": "Nothing is being built. The move to Base starts the day after 0.3.46"
+ "eta": "No release time yet: each fix needs a clean sign-off first"
 }
