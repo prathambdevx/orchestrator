@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 1:16 PM IST.
+Last update: 30/12/2026, 1:19 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -74,6 +74,7 @@ Last update: 30/12/2026, 1:16 PM IST.
 | 382 | Send reply to Eshopbox | Eshopbox | Send this reply to Eshopbox? It is a reply-all in the STO thread to Manabendra Paul, Cc Shivani, Mayur and Mittal, as you. It is also in the Eshopbox window; whichever yes comes first counts, and it goes out once. The outward STO test is not urgent beyond the agreed order. draft 77 | Yes, send it | Eshopbox | Eshopbox QA tests (GRN, packing) | *Yes, send it // Not now |
 | 383 | Build auto-convert of settings (#842) | Base | May Base build #842: the automatic update also puts the client's settings files into the new shape? A day after a good update, the client's own server converts copies of the files with the same converters /update uses (code, not an AI run), proves that no meaning changed, and puts them in the same update PR. Entries that need a choice stay as they are, and an admin gets one question. Never changed: the live settings file, secrets, names, ids, channels, hours. If the server does not start after the merge, it puts the old files back. Base builds it after the four items that run now. This is a yes to build, not to release. Design with Before and After diagrams: https://github.com/devx-commerce/companyOS-base/issues/842 | Yes, build it after the four items | Base | Settings files in new shape at all clients | *Yes, build it after the four items // Not now |
 | 384 | Auto-merge of the update PR | Base | May the update PR merge by itself when no meaning changed in the settings files? On 28/12 you allowed this only for PRs that touch our own files. Base recommends: a person merges the first one at each client, and after that it merges by itself. A change of meaning never merges by itself. | A person merges the first one at each client, then by itself | Base | No manual step for settings updates | *A person merges the first one at each client, then by itself // A person always merges // By itself from the start |
+| 385 | Send reply to Eshopbox (new) | Eshopbox | Send this new reply to Eshopbox? It replaces the first draft (question 382). Reply-all in the STO thread to Manabendra Paul, Cc Shivani, Mayur and Mittal, as you. New: the section Still open from earlier (points 7 to 10), each checked against the mails, their public docs and our tests. Also in the Eshopbox window; whichever yes comes first counts, and it goes out once. draft 78 | Yes, send it | Eshopbox | Eshopbox QA tests (GRN, packing) | *Yes, send it // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -674,6 +675,41 @@ Last update: 30/12/2026, 1:16 PM IST.
 > 7. B2B shipped and delivered events: if these are available on QA, please share the event names.
 >
 > 8. Box-wise quantity: the consignment API takes only the number of boxes and one document. Is a packing list at document_url enough for your team to receive box by box, or do you need the quantity per box in another way?
+>
+> Regards,
+> Pratham
+
+### Draft 78, Send reply to Eshopbox (new) (NOT sent)
+
+> Hi Manabendra,
+>
+> Thank you for the fix. We retested on QA (qa-11470) today.
+>
+> 1. B2B order creation (filePath length): working. createB2BOrder accepted a pre-signed S3 URL of 1,636 characters. Confirm, schedule and cancel also work.
+>
+> 2. Consignment document link (document_url): working. The link is saved on the consignment when we schedule it.
+>
+> We need your help with these to finish QA testing:
+>
+> 3. B2B stock: every B2B order we created today shows fulfillableQty 0. Order B2B/26-27/145909 (Eshop_XMUM2) needs 2 of BOM-SHI-RE-7900-WHITE-36, and inventoryListing shows 20 sellable there. Order B2B/26-27/590924 (warehouse 4641) also shows 0 for BOM-SHI-RE-6510-WHITE-36, with 9,824 sellable. Could you please check why?
+>
+> 4. GRN test (inward): consignment CON/26-27/925941 is scheduled on QA, with 3 units each of 2 SKUs. Could your team complete its GRN? Please receive only 2 units of BOM-SHI-RE-7900-WHITE-36 (1 short), and reject 1 unit of BOM-SHI-RE-7901-WHITE-38.
+>
+> 5. Packing test (outward): once point 3 is solved, could your team pack and dispatch B2B/26-27/145909 on QA? It is already confirmed.
+>
+> 6. Box-wise quantity: the consignment API takes only the number of boxes and one document. Is a packing list at document_url enough for your team to receive box by box, or do you need the quantity per box in another way?
+>
+> Still open from earlier:
+>
+> 7. Saving the invoice and e-way bill PDFs: we asked on Dec 24, and Shivani replied on Dec 25 that it is under review. Has this been decided? Until then we have to keep every link open during fulfilment.
+>
+> 8. B2B shipped and delivered events: we asked on Dec 24, 25 and 28. Your webhook docs list only created, confirmed, cancelled and picking. When will these two be available?
+>
+> 9. Callback bodies: we asked on Dec 28 for the full bodies of "consignment completed" and of the B2B event sent when packing is done. The two tests above are a good time to capture them.
+>
+> 10. B2B order status list: we asked for the full list on Dec 8. So far we have seen DRAFT, CREATED, CONFIRMED, SCHEDULED, CANCELLED and FAILED. Which other statuses can an order have after packing and dispatch?
+>
+> Could you please share a date for points 7 to 10?
 >
 > Regards,
 > Pratham
@@ -1828,6 +1864,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:13 PM | Darzi | Darzi releases of 30/12 | Three releases live, healthy, 0 errors at 1:12 PM IST (Darzi's report): 12:28 PM f00e351b (a request in a dev channel does what a ticket can; screenshots read at full size); 12:44 PM e864c0ca (a Google link copied from a screenshot opens even with one look-alike letter misread); 1:11 PM 1daddad4 (the Shopify order lookup shows each item's properties, e.g. pos_ship_to_type, checked live on three orders). |
 | 30/12, 1:15 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:25 PM IST: new reply draft to Eshopbox (retest results, B2B stock shows 0, assisted GRN and packing tests, callbacks). Waits for his yes; nothing sent. |
 | 30/12, 1:16 PM | Base | Auto updater converts settings files (#842) | 30/12, about 1:30 PM IST: on his words (auto updater must also change the files into the new shape) Base wrote the design as issue #842 (enhancement, high). Nothing built. Two questions wait for him. Known gap: today's proof does not compare shared and scope of the aws entry; closing it is slice 1. |
+| 30/12, 1:19 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 1:45 PM IST: revised reply draft with the section Still open from earlier (invoice PDFs, B2B events, callback bodies, status list), on his words in answer 382. Waits for his yes; nothing sent. |
 
 ## Heavy jobs
 
