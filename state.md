@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:06 PM IST.
+Last update: 30/12/2026, 5:07 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1944,6 +1944,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:04 PM | Inventory | Janak's bulk create asks | 30/12, about 5:05 PM IST: yes to question 391 (start the UAT build); revised draft reply with his rule (bulk update only updates existing metafields) waits for his yes; nothing posted. |
 | 30/12, 5:05 PM | Inventory | Janak's bulk create asks | 30/12, about 5:12 PM IST: draft reply in my wording (my understanding); question 393 withdrawn because its draft still said our understanding. Waits for his yes; nothing posted. (Withdrawn: question 393.) |
 | 30/12, 5:06 PM | Inventory | Janak's bulk create asks | 30/12, about 5:20 PM IST: draft reply changed on his answer to 394 (point 2 now says updated in both Enigma and Shopify); waits for his yes; nothing posted. |
+| 30/12, 5:07 PM | Inventory | Janak's bulk create asks | Reply posted in #vendor-stock at 5:07 PM IST, 30/12, after his yes to 395 (read back by me: channel post by his account, says both Enigma and Shopify, no our understanding). UAT build of 3 fields and SKU optional runs. Waits for Janak's answer (fields, fabrics or designs, sample Excel). |
 
 ## Heavy jobs
 
