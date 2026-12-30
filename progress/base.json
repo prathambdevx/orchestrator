@@ -2708,8 +2708,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "The review is clean. The fresh sign-off starts when an agent place is free.",
-   "stageNote": "The review is clean. The fresh sign-off starts when an agent place is free.",
+   "note": "The fresh sign-off runs.",
+   "stageNote": "The fresh sign-off runs.",
    "issues": [
     {
      "n": 842,
