@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 7:33 PM IST.
+Last update: 30/12/2026, 8:26 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -2040,6 +2040,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 6:42 PM | Inventory | Janak's bulk create asks | 30/12, about 6:45 PM IST: yes to 399 (build all four steps of Bulk Update on UAT), found in the Inventory window. Answer to 400: no correction message to Janak; Fabric CPM is stated, not asked. New one-line draft waits for his yes; nothing posted. |
 | 30/12, 7:17 PM | Inventory | Janak's bulk create asks | 30/12, about 7:50 PM IST: points 1 (all metafields, 12 design columns) and 3 (SKU optional) are live on UAT and tested through the real CMS page (Inventory session's report). Draft message to Janak waits for his yes; bulk update in build. |
 | 30/12, 7:33 PM | Inventory | Janak's bulk create asks | 30/12, about 7:30 PM IST: question 402 taken off the page. One reply to Janak at the end, after all four bulk update steps are tested on UAT (his words: reply once all the changes and things Janak said are done and tested). Bulk update: step 1 in build, steps 2 to 4 not started. Step 4 (preset value) needs a decision from him; the question follows. (Withdrawn: question 402.) |
+| 30/12, 8:26 PM | Base | Base work after v0.3.46 | 30/12, about 8:30 PM IST: #829 (narrow AWS log access in a shared account) merged into Base main (f78d8564f), not released, not tested in a real AWS account. Running: fixes for #838, #832, #824 part 1 and #842 part 1; reviews for #844 (code and security), #854 and #852. Nothing needs Pratham from these now. |
 
 ## Heavy jobs
 
