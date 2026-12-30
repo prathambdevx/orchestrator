@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 4:12 PM IST",
+ "updated": "30/12, 4:21 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2598,21 +2598,21 @@
    "branch": "fix/push-check-keys",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Last test groups wait in the queue",
-   "stageNote": "Last test groups wait in the queue",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built and tested; a code review and a security review run",
+   "stageNote": "Built and tested; a code review and a security review run",
    "issues": [
     {
      "n": 832,
      "t": "No push with a GitHub, Stripe, Google or npm key",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
    "confidence": [],
-   "step": 4,
-   "stepState": "building"
+   "step": 5,
+   "stepState": "review"
   },
   {
    "id": "shared-aws",
