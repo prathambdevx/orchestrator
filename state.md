@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 5:16 PM IST.
+Last update: 30/12/2026, 5:18 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -1276,6 +1276,7 @@ Pratham's words. "Checked" = I read them in his own message in the Eshopbox tran
 | 30/12, 12:05 PM | Release v0.3.46 (commit 810bbf7b4) after the Linux checks pass | "I choose: Yes, after the Linux checks pass" | Page answer to question 376, 30/12 12:04:28 PM IST, session Base |
 | 30/12, 12:05 PM | TWT policy twt-infra-read: 20 to 26 read-only rights | "I choose: Yes, change it on production" | Page answer to question 377, 30/12 about 12:05 PM IST, session Agents - Client (after 374) |
 | 30/12, 1:20 PM | The update PR with settings files merges by itself when all checks are good | "update PR which also update json file should auto merge if eveythign looks good, basically goal is to make thigns automatic for client so they dont hav to maintian cloient rpeo much" | Page answer to question 384, 30/12 about 1:50 PM IST, session Base. Base's rule stays: a change of meaning never merges by itself, it asks an admin. |
+| 30/12, 5:18 PM | Order drawer wording stays as it is | "no neeed current lines already look short" | Page answer to question 397, 30/12 about 5:20 PM IST, session Eshopbox |
 
 Answers I gave (my reading, not his words):
 
@@ -1975,6 +1976,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 5:06 PM | Inventory | Janak's bulk create asks | 30/12, about 5:20 PM IST: draft reply changed on his answer to 394 (point 2 now says updated in both Enigma and Shopify); waits for his yes; nothing posted. |
 | 30/12, 5:07 PM | Inventory | Janak's bulk create asks | Reply posted in #vendor-stock at 5:07 PM IST, 30/12, after his yes to 395 (read back by me: channel post by his account, says both Enigma and Shopify, no our understanding). UAT build of 3 fields and SKU optional runs. Waits for Janak's answer (fields, fabrics or designs, sample Excel). |
 | 30/12, 5:16 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:30 PM IST: two questions on his page. Mail about missing B2B order events (draft; nothing sent) and shorter wording for 42 drawer texts. Found a bug of ours on UAT: later consignment events were dropped as repeats; fix on branch fix/eshopbox-transfer-event-id, one line and 2 tests, goes to UAT only after a clean suite and review. |
+| 30/12, 5:18 PM | Eshopbox | Eshopbox PO and STO | 30/12, about 5:20 PM IST: question 397 answered no: the order drawer lines stay as they are ('no neeed current lines already look short'). Nothing built. Mail about the missing B2B events: yes to 396, Eshopbox session sends and reads it back. |
 
 ## Heavy jobs
 
