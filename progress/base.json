@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 12:19 PM IST",
+ "updated": "30/12, 1:00 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2562,6 +2562,96 @@
    "step": 1,
    "stepState": "signoff",
    "round": "1"
+  },
+  {
+   "id": "dev-request",
+   "badge": "838",
+   "name": "A request for work in the developers' channel becomes a ticket",
+   "title": "A request for work in the developers' channel becomes a ticket (#838)",
+   "branch": "fix/dev-request-ticket",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Builder at work since 1:00 PM",
+   "stageNote": "Builder at work since 1:00 PM",
+   "issues": [
+    {
+     "n": 838,
+     "t": "A request for work in the developers' channel becomes a ticket",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "push-keys",
+   "badge": "832",
+   "name": "No push with a GitHub, Stripe, Google or npm key",
+   "title": "No push with a GitHub, Stripe, Google or npm key (#832)",
+   "branch": "fix/push-check-keys",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building",
+   "stageNote": "building",
+   "issues": [
+    {
+     "n": 832,
+     "t": "No push with a GitHub, Stripe, Google or npm key",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
+  },
+  {
+   "id": "shared-aws",
+   "badge": "829",
+   "name": "In a shared AWS account a client's server reads only its own logs",
+   "title": "In a shared AWS account a client's server reads only its own logs (#829)",
+   "branch": "fix/shared-aws-policy",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building",
+   "stageNote": "building",
+   "issues": [
+    {
+     "n": 829,
+     "t": "In a shared AWS account a client's server reads only its own logs",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
+  },
+  {
+   "id": "work-diary-1a",
+   "badge": "824",
+   "name": "Work diary, slice 1a: missing steps and the guard test",
+   "title": "Work diary, slice 1a: missing steps and the guard test (#824)",
+   "branch": "feat/work-diary-1a",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "building",
+   "stageNote": "building",
+   "issues": [
+    {
+     "n": 824,
+     "t": "Work diary, slice 1a: missing steps and the guard test",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": []
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
