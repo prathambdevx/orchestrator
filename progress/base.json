@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 12:05 PM IST",
- "release": "v0.3.45 is out. v0.3.46: all planned parts are in main. The full test on the Mac has ended. You said yes at 12:04 PM. Base runs the Linux checks first, then makes it public, then Eume, then all clients",
+ "updated": "30/12, 12:19 PM IST",
+ "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
   "Build",
