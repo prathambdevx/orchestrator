@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 9:49 PM IST",
+ "updated": "30/12, 9:51 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2600,8 +2600,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Fix round 2 is done. The same two reviewers check only the fixes.",
-   "stageNote": "Fix round 2 is done. The same two reviewers check only the fixes.",
+   "note": "The security check is clean. The code reviewer still checks the fixes.",
+   "stageNote": "The security check is clean. The code reviewer still checks the fixes.",
    "issues": [
     {
      "n": 832,
