@@ -2600,8 +2600,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Last groups of tests run",
-   "stageNote": "Last groups of tests run",
+   "note": "Last test files run",
+   "stageNote": "Last test files run",
    "issues": [
     {
      "n": 832,
