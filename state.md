@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 3:35 PM IST.
+Last update: 30/12/2026, 4:20 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -78,6 +78,7 @@ Last update: 30/12/2026, 3:35 PM IST.
 | 386 | Consignments page on UAT | Eshopbox | Does the consignments page look right on UAT? Open https://uat-cms.bombayshirts.com/transfers/eshopbox-consignments (your work Chrome profile was already signed in). Try: click the icon at the left of a row for the journey, and a row for its details; try Filter and Export to CSV; then on https://uat-cms.bombayshirts.com/design-pos/edit/85139 use More Action, Create consignment (Eshopbox), and choose a file by hand. Saving there is fine: it goes only to Eshopbox's QA. This is your try, not a yes for production. | Yes, it looks right | Eshopbox | Production release of the page | *Yes, it looks right // No, something is wrong |
 | 387 | Draft follow-up: STO events | Eshopbox | May the Eshopbox session draft a follow-up to Eshopbox, because their STO order events do not reach us? Of all the PO and STO events registered on QA today, only one kind has arrived (consignment created). The draft comes to you first; nothing is sent before your yes. | Yes, draft it | Eshopbox | Status of STO orders by Eshopbox events | *Yes, draft it // Not now |
 | 388 | Shorten 42 long texts in order drawer | Eshopbox | May the Eshopbox session shorten the 42 long texts in the live order drawer? It is a separate small change. It shows you the old and the new wording first, and nothing goes live before your yes. | Yes, show me the wording | Eshopbox | Order drawer wording | *Yes, show me the wording // Not now |
+| 389 | Publish 0.3.46 on npm | Base | Please publish the installer devx-companyos 0.3.46 on npm with your security key. npm still has 0.3.45 (checked 4:20 PM IST). Until 0.3.46 is there, no client server can prepare the update PR of its repo; the first is due about 12:45 PM tomorrow. Nothing breaks: each server waits and tries again every hour; the PR only comes later. Click yes when you are at the computer and have your key. Base then starts the publish and tells you when to enter the key. | Yes, I am at the computer | Base | Update PRs to client repos | *Yes, I am at the computer // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -1873,6 +1874,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 1:21 PM | Eshopbox | Eshopbox PO and STO | Reply sent once at 1:21 PM IST, 30/12, after his yes to 385 (read back, same text): reply-all in the STO thread to Manabendra Paul, Cc Shivani, Mayur, Mittal; 10 points incl. the section Still open from earlier. Waits for their answer. Run (1) purchase-order-module verify started 1:19 PM. |
 | 30/12, 1:52 PM | Darzi | Ship-to-store data fix (179 items) | 30/12, 1:44 PM IST: Darzi's ticket 1798616515.686509 (#pos-darzi-devs, asked by Jinang) set 179 items in 76 orders from ship to customer to ship to store in Enigma's live data. Approved on the board; read back: all 179 right (Darzi's report). A data change, no code. This corrects the old orders that were saved as customer with the store's address (Bug #74). |
 | 30/12, 3:35 PM | Eshopbox | Eshopbox consignments page on UAT | 30/12, 3:29 PM IST: consignments page, document upload and journey drawer live on UAT (staging only; config #102, production-module #2861, gateway #69, purchase-order-module #261, bsc-admin #3936). Checked with a real run: Eshopbox QA received the packing list link and it opens; a changed link is refused. Production is not asked yet: it needs a load balancer rule, a log setting and the prod settings. |
+| 30/12, 4:20 PM | Base | Publish 0.3.46 on npm | npm has 0.3.45 (checked 4:20 PM IST, 30/12). The publish needs his security key; first update PR is due about 12:45 PM on 31/12. |
 
 ## Heavy jobs
 
