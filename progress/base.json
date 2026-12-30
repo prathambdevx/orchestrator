@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 8:13 PM IST",
+ "updated": "30/12, 8:20 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2707,14 +2707,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Reviewer checks it and runs it on copies of six real client settings",
-   "stageNote": "Reviewer checks it and runs it on copies of six real client settings",
+   "state": "fixing",
+   "note": "Two points: a write name could get lost, and the hand update complained about a correct change",
+   "stageNote": "Two points: a write name could get lost, and the hand update complained about a correct change",
    "issues": [
     {
      "n": 842,
      "t": "An update also moves the client's settings files to the new form",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [
