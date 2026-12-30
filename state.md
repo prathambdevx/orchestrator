@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 31/12/2026, 2:18 AM IST.
+Last update: 31/12/2026, 2:19 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -40,7 +40,6 @@ Last update: 31/12/2026, 2:18 AM IST.
 | 172 | Lighter review for wording | Base | Most builds stay on the full path because they change messages. Should wording and layout changes get one review, keeping the full path for false statements, double posts or someone else's information? | Yes | Base | nothing | *Yes, wording gets one review // No, every message change stays on the full path |
 | 183 | Three new base issues | Base | May Base start these after the current 0.3.45 work, in this order: #651 (some lookups that only read still wait for an Approve click; not urgent), #649 (updates read the version from the admin panel and change nothing without asking), #650 (teach the agent by forwarding a message)? | Yes, all three | Base | nothing | *Yes, all three // Only #651 // Not now |
 | 207 | Draft a note to Mokobara developers | Base | Base found an unsafe database query in Mokobara's payment report. May it write a short message for Mokobara's developers and show it to you first? Nothing is sent without your word. | Yes | Base | nothing | *Yes, draft it and show me // No |
-| 214 | Darzi: when may it repeat a change without Approve? | Darzi | When a plan fails part way, Darzi plans again, and no code stops it making the same change twice (for example adding 1 piece of stock twice). Same change ran again after it had worked on 16 tickets; the 4 read closely were right on purpose. When should a repeat need your Approve click? | Only after a failed or unclear run | Darzi | nothing | *Click only if the run before failed part way or gave no clear answer // Click for every repeat, as in base // No click, leave as is |
 | 215 | Learned steps that change data | Base | Today a developer must approve before the agent learns a new step that changes data, or drops a limit (your answer to 191). Remove that wait too? | Yes: save it at once, but a change learned this way still needs the Approve click, also in fix mode, until a developer teaches or confirms it. About 1.5 hours of work. | Base | Nothing; #653 works as built until you answer | *Yes, save at once, keep the Approve click // No, a developer approves the learning, as now |
 | 234 | alerts-two-posts | Base | A money check and an error log about the same order will make two posts, not one, because joining them could hide a case. Keep two posts? | Yes, two posts | Base Alerts | Nothing now; alerts goes on with two posts | *Yes, two posts // One post, more work |
 | 244 | cancel-to-uzma | Darzi | Darzi: Mittal wrote today (IND-476630) that all cancellation requests go to Uzma Ansari and Darzi should not cancel itself. Your 25/12 rule still lets Darzi cancel by itself at score 60 or more. Should it stop and send every cancellation to Uzma? (Darzi already told Mittal it won't cancel.) | Yes, send them to Uzma | Darzi | nothing; until answered Darzi can still cancel | *Yes, send them to Uzma // No, keep cancelling at 60 or more (Darzi corrects its answer) |
@@ -2114,6 +2113,7 @@ Answers I gave (my reading, not his words):
 | 31/12, 2:14 AM | Inventory | Janak's bulk create asks | 31/12, 2:14 AM IST: the first part (preset confirmation) was posted to Janak in #vendor-stock on his own page message (ref d795d3ea); read back by me from Slack, identical, with the real mention. Question 417 closed. The message about the finished parts goes out once, when all testing is done: not to be asked again. (Withdrawn: question 417.) |
 | 31/12, 2:15 AM | Base | Shopify theme test | 31/12: question 413 answered yes (read the test store's visitor password into the Keychain, item shopify-visitor-password-pratham-test, never shown); the picture test with it passed on 30/12. His added rule, on the page: 'do whatever u want as long as itsn ot a ques related to what will happen in actual flow': the Shopify Theme Test session decides questions about tests and tools on his test store itself and sends only questions about how the bot will behave. |
 | 31/12, 2:18 AM | Base | Pulse for TWT and BSC | 31/12: question 410 (AWS sign-in for TWT) closed: the sign-in was done and Agents - Client checked the TWT server read only at 10:45 PM IST (Pulse on, linked to the right project). (Withdrawn: question 410.) |
+| 31/12, 2:19 AM | Darzi | Board cleanup (31/12) | 31/12, about 2:45 AM IST: question 214 closed as a duplicate of 254 (the same question: when may Darzi repeat a change without Approve, with the same three choices). 254 stays open. (Withdrawn: question 214.) |
 
 ## Heavy jobs
 
