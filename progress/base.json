@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 12:44 AM IST",
+ "updated": "31/12, 12:45 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). Cards below are for the next release",
  "stages": [
   "Plan",
@@ -385,18 +385,22 @@
    "name": "Design talk: one design page and talk with the developer",
    "branch": "",
    "level": "L4",
-   "active": false,
-   "stage": "Plan",
-   "stageNote": "Plan file plan-design-talk.md. Slices D1 page, D2 talk, D3 final design, D4 several PRs. All waiting: the architect review starts at the first free place. No finish time yet.",
+   "active": true,
+   "stage": "Build",
+   "stageNote": "Plan checked by the Architect reviewer and corrected. The first part, the design page, starts at the next free place.",
    "issues": [
     {
      "n": 864,
      "t": "Design talk: one design page and talk with the developer",
-     "s": "planning"
+     "s": "building"
     }
    ],
    "confidence": [],
-   "reviews": []
+   "reviews": [],
+   "state": "building",
+   "note": "Plan checked by the Architect reviewer and corrected. The first part, the design page, starts at the next free place.",
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Next release: no date yet. It needs a new yes from Pratham",
