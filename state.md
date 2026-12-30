@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 8:57 PM IST.
+Last update: 30/12/2026, 9:08 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -2042,6 +2042,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 7:33 PM | Inventory | Janak's bulk create asks | 30/12, about 7:30 PM IST: question 402 taken off the page. One reply to Janak at the end, after all four bulk update steps are tested on UAT (his words: reply once all the changes and things Janak said are done and tested). Bulk update: step 1 in build, steps 2 to 4 not started. Step 4 (preset value) needs a decision from him; the question follows. (Withdrawn: question 402.) |
 | 30/12, 8:26 PM | Base | Base work after v0.3.46 | 30/12, about 8:30 PM IST: #829 (narrow AWS log access in a shared account) merged into Base main (f78d8564f), not released, not tested in a real AWS account. Running: fixes for #838, #832, #824 part 1 and #842 part 1; reviews for #844 (code and security), #854 and #852. Nothing needs Pratham from these now. |
 | 30/12, 8:57 PM | Darzi | Darzi releases of 30/12 | Release 11 live and healthy since 8:56 PM IST, 30/12 (50771d2c, Darzi's report): for a request from a developers' channel, the approval link stays in that request's thread, with no extra wait post. Base ports it afterwards (#843). |
+| 30/12, 9:08 PM | Base | Base work after v0.3.46 | 30/12, about 9:10 PM IST: #824 first part (log facts for the work diary) merged to Base main (155800316), issue stays open for the next parts. #838 failed its third review (a request is lost when the server restarts during a ticket's first run); the builder now builds a new design. New #856 (a plan step can be a GET call that changes something) is building. Nothing needs Pratham. |
 
 ## Heavy jobs
 
