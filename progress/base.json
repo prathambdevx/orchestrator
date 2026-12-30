@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 3:25 PM IST",
+ "updated": "30/12, 3:27 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2624,8 +2624,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built and tested; a code review and a security review run",
-   "stageNote": "Built and tested; a code review and a security review run",
+   "note": "The code review found 4 faults; the security review still runs",
+   "stageNote": "The code review found 4 faults; the security review still runs",
    "issues": [
     {
      "n": 829,
@@ -2633,10 +2633,13 @@
      "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
    "step": 5,
-   "stepState": "review"
+   "stepState": "review",
+   "round": "1"
   },
   {
    "id": "work-diary-1a",
