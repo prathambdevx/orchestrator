@@ -2621,8 +2621,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Old and new behaviour are compared in the simulator",
-   "stageNote": "Old and new behaviour are compared in the simulator",
+   "note": "Comparison of the new code is about half done",
+   "stageNote": "Comparison of the new code is about half done",
    "issues": [
     {
      "n": 829,
