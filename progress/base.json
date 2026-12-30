@@ -391,7 +391,7 @@
    "level": "L4",
    "active": true,
    "stage": "Build",
-   "stageNote": "Plan checked by the Architect reviewer and corrected. The first part, the design page, starts at the next free place.",
+   "stageNote": "Waits for a building place (2). Plan checked by the Architect reviewer. The time is for part 1 of 5, the design page.",
    "issues": [
     {
      "n": 864,
@@ -402,9 +402,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Plan checked by the Architect reviewer and corrected. The first part, the design page, starts at the next free place.",
+   "note": "Waits for a building place (2). Plan checked by the Architect reviewer. The time is for part 1 of 5, the design page.",
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T16:00:00+05:30"
   }
  ],
  "eta": "Next release: no date yet. It needs a new yes from Pratham",
