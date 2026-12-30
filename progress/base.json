@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 11:03 PM IST",
+ "updated": "30/12, 11:04 PM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). Cards below are for the next release",
  "stages": [
   "Plan",
@@ -349,13 +349,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Trial passed. 3a (skills) has a first commit, 3b (theme pack) is being written, the rest is designed",
-   "stageNote": "Trial passed. 3a (skills) has a first commit, 3b (theme pack) is being written, the rest is designed",
+   "note": "Trial and design done. 3a committed, 3b being written. 3e waits for the visitor password; 3f and 3g wait for #832 and review-loop",
+   "stageNote": "Trial and design done. 3a committed, 3b being written. 3e waits for the visitor password; 3f and 3g wait for #832 and review-loop",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 3,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2026-12-31T05:00:00+05:30"
   }
  ],
  "eta": "Next release: no date yet. It needs a new yes from Pratham",
