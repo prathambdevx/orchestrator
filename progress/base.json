@@ -159,8 +159,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Sign-off found 1 fault: a separate approvals channel gets the developers' role. Fix waits for a free agent place.",
-   "stageNote": "Sign-off found 1 fault: a separate approvals channel gets the developers' role. Fix waits for a free agent place.",
+   "note": "Waits for a building place (3) and for #832. Sign-off found 1 fault: a separate approvals channel gets the developers' role.",
+   "stageNote": "Waits for a building place (3) and for #832. Sign-off found 1 fault: a separate approvals channel gets the developers' role.",
    "issues": [
     {
      "n": 842,
@@ -174,7 +174,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2"
+   "round": "2",
+   "etaAt": "2026-12-31T10:30:00+05:30"
   },
   {
    "id": "card-chat",
