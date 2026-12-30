@@ -2645,8 +2645,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "building",
-   "stageNote": "building",
+   "note": "Builder at work since 1:00 PM",
+   "stageNote": "Builder at work since 1:00 PM",
    "issues": [
     {
      "n": 824,
@@ -2655,7 +2655,9 @@
     }
    ],
    "reviews": [],
-   "confidence": []
+   "confidence": [],
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "eta": "Released only after the Linux checks pass; your yes came at 12:04 PM After the yes: Eume about 25 minutes later, all clients about 1 hour after Eume",
