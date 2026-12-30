@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "31/12, 12:38 AM IST",
+ "updated": "31/12, 12:40 AM IST",
  "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). Cards below are for the next release",
  "stages": [
   "Plan",
@@ -45,11 +45,11 @@
    "title": "No push with a GitHub, Stripe, Google or npm key (#832)",
    "branch": "fix/push-check-keys",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Paused: the Mac is short of memory. Work is saved. Next: finish the tests of the last fix.",
-   "stageNote": "Paused: the Mac is short of memory. Work is saved. Next: finish the tests of the last fix.",
+   "note": "Running again: the client-data scan and the tests of the last fix.",
+   "stageNote": "Running again: the client-data scan and the tests of the last fix.",
    "issues": [
     {
      "n": 832,
