@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 30/12/2026, 10:02 PM IST.
+Last update: 30/12/2026, 10:17 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -2053,6 +2053,7 @@ Answers I gave (my reading, not his words):
 | 30/12, 9:49 PM | Base | Pulse for TWT and BSC | 30/12, about 10:30 PM IST: TWT repo has no pulse entry (Pulse off); live copy not checked (twt AWS sign-in expired). Fix is one line by PR, needs his yes. Risk: TWT staff are in #twt-devx-daily and #twt-backend-prod-errors where the bot answers; Pulse has no channel limit yet (planned in #858). Question 403 rewritten: link BSC now, TWT after the limit (advice). Sensory has Pulse on; channels to be checked. |
 | 30/12, 9:54 PM | Base | Pulse for TWT and BSC | 30/12, 9:54 PM IST (Base): TWT linked in the panel (Dedicated Developer, client The whole truth, read back); Pulse stays off for TWT until the one-line plugins.json change is merged. Panel links: Sensory Retail OS Setup (since 25/12, working), Eume/Comet/Mokobara/BSC none. #858 (Pulse by default) planned for the next release, not built, now with a channel limit. Questions 403 and 406 on his page. |
 | 30/12, 10:02 PM | Base | Pulse for TWT and BSC | 30/12, about 10:25 PM IST: his words: the shared channel reading Pulse is not a privacy concern. So #858 needs no channel limit; question 407 withdrawn; 403 rewritten: merge TWT's one-line repo change and link BSC. (Withdrawn: question 407.) |
+| 30/12, 10:17 PM | Base | Shopify theme test session | 30/12, about 11:25 PM IST: on Pratham's words in Base's chat (checked: 'u can ask orch to start another session to test this and tell u results') the Orchestrator started session Shopify Theme Test (folder ~/Desktop/Repos/shopify-theme-test, Opus). Test: change a Shopify theme, upload it unpublished to a test store of his, preview with pictures. Known: the Shopify CLI on this Mac is broken (missing libsimdjson). It stops at any password, code, payment or terms page and tells the Orchestrator. |
 
 ## Heavy jobs
 
