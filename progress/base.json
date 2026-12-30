@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "30/12, 8:20 PM IST",
+ "updated": "30/12, 8:22 PM IST",
  "release": "v0.3.46 is public since 12:18 PM. The full test on the Mac has ended. Public since 12:18 PM. Eume is next (about 30 minutes of watching), then all clients",
  "stages": [
   "Plan",
@@ -2733,21 +2733,24 @@
    "branch": "fix/closed-card-chat",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Seen live today in Darzi; the same fault is in Base",
-   "stageNote": "Seen live today in Darzi; the same fault is in Base",
+   "stage": "Review",
+   "state": "review",
+   "note": "Reviewer checks that talk stays quiet, and that no yes or answer is ignored",
+   "stageNote": "Reviewer checks that talk stays quiet, and that no yes or answer is ignored",
    "issues": [
     {
      "n": 852,
      "t": "People can talk under a finished approval card without the agent acting",
-     "s": "building"
+     "s": "review"
     }
    ],
-   "reviews": [],
+   "reviews": [
+    "1"
+   ],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "round": "1"
   },
   {
    "id": "hold-post",
