@@ -1852,8 +1852,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Resumed 1 Jan 2:10 AM: the builder finishes the review fixes",
-   "stageNote": "Resumed 1 Jan 2:10 AM: the builder finishes the review fixes",
+   "note": "Estimate: fixes 5:30 AM, fresh final review and fixes until 9:30 AM, live about 12:00 PM",
+   "stageNote": "Estimate: fixes 5:30 AM, fresh final review and fixes until 9:30 AM, live about 12:00 PM",
    "issues": [
     {
      "n": "•",
@@ -1866,7 +1866,7 @@
    "step": 2,
    "stepState": "fixing",
    "round": "",
-   "etaAt": "2026-12-31T09:00:00+05:30"
+   "etaAt": "2027-01-01T12:00:00+05:30"
   },
   {
    "level": "L3",
