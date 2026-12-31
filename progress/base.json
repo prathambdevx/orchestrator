@@ -128,16 +128,16 @@
    "title": "One request can tag several people and hold several messages (#844)",
    "branch": "feat/say-several",
    "level": "L3",
-   "active": false,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Started again: three last scenarios, old/new comparison, real model replay. Then the last review.",
+   "stageNote": "Started again: three last scenarios, old/new comparison, real model replay. Then the last review.",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
