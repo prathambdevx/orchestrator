@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 3:37 AM IST",
+ "updated": "01/01, 4:42 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -19,15 +19,15 @@
    "branch": "fix/dev-request-ticket",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Tests start again in small groups, then the full simulated run and the reviewer",
-   "stageNote": "Tests start again in small groups, then the full simulated run and the reviewer",
+   "stage": "Review",
+   "state": "review",
+   "note": "All tests and checks done. The reviewer checks the new design, then one sign-off.",
+   "stageNote": "All tests and checks done. The reviewer checks the new design, then one sign-off.",
    "issues": [
     {
      "n": 838,
      "t": "A request for work in the developers' channel becomes a ticket",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [
