@@ -370,7 +370,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Paused 31/12, continue later. Planned, no code yet; needs #854.",
+   "stageNote": "Tables in team channels are being proven. The PR card has no code yet; it needs #854. Estimate.",
    "issues": [
     {
      "n": 861,
@@ -381,10 +381,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Paused 31/12, continue later. Planned, no code yet; needs #854.",
+   "note": "Tables in team channels are being proven. The PR card has no code yet; it needs #854. Estimate.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-31T14:00:00+05:30"
+   "etaAt": "2027-01-01T14:00:00+05:30"
   },
   {
    "id": "design-talk",
