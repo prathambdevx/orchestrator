@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 31/12/2026, 3:55 AM IST.
+Last update: 01/01/2027, 2:08 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -2112,6 +2112,7 @@ Answers I gave (my reading, not his words):
 | 31/12, 2:20 AM | Eshopbox | Board cleanup (31/12) | 31/12, about 2:55 AM IST: closed: 263 (his answer to 278 on 28/12 1:47 PM: A, release now and check in prod; the fix went live in prod 1:57 PM that day, bsc-admin PR 3925), and two out-of-date drafts that must not be offered for a yes: 63 (reply to Shivani, says we have asked for the fix, but Enigma's fix is on in prod since 24/12 about 6:20 PM) and 67 (correction to Mittal, says we are working on the fix, which is live). Eshopbox writes new drafts if he still wants to reply. (Withdrawn: question 263.) (Withdrawn: question 63.) (Withdrawn: question 67.) |
 | 31/12, 3:54 AM | Base | PAUSE (31/12) | 31/12, about 4:00 AM IST: his words in my chat: 'ok now ask all sessions to pause their work because i dont have enough usage, ask them to save we will continue later'. All 10 sessions were asked to stop their agents, commit, save loop docs and handoffs, update cards ('paused 31/12'), stop model-waking timers and report 'paused'. Resume on his word: tell each session to continue from its loop doc. Open on his page: 371, 373, 381 (AWS), 364, 386, 389 (npm), 390, 411, 412 and old ones. Mac: load 14, disk 25 GB free. |
 | 31/12, 3:55 AM | Base | PAUSE (31/12) | 31/12, about 4:20 AM IST: all 10 sessions confirmed paused. State files: Base companyOS-base/.claude/loops/paused-3112.md; PR Flow loops/pr-flow.md (PAUSED); Shopify Theme Test REPORT.md and plan-shopify-lane.md; Base Keep fix-board-secret-words.md (#810, f2b3fb357); Base Alerts feat-alerts-one-error.md; company OS v2 rachit-missing-points-draft.md; Eshopbox enigma-po-sto/history.md; Eshopbox Inventory bespoke-inventory-automation/RESUME-HERE.md; Agents - Client memory/paused-state-2026-12-31.md; Darzi enigma-ticket-desk/.claude/loops/PAUSED-31-12.md. Not paused: Darzi's own server (it uses the model for each store ticket). Nothing pushed, merged or released. Resume on his word. |
+| 01/01, 2:08 AM | Base | RESUME (1/1) | 1/1, about 2:10 AM IST: his words in my chat: 'ok now continue all the agents that we had paused'. All 10 sessions were told to continue from their saved files (same limits: one heavy job at a time through mac-run, headless Chrome rule). Eshopbox was told to ask him before the Enigma prod part of the channel fix. Waiting for each session's 'resumed' line. Mac: load 3, disk 19 GB free. |
 
 ## Heavy jobs
 
