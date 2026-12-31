@@ -1,8 +1,8 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 2:57 AM IST",
- "release": "Eleven releases are live; the last at 8:56 PM, 30/12. Four more fixes are being finished after their reviews (show the reply, news in the thread, a finished card is not reopened, Fixed only when the fault is over). No release time yet: each needs a clean final review. The move to Base's code is planned, not started.",
+ "updated": "01/01, 3:15 AM IST",
+ "release": "Release 14 is planned for about 12:00 PM on 1 Jan: the four fixes (show the reply, news in the thread, a finished card is not reopened, Fixed only when the fault is over) go live together. About 3:00 PM if a review finds another serious problem. It needs your AWS sign-in (bsc-enigma-admin) first. Step 1 of the move onto Base's code starts about 12:30 PM after the release; no finish time yet. All times are estimates.",
  "stages": [
   "Plan",
   "Build",
@@ -1897,6 +1897,6 @@
  ],
  "later": [],
  "notPicked": [],
- "eta": "No release time yet: each fix needs a clean sign-off first",
- "etaAt": "2026-12-31T09:00:00+05:30"
+ "eta": "All four fixes live: about 12:00 PM, 1 Jan (estimate)",
+ "etaAt": "2027-01-01T12:00:00+05:30"
 }
