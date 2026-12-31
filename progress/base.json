@@ -396,9 +396,9 @@
    "name": "Design talk: one design page and talk with the developer",
    "branch": "",
    "level": "L4",
-   "active": false,
+   "active": true,
    "stage": "Build",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "D1, the page that shows a design, is being built. Later parts: the talk itself, checks, slices.",
    "issues": [
     {
      "n": 864,
@@ -409,10 +409,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Paused 31/12, continue later. All work is saved.",
+   "note": "D1, the page that shows a design, is being built. Later parts: the talk itself, checks, slices.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-02T03:00:00+05:30"
+   "etaAt": "2027-01-01T03:00:00+05:30"
   },
   {
    "id": "alerts-noise",
