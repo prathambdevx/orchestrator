@@ -1,8 +1,8 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 2:57 AM IST",
- "release": "v0.3.46 is public and runs on Eume, Comet, Sensory and TWT. Mokobara runs v0.3.45 (#840). TWT has Pulse on, and its new AWS rights work. The cards below are for the next release; three are merged into main since 0.3.46 (#815, #829, the Shopify standards). The release has no date yet: first the cards merge, then one full test run, then your new yes",
+ "updated": "01/01, 3:10 AM IST",
+ "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
   "Build",
@@ -132,7 +132,7 @@
    "stage": "Review",
    "state": "fixing",
    "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place (3 run now); merges after the dev request card",
    "issues": [
     {
      "n": 844,
@@ -146,7 +146,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2"
+   "round": "2",
+   "etaAt": "2027-01-01T13:00:00+05:30"
   },
   {
    "id": "auto-settings",
@@ -159,7 +160,7 @@
    "stage": "Review",
    "state": "fixing",
    "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place; merges after the push keys card",
    "issues": [
     {
      "n": 842,
@@ -173,7 +174,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2"
+   "round": "2",
+   "etaAt": "2027-01-01T16:00:00+05:30"
   },
   {
    "id": "card-chat",
@@ -186,7 +188,7 @@
    "stage": "Review",
    "state": "fixing",
    "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place",
    "issues": [
     {
      "n": 852,
@@ -200,7 +202,8 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "1"
+   "round": "1",
+   "etaAt": "2027-01-01T18:00:00+05:30"
   },
   {
    "id": "hold-post",
@@ -241,7 +244,7 @@
    "stage": "Build",
    "state": "building",
    "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place",
    "issues": [
     {
      "n": 856,
@@ -252,7 +255,8 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2027-01-01T21:00:00+05:30"
   },
   {
    "id": "figma",
@@ -265,7 +269,7 @@
    "stage": "Build",
    "state": "building",
    "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place. Time is for the first part; reading more and comparing pages follow",
    "issues": [
     {
      "n": 857,
@@ -276,7 +280,8 @@
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2027-01-02T00:00:00+05:30"
   },
   {
    "id": "prflow-plans",
@@ -393,7 +398,7 @@
    "level": "L4",
    "active": false,
    "stage": "Build",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "stageNote": "waits for: a free builder place. Time is for part 1, the design page; the talk parts wait for the dev request, several messages and tables cards",
    "issues": [
     {
      "n": 864,
@@ -406,7 +411,8 @@
    "state": "building",
    "note": "Paused 31/12, continue later. All work is saved.",
    "step": 1,
-   "stepState": "building"
+   "stepState": "building",
+   "etaAt": "2027-01-02T03:00:00+05:30"
   },
   {
    "id": "alerts-noise",
@@ -426,7 +432,7 @@
    "etaAt": "2027-01-01T04:00:00+05:30"
   }
  ],
- "eta": "Next release: no date. The cards here must be merged first, then one full test run, then a new yes from Pratham. All times on the cards are estimates for the merge into main; the shared test queue can move them",
+ "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
  "released": [
   {
    "id": "578",
@@ -3918,5 +3924,6 @@
    "confidence": [],
    "reviews": []
   }
- ]
+ ],
+ "etaAt": "2027-01-03T20:00:00+05:30"
 }
