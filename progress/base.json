@@ -412,15 +412,15 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Base Alerts: paused 31/12, continue later. Next: finish the design comparison. Branch fix/alerts-one-error, no code yet",
+   "stageNote": "Base Alerts: resumed, finishing the design comparison. Time is for the comparison table. Estimate.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Base Alerts: paused 31/12, continue later. Next: finish the design comparison. Branch fix/alerts-one-error, no code yet",
+   "note": "Base Alerts: resumed, finishing the design comparison. Time is for the comparison table. Estimate.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2026-12-31T05:00:00+05:30"
+   "etaAt": "2027-01-01T04:00:00+05:30"
   }
  ],
  "eta": "Next release: no date. The cards here must be merged first, then one full test run, then a new yes from Pratham. All times on the cards are estimates for the merge into main; the shared test queue can move them",
