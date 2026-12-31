@@ -47,15 +47,15 @@
    "branch": "fix/push-check-keys",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last tests wait in the Mac queue, then both reviewers read only the fix",
-   "stageNote": "Last tests wait in the Mac queue, then both reviewers read only the fix",
+   "stage": "Build",
+   "state": "building",
+   "note": "Last tests are grouped and wait in the Mac queue, then both reviewers read only the fix",
+   "stageNote": "Last tests are grouped and wait in the Mac queue, then both reviewers read only the fix",
    "issues": [
     {
      "n": 832,
      "t": "No push with a GitHub, Stripe, Google or npm key",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [
@@ -65,7 +65,7 @@
    "step": 3,
    "stepState": "fixing",
    "round": "3",
-   "etaAt": "2027-01-01T07:00:00+05:30"
+   "etaAt": "2027-01-01T09:00:00+05:30"
   },
   {
    "id": "shared-aws",
