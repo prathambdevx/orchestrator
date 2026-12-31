@@ -212,8 +212,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Running again: four more cases, then the checks and the reviewer",
-   "stageNote": "Running again: four more cases, then the checks and the reviewer",
+   "note": "Four extra cases handled; tests wait in the Mac queue, then the reviewer",
+   "stageNote": "Four extra cases handled; tests wait in the Mac queue, then the reviewer",
    "issues": [
     {
      "n": 854,
@@ -225,10 +225,10 @@
     "2"
    ],
    "confidence": [],
-   "step": 2,
+   "step": 3,
    "stepState": "fixing",
    "round": "2",
-   "etaAt": "2027-01-01T07:30:00+05:30"
+   "etaAt": "2027-01-01T09:30:00+05:30"
   },
   {
    "id": "get-write",
