@@ -156,11 +156,11 @@
    "title": "An update also moves the client's settings files to the new form (#842)",
    "branch": "feat/shapes-kind",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Started again: the fault of the last sign-off is being fixed, then the same reviewer checks it",
+   "stageNote": "Started again: the fault of the last sign-off is being fixed, then the same reviewer checks it",
    "issues": [
     {
      "n": 842,
