@@ -21,8 +21,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Running again: gates and the full simulated run, then the reviewer",
-   "stageNote": "Running again: gates and the full simulated run, then the reviewer",
+   "note": "Gates and full simulated run wait in the Mac queue, then the reviewer",
+   "stageNote": "Gates and full simulated run wait in the Mac queue, then the reviewer",
    "issues": [
     {
      "n": 838,
@@ -37,7 +37,7 @@
    "step": 4,
    "stepState": "building",
    "round": "3",
-   "etaAt": "2027-01-01T06:00:00+05:30"
+   "etaAt": "2027-01-01T08:00:00+05:30"
   },
   {
    "id": "push-keys",
