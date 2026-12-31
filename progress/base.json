@@ -45,11 +45,11 @@
    "title": "No push with a GitHub, Stripe, Google or npm key (#832)",
    "branch": "fix/push-check-keys",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Running again: last checks of the fix, then both reviewers read only the fix",
+   "stageNote": "Running again: last checks of the fix, then both reviewers read only the fix",
    "issues": [
     {
      "n": 832,
@@ -61,9 +61,10 @@
     "3"
    ],
    "confidence": [],
-   "step": 5,
-   "stepState": "review",
-   "round": "3"
+   "step": 3,
+   "stepState": "fixing",
+   "round": "3",
+   "etaAt": "2027-01-01T05:30:00+05:30"
   },
   {
    "id": "shared-aws",
