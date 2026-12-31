@@ -285,7 +285,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Paused 31/12, continue later. Next: the fix list from both reviews.",
+   "stageNote": "The builder fixes the points of both reviews. Planner after that; needs #832. Estimate.",
    "issues": [
     {
      "n": 859,
@@ -296,10 +296,10 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Paused 31/12, continue later. Next: the fix list from both reviews.",
+   "note": "The builder fixes the points of both reviews. Planner after that; needs #832. Estimate.",
    "step": 5,
-   "stepState": "review",
-   "etaAt": "2026-12-31T14:00:00+05:30"
+   "stepState": "fixing",
+   "etaAt": "2027-01-01T12:00:00+05:30"
   },
   {
    "id": "prflow-docs",
