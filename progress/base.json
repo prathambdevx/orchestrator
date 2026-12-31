@@ -208,11 +208,11 @@
    "title": "A post for the developers stays open until the store has its answer (#854)",
    "branch": "fix/closed-hold-post",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Running again: four more cases, then the checks and the reviewer",
+   "stageNote": "Running again: four more cases, then the checks and the reviewer",
    "issues": [
     {
      "n": 854,
@@ -224,9 +224,10 @@
     "2"
    ],
    "confidence": [],
-   "step": 1,
-   "stepState": "building",
-   "round": "2"
+   "step": 2,
+   "stepState": "fixing",
+   "round": "2",
+   "etaAt": "2027-01-01T07:30:00+05:30"
   },
   {
    "id": "get-write",
