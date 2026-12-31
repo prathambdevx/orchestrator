@@ -18,11 +18,11 @@
    "title": "A request for work in the developers' channel becomes a ticket (#838)",
    "branch": "fix/dev-request-ticket",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Running again: gates and the full simulated run, then the reviewer",
+   "stageNote": "Running again: gates and the full simulated run, then the reviewer",
    "issues": [
     {
      "n": 838,
@@ -34,9 +34,10 @@
     "3"
    ],
    "confidence": [],
-   "step": 5,
-   "stepState": "review",
-   "round": "3"
+   "step": 4,
+   "stepState": "building",
+   "round": "3",
+   "etaAt": "2027-01-01T06:00:00+05:30"
   },
   {
    "id": "push-keys",
