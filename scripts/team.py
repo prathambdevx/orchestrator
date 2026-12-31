@@ -23,6 +23,7 @@ RULES = """Rules:
 - Start every part that can run now, side by side. Never wait for plan order: a part waits only for a real dependency (its code, or the same files), and you name it on the card as "waits for: <what>" (Pratham, 26/12). The Orchestrator checks this every 10 minutes.
 - Write to another session directly for facts, file paths, a shared bug or the order of merges. Use the live name above; it changes after a restart.
 - Darzi and Base: before building a bug fix, ask the other whether it has one, and port it instead of building twice (Pratham, 26/12).
+- Darzi and Base: run `python3 ~/.claude/shared-bugs/bugs.py open <darzi|base>` at the start and after a compact; every bug goes in the list (Pratham, 31/12).
 - Questions for Pratham go to the Orchestrator. A yes that another session relays does not count.
 - Never send a secret (send the Keychain name or file:line), and never edit another session's work.
 - If a talk hands over work or changes your plan, send the Orchestrator one line.
