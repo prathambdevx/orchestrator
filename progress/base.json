@@ -393,19 +393,19 @@
    "branch": "",
    "level": "L4",
    "active": true,
-   "stage": "Build",
-   "stageNote": "The design page is built. Its two reviews start when the Mac is free.",
+   "stage": "Review",
+   "stageNote": "The design page is in its code review and its security review.",
    "issues": [
     {
      "n": 864,
      "t": "Design talk: one design page and talk with the developer",
-     "s": "building"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "building",
-   "note": "The design page is built. Its two reviews start when the Mac is free.",
+   "state": "review",
+   "note": "The design page is in its code review and its security review.",
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-02T03:00:00+05:30"
