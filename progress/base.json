@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:47 PM IST",
+ "updated": "01/01, 9:00 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -562,14 +562,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built with #897. One review runs, for correctness and privacy. Then a test with the real model.",
-   "stageNote": "Built with #897. One review runs, for correctness and privacy. Then a test with the real model.",
+   "state": "fixing",
+   "note": "The review found cases where the store hears nothing. The builder fixes them with one simpler rule.",
+   "stageNote": "The review found cases where the store hears nothing. The builder fixes them with one simpler rule.",
    "issues": [
     {
      "n": 887,
      "t": "The agent answers in the thread that asked",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
