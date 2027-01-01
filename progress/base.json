@@ -259,15 +259,15 @@
    "branch": "feat/figma-plugin",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All fixes are in and read. Next: tests, one real read, a last fresh check.",
-   "stageNote": "All fixes are in and read. Next: tests, one real read, a last fresh check.",
+   "stage": "Build",
+   "state": "building",
+   "note": "Waits for its full test and one live read. Needs a Figma token that works.",
+   "stageNote": "Waits for its full test and one live read. Needs a Figma token that works.",
    "issues": [
     {
      "n": 857,
      "t": "Figma plugin: read a design and compare the page with it",
-     "s": "signoff"
+     "s": "building"
     }
    ],
    "reviews": [],
