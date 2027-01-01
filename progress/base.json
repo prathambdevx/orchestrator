@@ -613,8 +613,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built, its tests pass. One review runs, for correctness and security together.",
-   "stageNote": "Built, its tests pass. One review runs, for correctness and security together.",
+   "note": "1 fault fixed: the installer is now packed from the release tag. The reviewer checks the fix.",
+   "stageNote": "1 fault fixed: the installer is now packed from the release tag. The reviewer checks the fix.",
    "issues": [
     {
      "n": 842,
