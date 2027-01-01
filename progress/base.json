@@ -589,8 +589,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built, 18 tests pass. One review starts when the Mac is quieter.",
-   "stageNote": "Built, 18 tests pass. One review starts when the Mac is quieter.",
+   "note": "Built, 18 tests pass. One review runs.",
+   "stageNote": "Built, 18 tests pass. One review runs.",
    "issues": [
     {
      "n": 842,
