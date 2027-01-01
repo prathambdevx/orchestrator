@@ -1,6 +1,6 @@
 # Agents - Client
 
-Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
+Updated 1/1/2027, 2:45 PM IST. The session window is closed (not running since about 9:53 AM); its notes are from this morning. Questions: see `state.md` by number.
 
 - **Current work:** re-checked its waiting texts; the three-channel Slack report for Base is done. Pulse for TWT is live.
 - **Last result:** questions 419 (Eume AWS, to Rachit Shah), 420 (Mokobara, to Rachit Shah) and 421 (TWT AWS sign-in, so it can re-check 3 refunds) replace the old 373, 381 and 165.

@@ -1,9 +1,9 @@
 # Base
 
-Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
+Updated 1/1/2027, 2:45 PM IST, from the sessions' own reports today. Questions: see `state.md` by number.
 
-- **Current work:** in sign-off or review: #832 push keys (about 9:00 AM), #854 hold-post (about 11:00 AM), #838 dev-request (about 11:30 AM). Building: #844, design page D1, #842 part 1, say-several, auto-settings. All times are estimates; the Mac test queue (21 jobs, 3 at a time) is the limit.
-- **Last result:** merged into main today, not released: test widths (`1164266b4`), "no size limits" (`d8517897b`), Shopify slice 3b (`3ff85ff95`). Earlier: shared-aws, work-diary part 1a.
-- **Waits for Pratham:** his yes for the next release. There is no date: first the cards merge, then one full test run. Also the open questions on his page.
-- **Waits for others:** 16 simulated situations also fail on main (4 are about learning from a document after a yes); one agent checks if the tests are old or the product is wrong.
-- **Loop docs:** `~/Desktop/Repos/companyOS-base/.claude/loops/paused-3112.md`
+- **Current work:** building #844 (say several); work diary part 1b started 2:45 PM (branch `feat/work-diary-1b`, level L3, estimate merged by 3 Jan, 8:00 PM); #856 has only its last proof left; #857 waits behind 1b. The design page is fixed and with its two reviewers (estimate 2 Jan, 12:00 PM). #852 is in its last fix round (6:30 PM).
+- **Last result:** merged today, not released: #832, #854, #838, #860, #842 part 1 (`e4912bca5`), the Shopify guide and weekly check, three test fixes (`50c07ae77`). Work diary part 1a is merged (`155800316`); parts 1b, 2, 2b and 3 are not started (low-confidence dates 3, 5, 6 and 8 Jan).
+- **Waits for Pratham:** his yes for the next release (no date). Question 423 (GitHub rules, Base explains it in its window) and 422 is answered: GitHub issues card GH1 comes after T1, about 6 Jan. The three Shopify text fixes are in Base's queue; question 425 (the real Shopify login fix) waits for him in the Shopify session.
+- **Waits for others:** 16 failing simulated situations on main, known causes, fixed in one test-only change before the release.
+- **Loop docs:** `~/Desktop/Repos/companyOS-base/.claude/loops/`
