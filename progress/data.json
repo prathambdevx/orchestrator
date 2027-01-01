@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 8:53 AM IST",
+ "updated": "01/01, 9:09 AM IST",
  "release": "Release 14 (the four fixes together) is now planned for about 5:00 PM on 1 Jan, later than the 12:00 PM estimate. No Darzi test ran from about 2:50 AM to 6:55 AM, because its test command kept losing its place in the Mac queue; that is fixed. Fixes done about 10:30 AM, show-reply and news-in-thread signed off about 12:00 PM, closed-card-chat and not-fixed-yet about 2:30 PM. Step 1 of the move onto Base's code starts about 5:30 PM. It needs your AWS sign-in (bsc-enigma-admin) first. All times are estimates and depend on the queue.",
  "stages": [
   "Plan",
@@ -1798,15 +1798,15 @@
    "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
    "branch": "feat/show-the-reply",
    "active": true,
-   "state": "review",
+   "state": "fixing",
    "stage": "Review",
-   "note": "Fixes built, 171 tests pass; the reviewer checks only the fixes",
-   "stageNote": "Fixes built, 171 tests pass; the reviewer checks only the fixes",
+   "note": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
+   "stageNote": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
    "issues": [
     {
      "n": "•",
      "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-     "s": "review",
+     "s": "fixing",
      "auto": true,
      "url": "#"
     }
