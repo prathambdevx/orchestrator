@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 5:50 PM IST",
+ "updated": "01/01, 5:54 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -414,15 +414,15 @@
    "branch": "feat/work-diary-1b",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Five gaps are written. The reviewer checks only these. Tests wait.",
-   "stageNote": "Five gaps are written. The reviewer checks only these. Tests wait.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Review closed. Next: the tests, a speed check, a last fresh check.",
+   "stageNote": "Review closed. Next: the tests, a speed check, a last fresh check.",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, part 1b: diary, index and history",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "step": 2,
