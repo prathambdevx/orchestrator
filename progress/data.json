@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 12:15 PM IST",
+ "updated": "01/01, 1:35 PM IST",
  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
  "stages": [
   "Plan",
@@ -1797,24 +1797,23 @@
    "id": "show-reply",
    "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
    "branch": "feat/show-the-reply",
-   "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "Both problems fixed; last check of all three fixes together",
-   "stageNote": "Both problems fixed; last check of all three fixes together",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live at 1:34 PM on 1 January (release 14)",
+   "stageNote": "Live at 1:34 PM on 1 January (release 14)",
    "issues": [
     {
      "n": "•",
      "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-     "s": "review",
+     "s": "merged",
      "auto": true,
      "url": "#"
     }
    ],
    "step": 2,
    "stepState": "fixing",
-   "round": "",
-   "etaAt": "2027-01-01T17:00:00+05:30"
+   "round": ""
   },
   {
    "level": "L3",
