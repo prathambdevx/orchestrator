@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 2:52 AM IST",
+ "updated": "02/01, 3:05 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -347,10 +347,10 @@
    "branch": "feat/shop-skills, feat/shop-pack",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Last check of the fixes; final scenarios and tests running",
-   "stageNote": "Last check of the fixes; final scenarios and tests running",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Reviews clean; fresh sign-off and final test run",
+   "stageNote": "Reviews clean; fresh sign-off and final test run",
    "issues": [],
    "reviews": [],
    "confidence": [],
