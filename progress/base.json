@@ -240,11 +240,11 @@
    "title": "A plan step can be a GET call that changes something (#856)",
    "branch": "fix/closed-get-write",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Waits for: a builder place (3 of 3 in use). All work is saved.",
+   "stageNote": "Waits for: a builder place (3 of 3 in use). All work is saved.",
    "issues": [
     {
      "n": 856,
