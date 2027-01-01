@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:42 AM IST",
+ "updated": "01/01, 8:58 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -419,12 +419,12 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Built and measured: noise 14 to 8, no real error lost. The review runs now.",
+   "stageNote": "Base Alerts: review found 7 faults, fixing; then one sign-off. Time is for the signed-off head. Estimate.",
    "issues": [],
    "confidence": [],
    "reviews": [],
-   "state": "review",
-   "note": "Built and measured: noise 14 to 8, no real error lost. The review runs now.",
+   "state": "fixing",
+   "note": "Base Alerts: review found 7 faults, fixing; then one sign-off. Time is for the signed-off head. Estimate.",
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-01T12:30:00+05:30"
