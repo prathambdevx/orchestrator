@@ -742,8 +742,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "1 of 5 parts in main, 2 being worked on, 2 waiting",
-   "stageNote": "1 of 5 parts in main, 2 being worked on, 2 waiting",
+   "note": "2 of 5 parts in main, 1 being worked on, 2 waiting",
+   "stageNote": "2 of 5 parts in main, 1 being worked on, 2 waiting",
    "issues": [
     {
      "n": 842,
@@ -768,9 +768,8 @@
     },
     "Release check": {
      "id": "upd-gate",
-     "s": "signoff",
-     "note": "Trial on 5 fresh client copies: no fault. Joined with main, last checks run, then merge.",
-     "etaAt": "2027-01-03T20:00:00+05:30"
+     "s": "merged",
+     "note": "On main. The trial runs again for the release commit."
     },
     "Simulated run of the whole flow": {
      "id": "upd-e2e",
