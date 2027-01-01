@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 1:28 PM IST",
+ "updated": "01/01, 1:35 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -285,7 +285,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The reviewer found two rare gaps in what a developer reads after a change. They are being fixed; then the full comparison and the sign-off. Estimate.",
+   "stageNote": "The sign-off found a path where a missing security review disappears. Third finding of this kind, so the design changes: one place keeps what was not reviewe...",
    "issues": [
     {
      "n": 859,
@@ -296,10 +296,10 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "The reviewer found two rare gaps in what a developer reads after a change. They are being fixed; then the full comparison and the sign-off. Estimate.",
+   "note": "The sign-off found a path where a missing security review disappears. Third finding of this kind, so the design changes: one place keeps what was not reviewe...",
    "step": 5,
    "stepState": "fixing",
-   "etaAt": "2027-01-01T16:30:00+05:30"
+   "etaAt": "2027-01-01T18:30:00+05:30"
   },
   {
    "id": "prflow-docs",
