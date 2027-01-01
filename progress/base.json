@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 9:41 AM IST",
+ "updated": "01/01, 9:43 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -311,7 +311,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Reviewed and fixed. Waits for #854, #832 and the tables in main, then one test of the joined result. Estimate.",
+   "stageNote": "One small text fix after the joined test. Last checks wait in the queue, then it goes to Base. Estimate.",
    "issues": [
     {
      "n": 860,
@@ -322,10 +322,10 @@
    "confidence": [],
    "reviews": [],
    "state": "signoff",
-   "note": "Reviewed and fixed. Waits for #854, #832 and the tables in main, then one test of the joined result. Estimate.",
+   "note": "One small text fix after the joined test. Last checks wait in the queue, then it goes to Base. Estimate.",
    "step": 4,
    "stepState": "building",
-   "etaAt": "2027-01-01T10:30:00+05:30"
+   "etaAt": "2027-01-01T11:30:00+05:30"
   },
   {
    "id": "815",
