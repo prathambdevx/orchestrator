@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 3:14 AM IST",
+ "updated": "02/01, 3:29 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -677,21 +677,20 @@
    "title": "Files behind a link are read, or asked for (#904)",
    "branch": "feat/file-links",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "All five faults fixed, each with a test that fails on the old code. The same reviewer checks the fixes.",
-   "stageNote": "All five faults fixed, each with a test that fails on the old code. The same reviewer checks the fixes.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main. Three rare leftovers are in #907.",
+   "stageNote": "On main. Three rare leftovers are in #907.",
    "issues": [
     {
      "n": 904,
      "t": "Files behind a link are read, or asked for",
-     "s": "review"
+     "s": "merged"
     }
    ],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2027-01-03T20:00:00+05:30"
+   "confidence": []
   },
   {
    "id": "uat-logs",
