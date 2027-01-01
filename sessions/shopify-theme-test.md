@@ -1,8 +1,8 @@
 # Shopify Theme Test
 
-Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
+Updated 1/1/2027, 6:45 PM IST, from the session's own reports today. Questions: see `state.md` by number.
 
-- **Current work:** the Shopify lane: the weekly guide check (last check and merge by Base) and the reply-rules test. Estimate 3:00 PM today; it depends on the Mac queue.
-- **Last result:** the read-only theme unit (slice 3b) is in Base main (`3ff85ff95`). The Slack demo page for Pratham is done. Theme changes wait for #832; theme previews wait for #844.
+- **Current work:** #883 (Shopify API version, refusals start 16 April 2027): its check job ended 6:39 PM, typecheck and scan pass, small corrections go back to the builder, then one more run. The reply rules test runs one talk at a time. Also the three small text fixes for the Shopify token rule (for Base).
+- **Found today:** Shopify closed the old way to connect a store (since 1 Jan 2026 no new custom app in the admin); our plugin can read only a lasting `shpat_` token, so a new client with only a Dev Dashboard app cannot connect. The real fix waits for Pratham's question 425.
 - **Rules:** only Pratham's test store; never publish or go live.
 - **Report:** `~/Desktop/Repos/shopify-theme-test/REPORT.md`

@@ -1,8 +1,7 @@
 # PR Flow
 
-Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
+Updated 1/1/2027, 6:45 PM IST, from the session's own reports today. Questions: see `state.md` by number.
 
-- **Current work:** three builders (until about 5:00 AM, then two): #860 document list (sign-off, about 7:30 AM), #859 plans (fixing), team-channel tables (B1). The full run of all scenarios comes after the #859 fixes; it starts only when fewer than 5 commands wait.
-- **Last result:** the 22-scenario run finished 31/12 at 3:43 AM; every difference was intended.
+- **Current work:** #859 (plans): the sign-off found a third path where a missing security review disappears, so the design changed (one module keeps what was not reviewed); estimate 6:30 PM was for the change; the short check runs in the queue, then the full comparison. #861 (PR card): wide check follows. #860 is merged.
 - **Reports to:** Base; only Base merges.
 - **Loop docs:** `~/Desktop/Repos/companyOS-base/.claude/loops/pr-flow.md`
