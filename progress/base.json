@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 7:55 PM IST",
+ "updated": "01/01, 8:02 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -628,6 +628,56 @@
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-05T12:00:00+05:30"
+  },
+  {
+   "id": "repo-way-back",
+   "badge": "842",
+   "name": "A bad update is taken back in the client repo too",
+   "title": "A bad update is taken back in the client repo too (#842)",
+   "branch": "feat/repo-way-back",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "A builder writes the case list first, then the code.",
+   "stageNote": "A builder writes the case list first, then the code.",
+   "issues": [
+    {
+     "n": 842,
+     "t": "A bad update is taken back in the client repo too",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2027-01-05T18:00:00+05:30"
+  },
+  {
+   "id": "kit-token",
+   "badge": "842",
+   "name": "A client server may open and merge its own update",
+   "title": "A client server may open and merge its own update (#842)",
+   "branch": "feat/kit-token",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "A builder works in the panel and in Base. Needs one deploy in the devx AWS account at the end.",
+   "stageNote": "A builder works in the panel and in Base. Needs one deploy in the devx AWS account at the end.",
+   "issues": [
+    {
+     "n": 842,
+     "t": "A client server may open and merge its own update",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2027-01-05T18:00:00+05:30"
   }
  ],
  "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
