@@ -769,8 +769,8 @@
     },
     "Release check": {
      "id": "upd-gate",
-     "s": "review",
-     "note": "Trial on copies of 5 client repos: no fault. Same reviewer checks the 9 fixes.",
+     "s": "signoff",
+     "note": "Trial on 5 fresh client copies: no fault. Joined with main, last checks run, then merge.",
      "etaAt": "2027-01-03T20:00:00+05:30"
     },
     "Simulated run of the whole flow": {
