@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:25 PM IST",
+ "updated": "01/01, 4:28 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -389,23 +389,22 @@
    "name": "Design talk: one design page and talk with the developer",
    "branch": "",
    "level": "L4",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Last short check runs: one test line was corrected for the style check. Then it is merged.",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Merged: the page that shows a design. Next part: the agent makes one in a talk.",
    "issues": [
     {
      "n": 864,
      "t": "Design talk: one design page and talk with the developer",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "signoff",
-   "note": "Last short check runs: one test line was corrected for the style check. Then it is merged.",
+   "state": "merged",
+   "note": "Merged: the page that shows a design. Next part: the agent makes one in a talk.",
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2027-01-02T12:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "alerts-noise",
