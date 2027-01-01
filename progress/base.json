@@ -801,8 +801,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Builder started: one rule for both, and one message when a token or project is missing",
-   "stageNote": "Builder started: one rule for both, and one message when a token or project is missing",
+   "note": "Builder started: one rule for both, one message when a token or project is missing",
+   "stageNote": "Builder started: one rule for both, one message when a token or project is missing",
    "issues": [
     {
      "n": 858,
