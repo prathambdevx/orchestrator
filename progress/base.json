@@ -741,15 +741,15 @@
    "branch": "feat/merge-by-itself",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
+   "stage": "Build",
+   "state": "building",
    "note": "1 of 5 parts in main, 2 being worked on, 2 waiting",
    "stageNote": "1 of 5 parts in main, 2 being worked on, 2 waiting",
    "issues": [
     {
      "n": 842,
      "t": "Automatic update with no person merging: the last parts",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [],
@@ -763,8 +763,8 @@
     },
     "Merge by itself": {
      "id": "upd-merge",
-     "s": "fixing",
-     "note": "Review 84 of 100. One rare serious point and 6 small ones to fix; starts at the next free builder place.",
+     "s": "building",
+     "note": "Builder fixes the review findings: wait for every required check, and never give up to a person too early.",
      "etaAt": "2027-01-03T20:00:00+05:30"
     },
     "Release check": {
