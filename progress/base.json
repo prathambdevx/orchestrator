@@ -415,15 +415,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Joining alerts is cut: it did not make the channel quieter. The rest is measured again.",
+   "stageNote": "Base Alerts: joining is cut (channel not quieter). Measuring the smaller version; Base decides then.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Joining alerts is cut: it did not make the channel quieter. The rest is measured again.",
+   "note": "Base Alerts: joining is cut (channel not quieter). Measuring the smaller version; Base decides then.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T15:30:00+05:30"
+   "etaAt": "2027-01-01T17:00:00+05:30"
   },
   {
    "id": "work-diary-1b",
