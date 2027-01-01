@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:02 PM IST",
+ "updated": "01/01, 8:28 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -352,14 +352,14 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "#883: full tests ran, small corrections and rebase now, then last run and reviews. Reply rules test runs again",
-   "stageNote": "#883: full tests ran, small corrections and rebase now, then last run and reviews. Reply rules test runs again",
+   "note": "Final tests wait for memory: 36 of 187 files passed; the reply rules test runs first",
+   "stageNote": "Final tests wait for memory: 36 of 187 files passed; the reply rules test runs first",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2027-01-01T23:30:00+05:30"
+   "etaAt": "2027-01-01T23:59:00+05:30"
   },
   {
    "id": "prflow-card",
