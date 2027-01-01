@@ -94,6 +94,15 @@
         "companyOS-base"
       ],
       "worktreePrefixes": []
+    },
+    {
+      "name": "Headless Starter",
+      "sessionId": "25174ace-8c00-4fdb-9549-e4e3656f3c26",
+      "owns": "research only (1/1/2027): is a headless starter repo for Shopify projects a good idea (BFF Core, Kanya, Asaya, Mokshi), Hydrogen + Next.js on Oxygen, caching; reports a verdict to the Orchestrator; builds and pushes nothing",
+      "repos": [
+        "headless-starter-think"
+      ],
+      "worktreePrefixes": []
     }
   ],
   "normalCommands": [
