@@ -368,7 +368,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "One card per fix works in the simulated runs. Missing tests and some cases are being finished; then real model runs, review and sign-off. Estimate.",
+   "stageNote": "Test runs wait, because the Headless Starter has priority on this Mac. Reading and writing go on. The time moves with the wait.",
    "issues": [
     {
      "n": 861,
@@ -379,10 +379,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "One card per fix works in the simulated runs. Missing tests and some cases are being finished; then real model runs, review and sign-off. Estimate.",
+   "note": "Test runs wait, because the Headless Starter has priority on this Mac. Reading and writing go on. The time moves with the wait.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T21:00:00+05:30"
+   "etaAt": "2027-01-01T22:00:00+05:30"
   },
   {
    "id": "design-talk",
