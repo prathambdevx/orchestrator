@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:06 AM IST",
+ "updated": "02/01, 4:36 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -722,15 +722,14 @@
    "title": "Weekly and monthly reports are off by default",
    "branch": "feat/regular-posts-off",
    "level": "L2",
-   "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Weekly and monthly off: built, main joined. Short review of the weekly part and wide checks run",
-   "stageNote": "Weekly and monthly off: built, main joined. Short review of the weekly part and wide checks run",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main as f7d898bf6. Goes live with the next release",
+   "stageNote": "On main as f7d898bf6. Goes live with the next release",
    "issues": [],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2027-01-02T12:00:00+05:30"
+   "confidence": []
   },
   {
    "id": "updater",
