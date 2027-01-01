@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 10:07 AM IST",
+ "updated": "01/01, 10:21 AM IST",
  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
  "stages": [
   "Plan",
@@ -1876,15 +1876,15 @@
    "name": "A developers post says Fixed only when that fault is really over",
    "branch": "fix/not-fixed-yet",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
-   "stageNote": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
+   "note": "7 serious points fixed with one table and one rule; the reviewer checks only the fixes",
+   "stageNote": "7 serious points fixed with one table and one rule; the reviewer checks only the fixes",
    "issues": [
     {
      "n": "•",
      "t": "A developers post says Fixed only when that fault is really over",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
