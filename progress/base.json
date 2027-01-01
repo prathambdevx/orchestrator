@@ -407,23 +407,6 @@
    "stepState": "building"
   },
   {
-   "id": "alerts-noise",
-   "name": "Alerts: look into an error first, post only what matters",
-   "branch": "fix/alerts-one-error",
-   "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "stageNote": "Base Alerts: smaller version does not cut noise. Waits on Base: likely close the branch.",
-   "issues": [],
-   "confidence": [],
-   "reviews": [],
-   "state": "fixing",
-   "note": "Base Alerts: smaller version does not cut noise. Waits on Base: likely close the branch.",
-   "step": 1,
-   "stepState": "building",
-   "etaAt": "2027-01-01T18:00:00+05:30"
-  },
-  {
    "id": "work-diary-1b",
    "badge": "824",
    "name": "Work diary, part 1b: the diary, its search index and the history",
@@ -3966,6 +3949,22 @@
    ],
    "confidence": [],
    "reviews": []
+  },
+  {
+   "id": "alerts-noise",
+   "name": "Alerts: look into an error first, post only what matters",
+   "branch": "fix/alerts-one-error",
+   "level": "L3",
+   "active": false,
+   "stage": "Review",
+   "stageNote": "Closed 1/1: measured on real days, it did not cut noise. Findings in #708.",
+   "issues": [],
+   "confidence": [],
+   "reviews": [],
+   "state": "fixing",
+   "note": "Closed 1/1: measured on real days, it did not cut noise. Findings in #708.",
+   "step": 1,
+   "stepState": "building"
   }
  ],
  "etaAt": "2027-01-03T20:00:00+05:30"
