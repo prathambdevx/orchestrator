@@ -612,15 +612,15 @@
    "branch": "feat/signed-release",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Needed before an update may merge by itself. A builder works on it.",
-   "stageNote": "Needed before an update may merge by itself. A builder works on it.",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built, its tests pass. One review runs, for correctness and security together.",
+   "stageNote": "Built, its tests pass. One review runs, for correctness and security together.",
    "issues": [
     {
      "n": 842,
      "t": "Every release is signed, and a server checks it",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
