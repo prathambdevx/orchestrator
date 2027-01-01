@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 5:18 PM IST",
+ "updated": "01/01, 5:22 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -465,20 +465,20 @@
    "branch": "fix/missing-system-answer",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "70 of 100. A simpler design replaces the part that had to guess. Tests wait.",
-   "stageNote": "70 of 100. A simpler design replaces the part that had to guess. Tests wait.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Simpler version is in and read. Next: tests, a model replay, a last fresh check.",
+   "stageNote": "Simpler version is in and read. Next: tests, a model replay, a last fresh check.",
    "issues": [
     {
      "n": 867,
      "t": "A finished answer stays when a system is not connected",
-     "s": "fixing"
+     "s": "signoff"
     },
     {
      "n": 868,
      "t": "A missing Shopify right is named, not called a broken login",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
