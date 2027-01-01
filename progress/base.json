@@ -419,15 +419,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base Alerts: review found 7 faults, fixing; then one sign-off. Time is for the signed-off head. Estimate.",
+   "stageNote": "The review found 7 faults, mostly in joining errors. All are being fixed, then it is measured again.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Base Alerts: review found 7 faults, fixing; then one sign-off. Time is for the signed-off head. Estimate.",
+   "note": "The review found 7 faults, mostly in joining errors. All are being fixed, then it is measured again.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T12:30:00+05:30"
+   "etaAt": "2027-01-01T14:00:00+05:30"
   }
  ],
  "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
