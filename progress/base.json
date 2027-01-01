@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 3:53 PM IST",
+ "updated": "01/01, 3:54 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -260,11 +260,11 @@
    "title": "Figma plugin: read a design and compare the page with it (#857)",
    "branch": "feat/figma-plugin",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Waits for: a builder place (3 of 3 in use). All work is saved.",
-   "stageNote": "Waits for: a builder place (3 of 3 in use). All work is saved.",
+   "note": "The builder works again: join with main, tests, a simulated run.",
+   "stageNote": "The builder works again: join with main, tests, a simulated run.",
    "issues": [
     {
      "n": 857,
