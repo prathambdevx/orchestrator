@@ -311,7 +311,7 @@
    "level": "L3",
    "active": false,
    "stage": "Merged",
-   "stageNote": "In main. Live with the next release.",
+   "stageNote": "On main: the agent opens the public documents of outside systems.",
    "issues": [
     {
      "n": 860,
@@ -322,7 +322,7 @@
    "confidence": [],
    "reviews": [],
    "state": "merged",
-   "note": "In main. Live with the next release.",
+   "note": "On main: the agent opens the public documents of outside systems.",
    "step": 4,
    "stepState": "building"
   },
