@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 3:58 AM IST",
+ "updated": "02/01, 3:59 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -572,7 +572,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-02T20:00:00+05:30"
+   "etaAt": "2027-01-03T20:00:00+05:30"
   },
   {
    "id": "convert-dry",
@@ -742,8 +742,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Merge by itself: all review points fixed, main joined. Same reviewer checks the fixes",
-   "stageNote": "Merge by itself: all review points fixed, main joined. Same reviewer checks the fixes",
+   "note": "2 of 6 parts in main, 2 being worked on, 2 waiting",
+   "stageNote": "2 of 6 parts in main, 2 being worked on, 2 waiting",
    "issues": [
     {
      "n": 842,
@@ -753,7 +753,7 @@
    ],
    "reviews": [],
    "confidence": [],
-   "etaAt": "2027-01-02T20:00:00+05:30",
+   "etaAt": "2027-01-05T20:00:00+05:30",
    "tasks": {
     "Settings as a pull request": {
      "id": "upd-settings-pr",
@@ -762,14 +762,20 @@
     },
     "Merge by itself": {
      "id": "upd-merge",
-     "s": "building",
-     "note": "Builder fixes the review findings: wait for every required check, and never give up to a person too early.",
-     "etaAt": "2027-01-03T20:00:00+05:30"
+     "s": "review",
+     "note": "All review points fixed. Same reviewer checks only the fixes",
+     "etaAt": "2027-01-02T20:00:00+05:30"
     },
     "Release check": {
      "id": "upd-gate",
      "s": "merged",
      "note": "On main. The trial runs again for the release commit."
+    },
+    "Settings change with no person": {
+     "id": "upd-noperson",
+     "s": "building",
+     "note": "All clients get the newest settings; only a change of rights stops for a person.",
+     "etaAt": "2027-01-03T20:00:00+05:30"
     },
     "Simulated run of the whole flow": {
      "id": "upd-e2e",
@@ -784,6 +790,29 @@
      "etaAt": "2027-01-05T20:00:00+05:30"
     }
    }
+  },
+  {
+   "id": "plugins-on",
+   "badge": "858",
+   "name": "Figma and Pulse are on by default, and say what is missing",
+   "title": "Figma and Pulse are on by default, and say what is missing (#858)",
+   "branch": "feat/pulse-figma-default-on",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Builder started: one rule for both, and one message when a token or project is missing",
+   "stageNote": "Builder started: one rule for both, and one message when a token or project is missing",
+   "issues": [
+    {
+     "n": 858,
+     "t": "Figma and Pulse are on by default, and say what is missing",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-04T12:00:00+05:30"
   },
   {
    "id": "next-up",
@@ -805,11 +834,6 @@
      "id": "t1",
      "s": "waiting",
      "note": "Real cases are collected. Waits for the PR card (#861), same files."
-    },
-    "Figma and Pulse on by default (#858)": {
-     "id": "p2",
-     "s": "waiting",
-     "note": "Waits for Figma (#857)."
     },
     "Full staging: read, test, change (#476)": {
      "id": "s1",
@@ -875,6 +899,11 @@
      "id": "l",
      "s": "waiting",
      "note": "Not started."
+    },
+    "Figma: comments, components, styles, versions (#857)": {
+     "id": "fig2",
+     "s": "waiting",
+     "note": "Waits for Figma and Pulse on by default."
     }
    }
   }
