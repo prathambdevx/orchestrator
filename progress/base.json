@@ -288,7 +288,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "The builder fixes the points of both reviews. Planner after that; needs #832. Estimate.",
+   "stageNote": "Fixes are done. Now joined with #832 (key check before each push), then the reviewer, the full comparison and the sign-off. Estimate.",
    "issues": [
     {
      "n": 859,
@@ -299,10 +299,10 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "The builder fixes the points of both reviews. Planner after that; needs #832. Estimate.",
+   "note": "Fixes are done. Now joined with #832 (key check before each push), then the reviewer, the full comparison and the sign-off. Estimate.",
    "step": 5,
    "stepState": "fixing",
-   "etaAt": "2027-01-01T12:00:00+05:30"
+   "etaAt": "2027-01-01T15:00:00+05:30"
   },
   {
    "id": "prflow-docs",
