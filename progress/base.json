@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 2:58 PM IST",
+ "updated": "01/01, 3:03 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -181,15 +181,15 @@
    "branch": "fix/closed-card-chat",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "One risky part taken out. Final checks, then one fresh sign-off.",
-   "stageNote": "One risky part taken out. Final checks, then one fresh sign-off.",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Second risky part taken out. Final checks run again, then merge.",
+   "stageNote": "Second risky part taken out. Final checks run again, then merge.",
    "issues": [
     {
      "n": 852,
      "t": "People can talk under a finished approval card without the agent acting",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
