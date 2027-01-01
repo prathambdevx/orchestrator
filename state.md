@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 01/01/2027, 9:50 AM IST.
+Last update: 01/01/2027, 10:02 AM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -91,6 +91,7 @@ Last update: 01/01/2027, 9:50 AM IST.
 | 421 | TWT: sign in to AWS for the refunds | Base | Three TWT refunds (22/12, 24/12, 25/12) may not have reached Razorpay, so up to 3 customers could be waiting for money. Agents - Client cannot read them again because TWT's AWS login has expired. May it open the AWS sign-in page in your work profile, so you can sign in to TWT's AWS and it can check the 3 refunds before a note goes to Yash in #twt-bot-devs? The note itself is a separate question after that. | Yes, open the sign-in | Agents - Client | 3 TWT refunds, the note to Yash | *Yes, open the sign-in // Not now |
 | 422 | gh1-order | Base | Base opened card GH1: agent on GitHub issues, reacts and takes a yes only when it is tagged. Base suggests this place: after the PR flow builds now running and after T1 (the PR goes to the branch that was asked for), because it uses the same build path. ETA about 6 Jan, low confidence (a guess until Base has read Darzi's design). Is this the order? | Yes, in that place | Base | GH1 start | *Yes, in that place // Earlier, before the loop-page items // Later |
 | 423 | gh1-rules | Base | GH1 rules, Darzi's advice (Darzi's flow is off in production, so Base builds it): (a) an untagged 'stop' from a listed developer still stops a running build; (b) an edited issue title or text: today it makes a new plan without a comment; (c) Slack stays as it is: a yes in the Slack thread needs no tag (a guess, your words name GitHub only); (d) an untagged comment is kept as 'another person spoke', and read as background when a tagged yes comes; the first plan on a new issue is the agent's own post and stays untagged. What should apply? | Darzi's advice for a, c and d; for b: an edit plans again only when tagged (my reading of your rule) | Base | GH1 design | *Darzi's advice for a, c, d; an edit plans again only when tagged // Same, but an edit still plans again without a tag // Other (type below) |
+| 424 | rachit-proof-dm | Base | May the company OS v2 session send this Slack message to Rachit Srivastava on devxconsultancy, as you? Text: draft 93. It compares his software-factory repo (main 40b4ea6) with your Big-codebase plan: he is strong on 'the agent cannot lie about tests'; he has no real-app run, no old-vs-new compare and no production signals; yours are missing in Base too (staging counts only when clean, canary, day and week signals, rollback). | Send it | company OS v2 | nothing | *Send it // Change it (type below) // Do not send |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -925,6 +926,20 @@ Last update: 01/01/2027, 9:50 AM IST.
 > sudo cat /srv/companyos/base-upgrade-failed.json
 > sudo journalctl -u ticket-desk -u ticket-desk-update --since "2026-12-30 07:05 UTC" --until "2026-12-30 07:20 UTC" --no-pager | grep -iE "\[loop\]|\[boot\]|health|exit|memory|killed"
 > ```
+
+### Draft 93, rachit-proof-dm (NOT sent)
+
+> Read your software-factory repo (main at 40b4ea6) for how it proves a change really works. The verify step is very good: fresh room with only the commit, trap tests for the runner, the armed trap against switched-off asserts, and hidden tests from another model. We have none of that in companyOS yet and will take it.
+>
+> What I could not find is proof that the feature works, not only that tests pass. Three points:
+>
+> 1. No run of the real app. Every check is a test command in the sandbox. A change can pass visible and hidden tests and still break the screen or the flow. We run a simulated end-to-end scenario per change, test on UAT before the master PR, and take Before and After pictures for UI changes.
+>
+> 2. No old vs new compare. For a refactor or a behaviour change, we run the same inputs through the base commit and the branch and diff the outputs. Every difference must be intended. That catches what nobody thought to write a test for.
+>
+> 3. After the merge, watch only reruns the tests on main. There are no named production signals (errors, a count, a health check) checked after a day and a week, and no rollback.
+>
+> Is any of this planned for the factory, or should companyOS keep these parts on its side?
 
 ## Decisions log
 
