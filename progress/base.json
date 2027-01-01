@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:11 PM IST",
+ "updated": "01/01, 4:13 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -414,15 +414,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base Alerts: joining is cut (channel not quieter). Measuring the smaller version; Base decides then.",
+   "stageNote": "Base Alerts: removing joining and measuring what is left. Base decides then.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Base Alerts: joining is cut (channel not quieter). Measuring the smaller version; Base decides then.",
+   "note": "Base Alerts: removing joining and measuring what is left. Base decides then.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T17:00:00+05:30"
+   "etaAt": "2027-01-01T17:30:00+05:30"
   },
   {
    "id": "work-diary-1b",
