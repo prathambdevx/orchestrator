@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:44 PM IST",
+ "updated": "01/01, 8:47 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -587,14 +587,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "Review: 1 fault (the version to go back to was guessed). The builder fixes it.",
-   "stageNote": "Review: 1 fault (the version to go back to was guessed). The builder fixes it.",
+   "state": "review",
+   "note": "The six faults are fixed. The same reviewer checks the fixes. Next part, the question to the developers, is being built.",
+   "stageNote": "The six faults are fixed. The same reviewer checks the fixes. Next part, the question to the developers, is being built.",
    "issues": [
     {
      "n": 842,
      "t": "Automatic update of client settings, part 2: trial conversion on the server",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [],
