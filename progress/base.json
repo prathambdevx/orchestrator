@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 3:42 PM IST",
+ "updated": "01/01, 3:53 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -353,8 +353,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "#883: Shopify's refusals of the old API version start on 16 April 2027 (Darzi tested it), not 16 January. No longer a must for the next release; Base asked the Shopify session to do it before the end of January. Reply rules round 2 waits for the Mac's memory",
-   "stageNote": "#883: Shopify's refusals of the old API version start on 16 April 2027 (Darzi tested it), not 16 January. No longer a must for the next release; Base asked the Shopify session to do it before the end of January. Reply rules round 2 waits for the Mac's memory",
+   "note": "New Shopify version and a unique ID on refunds and stock changes: first version built, no review yet. The test of the answer style waits for room on the Mac.",
+   "stageNote": "New Shopify version and a unique ID on refunds and stock changes: first version built, no review yet. The test of the answer style waits for room on the Mac.",
    "issues": [],
    "reviews": [],
    "confidence": [],
