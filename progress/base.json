@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 10:32 AM IST",
+ "updated": "01/01, 10:55 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -18,16 +18,16 @@
    "title": "A request for work in the developers' channel becomes a ticket (#838)",
    "branch": "fix/dev-request-ticket",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The final sign-off found one rare fault (a lost reminder line). Fixed, its test waits for the Mac.",
-   "stageNote": "The final sign-off found one rare fault (a lost reminder line). Fixed, its test waits for the Mac.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main: a request for work in the developers' channel becomes a ticket.",
+   "stageNote": "On main: a request for work in the developers' channel becomes a ticket.",
    "issues": [
     {
      "n": 838,
      "t": "A request for work in the developers' channel becomes a ticket",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -36,8 +36,7 @@
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "round": "3",
-   "etaAt": "2027-01-01T13:00:00+05:30"
+   "round": "3"
   },
   {
    "id": "push-keys",
