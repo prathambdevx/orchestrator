@@ -395,7 +395,7 @@
    "level": "L4",
    "active": true,
    "stage": "Build",
-   "stageNote": "D1, the page that shows a design, is being built. Later parts: the talk itself, checks, slices.",
+   "stageNote": "The design page is built. Its two reviews start when the Mac is free.",
    "issues": [
     {
      "n": 864,
@@ -406,7 +406,7 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "D1, the page that shows a design, is being built. Later parts: the talk itself, checks, slices.",
+   "note": "The design page is built. Its two reviews start when the Mac is free.",
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-02T03:00:00+05:30"
