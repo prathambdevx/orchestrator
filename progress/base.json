@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 11:28 PM IST",
+ "updated": "01/01, 11:33 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -630,23 +630,22 @@
    "title": "A bad update is taken back in the client repo too (#842)",
    "branch": "feat/repo-way-back",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Last finding fixed: no false 'Push a fix' post. Main joined, checks run.",
-   "stageNote": "Last finding fixed: no false 'Push a fix' post. Main joined, checks run.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main: the server takes back its own bad update, once, and says so.",
+   "stageNote": "On main: the server takes back its own bad update, once, and says so.",
    "issues": [
     {
      "n": 842,
      "t": "A bad update is taken back in the client repo too",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2027-01-01T14:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "kit-token",
