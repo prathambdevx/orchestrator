@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 9:52 AM IST",
+ "updated": "01/01, 9:56 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -186,8 +186,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Started again: the newest main is joined in, then all tests, then the reviewer checks the fixes.",
-   "stageNote": "Started again: the newest main is joined in, then all tests, then the reviewer checks the fixes.",
+   "note": "Fixes written. One test is still red, cause open. Runs wait until the Mac is free.",
+   "stageNote": "Fixes written. One test is still red, cause open. Runs wait until the Mac is free.",
    "issues": [
     {
      "n": 852,
@@ -202,7 +202,7 @@
    "step": 1,
    "stepState": "building",
    "round": "1",
-   "etaAt": "2027-01-01T18:00:00+05:30"
+   "etaAt": "2027-01-01T19:00:00+05:30"
   },
   {
    "id": "hold-post",
