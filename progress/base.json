@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:50 PM IST",
+ "updated": "01/01, 4:52 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -284,7 +284,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "The new design is built. One last case, then the same reviewer checks it and the full comparison runs. The Mac was overloaded, so this got later. Estimate.",
+   "stageNote": "Test runs wait, because the Headless Starter has priority on this Mac. Reading and writing go on. The time moves with the wait.",
    "issues": [
     {
      "n": 859,
@@ -295,10 +295,10 @@
    "confidence": [],
    "reviews": [],
    "state": "signoff",
-   "note": "The new design is built. One last case, then the same reviewer checks it and the full comparison runs. The Mac was overloaded, so this got later. Estimate.",
+   "note": "Test runs wait, because the Headless Starter has priority on this Mac. Reading and writing go on. The time moves with the wait.",
    "step": 5,
    "stepState": "fixing",
-   "etaAt": "2027-01-01T20:00:00+05:30"
+   "etaAt": "2027-01-01T22:00:00+05:30"
   },
   {
    "id": "prflow-docs",
