@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 7:06 PM IST",
+ "updated": "01/01, 7:10 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -440,15 +440,15 @@
    "branch": "fix/second-reply-lost",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "First test run found 5 red tests. The builder sorts real faults from test faults.",
-   "stageNote": "First test run found 5 red tests. The builder sorts real faults from test faults.",
+   "stage": "Build",
+   "state": "building",
+   "note": "All five red tests were set-up faults, now fixed. The full proof run is queued, then one fresh sign-off.",
+   "stageNote": "All five red tests were set-up faults, now fixed. The full proof run is queued, then one fresh sign-off.",
    "issues": [
     {
      "n": 889,
      "t": "A second answer to the store is never lost",
-     "s": "fixing"
+     "s": "building"
     }
    ],
    "reviews": [],
