@@ -415,14 +415,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Newest main is in. Opus reviews the code now. Tests wait for Mac time.",
-   "stageNote": "Newest main is in. Opus reviews the code now. Tests wait for Mac time.",
+   "state": "fixing",
+   "note": "55 of 100. A simpler design fixes who approved what. Tests wait.",
+   "stageNote": "55 of 100. A simpler design fixes who approved what. Tests wait.",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, part 1b: diary, index and history",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "step": 2,
