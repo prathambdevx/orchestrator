@@ -211,16 +211,16 @@
    "title": "A post for the developers stays open until the store has its answer (#854)",
    "branch": "fix/closed-hold-post",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Signed off: no open fault. It is merged together with push-keys after one joined test run.",
-   "stageNote": "Signed off: no open fault. It is merged together with push-keys after one joined test run.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "Merged 94610fce2. Rare cases that are left: #879.",
+   "stageNote": "Merged 94610fce2. Rare cases that are left: #879.",
    "issues": [
     {
      "n": 854,
      "t": "A post for the developers stays open until the store has its answer",
-     "s": "signed"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -229,8 +229,7 @@
    "confidence": [],
    "step": 3,
    "stepState": "fixing",
-   "round": "2",
-   "etaAt": "2027-01-01T09:30:00+05:30"
+   "round": "2"
   },
   {
    "id": "get-write",
