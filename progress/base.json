@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:57 PM IST",
+ "updated": "01/01, 5:03 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -235,15 +235,15 @@
    "branch": "fix/closed-get-write",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Review found 2 gaps for plugins with their own code. Being fixed. Tests wait.",
-   "stageNote": "Review found 2 gaps for plugins with their own code. Being fixed. Tests wait.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Review is clean after the fixes. Only the tests are left; they wait for Mac time.",
+   "stageNote": "Review is clean after the fixes. Only the tests are left; they wait for Mac time.",
    "issues": [
     {
      "n": 856,
      "t": "A plan step can be a GET call that changes something",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
