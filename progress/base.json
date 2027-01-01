@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:30 AM IST",
+ "updated": "01/01, 8:42 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -418,16 +418,16 @@
    "branch": "fix/alerts-one-error",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Base Alerts: code written; final replay on real cards running, then reviews. Time is ready for review. Estimate.",
+   "stage": "Review",
+   "stageNote": "Base Alerts: built; one review and one sign-off now. Time is for the signed-off head. Estimate.",
    "issues": [],
    "confidence": [],
    "reviews": [],
-   "state": "building",
-   "note": "Base Alerts: code written; final replay on real cards running, then reviews. Time is ready for review. Estimate.",
+   "state": "review",
+   "note": "Base Alerts: built; one review and one sign-off now. Time is for the signed-off head. Estimate.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T08:45:00+05:30"
+   "etaAt": "2027-01-01T11:30:00+05:30"
   }
  ],
  "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
