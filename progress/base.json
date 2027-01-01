@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 9:43 AM IST",
+ "updated": "01/01, 9:52 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -357,14 +357,14 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "File pack and guide check are in main. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
-   "stageNote": "File pack and guide check are in main. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
+   "note": "Reply rules: round 1 marked, new rules win; round 2 paused, the Mac is out of memory. File pack and guide check are in main. Theme changes wait for feat/revi...",
+   "stageNote": "Reply rules: round 1 marked, new rules win; round 2 paused, the Mac is out of memory. File pack and guide check are in main. Theme changes wait for feat/revi...",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 5,
    "stepState": "building",
-   "etaAt": "2027-01-01T16:30:00+05:30"
+   "etaAt": "2027-01-01T21:00:00+05:30"
   },
   {
    "id": "prflow-card",
