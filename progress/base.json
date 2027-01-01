@@ -440,15 +440,15 @@
    "branch": "fix/second-reply-lost",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Written. The tests wait: the Mac is overloaded again.",
-   "stageNote": "Written. The tests wait: the Mac is overloaded again.",
+   "stage": "Review",
+   "state": "review",
+   "note": "An Opus review reads the code now. Tests wait: Headless Starter goes first.",
+   "stageNote": "An Opus review reads the code now. Tests wait: Headless Starter goes first.",
    "issues": [
     {
      "n": 889,
      "t": "A second answer to the store is never lost",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
