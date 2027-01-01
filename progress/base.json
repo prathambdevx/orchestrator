@@ -586,15 +586,15 @@
    "branch": "feat/settings-convert-dry",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "The six faults are fixed. The same reviewer checks the fixes. Next part, the question to the developers, is being built.",
-   "stageNote": "The six faults are fixed. The same reviewer checks the fixes. Next part, the question to the developers, is being built.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "The fixes passed the re-check (93). Full checks on top of the new main are next.",
+   "stageNote": "The fixes passed the re-check (93). Full checks on top of the new main are next.",
    "issues": [
     {
      "n": 842,
      "t": "Automatic update of client settings, part 2: trial conversion on the server",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [],
