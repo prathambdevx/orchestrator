@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 11:24 AM IST",
+ "updated": "01/01, 11:29 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -126,16 +126,16 @@
    "title": "One request can tag several people and hold several messages (#844)",
    "branch": "feat/say-several",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Joined with #838. The last checks run now.",
-   "stageNote": "Joined with #838. The last checks run now.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main: several people and several messages in one request.",
+   "stageNote": "On main: several people and several messages in one request.",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -144,8 +144,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2",
-   "etaAt": "2027-01-01T13:30:00+05:30"
+   "round": "2"
   },
   {
    "id": "auto-settings",
