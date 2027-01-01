@@ -260,15 +260,15 @@
    "branch": "feat/figma-plugin",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Written. The tests wait for room on the Mac.",
-   "stageNote": "Written. The tests wait for room on the Mac.",
+   "stage": "Review",
+   "state": "review",
+   "note": "Newest main is in. Opus reviews the code now. Tests wait for Mac time.",
+   "stageNote": "Newest main is in. Opus reviews the code now. Tests wait for Mac time.",
    "issues": [
     {
      "n": 857,
      "t": "Figma plugin: read a design and compare the page with it",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
