@@ -131,8 +131,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Security check clean. Left: tests of one last fix, then the sign-off after dev-request is merged.",
-   "stageNote": "Security check clean. Left: tests of one last fix, then the sign-off after dev-request is merged.",
+   "note": "Already joined with dev-request, so its sign-off need not wait. Joined checks run.",
+   "stageNote": "Already joined with dev-request, so its sign-off need not wait. Joined checks run.",
    "issues": [
     {
      "n": 844,
