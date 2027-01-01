@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 10:28 PM IST",
+ "updated": "01/01, 10:35 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -281,23 +281,22 @@
    "name": "PR flow: Opus plans, plan review, a plan waits for a yes",
    "branch": "",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "stageNote": "Shorter review loop (#859 part): all checks pass, with Base for the merge",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Shorter review loop is on main (9e6feefc8); the planner comes next",
    "issues": [
     {
      "n": 859,
      "t": "PR flow: Opus plans, plan review, a plan waits for a yes",
-     "s": "signed"
+     "s": "merged"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "signoff",
-   "note": "Shorter review loop (#859 part): all checks pass, with Base for the merge",
+   "state": "merged",
+   "note": "Shorter review loop is on main (9e6feefc8); the planner comes next",
    "step": 5,
-   "stepState": "fixing",
-   "etaAt": "2027-01-01T22:30:00+05:30"
+   "stepState": "fixing"
   },
   {
    "id": "prflow-docs",
