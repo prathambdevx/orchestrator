@@ -391,7 +391,7 @@
    "level": "L4",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "All checks are green. One fresh final review runs.",
+   "stageNote": "Last short check runs: one test line was corrected for the style check. Then it is merged.",
    "issues": [
     {
      "n": 864,
@@ -402,7 +402,7 @@
    "confidence": [],
    "reviews": [],
    "state": "signoff",
-   "note": "All checks are green. One fresh final review runs.",
+   "note": "Last short check runs: one test line was corrected for the style check. Then it is merged.",
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-02T12:00:00+05:30"
