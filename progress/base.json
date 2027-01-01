@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 11:39 AM IST",
+ "updated": "01/01, 12:29 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -153,16 +153,16 @@
    "title": "An update also moves the client's settings files to the new form (#842)",
    "branch": "feat/shapes-kind",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Last fix proven. The last checks run after those of #844.",
-   "stageNote": "Last fix proven. The last checks run after those of #844.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "Part 1 is on main. Part 2 lets the update use it.",
+   "stageNote": "Part 1 is on main. Part 2 lets the update use it.",
    "issues": [
     {
      "n": 842,
      "t": "An update also moves the client's settings files to the new form",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [
@@ -171,8 +171,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "round": "2",
-   "etaAt": "2027-01-01T14:30:00+05:30"
+   "round": "2"
   },
   {
    "id": "card-chat",
