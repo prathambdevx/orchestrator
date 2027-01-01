@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:31 PM IST",
+ "updated": "01/01, 8:33 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -439,15 +439,15 @@
    "branch": "fix/second-reply-lost",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "All five red tests were set-up faults, now fixed. The full proof run is queued, then one fresh sign-off.",
-   "stageNote": "All five red tests were set-up faults, now fixed. The full proof run is queued, then one fresh sign-off.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "A fresh reviewer checks the whole change while the full run goes on.",
+   "stageNote": "A fresh reviewer checks the whole change while the full run goes on.",
    "issues": [
     {
      "n": 889,
      "t": "A second answer to the store is never lost",
-     "s": "building"
+     "s": "signoff"
     }
    ],
    "reviews": [],
