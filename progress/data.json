@@ -1,8 +1,8 @@
 {
   "title": "Darzi loops · progress",
   "issueUrl": "",
-  "updated": "01/01/2027, 4:42 PM IST",
-  "release": "Release 14 live 1 Jan 1:34 PM (fddf2645). Release 15 live 1 Jan 4:41 PM (31195af0): a developers' post says Fixed only when the matter is really over. All four builds of 30 December are live. Next: step 1 of the move onto Base.",
+  "updated": "02/01/2027, 2:22 AM IST",
+  "release": "The four builds of 30 December are DONE and live (releases 14 and 15; release 15 is 31195af0, live 1 Jan 4:40 PM IST, healthy, 0 automatic restarts). The move onto Base is NOT done: step 1 of 7 is in progress (the table of every Darzi action is done; the BSC package refresh for v0.3.46 and a start with fake Slack and no writes are not done; no estimate yet). Steps 2 to 7 not started; step 5 alone is one week side by side. No new Darzi code is built because of the freeze.",
   "stages": [
     "Plan",
     "Build",
@@ -1600,7 +1600,7 @@
       "state": "idle",
       "stage": "Plan",
       "note": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
-      "stageNote": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
+      "stageNote": "Step 1 of 7 is in progress: the table of every Darzi action (click today against Base) is done, checked by reading. Not done: the BSC package refresh for v0.3.46 (about 850 newer lines, 3 of 12 actions present), the setup check, and a start with fake Slack and no writes. No estimate yet. Steps 2 to 7 not started.",
       "issues": [
         {
           "n": "•",
