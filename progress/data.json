@@ -1,1902 +1,1902 @@
 {
-  "title": "Darzi loops · progress",
-  "issueUrl": "",
-  "updated": "01/01/2027, 9:50 AM IST",
-  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
-  "stages": [
-    "Plan",
-    "Build",
-    "Review",
-    "Sign-off",
-    "Merged"
-  ],
-  "loops": [
-    {
-      "id": "whole-plan",
-      "name": "The approval window shows the whole plan",
-      "branch": "fix/whole-plan",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live",
-      "stageNote": "Live",
-      "issues": [
-        {
-          "n": 679,
-          "t": "Every SQL statement and call in full before Approve",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "step": 1,
-      "stepState": "building"
-    },
-    {
-      "id": "check-lock",
-      "name": "A plan with no second check never runs by itself",
-      "branch": "fix/check-lock",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 6:28 AM",
-      "stageNote": "Live 6:28 AM",
-      "issues": [
-        {
-          "n": 660,
-          "t": "Refuse an automatic run without a finished check",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "step": 3,
-      "stepState": "building"
-    },
-    {
-      "id": "pool-heal",
-      "name": "A dropped database connection heals by itself",
-      "branch": "fix/pool-heal",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 6:39 AM IST",
-      "stageNote": "Live 6:39 AM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Replace a broken connection, own connection per write",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "step": 4,
-      "stepState": "building"
-    },
-    {
-      "id": "check-crash",
-      "name": "A crashed second check never lets a plan run alone",
-      "branch": "fix/check-crash-waits",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 3:02 AM IST",
-      "stageNote": "Live 3:02 AM IST",
-      "issues": [
-        {
-          "n": 660,
-          "t": "Retry the second check once, then wait for a click",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "exam-size",
-      "name": "The nightly exam reads only what it needs",
-      "branch": "fix/exam-prompt-size",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 27/12; the next full exam is tonight at 11 PM",
-      "stageNote": "Live since 27/12; the next full exam is tonight at 11 PM",
-      "issues": [
-        {
-          "n": 1,
-          "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "coupon-refresh",
-      "name": "Darzi refreshes a discount code on the till itself",
-      "branch": "fix/coupon-refresh",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 27/12; the first real refresh is still to be watched",
-      "stageNote": "Live since 27/12; the first real refresh is still to be watched",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Works from any store channel, waits for an Approve click, then checks the till",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "already-told",
-      "name": "\"Did you tell the store?\" gets a yes with the message",
-      "branch": "fix/already-told",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 11:27 PM IST",
-      "stageNote": "Live since 26/12, 11:27 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Answer yes and show the message, never send it twice",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "held-message",
-      "name": "A held message is never lost",
-      "branch": "fix/held-message",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 1:21 AM",
-      "stageNote": "Live since 1:21 AM",
-      "issues": [
-        {
-          "n": 1,
-          "t": "An answer to a waiting store goes out at once; other held messages are kept and sent once",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "stopped-run",
-      "name": "Say truly what ran when a run stops",
-      "branch": "fix/sql-commit-words",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 11:31 PM IST",
-      "stageNote": "Live since 26/12, 11:31 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Never call an unsure database change done or not done, never run it again by itself",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "mention-switch",
-      "name": "A file named in Slack is never pulled in",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 11:12 PM IST",
-      "stageNote": "Live since 26/12, 11:12 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "The switch stays on even when a settings file turns it off",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/56526973"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "steps-copy",
-      "name": "Darzi reads only the steps of a procedure",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 10:57 PM IST",
-      "stageNote": "Live since 26/12, 10:57 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Steps-only copy, and the full file when the copy cannot be made",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/5d3c17f5"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "take-home",
-      "name": "Safer reopening of a take-home item",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 9:10 PM IST",
-      "stageNote": "Live since 26/12, about 9:10 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Exchange lines are refused; take-homes billed in the new POS can be reopened",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/0d35f4fc"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "file-mentions",
-      "name": "\"@file\" and \"/\" in a message are only text",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 8:45 PM IST",
-      "stageNote": "Live since 26/12, about 8:45 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "A file named in a message is not attached; a first slash is no command",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/6ba881bc"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "run-words",
-      "name": "Slack says what ran when a run stops part way",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 6:05 PM IST",
-      "stageNote": "Live since 26/12, about 6:05 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Approvals in Slack name the part that ran",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/c5c613c7"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "new-facts",
-      "name": "New facts restart the second opinion's count",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 6:05 PM IST",
-      "stageNote": "Live since 26/12, about 6:05 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "New facts from a person count; a batch that did not start is never marked done",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/f56117e3"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "learn-talk",
-      "name": "Darzi learns from a whole conversation",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 5:55 PM IST",
-      "stageNote": "Live since 26/12, 5:55 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "It works the lesson out itself; only rules that let it do more wait for a developer",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/f514e151"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "first-answer",
-      "name": "The first answer always goes out, once",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 5:20 PM IST",
-      "stageNote": "Live since 26/12, about 5:20 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "A first answer labelled \"no change\" is sent; click holds stay",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/73949656"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "light-runs",
-      "name": "Small runs get no tools and an empty folder",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 4:00 PM IST",
-      "stageNote": "Live since 26/12, about 4:00 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "A small reading run cannot open or change Darzi's data",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/63a81eca"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "resend-rto",
-      "name": "Send the same Eshopbox item again after a return",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 2:15 PM IST",
-      "stageNote": "Live since 26/12, about 2:15 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "eshopbox_remake_order, also with the store address",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/5f7c6142"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "grading",
-      "name": "Grading and retry repairs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, about 1:35 PM IST",
-      "stageNote": "Live since 26/12, about 1:35 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Failed grading waits and stops after 3 tries; Retry says what already ran",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/2ad503c3"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "tree-view",
-      "name": "Procedures as trees",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 26/12, 12:26 PM IST",
-      "stageNote": "Live since 26/12, 12:26 PM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Procedures converted to the tree format, with a Tree / Text switch on the board",
-          "s": "merged",
-          "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/225bbc51"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "A",
-      "name": "One developer list",
-      "branch": "feat/one-developer-list",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live since 24/12, 4:51 AM IST",
-      "issues": [
-        {
-          "n": 1,
-          "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
-          "s": "merged",
-          "url": "#A-plan"
-        }
-      ],
-      "confidence": [],
-      "reviews": [
-        "Round 1 (review + security): 6 problems to fix"
-      ],
-      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
-    },
-    {
-      "id": "B",
-      "name": "Prod PR step for POS and bsc-platform",
-      "branch": "feat/gh-prod-pr",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live and switched on since 24/12, 6:11 AM; not proven on a real PR yet",
-      "issues": [
-        {
-          "n": 2,
-          "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
-          "s": "merged",
-          "url": "#B-plan"
-        }
-      ],
-      "confidence": [],
-      "reviews": [
-        "Correctness and security: the same 1 blocking finding"
-      ],
-      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
-    },
-    {
-      "id": "C",
-      "name": "PR template and proof from Base",
-      "branch": "feat/gh-pr-proof",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live since 24/12, 11:54 AM IST (859bc911)",
-      "issues": [
-        {
-          "n": 3,
-          "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
-          "s": "merged",
-          "note": "not started",
-          "url": "#C-plan"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-pr-proof-brief.md"
-    },
-    {
-      "id": "D",
-      "name": "No stock change after a refusal",
-      "branch": "fix/refused-item-stops-stock",
-      "level": "L3",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live since 24/12, 11:56 AM IST (5fd399f5)",
-      "issues": [
-        {
-          "n": 4,
-          "t": "A refused status change must also skip the stock step",
-          "s": "signed",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "E",
-      "name": "Hide phone numbers in PRs",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live since 24/12, 11:54 AM IST, together with the PR layout",
-      "issues": [
-        {
-          "n": 5,
-          "t": "Hide every phone number format in a PR text",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "F",
-      "name": "No wrong Done reply",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live since 24/12, 12:26 PM IST (6f80256a)",
-      "issues": [
-        {
-          "n": 6,
-          "t": "After a partly refused plan, Approve in Slack must not send the prepared Done reply",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "G",
-      "name": "Stock warning in desk-ops",
-      "branch": "",
-      "level": "",
-      "active": false,
-      "stage": "Merged",
-      "stageNote": "Live and switched on since 24/12, 12:49 PM IST (dbfbd078)",
-      "issues": [
-        {
-          "n": 7,
-          "t": "Warn when Eshopbox cannot ship the same size twice in 7 days",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "lost-answer",
-      "name": "A finished answer is never lost",
-      "branch": "fix/lost-answer",
-      "level": "L3",
-      "active": false,
-      "state": "idle",
-      "stage": "Review",
-      "note": "Paused: comes with the move to Base's code. Nobody works on it",
-      "stageNote": "Paused: comes with the move to Base's code. Nobody works on it",
-      "issues": [
-        {
-          "n": 685,
-          "t": "A run that ends without its last line keeps its answer",
-          "s": "paused",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "step": 1,
-      "stepState": "idle",
-      "eta": "comes with the move to Base's code"
-    },
-    {
-      "id": "platform-db",
-      "name": "BSC platform database and approval cards in #bsc-devs",
-      "branch": "feat/platform-db",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live. Both approval cards are in #bsc-devs, old messages deleted",
-      "stageNote": "Live. Both approval cards are in #bsc-devs, old messages deleted",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Darzi reads and, after a click, changes the BSC platform database",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": [],
-      "step": 1,
-      "stepState": "building"
-    },
-    {
-      "id": "customer-sync",
-      "name": "One Approve changes a customer in Shopify and on the website",
-      "branch": "feat/customer-sync",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 27/12, 6:52 PM. First real change still to be watched",
-      "stageNote": "Live 27/12, 6:52 PM. First real change still to be watched",
-      "issues": [
-        {
-          "n": 0,
-          "t": "Shopify and the website's customer table stay the same",
-          "s": "merged",
-          "url": "#"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "id": "courier-status",
-      "name": "Darzi tells stores when a courier is down and when it works again",
-      "branch": "feat/courier-status",
-      "level": "L3",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live. Channel posts on since 9:36 PM",
-      "stageNote": "Live. Channel posts on since 9:36 PM",
-      "issues": [
-        {
-          "n": 697,
-          "t": "Down and working again only when our own logs prove it",
-          "s": "merged",
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/697"
-        }
-      ],
-      "confidence": [],
-      "reviews": []
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "merge-conflict",
-      "name": "Darzi settles a merge conflict in its own code fix",
-      "branch": "fix/merge-conflict",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 1:18 AM",
-      "stageNote": "Live since 1:18 AM",
-      "issues": [
-        {
-          "n": 698,
-          "t": "Code fix stops on a merge conflict",
-          "s": "merged",
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/698"
-        }
-      ],
-      "step": 1,
-      "stepState": "building"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "restart-gap",
-      "name": "Slack clicks are not lost while Darzi restarts",
-      "branch": "fix/restart-gap",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Both fixes live; shorter restart since 1:37 AM",
-      "stageNote": "Both fixes live; shorter restart since 1:37 AM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Slack clicks are not lost while Darzi restarts",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "building"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Fix round 4"
-      ],
-      "id": "strapi",
-      "name": "Website CMS (Strapi) changes with an approval card",
-      "branch": "feat/strapi",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
-      "stageNote": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Website CMS (Strapi) changes with an approval card",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 3,
-      "stepState": "building",
-      "round": "Fix round 4"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Last fix"
-      ],
-      "id": "newer-plan-reply",
-      "name": "Darzi sends only the reply of the plan it ran",
-      "branch": "fix/newer-plan-reply",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 28/12 6:10 PM IST",
-      "stageNote": "Live 28/12 6:10 PM IST",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi sends only the reply of the plan it ran",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "building",
-      "round": "Last fix"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review 4: 10 harmful, 7 minor; design replaced"
-      ],
-      "id": "email-any-channel",
-      "name": "Darzi reads your email from any channel when you ask",
-      "branch": "feat/email-any-channel",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Built, not live. Comes with the move to Base's code",
-      "stageNote": "Built, not live. Comes with the move to Base's code",
-      "issues": [
-        {
-          "n": 770,
-          "t": "Darzi reads your email from any channel when you ask",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/770"
-        }
-      ],
-      "step": 3,
-      "stepState": "fixing",
-      "round": "Review 4: 10 harmful, 7 minor; design replaced",
-      "eta": "comes with the move to Base's code"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Security review 1"
-      ],
-      "id": "pos-uat",
-      "name": "Darzi can change anything in POS UAT",
-      "branch": "feat/pos-uat-write",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 28/12 11:57 PM",
-      "stageNote": "Live since 28/12 11:57 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi can change anything in POS UAT",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 3,
-      "stepState": "fixing",
-      "round": "Security review 1"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Re-check: 2 harmful, 3 minor"
-      ],
-      "id": "issue-plan",
-      "name": "GitHub issues: Darzi reads, plans and answers",
-      "branch": "feat/issue-plan",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 28/12 11:57 PM",
-      "stageNote": "Live since 28/12 11:57 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "GitHub issues: Darzi reads, plans and answers",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Re-check: 2 harmful, 3 minor"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review 4: 0 harmful, 3 minor"
-      ],
-      "id": "issue-merge",
-      "name": "GitHub issues: a person merges the staging PR",
-      "branch": "feat/issue-merge",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 28/12 11:57 PM",
-      "stageNote": "Live since 28/12 11:57 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "GitHub issues: a person merges the staging PR",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Review 4: 0 harmful, 3 minor"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review round 1"
-      ],
-      "id": "prod-port-conflict",
-      "name": "Prod PR also after a conflict",
-      "branch": "fix/prod-port-conflict",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 28/12 9:46 PM",
-      "stageNote": "Live 28/12 9:46 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Prod PR also after a conflict",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Review round 1"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review round 1"
-      ],
-      "id": "secret-scan",
-      "name": "The search for passwords in readable files works on Linux",
-      "branch": "fix/secret-scan-linux",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 28/12 9:46 PM; 6 files blocked",
-      "stageNote": "Live 28/12 9:46 PM; 6 files blocked",
-      "issues": [
-        {
-          "n": "•",
-          "t": "The search for passwords in readable files works on Linux",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Review round 1"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review round 1"
-      ],
-      "id": "kept-plan-race",
-      "name": "An older approval no longer runs a plan after a new store message",
-      "branch": "fix/kept-plan-race",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live 28/12 9:46 PM",
-      "stageNote": "Live 28/12 9:46 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "An older approval no longer runs a plan after a new store message",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Review round 1"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Sign-off 2: 0 harmful, 2 minor"
-      ],
-      "id": "pos-approver",
-      "name": "A POS-only approver: approve and start PRs for POS",
-      "branch": "feat/pos-approver",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 28/12 11:57 PM",
-      "stageNote": "Live since 28/12 11:57 PM",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A POS-only approver: approve and start PRs for POS",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Sign-off 2: 0 harmful, 2 minor"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review round 1"
-      ],
-      "id": "razorpay-same-sale",
-      "name": "Razorpay: the same payment twice on one sale is refused (#395)",
-      "branch": "fix/razorpay-same-sale-uat",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "#395 is merged into prod with the agent's change only; #397 is closed",
-      "stageNote": "#395 is merged into prod with the agent's change only; #397 is closed",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Razorpay: the same payment twice on one sale is refused (#395)",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "Review round 1"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "issue-yes",
-      "name": "GitHub issues: a developer says yes, Darzi builds",
-      "branch": "feat/issue-yes",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "In the live code, switched off. It is switched on after the move to Base",
-      "stageNote": "In the live code, switched off. It is switched on after the move to Base",
-      "issues": [
-        {
-          "n": "•",
-          "t": "GitHub issues: a developer says yes, Darzi builds",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Review 1: 8 harmful, 7 minor"
-      ],
-      "id": "pr-read-first",
-      "name": "PRs: \"Please read before you merge\" and the never-minor list",
-      "branch": "feat/pr-read-first",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "PRs: \"Please read before you merge\" and the never-minor list",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 4,
-      "stepState": "signoff",
-      "round": "Review 1: 8 harmful, 7 minor"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "pr-relay",
-      "name": "Darzi can read every PR of its repos, with the code",
-      "branch": "feat/pr-relay",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12, switched on 30/12",
-      "stageNote": "Live since 29/12, switched on 30/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi can read every PR of its repos, with the code",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 4,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "asked-while-waiting",
-      "name": "Darzi answers a store that asks while a fix waits for approval",
-      "branch": "feat/asked-while-waiting",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi answers a store that asks while a fix waits for approval",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 4,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "short-pr-posts",
-      "name": "Shorter PR messages in Slack, tag only who must act",
-      "branch": "feat/short-pr-posts",
-      "active": false,
-      "state": "idle",
-      "stage": "Sign-off",
-      "note": "Signed off, not live. Comes with the move to Base's code",
-      "stageNote": "Signed off, not live. Comes with the move to Base's code",
-      "issues": [
-        {
-          "n": 761,
-          "t": "Shorter PR messages in Slack, tag only who must act",
-          "s": "signed",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/761"
-        }
-      ],
-      "step": 3,
-      "stepState": "idle",
-      "round": "",
-      "eta": "comes with the move to Base's code"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "write-hang",
-      "name": "A database change that cannot start ends with a clear error",
-      "branch": "fix/write-begin-in-time",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A database change that cannot start ends with a clear error",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 4,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "guard-text",
-      "name": "The guard on code fixes sees every line and file",
-      "branch": "fix/guard-text",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "The guard on code fixes sees every line and file",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 4,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "build-box",
-      "name": "Test builds of code fixes run in a closed box",
-      "branch": "fix/build-box",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "In the live code since 29/12. Not yet checked: one real test build on the live server",
-      "stageNote": "In the live code since 29/12. Not yet checked: one real test build on the live server",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Test builds of code fixes run in a closed box",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "plan-print",
-      "name": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
-      "branch": "fix/plan-print",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 739,
-          "t": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/739"
-        }
-      ],
-      "step": 4,
-      "stepState": "signoff",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [
-        "Third look"
-      ],
-      "id": "pr-facts",
-      "name": "Darzi answers about any PR from facts read just now",
-      "branch": "feat/pr-facts",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
-      "stageNote": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
-      "issues": [
-        {
-          "n": 759,
-          "t": "Darzi answers about any PR from facts read just now",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": "Third look"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "mask-forms",
-      "name": "Hide more forms of passwords, with no slow patterns",
-      "branch": "fix/mask-forms",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Hide more forms of passwords, with no slow patterns",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 5,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "team-forwards",
-      "name": "Read forwarded messages, tables, links and pictures in team channels",
-      "branch": "feat/team-forwards",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 797,
-          "t": "Read forwarded messages, tables, links and pictures in team channels",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
-        }
-      ],
-      "step": 1,
-      "stepState": "fixing",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "existing-fix",
-      "name": "Knows its own PRs and the staging code before it offers a build",
-      "branch": "feat/existing-fix",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 796,
-          "t": "Knows its own PRs and the staging code before it offers a build",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/796"
-        }
-      ],
-      "step": 1,
-      "stepState": "review",
-      "round": ""
-    },
-    {
-      "level": "L2",
-      "confidence": [],
-      "reviews": [],
-      "id": "no-brain-proposals",
-      "name": "Learns quietly: no proposals, no \"I learned\" posts",
-      "branch": "fix/no-brain-proposals",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 800,
-          "t": "Learns quietly: no proposals, no \"I learned\" posts",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/800"
-        }
-      ],
-      "step": 3,
-      "stepState": "review",
-      "round": ""
-    },
-    {
-      "level": "L2",
-      "confidence": [],
-      "reviews": [],
-      "id": "learn-words",
-      "name": "An edited lesson counts with its new words; the true reason of a refusal",
-      "branch": "fix/learn-words",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 798,
-          "t": "An edited lesson counts with its new words; the true reason of a refusal",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/798"
-        }
-      ],
-      "step": 3,
-      "stepState": "signoff",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "last-look",
-      "name": "A store message at the last second stops the run",
-      "branch": "fix/last-look",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 767,
-          "t": "A store message at the last second stops the run",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/767"
-        }
-      ],
-      "step": 5,
-      "stepState": "building",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "release-1",
-      "name": "First release: silent store fix, vendor stock post, first PR says what to read",
-      "branch": "release/29-12",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "First release: silent store fix, vendor stock post, first PR says what to read",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "release-2",
-      "name": "Second release: 9 finished parts together",
-      "branch": "release/29-12b",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Second release: 9 finished parts together",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 3,
-      "stepState": "fixing",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "true-done",
-      "name": "\"Done\" only when it is true; private data stays out of lessons",
-      "branch": "fix/true-done",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 663,
-          "t": "\"Done\" only when it is true; private data stays out of lessons",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/663"
-        }
-      ],
-      "step": 1,
-      "stepState": "fixing",
-      "round": ""
-    },
-    {
-      "level": "L1",
-      "confidence": [],
-      "reviews": [],
-      "id": "not-a-confirmation",
-      "name": "\"Is it fixed now?\" no longer closes a ticket",
-      "branch": "fix/not-a-confirmation",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 764,
-          "t": "\"Is it fixed now?\" no longer closes a ticket",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/764"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L1",
-      "confidence": [],
-      "reviews": [],
-      "id": "overlap-read",
-      "name": "A message that comes while Darzi reads the thread is not lost",
-      "branch": "fix/overlap-read",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 29/12",
-      "stageNote": "Live since 29/12",
-      "issues": [
-        {
-          "n": 784,
-          "t": "A message that comes while Darzi reads the thread is not lost",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/784"
-        }
-      ],
-      "step": 2,
-      "stepState": "building",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "admin-role",
-      "name": "One admin list, no owner (#763)",
-      "branch": "",
-      "active": false,
-      "state": "planning",
-      "stage": "Build",
-      "note": "Done in Base. Comes to Darzi with the move to Base",
-      "stageNote": "Done in Base. Comes to Darzi with the move to Base",
-      "issues": [
-        {
-          "n": 763,
-          "t": "One admin list, no owner (#763)",
-          "s": "planning",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/763"
-        }
-      ],
-      "step": 1,
-      "stepState": "idle",
-      "round": "",
-      "eta": "comes with the move to Base's code"
-    },
-    {
-      "level": "L4",
-      "confidence": [],
-      "reviews": [],
-      "id": "on-base",
-      "name": "Darzi runs on Base's code",
-      "branch": "",
-      "active": false,
-      "state": "idle",
-      "stage": "Plan",
-      "note": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
-      "stageNote": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi runs on Base's code",
-          "s": "planning",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "idle",
-      "round": "",
-      "eta": "step 1 starts today, 31/12; no finish time yet"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "prod-pick",
-      "name": "The PR a person asks for is the PR they get (cherry-pick too)",
-      "branch": "fix/prod-pick",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 11:55 PM, 29/12",
-      "stageNote": "Live since 11:55 PM, 29/12",
-      "issues": [
-        {
-          "n": 821,
-          "t": "The PR a person asks for is the PR they get (cherry-pick too)",
-          "s": "merged",
-          "auto": true,
-          "url": "https://github.com/devx-commerce/companyOS-base/issues/821"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "sheet-reader",
-      "name": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
-      "branch": "vs-forget-sheet",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
-      "stageNote": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "merge-enigma",
-      "name": "A customer merge also moves Enigma's records",
-      "branch": "fix/merge-enigma",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
-      "stageNote": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A customer merge also moves Enigma's records",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "dev-request-ticket",
-      "name": "A request in a developers channel does what a ticket can",
-      "branch": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
-      "stageNote": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A request in a developers channel does what a ticket can",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "screenshot-link",
-      "name": "A Google link copied from a screenshot opens even if a letter was misread",
-      "branch": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 12:44 PM, 30/12 (e864c0ca)",
-      "stageNote": "Live since 12:44 PM, 30/12 (e864c0ca)",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A Google link copied from a screenshot opens even if a letter was misread",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "order-properties",
-      "name": "The order lookup shows each item's properties (for example ship to store)",
-      "branch": "",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
-      "stageNote": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
-      "issues": [
-        {
-          "n": "•",
-          "t": "The order lookup shows each item's properties (for example ship to store)",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "approval-link-thread",
-      "name": "The approval link stays in the asker's thread, with no extra wait post",
-      "branch": "feat/approval-link-thread",
-      "active": false,
-      "state": "merged",
-      "stage": "Merged",
-      "note": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
-      "stageNote": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
-      "issues": [
-        {
-          "n": "•",
-          "t": "The approval link stays in the asker's thread, with no extra wait post",
-          "s": "merged",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 1,
-      "stepState": "merged",
-      "round": ""
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "show-reply",
-      "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-      "branch": "feat/show-the-reply",
-      "active": true,
-      "state": "fixing",
-      "stage": "Review",
-      "note": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
-      "stageNote": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
-      "issues": [
-        {
-          "n": "•",
-          "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-          "s": "fixing",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "",
-      "etaAt": "2027-01-01T17:00:00+05:30"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "news-in-thread",
-      "name": "All fix and approval news stays in the thread (port of Base #825 to #827)",
-      "branch": "feat/news-in-thread",
-      "active": true,
-      "state": "signoff",
-      "stage": "Sign-off",
-      "note": "Signed off: 0 serious findings; one small fix, then waits for the merge",
-      "stageNote": "Signed off: 0 serious findings; one small fix, then waits for the merge",
-      "issues": [
-        {
-          "n": "•",
-          "t": "All fix and approval news stays in the thread (port of Base #825 to #827)",
-          "s": "signoff",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "",
-      "etaAt": "2027-01-01T17:00:00+05:30"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "closed-card-chat",
-      "name": "A finished card is not reopened by chat between developers",
-      "branch": "fix/closed-card-chat",
-      "active": true,
-      "state": "fixing",
-      "stage": "Review",
-      "note": "Final review: 2 serious points with one cause; the fix was tried by the reviewer, builder puts it in",
-      "stageNote": "Final review: 2 serious points with one cause; the fix was tried by the reviewer, builder puts it in",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A finished card is not reopened by chat between developers",
-          "s": "fixing",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "",
-      "etaAt": "2027-01-01T17:00:00+05:30"
-    },
-    {
-      "level": "L3",
-      "confidence": [],
-      "reviews": [],
-      "id": "not-fixed-yet",
-      "name": "A developers post says Fixed only when that fault is really over",
-      "branch": "fix/not-fixed-yet",
-      "active": true,
-      "state": "fixing",
-      "stage": "Review",
-      "note": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
-      "stageNote": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
-      "issues": [
-        {
-          "n": "•",
-          "t": "A developers post says Fixed only when that fault is really over",
-          "s": "fixing",
-          "auto": true,
-          "url": "#"
-        }
-      ],
-      "step": 2,
-      "stepState": "fixing",
-      "round": "",
-      "etaAt": "2027-01-01T20:00:00+05:30"
+ "title": "Darzi loops · progress",
+ "issueUrl": "",
+ "updated": "01/01, 9:55 AM IST",
+ "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
+ "stages": [
+  "Plan",
+  "Build",
+  "Review",
+  "Sign-off",
+  "Merged"
+ ],
+ "loops": [
+  {
+   "id": "whole-plan",
+   "name": "The approval window shows the whole plan",
+   "branch": "fix/whole-plan",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live",
+   "stageNote": "Live",
+   "issues": [
+    {
+     "n": 679,
+     "t": "Every SQL statement and call in full before Approve",
+     "s": "merged",
+     "url": "#"
     }
-  ],
-  "later": [],
-  "notPicked": [],
-  "eta": "All four fixes live: about 5:00 PM, 1 Jan (estimate)",
-  "etaAt": "2027-01-01T17:00:00+05:30"
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "check-lock",
+   "name": "A plan with no second check never runs by itself",
+   "branch": "fix/check-lock",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 6:28 AM",
+   "stageNote": "Live 6:28 AM",
+   "issues": [
+    {
+     "n": 660,
+     "t": "Refuse an automatic run without a finished check",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 3,
+   "stepState": "building"
+  },
+  {
+   "id": "pool-heal",
+   "name": "A dropped database connection heals by itself",
+   "branch": "fix/pool-heal",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 6:39 AM IST",
+   "stageNote": "Live 6:39 AM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Replace a broken connection, own connection per write",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 4,
+   "stepState": "building"
+  },
+  {
+   "id": "check-crash",
+   "name": "A crashed second check never lets a plan run alone",
+   "branch": "fix/check-crash-waits",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 3:02 AM IST",
+   "stageNote": "Live 3:02 AM IST",
+   "issues": [
+    {
+     "n": 660,
+     "t": "Retry the second check once, then wait for a click",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "exam-size",
+   "name": "The nightly exam reads only what it needs",
+   "branch": "fix/exam-prompt-size",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 27/12; the next full exam is tonight at 11 PM",
+   "stageNote": "Live since 27/12; the next full exam is tonight at 11 PM",
+   "issues": [
+    {
+     "n": 1,
+     "t": "No prompt carries whole knowledge files; the exam works like a real ticket",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "coupon-refresh",
+   "name": "Darzi refreshes a discount code on the till itself",
+   "branch": "fix/coupon-refresh",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 27/12; the first real refresh is still to be watched",
+   "stageNote": "Live since 27/12; the first real refresh is still to be watched",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Works from any store channel, waits for an Approve click, then checks the till",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "already-told",
+   "name": "\"Did you tell the store?\" gets a yes with the message",
+   "branch": "fix/already-told",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 11:27 PM IST",
+   "stageNote": "Live since 26/12, 11:27 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Answer yes and show the message, never send it twice",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "held-message",
+   "name": "A held message is never lost",
+   "branch": "fix/held-message",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 1:21 AM",
+   "stageNote": "Live since 1:21 AM",
+   "issues": [
+    {
+     "n": 1,
+     "t": "An answer to a waiting store goes out at once; other held messages are kept and sent once",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "stopped-run",
+   "name": "Say truly what ran when a run stops",
+   "branch": "fix/sql-commit-words",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 11:31 PM IST",
+   "stageNote": "Live since 26/12, 11:31 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Never call an unsure database change done or not done, never run it again by itself",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "mention-switch",
+   "name": "A file named in Slack is never pulled in",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 11:12 PM IST",
+   "stageNote": "Live since 26/12, 11:12 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "The switch stays on even when a settings file turns it off",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/56526973"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "steps-copy",
+   "name": "Darzi reads only the steps of a procedure",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 10:57 PM IST",
+   "stageNote": "Live since 26/12, 10:57 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Steps-only copy, and the full file when the copy cannot be made",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/5d3c17f5"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "take-home",
+   "name": "Safer reopening of a take-home item",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 9:10 PM IST",
+   "stageNote": "Live since 26/12, about 9:10 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Exchange lines are refused; take-homes billed in the new POS can be reopened",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/0d35f4fc"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "file-mentions",
+   "name": "\"@file\" and \"/\" in a message are only text",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 8:45 PM IST",
+   "stageNote": "Live since 26/12, about 8:45 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "A file named in a message is not attached; a first slash is no command",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/6ba881bc"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "run-words",
+   "name": "Slack says what ran when a run stops part way",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 6:05 PM IST",
+   "stageNote": "Live since 26/12, about 6:05 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Approvals in Slack name the part that ran",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/c5c613c7"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "new-facts",
+   "name": "New facts restart the second opinion's count",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 6:05 PM IST",
+   "stageNote": "Live since 26/12, about 6:05 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "New facts from a person count; a batch that did not start is never marked done",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/f56117e3"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "learn-talk",
+   "name": "Darzi learns from a whole conversation",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 5:55 PM IST",
+   "stageNote": "Live since 26/12, 5:55 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "It works the lesson out itself; only rules that let it do more wait for a developer",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/f514e151"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "first-answer",
+   "name": "The first answer always goes out, once",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 5:20 PM IST",
+   "stageNote": "Live since 26/12, about 5:20 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "A first answer labelled \"no change\" is sent; click holds stay",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/73949656"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "light-runs",
+   "name": "Small runs get no tools and an empty folder",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 4:00 PM IST",
+   "stageNote": "Live since 26/12, about 4:00 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "A small reading run cannot open or change Darzi's data",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/63a81eca"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "resend-rto",
+   "name": "Send the same Eshopbox item again after a return",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 2:15 PM IST",
+   "stageNote": "Live since 26/12, about 2:15 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "eshopbox_remake_order, also with the store address",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/5f7c6142"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "grading",
+   "name": "Grading and retry repairs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, about 1:35 PM IST",
+   "stageNote": "Live since 26/12, about 1:35 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Failed grading waits and stops after 3 tries; Retry says what already ran",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/2ad503c3"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "tree-view",
+   "name": "Procedures as trees",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 26/12, 12:26 PM IST",
+   "stageNote": "Live since 26/12, 12:26 PM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Procedures converted to the tree format, with a Tree / Text switch on the board",
+     "s": "merged",
+     "url": "https://bitbucket.org/bsctech/enigma-ticket-desk/commits/225bbc51"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "A",
+   "name": "One developer list",
+   "branch": "feat/one-developer-list",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live since 24/12, 4:51 AM IST",
+   "issues": [
+    {
+     "n": 1,
+     "t": "Pratham, Kartik, Mridul and Jinang approve any ticket and start the PR flow",
+     "s": "merged",
+     "url": "#A-plan"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Round 1 (review + security): 6 problems to fix"
+   ],
+   "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-one-developer-list-fixes.md"
+  },
+  {
+   "id": "B",
+   "name": "Prod PR step for POS and bsc-platform",
+   "branch": "feat/gh-prod-pr",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live and switched on since 24/12, 6:11 AM; not proven on a real PR yet",
+   "issues": [
+    {
+     "n": 2,
+     "t": "After the staging merge, Darzi opens the cherry-pick PR to prod; the repo's CI decides",
+     "s": "merged",
+     "url": "#B-plan"
+    }
+   ],
+   "confidence": [],
+   "reviews": [
+    "Correctness and security: the same 1 blocking finding"
+   ],
+   "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-prod-pr-brief-v2.md"
+  },
+  {
+   "id": "C",
+   "name": "PR template and proof from Base",
+   "branch": "feat/gh-pr-proof",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live since 24/12, 11:54 AM IST (859bc911)",
+   "issues": [
+    {
+     "n": 3,
+     "t": "Base's PR template, scenario matrix and simulated-run sections for POS and bsc-platform PRs",
+     "s": "merged",
+     "note": "not started",
+     "url": "#C-plan"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "plan": "/Users/prathambhatia/Desktop/Repos/enigma-ticket-desk/.claude/loops/feat-gh-pr-proof-brief.md"
+  },
+  {
+   "id": "D",
+   "name": "No stock change after a refusal",
+   "branch": "fix/refused-item-stops-stock",
+   "level": "L3",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live since 24/12, 11:56 AM IST (5fd399f5)",
+   "issues": [
+    {
+     "n": 4,
+     "t": "A refused status change must also skip the stock step",
+     "s": "signed",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "E",
+   "name": "Hide phone numbers in PRs",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live since 24/12, 11:54 AM IST, together with the PR layout",
+   "issues": [
+    {
+     "n": 5,
+     "t": "Hide every phone number format in a PR text",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "F",
+   "name": "No wrong Done reply",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live since 24/12, 12:26 PM IST (6f80256a)",
+   "issues": [
+    {
+     "n": 6,
+     "t": "After a partly refused plan, Approve in Slack must not send the prepared Done reply",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "G",
+   "name": "Stock warning in desk-ops",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Merged",
+   "stageNote": "Live and switched on since 24/12, 12:49 PM IST (dbfbd078)",
+   "issues": [
+    {
+     "n": 7,
+     "t": "Warn when Eshopbox cannot ship the same size twice in 7 days",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "lost-answer",
+   "name": "A finished answer is never lost",
+   "branch": "fix/lost-answer",
+   "level": "L3",
+   "active": false,
+   "state": "idle",
+   "stage": "Review",
+   "note": "Paused: comes with the move to Base's code. Nobody works on it",
+   "stageNote": "Paused: comes with the move to Base's code. Nobody works on it",
+   "issues": [
+    {
+     "n": 685,
+     "t": "A run that ends without its last line keeps its answer",
+     "s": "paused",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "idle",
+   "eta": "comes with the move to Base's code"
+  },
+  {
+   "id": "platform-db",
+   "name": "BSC platform database and approval cards in #bsc-devs",
+   "branch": "feat/platform-db",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live. Both approval cards are in #bsc-devs, old messages deleted",
+   "stageNote": "Live. Both approval cards are in #bsc-devs, old messages deleted",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Darzi reads and, after a click, changes the BSC platform database",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": [],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "id": "customer-sync",
+   "name": "One Approve changes a customer in Shopify and on the website",
+   "branch": "feat/customer-sync",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 27/12, 6:52 PM. First real change still to be watched",
+   "stageNote": "Live 27/12, 6:52 PM. First real change still to be watched",
+   "issues": [
+    {
+     "n": 0,
+     "t": "Shopify and the website's customer table stay the same",
+     "s": "merged",
+     "url": "#"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "id": "courier-status",
+   "name": "Darzi tells stores when a courier is down and when it works again",
+   "branch": "feat/courier-status",
+   "level": "L3",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live. Channel posts on since 9:36 PM",
+   "stageNote": "Live. Channel posts on since 9:36 PM",
+   "issues": [
+    {
+     "n": 697,
+     "t": "Down and working again only when our own logs prove it",
+     "s": "merged",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/697"
+    }
+   ],
+   "confidence": [],
+   "reviews": []
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "merge-conflict",
+   "name": "Darzi settles a merge conflict in its own code fix",
+   "branch": "fix/merge-conflict",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 1:18 AM",
+   "stageNote": "Live since 1:18 AM",
+   "issues": [
+    {
+     "n": 698,
+     "t": "Code fix stops on a merge conflict",
+     "s": "merged",
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/698"
+    }
+   ],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "restart-gap",
+   "name": "Slack clicks are not lost while Darzi restarts",
+   "branch": "fix/restart-gap",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Both fixes live; shorter restart since 1:37 AM",
+   "stageNote": "Both fixes live; shorter restart since 1:37 AM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Slack clicks are not lost while Darzi restarts",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "building"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Fix round 4"
+   ],
+   "id": "strapi",
+   "name": "Website CMS (Strapi) changes with an approval card",
+   "branch": "feat/strapi",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
+   "stageNote": "Live and switched on since 28/12; every write waits for an Approve click. No real use yet",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Website CMS (Strapi) changes with an approval card",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 3,
+   "stepState": "building",
+   "round": "Fix round 4"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Last fix"
+   ],
+   "id": "newer-plan-reply",
+   "name": "Darzi sends only the reply of the plan it ran",
+   "branch": "fix/newer-plan-reply",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 28/12 6:10 PM IST",
+   "stageNote": "Live 28/12 6:10 PM IST",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi sends only the reply of the plan it ran",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "building",
+   "round": "Last fix"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review 4: 10 harmful, 7 minor; design replaced"
+   ],
+   "id": "email-any-channel",
+   "name": "Darzi reads your email from any channel when you ask",
+   "branch": "feat/email-any-channel",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Built, not live. Comes with the move to Base's code",
+   "stageNote": "Built, not live. Comes with the move to Base's code",
+   "issues": [
+    {
+     "n": 770,
+     "t": "Darzi reads your email from any channel when you ask",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/770"
+    }
+   ],
+   "step": 3,
+   "stepState": "fixing",
+   "round": "Review 4: 10 harmful, 7 minor; design replaced",
+   "eta": "comes with the move to Base's code"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Security review 1"
+   ],
+   "id": "pos-uat",
+   "name": "Darzi can change anything in POS UAT",
+   "branch": "feat/pos-uat-write",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 28/12 11:57 PM",
+   "stageNote": "Live since 28/12 11:57 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi can change anything in POS UAT",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 3,
+   "stepState": "fixing",
+   "round": "Security review 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Re-check: 2 harmful, 3 minor"
+   ],
+   "id": "issue-plan",
+   "name": "GitHub issues: Darzi reads, plans and answers",
+   "branch": "feat/issue-plan",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 28/12 11:57 PM",
+   "stageNote": "Live since 28/12 11:57 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: Darzi reads, plans and answers",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Re-check: 2 harmful, 3 minor"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review 4: 0 harmful, 3 minor"
+   ],
+   "id": "issue-merge",
+   "name": "GitHub issues: a person merges the staging PR",
+   "branch": "feat/issue-merge",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 28/12 11:57 PM",
+   "stageNote": "Live since 28/12 11:57 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: a person merges the staging PR",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review 4: 0 harmful, 3 minor"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "prod-port-conflict",
+   "name": "Prod PR also after a conflict",
+   "branch": "fix/prod-port-conflict",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 28/12 9:46 PM",
+   "stageNote": "Live 28/12 9:46 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Prod PR also after a conflict",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "secret-scan",
+   "name": "The search for passwords in readable files works on Linux",
+   "branch": "fix/secret-scan-linux",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 28/12 9:46 PM; 6 files blocked",
+   "stageNote": "Live 28/12 9:46 PM; 6 files blocked",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The search for passwords in readable files works on Linux",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "kept-plan-race",
+   "name": "An older approval no longer runs a plan after a new store message",
+   "branch": "fix/kept-plan-race",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live 28/12 9:46 PM",
+   "stageNote": "Live 28/12 9:46 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "An older approval no longer runs a plan after a new store message",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Sign-off 2: 0 harmful, 2 minor"
+   ],
+   "id": "pos-approver",
+   "name": "A POS-only approver: approve and start PRs for POS",
+   "branch": "feat/pos-approver",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 28/12 11:57 PM",
+   "stageNote": "Live since 28/12 11:57 PM",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A POS-only approver: approve and start PRs for POS",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Sign-off 2: 0 harmful, 2 minor"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review round 1"
+   ],
+   "id": "razorpay-same-sale",
+   "name": "Razorpay: the same payment twice on one sale is refused (#395)",
+   "branch": "fix/razorpay-same-sale-uat",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "#395 is merged into prod with the agent's change only; #397 is closed",
+   "stageNote": "#395 is merged into prod with the agent's change only; #397 is closed",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Razorpay: the same payment twice on one sale is refused (#395)",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "Review round 1"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "issue-yes",
+   "name": "GitHub issues: a developer says yes, Darzi builds",
+   "branch": "feat/issue-yes",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the live code, switched off. It is switched on after the move to Base",
+   "stageNote": "In the live code, switched off. It is switched on after the move to Base",
+   "issues": [
+    {
+     "n": "•",
+     "t": "GitHub issues: a developer says yes, Darzi builds",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Review 1: 8 harmful, 7 minor"
+   ],
+   "id": "pr-read-first",
+   "name": "PRs: \"Please read before you merge\" and the never-minor list",
+   "branch": "feat/pr-read-first",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "PRs: \"Please read before you merge\" and the never-minor list",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 4,
+   "stepState": "signoff",
+   "round": "Review 1: 8 harmful, 7 minor"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "pr-relay",
+   "name": "Darzi can read every PR of its repos, with the code",
+   "branch": "feat/pr-relay",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12, switched on 30/12",
+   "stageNote": "Live since 29/12, switched on 30/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi can read every PR of its repos, with the code",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 4,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "asked-while-waiting",
+   "name": "Darzi answers a store that asks while a fix waits for approval",
+   "branch": "feat/asked-while-waiting",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi answers a store that asks while a fix waits for approval",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 4,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "short-pr-posts",
+   "name": "Shorter PR messages in Slack, tag only who must act",
+   "branch": "feat/short-pr-posts",
+   "active": false,
+   "state": "idle",
+   "stage": "Sign-off",
+   "note": "Signed off, not live. Comes with the move to Base's code",
+   "stageNote": "Signed off, not live. Comes with the move to Base's code",
+   "issues": [
+    {
+     "n": 761,
+     "t": "Shorter PR messages in Slack, tag only who must act",
+     "s": "signed",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/761"
+    }
+   ],
+   "step": 3,
+   "stepState": "idle",
+   "round": "",
+   "eta": "comes with the move to Base's code"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "write-hang",
+   "name": "A database change that cannot start ends with a clear error",
+   "branch": "fix/write-begin-in-time",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A database change that cannot start ends with a clear error",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 4,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "guard-text",
+   "name": "The guard on code fixes sees every line and file",
+   "branch": "fix/guard-text",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The guard on code fixes sees every line and file",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 4,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "build-box",
+   "name": "Test builds of code fixes run in a closed box",
+   "branch": "fix/build-box",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "In the live code since 29/12. Not yet checked: one real test build on the live server",
+   "stageNote": "In the live code since 29/12. Not yet checked: one real test build on the live server",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Test builds of code fixes run in a closed box",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "plan-print",
+   "name": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
+   "branch": "fix/plan-print",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 739,
+     "t": "Never \"Done\" when nothing ran; a changed plan is always seen as changed",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/739"
+    }
+   ],
+   "step": 4,
+   "stepState": "signoff",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [
+    "Third look"
+   ],
+   "id": "pr-facts",
+   "name": "Darzi answers about any PR from facts read just now",
+   "branch": "feat/pr-facts",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
+   "stageNote": "Live and switched on since 1:37 AM, 30/12. Not tried with a real question yet",
+   "issues": [
+    {
+     "n": 759,
+     "t": "Darzi answers about any PR from facts read just now",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/759"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": "Third look"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "mask-forms",
+   "name": "Hide more forms of passwords, with no slow patterns",
+   "branch": "fix/mask-forms",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Hide more forms of passwords, with no slow patterns",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 5,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "team-forwards",
+   "name": "Read forwarded messages, tables, links and pictures in team channels",
+   "branch": "feat/team-forwards",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 797,
+     "t": "Read forwarded messages, tables, links and pictures in team channels",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/797"
+    }
+   ],
+   "step": 1,
+   "stepState": "fixing",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "existing-fix",
+   "name": "Knows its own PRs and the staging code before it offers a build",
+   "branch": "feat/existing-fix",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 796,
+     "t": "Knows its own PRs and the staging code before it offers a build",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/796"
+    }
+   ],
+   "step": 1,
+   "stepState": "review",
+   "round": ""
+  },
+  {
+   "level": "L2",
+   "confidence": [],
+   "reviews": [],
+   "id": "no-brain-proposals",
+   "name": "Learns quietly: no proposals, no \"I learned\" posts",
+   "branch": "fix/no-brain-proposals",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 800,
+     "t": "Learns quietly: no proposals, no \"I learned\" posts",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/800"
+    }
+   ],
+   "step": 3,
+   "stepState": "review",
+   "round": ""
+  },
+  {
+   "level": "L2",
+   "confidence": [],
+   "reviews": [],
+   "id": "learn-words",
+   "name": "An edited lesson counts with its new words; the true reason of a refusal",
+   "branch": "fix/learn-words",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 798,
+     "t": "An edited lesson counts with its new words; the true reason of a refusal",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/798"
+    }
+   ],
+   "step": 3,
+   "stepState": "signoff",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "last-look",
+   "name": "A store message at the last second stops the run",
+   "branch": "fix/last-look",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 767,
+     "t": "A store message at the last second stops the run",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/767"
+    }
+   ],
+   "step": 5,
+   "stepState": "building",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "release-1",
+   "name": "First release: silent store fix, vendor stock post, first PR says what to read",
+   "branch": "release/29-12",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "First release: silent store fix, vendor stock post, first PR says what to read",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "release-2",
+   "name": "Second release: 9 finished parts together",
+   "branch": "release/29-12b",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Second release: 9 finished parts together",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 3,
+   "stepState": "fixing",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "true-done",
+   "name": "\"Done\" only when it is true; private data stays out of lessons",
+   "branch": "fix/true-done",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 663,
+     "t": "\"Done\" only when it is true; private data stays out of lessons",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/663"
+    }
+   ],
+   "step": 1,
+   "stepState": "fixing",
+   "round": ""
+  },
+  {
+   "level": "L1",
+   "confidence": [],
+   "reviews": [],
+   "id": "not-a-confirmation",
+   "name": "\"Is it fixed now?\" no longer closes a ticket",
+   "branch": "fix/not-a-confirmation",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 764,
+     "t": "\"Is it fixed now?\" no longer closes a ticket",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/764"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L1",
+   "confidence": [],
+   "reviews": [],
+   "id": "overlap-read",
+   "name": "A message that comes while Darzi reads the thread is not lost",
+   "branch": "fix/overlap-read",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 29/12",
+   "stageNote": "Live since 29/12",
+   "issues": [
+    {
+     "n": 784,
+     "t": "A message that comes while Darzi reads the thread is not lost",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/784"
+    }
+   ],
+   "step": 2,
+   "stepState": "building",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "admin-role",
+   "name": "One admin list, no owner (#763)",
+   "branch": "",
+   "active": false,
+   "state": "planning",
+   "stage": "Build",
+   "note": "Done in Base. Comes to Darzi with the move to Base",
+   "stageNote": "Done in Base. Comes to Darzi with the move to Base",
+   "issues": [
+    {
+     "n": 763,
+     "t": "One admin list, no owner (#763)",
+     "s": "planning",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/763"
+    }
+   ],
+   "step": 1,
+   "stepState": "idle",
+   "round": "",
+   "eta": "comes with the move to Base's code"
+  },
+  {
+   "level": "L4",
+   "confidence": [],
+   "reviews": [],
+   "id": "on-base",
+   "name": "Darzi runs on Base's code",
+   "branch": "",
+   "active": false,
+   "state": "idle",
+   "stage": "Plan",
+   "note": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
+   "stageNote": "Plan written 30/12, nothing built yet. Step 1 today, 31/12: BSC's package runs on Base 0.3.46 on the Mac, with a fake Slack and no writes. Pulse stays off",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi runs on Base's code",
+     "s": "planning",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "idle",
+   "round": "",
+   "eta": "step 1 starts today, 31/12; no finish time yet"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "prod-pick",
+   "name": "The PR a person asks for is the PR they get (cherry-pick too)",
+   "branch": "fix/prod-pick",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 11:55 PM, 29/12",
+   "stageNote": "Live since 11:55 PM, 29/12",
+   "issues": [
+    {
+     "n": 821,
+     "t": "The PR a person asks for is the PR they get (cherry-pick too)",
+     "s": "merged",
+     "auto": true,
+     "url": "https://github.com/devx-commerce/companyOS-base/issues/821"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "sheet-reader",
+   "name": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
+   "branch": "vs-forget-sheet",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
+   "stageNote": "Live since 11:55 PM, 29/12. Built by Eshopbox Inventory",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Vendor sheets: forget a sheet, and a safe Excel and Word reader",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "merge-enigma",
+   "name": "A customer merge also moves Enigma's records",
+   "branch": "fix/merge-enigma",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
+   "stageNote": "Live since 12:49 AM, 30/12. Not tried on a real merge yet",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A customer merge also moves Enigma's records",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "dev-request-ticket",
+   "name": "A request in a developers channel does what a ticket can",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
+   "stageNote": "Live since 12:28 PM, 30/12 (f00e351b). Screenshots are read at full size",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A request in a developers channel does what a ticket can",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "screenshot-link",
+   "name": "A Google link copied from a screenshot opens even if a letter was misread",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 12:44 PM, 30/12 (e864c0ca)",
+   "stageNote": "Live since 12:44 PM, 30/12 (e864c0ca)",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A Google link copied from a screenshot opens even if a letter was misread",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "order-properties",
+   "name": "The order lookup shows each item's properties (for example ship to store)",
+   "branch": "",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
+   "stageNote": "Live since 1:11 PM, 30/12 (1daddad4). Checked live on three orders",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The order lookup shows each item's properties (for example ship to store)",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "approval-link-thread",
+   "name": "The approval link stays in the asker's thread, with no extra wait post",
+   "branch": "feat/approval-link-thread",
+   "active": false,
+   "state": "merged",
+   "stage": "Merged",
+   "note": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
+   "stageNote": "Live since 8:56 PM, 30/12 (50771d2c, release 11)",
+   "issues": [
+    {
+     "n": "•",
+     "t": "The approval link stays in the asker's thread, with no extra wait post",
+     "s": "merged",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 1,
+   "stepState": "merged",
+   "round": ""
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "show-reply",
+   "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
+   "branch": "feat/show-the-reply",
+   "active": true,
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
+   "stageNote": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
+   "issues": [
+    {
+     "n": "•",
+     "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
+     "s": "fixing",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "",
+   "etaAt": "2027-01-01T17:00:00+05:30"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "news-in-thread",
+   "name": "All fix and approval news stays in the thread (port of Base #825 to #827)",
+   "branch": "feat/news-in-thread",
+   "active": true,
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Signed off and the small fix is in; waits for the merge with two others",
+   "stageNote": "Signed off and the small fix is in; waits for the merge with two others",
+   "issues": [
+    {
+     "n": "•",
+     "t": "All fix and approval news stays in the thread (port of Base #825 to #827)",
+     "s": "signoff",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "",
+   "etaAt": "2027-01-01T17:00:00+05:30"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "closed-card-chat",
+   "name": "A finished card is not reopened by chat between developers",
+   "branch": "fix/closed-card-chat",
+   "active": true,
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Final review: 2 serious points with one cause; the fix was tried by the reviewer, builder puts it in",
+   "stageNote": "Final review: 2 serious points with one cause; the fix was tried by the reviewer, builder puts it in",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A finished card is not reopened by chat between developers",
+     "s": "fixing",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "",
+   "etaAt": "2027-01-01T17:00:00+05:30"
+  },
+  {
+   "level": "L3",
+   "confidence": [],
+   "reviews": [],
+   "id": "not-fixed-yet",
+   "name": "A developers post says Fixed only when that fault is really over",
+   "branch": "fix/not-fixed-yet",
+   "active": true,
+   "state": "fixing",
+   "stage": "Review",
+   "note": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
+   "stageNote": "Final review: 8 serious points, 7 go back to the builder; released after the other three, does not hold them",
+   "issues": [
+    {
+     "n": "•",
+     "t": "A developers post says Fixed only when that fault is really over",
+     "s": "fixing",
+     "auto": true,
+     "url": "#"
+    }
+   ],
+   "step": 2,
+   "stepState": "fixing",
+   "round": "",
+   "etaAt": "2027-01-01T20:00:00+05:30"
+  }
+ ],
+ "later": [],
+ "notPicked": [],
+ "eta": "All four fixes live: about 5:00 PM, 1 Jan (estimate)",
+ "etaAt": "2027-01-01T17:00:00+05:30"
 }
