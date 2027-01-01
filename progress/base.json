@@ -127,15 +127,15 @@
    "branch": "feat/say-several",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "The final sign-off found 3 faults, two about a sheet and messages in one request. Fixed, tests run.",
-   "stageNote": "The final sign-off found 3 faults, two about a sheet and messages in one request. Fixed, tests run.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Joined with #838. The last checks run now.",
+   "stageNote": "Joined with #838. The last checks run now.",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [
@@ -145,7 +145,7 @@
    "step": 1,
    "stepState": "building",
    "round": "2",
-   "etaAt": "2027-01-01T14:30:00+05:30"
+   "etaAt": "2027-01-01T13:30:00+05:30"
   },
   {
    "id": "auto-settings",
