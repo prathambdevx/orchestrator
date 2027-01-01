@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 2:32 AM IST",
+ "updated": "02/01, 2:39 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -743,14 +743,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
+   "state": "fixing",
    "note": "1 of 5 parts in main, 2 being worked on, 2 waiting",
    "stageNote": "1 of 5 parts in main, 2 being worked on, 2 waiting",
    "issues": [
     {
      "n": 842,
      "t": "Automatic update with no person merging: the last parts",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
@@ -764,8 +764,8 @@
     },
     "Merge by itself": {
      "id": "upd-merge",
-     "s": "review",
-     "note": "Built, Opus review runs.",
+     "s": "fixing",
+     "note": "Review 84 of 100. One rare serious point and 6 small ones to fix; starts at the next free builder place.",
      "etaAt": "2027-01-03T20:00:00+05:30"
     },
     "Release check": {
