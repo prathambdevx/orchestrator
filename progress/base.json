@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 2:40 PM IST",
+ "updated": "01/01, 2:58 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -392,18 +392,18 @@
    "level": "L4",
    "active": true,
    "stage": "Review",
-   "stageNote": "The security check is clean. The code check still runs.",
+   "stageNote": "One fault left: normal sentences about passwords were refused. Fixed, checks run.",
    "issues": [
     {
      "n": 864,
      "t": "Design talk: one design page and talk with the developer",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "review",
-   "note": "The security check is clean. The code check still runs.",
+   "state": "fixing",
+   "note": "One fault left: normal sentences about passwords were refused. Fixed, checks run.",
    "step": 1,
    "stepState": "building",
    "etaAt": "2027-01-02T12:00:00+05:30"
