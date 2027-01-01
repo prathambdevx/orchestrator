@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 11:15 AM IST",
+ "updated": "01/01, 11:20 AM IST",
  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
  "stages": [
   "Plan",
@@ -1850,15 +1850,15 @@
    "name": "A finished card is not reopened by chat between developers",
    "branch": "fix/closed-card-chat",
    "active": true,
-   "state": "review",
-   "stage": "Review",
-   "note": "The repeat rule is rewritten as one rule with a case table; the reviewer checks only that",
-   "stageNote": "The repeat rule is rewritten as one rule with a case table; the reviewer checks only that",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "Signed off; three small points corrected, tests running",
+   "stageNote": "Signed off; three small points corrected, tests running",
    "issues": [
     {
      "n": "•",
      "t": "A finished card is not reopened by chat between developers",
-     "s": "review",
+     "s": "signoff",
      "auto": true,
      "url": "#"
     }
