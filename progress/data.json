@@ -1826,8 +1826,8 @@
    "active": true,
    "state": "fixing",
    "stage": "Review",
-   "note": "Estimate: fixes 5:30 AM, sign-off 7:00 AM, live about 12:00 PM with the other three",
-   "stageNote": "Estimate: fixes 5:30 AM, sign-off 7:00 AM, live about 12:00 PM with the other three",
+   "note": "Estimate: live about 5:00 PM. Tests were stuck in the Mac queue from 2:50 to 6:55 AM; fixed",
+   "stageNote": "Estimate: live about 5:00 PM. Tests were stuck in the Mac queue from 2:50 to 6:55 AM; fixed",
    "issues": [
     {
      "n": "•",
@@ -1840,7 +1840,7 @@
    "step": 2,
    "stepState": "fixing",
    "round": "",
-   "etaAt": "2027-01-01T12:00:00+05:30"
+   "etaAt": "2027-01-01T17:00:00+05:30"
   },
   {
    "level": "L3",
