@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 9:27 AM IST",
+ "updated": "01/01, 9:41 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -357,8 +357,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Guide check: final head goes to Base to merge. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
-   "stageNote": "Guide check: final head goes to Base to merge. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
+   "note": "File pack and guide check are in main. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
+   "stageNote": "File pack and guide check are in main. Reply rules test runs, then marking. Theme changes wait for feat/review-loop, previews for #844",
    "issues": [],
    "reviews": [],
    "confidence": [],
