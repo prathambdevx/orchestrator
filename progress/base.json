@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 7:20 PM IST",
+ "updated": "01/01, 7:22 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -494,17 +494,16 @@
    "title": "Every team answer names its source",
    "branch": "feat/source-line",
    "level": "L2",
-   "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Works in the simulated run. A few spoiled comparison runs are being repeated, then it is merged.",
-   "stageNote": "Works in the simulated run. A few spoiled comparison runs are being repeated, then it is merged.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "Merged into main. Not released yet.",
+   "stageNote": "Merged into main. Not released yet.",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2027-01-03T20:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "creds-import",
