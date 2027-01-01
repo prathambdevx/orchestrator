@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:14 PM IST",
+ "updated": "01/01, 4:25 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -449,6 +449,31 @@
    "etaAt": "2027-01-03T20:00:00+05:30",
    "reviews": [],
    "confidence": []
+  },
+  {
+   "id": "second-reply",
+   "badge": "889",
+   "name": "A second answer to the store is never lost",
+   "title": "A second answer to the store is never lost (#889)",
+   "branch": "fix/second-reply-lost",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Written. The tests wait for room on the Mac.",
+   "stageNote": "Written. The tests wait for room on the Mac.",
+   "issues": [
+    {
+     "n": 889,
+     "t": "A second answer to the store is never lost",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "step": 1,
+   "stepState": "building",
+   "etaAt": "2027-01-02T14:00:00+05:30"
   }
  ],
  "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
