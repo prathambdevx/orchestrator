@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 5:34 PM IST",
+ "updated": "01/01, 5:38 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -415,14 +415,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "55 of 100. A simpler design fixes who approved what. Tests wait.",
-   "stageNote": "55 of 100. A simpler design fixes who approved what. Tests wait.",
+   "state": "review",
+   "note": "Simpler design is written. The same reviewer checks it. Tests wait.",
+   "stageNote": "Simpler design is written. The same reviewer checks it. Tests wait.",
    "issues": [
     {
      "n": 824,
      "t": "Work diary, part 1b: diary, index and history",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "step": 2,
