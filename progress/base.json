@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 9:00 PM IST",
+ "updated": "01/01, 9:03 PM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -441,8 +441,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "A fresh reviewer checks the whole change while the full run goes on.",
-   "stageNote": "A fresh reviewer checks the whole change while the full run goes on.",
+   "note": "The fresh check found one rare hole with sheets in several files. Fixed and tested. The full run is next, then it merges.",
+   "stageNote": "The fresh check found one rare hole with sheets in several files. Fixed and tested. The full run is next, then it merges.",
    "issues": [
     {
      "n": 889,
