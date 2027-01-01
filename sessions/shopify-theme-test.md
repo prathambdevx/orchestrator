@@ -1,6 +1,8 @@
 # Shopify Theme Test
 
-Updated 30/12 10:17 PM IST, when it joined the team. Questions: see `state.md` by number.
+Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
 
-- **Current work:** not reported yet. It owns: temporary helper for Base (30/12): tests if a Shopify theme can be changed, uploaded unpublished and previewed on a test store of Pratham's; reports to Base and the Orchestrator
-- **Folder:** `~/Desktop/Repos/shopify-theme-test`
+- **Current work:** the Shopify lane: the weekly guide check (last check and merge by Base) and the reply-rules test. Estimate 3:00 PM today; it depends on the Mac queue.
+- **Last result:** the read-only theme unit (slice 3b) is in Base main (`3ff85ff95`). The Slack demo page for Pratham is done. Theme changes wait for #832; theme previews wait for #844.
+- **Rules:** only Pratham's test store; never publish or go live.
+- **Report:** `~/Desktop/Repos/shopify-theme-test/REPORT.md`

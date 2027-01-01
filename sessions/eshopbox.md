@@ -1,13 +1,9 @@
 # Eshopbox
 
-Updated 25/12/2026, 11:01 PM IST, from the session's report. Questions: see `state.md` by number.
+Updated 1/1/2027, 7:30 AM IST, from the sessions' own reports this morning. Questions: see `state.md` by number.
 
-- **Current work:** none on the test server.
-- **Last result:** all AWS test resources deleted.
-- **Waits for Pratham:** the sync request to Eshopbox, the correction to Mittal (question 67) and the short reply to Shivani (63).
-- **Waits for others:** Mayur at Eshopbox, on the follow-up of 23/12 (PO/STO).
-- **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/` (`history.md`, latest plan `plan-v5.md`)
-- **Memory:** `~/.claude/projects/-Users-prathambhatia-Desktop-Repos-bsc-enigma/memory/`: `project_eshopbox_current_status.md`, `project_eshopbox_po_sto_build.md`
-- **Found, to follow up:** IND-474192: Eshopbox said fulfillable on 19/12 at 3:02 PM, but it was never packed.
-- **Waits for Eshopbox (3PL):** answers to the mail of 1:06 PM: what set the stock back to 3, IND-474192, the channel id for -RM orders and returns. No code change before their answer and a yes from Pratham.
-- **Call:** "Eshopbox Stock Sync": Pratham and Shivani (Eshopbox tech), 24/12, 1:30 to 2:00 PM IST.
+- **Current work:** PO/STO: checking B2B events on UAT, and watching the hourly job on production. The AWS login (`bsc-enigma-admin`) expired; it is renewing it.
+- **Last result:** the Eshopbox channel part and the hourly job are live on production (0.0.908, 31/12 11:17 PM). Read Mittal's IRN and e-way mail: the API document was not attached, so it must be asked for.
+- **Waits for Pratham:** his yes in its own window for the consignments page, outward fix and event-id fix (on UAT only). The draft reply to Mittal about the IRN API is shown to him, not sent.
+- **Waits for others:** Eshopbox's answer on the STO mail (no reply since 30/12, 5:20 PM).
+- **Loop docs:** `~/Desktop/Repos/bsc-enigma/.claude/loops/enigma-po-sto/history.md`
