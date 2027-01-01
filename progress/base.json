@@ -237,8 +237,8 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Built. The simulated comparison is finished when the Mac is free, then the reviews.",
-   "stageNote": "Built. The simulated comparison is finished when the Mac is free, then the reviews.",
+   "note": "An Opus review reads the code now. Tests wait: Headless Starter goes first.",
+   "stageNote": "An Opus review reads the code now. Tests wait: Headless Starter goes first.",
    "issues": [
     {
      "n": 856,
