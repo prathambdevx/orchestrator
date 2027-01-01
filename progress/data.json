@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 2:21 PM IST",
+ "updated": "01/01, 3:13 PM IST",
  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
  "stages": [
   "Plan",
@@ -1873,15 +1873,15 @@
    "name": "A developers post says Fixed only when that fault is really over",
    "branch": "fix/not-fixed-yet",
    "active": true,
-   "state": "fixing",
-   "stage": "Review",
-   "note": "Final simulated run found one fault: a later reply is no longer offered with Send while a developers' post is open. Being fixed.",
-   "stageNote": "Final simulated run found one fault: a later reply is no longer offered with Send while a developers' post is open. Being fixed.",
+   "state": "signoff",
+   "stage": "Sign-off",
+   "note": "The Send fault is fixed (7f4eae72). The same reviewer checks it; the affected tests run on the release copy.",
+   "stageNote": "The Send fault is fixed (7f4eae72). The same reviewer checks it; the affected tests run on the release copy.",
    "issues": [
     {
      "n": "•",
      "t": "A developers post says Fixed only when that fault is really over",
-     "s": "fixing",
+     "s": "signoff",
      "auto": true,
      "url": "#"
     }
