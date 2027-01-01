@@ -558,14 +558,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "The four findings of round 2 are fixed. The same reviewer checks only these fixes; this is the last round.",
-   "stageNote": "The four findings of round 2 are fixed. The same reviewer checks only these fixes; this is the last round.",
+   "state": "fixing",
+   "note": "Review 82 of 100. One fault left: two answers to a developer who writes while the store's run is on.",
+   "stageNote": "Review 82 of 100. One fault left: two answers to a developer who writes while the store's run is on.",
    "issues": [
     {
      "n": 887,
      "t": "The agent answers in the thread that asked",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
