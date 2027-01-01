@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 7:53 AM IST",
+ "updated": "01/01, 8:00 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -375,7 +375,7 @@
    "level": "L3",
    "active": true,
    "stage": "Build",
-   "stageNote": "Tables in team channels are being proven. The PR card has no code yet; it needs #854. Estimate.",
+   "stageNote": "Part 1 is being built: the card itself, as new files. Part 2, joining it to the flow, waits for #854. Estimate.",
    "issues": [
     {
      "n": 861,
@@ -386,10 +386,10 @@
    "confidence": [],
    "reviews": [],
    "state": "building",
-   "note": "Tables in team channels are being proven. The PR card has no code yet; it needs #854. Estimate.",
+   "note": "Part 1 is being built: the card itself, as new files. Part 2, joining it to the flow, waits for #854. Estimate.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T14:00:00+05:30"
+   "etaAt": "2027-01-01T15:00:00+05:30"
   },
   {
    "id": "design-talk",
