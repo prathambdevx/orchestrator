@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 1:33 AM IST",
+ "updated": "02/01, 2:06 AM IST",
  "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
  "stages": [
   "Plan",
@@ -366,21 +366,21 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Opus review: 9 serious, 6 small (words of the tag and the card do not agree); the builder fixes them",
+   "stageNote": "All 9 serious points fixed; the same reviewer checks only the fixes, final checks run",
    "issues": [
     {
      "n": 861,
      "t": "PR flow: one Slack card for each fix, from build to live",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "fixing",
-   "note": "Opus review: 9 serious, 6 small (words of the tag and the card do not agree); the builder fixes them",
-   "step": 1,
-   "stepState": "fixing",
-   "etaAt": "2027-01-02T02:30:00+05:30"
+   "state": "review",
+   "note": "All 9 serious points fixed; the same reviewer checks only the fixes, final checks run",
+   "step": 2,
+   "stepState": "review",
+   "etaAt": "2027-01-02T04:30:00+05:30"
   },
   {
    "id": "design-talk",
