@@ -664,8 +664,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "A builder works in the panel and in Base. Needs one deploy in the devx AWS account at the end.",
-   "stageNote": "A builder works in the panel and in Base. Needs one deploy in the devx AWS account at the end.",
+   "note": "A builder works in the panel and in Base. Needs one deploy at the end.",
+   "stageNote": "A builder works in the panel and in Base. Needs one deploy at the end.",
    "issues": [
     {
      "n": 842,
