@@ -235,22 +235,22 @@
    "branch": "fix/closed-get-write",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Review is clean after the fixes. Only the tests are left; they wait for Mac time.",
-   "stageNote": "Review is clean after the fixes. Only the tests are left; they wait for Mac time.",
+   "stage": "Build",
+   "state": "building",
+   "note": "301 of 311 parts of the full run are done. The rest runs when the Mac is quieter, then it is merged.",
+   "stageNote": "301 of 311 parts of the full run are done. The rest runs when the Mac is quieter, then it is merged.",
    "issues": [
     {
      "n": 856,
      "t": "A plan step can be a GET call that changes something",
-     "s": "signoff"
+     "s": "building"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T21:00:00+05:30"
+   "etaAt": "2027-01-01T22:30:00+05:30"
   },
   {
    "id": "figma",
