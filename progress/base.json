@@ -660,15 +660,15 @@
    "branch": "feat/kit-token",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "review",
-   "note": "Built in the panel and in Base. One review runs, correctness and security together.",
-   "stageNote": "Built in the panel and in Base. One review runs, correctness and security together.",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Review 91, nothing harmful. Two small gaps closed. The whole panel test is next.",
+   "stageNote": "Review 91, nothing harmful. Two small gaps closed. The whole panel test is next.",
    "issues": [
     {
      "n": 842,
      "t": "A client server may open and merge its own update",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "reviews": [],
