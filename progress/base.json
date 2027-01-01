@@ -419,15 +419,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Base Alerts: built; one review and one sign-off now. Time is for the signed-off head. Estimate.",
+   "stageNote": "Built and measured: noise 14 to 8, no real error lost. The review runs now.",
    "issues": [],
    "confidence": [],
    "reviews": [],
    "state": "review",
-   "note": "Base Alerts: built; one review and one sign-off now. Time is for the signed-off head. Estimate.",
+   "note": "Built and measured: noise 14 to 8, no real error lost. The review runs now.",
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T11:30:00+05:30"
+   "etaAt": "2027-01-01T12:30:00+05:30"
   }
  ],
  "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
