@@ -283,7 +283,7 @@
       "level": "L3",
       "active": true,
       "stage": "Sign-off",
-      "stageNote": "#859 is with Base for the merge since about 9:57 PM (head 1ac15b0d4). The full comparison shows only intended differences.",
+      "stageNote": "#859: the comparison is clean, but there is no clean fresh sign-off yet. The reviewer said no in every round after the design change; its findings are fixed and it reads the last fix (93d89b86a) since about 10 PM. Base must not merge before the clean sign-off.",
       "issues": [
         {
           "n": 859,
