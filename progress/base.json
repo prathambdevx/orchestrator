@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 4:44 PM IST",
+ "updated": "01/01, 4:49 PM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -283,22 +283,22 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "The sign-off found a path where a missing security review disappears. Third finding of this kind, so the design changes: one place keeps what was not reviewe...",
+   "stage": "Sign-off",
+   "stageNote": "The new design is built. One last case, then the same reviewer checks it and the full comparison runs. The Mac was overloaded, so this got later. Estimate.",
    "issues": [
     {
      "n": 859,
      "t": "PR flow: Opus plans, plan review, a plan waits for a yes",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "fixing",
-   "note": "The sign-off found a path where a missing security review disappears. Third finding of this kind, so the design changes: one place keeps what was not reviewe...",
+   "state": "signoff",
+   "note": "The new design is built. One last case, then the same reviewer checks it and the full comparison runs. The Mac was overloaded, so this got later. Estimate.",
    "step": 5,
    "stepState": "fixing",
-   "etaAt": "2027-01-01T18:30:00+05:30"
+   "etaAt": "2027-01-01T20:00:00+05:30"
   },
   {
    "id": "prflow-docs",
