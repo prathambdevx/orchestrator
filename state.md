@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 01/01/2027, 4:42 PM IST.
+Last update: 01/01/2027, 6:10 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -93,6 +93,7 @@ Last update: 01/01/2027, 4:42 PM IST.
 | 423 | gh1-rules | Base | GH1 rules, Darzi's advice (Darzi's flow is off in production, so Base builds it): (a) an untagged 'stop' from a listed developer still stops a running build; (b) an edited issue title or text: today it makes a new plan without a comment; (c) Slack stays as it is: a yes in the Slack thread needs no tag (a guess, your words name GitHub only); (d) an untagged comment is kept as 'another person spoke', and read as background when a tagged yes comes; the first plan on a new issue is the agent's own post and stays untagged. What should apply? | Darzi's advice for a, c and d; for b: an edit plans again only when tagged (my reading of your rule) | Base | GH1 design | *Darzi's advice for a, c, d; an edit plans again only when tagged // Same, but an edit still plans again without a tag // Other (type below) |
 | 424 | rachit-proof-dm | Base | May the company OS v2 session send this Slack message to Rachit Srivastava on devxconsultancy, as you? Text: draft 93. It compares his software-factory repo (main 40b4ea6) with your Big-codebase plan: he is strong on 'the agent cannot lie about tests'; he has no real-app run, no old-vs-new compare and no production signals; yours are missing in Base too (staging counts only when clean, canary, day and week signals, rollback). | Send it | company OS v2 | nothing | *Send it // Change it (type below) // Do not send |
 | 425 | shopify-token-issue | Base | Shopify closed the old way to connect a store: since 1 Jan 2026 nobody can make a new custom app in the Shopify admin, and new apps get only a client ID, a secret and a 24-hour token. Our plugin can read only one lasting token (shpat_), so a new client without an older app cannot connect today. Old apps are not affected, and write classes and the click gate do not change. May the Shopify Theme Test session open a GitHub issue in companyOS-base for the real fix (login with client ID and secret, token kept in memory and renewed), labelled enhancement and severity: high, in your usual layout? The three small text fixes already went to Base. | Yes, open the issue | Shopify Theme Test | the real fix | *Yes, open the issue, severity high // Open it with severity medium // No, not now |
+| 426 | hs-replace-keys | Base | Headless Starter reports that two keys of your test storefront (pratham-bhatia.myshopify.com, the Hydrogen channel) were printed in its local logs. The public repo is clean (146 files, 0 keys). May it replace the two keys in the Shopify admin of your test store and delete the log files that hold them? It would store the new keys only in the macOS Keychain, never in a file. | Yes, replace the keys and delete the logs | Headless Starter | nothing | *Yes, replace the keys and delete the logs // Only delete the logs, I replace the keys myself // Not now |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
