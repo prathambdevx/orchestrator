@@ -1,7 +1,7 @@
 {
  "title": "Darzi loops · progress",
  "issueUrl": "",
- "updated": "01/01, 9:55 AM IST",
+ "updated": "01/01, 9:56 AM IST",
  "release": "Release 14: three fixes together at about 5:00 PM today (1 Jan). The fourth fix (no false Fixed) follows alone, about 8:00 PM at the earliest. Estimates.",
  "stages": [
   "Plan",
@@ -1798,15 +1798,15 @@
    "name": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
    "branch": "feat/show-the-reply",
    "active": true,
-   "state": "fixing",
+   "state": "review",
    "stage": "Review",
-   "note": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
-   "stageNote": "Review: 5 old points fixed, 1 new serious point (wrongly thinks the reply went); builder is fixing it",
+   "note": "New point fixed and tested; the reviewer checks only that commit",
+   "stageNote": "New point fixed and tested; the reviewer checks only that commit",
    "issues": [
     {
      "n": "•",
      "t": "Darzi shows the reply and asks before sending, never \"ready on the board\"",
-     "s": "fixing",
+     "s": "review",
      "auto": true,
      "url": "#"
     }
