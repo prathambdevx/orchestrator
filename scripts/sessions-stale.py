@@ -9,6 +9,7 @@ stale = []
 for n in names:
     slug = re.sub(r"[^a-z0-9]+", "-", n.lower()).strip("-")
     p = os.path.join(root, "sessions", slug + ".md")
+    if not os.path.exists(p): p = os.path.join(root, "sessions", re.sub(r"[^a-z0-9-]", "-", n.lower().replace(" ", "-")) + ".md")
     if not os.path.exists(p): stale.append((n, "no file")); continue
     age = (time.time() - os.path.getmtime(p)) / 3600
     if age > hours: stale.append((n, "%.0f h old" % age))
