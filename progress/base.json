@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "01/01, 8:58 AM IST",
+ "updated": "01/01, 9:20 AM IST",
  "release": "Next release: no date. All times are estimates for the merge into main, and the shared test queue (3 jobs at once, about 20 waiting) can move them. First the cards merge, then one full test run (about half a day), then your new yes.",
  "stages": [
   "Plan",
@@ -128,15 +128,15 @@
    "branch": "feat/say-several",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All checks clean together with dev-request. The final sign-off runs; it merges after dev-request.",
-   "stageNote": "All checks clean together with dev-request. The final sign-off runs; it merges after dev-request.",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "The final sign-off found 3 faults, two about a sheet and messages in one request. Fixed, tests run.",
+   "stageNote": "The final sign-off found 3 faults, two about a sheet and messages in one request. Fixed, tests run.",
    "issues": [
     {
      "n": 844,
      "t": "One request can tag several people and hold several messages",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [
