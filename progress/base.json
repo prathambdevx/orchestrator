@@ -434,8 +434,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "The builder started. It writes the list of cases first.",
-   "stageNote": "The builder started. It writes the list of cases first.",
+   "note": "Written. The tests wait for room on the Mac.",
+   "stageNote": "Written. The tests wait for room on the Mac.",
    "issues": [
     {
      "n": 824,
