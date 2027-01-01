@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 2:06 AM IST",
+ "updated": "02/01, 2:24 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -261,8 +261,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Joined with main, 51 test files green; final sign-off and comparison run.",
-   "stageNote": "Joined with main, 51 test files green; final sign-off and comparison run.",
+   "note": "832 simulated conversations equal main. Last checks on the joined code run, then the merge.",
+   "stageNote": "832 simulated conversations equal main. Last checks on the joined code run, then the merge.",
    "issues": [
     {
      "n": 857,
@@ -274,7 +274,7 @@
    "confidence": [],
    "step": 1,
    "stepState": "building",
-   "etaAt": "2027-01-01T18:00:00+05:30"
+   "etaAt": "2027-01-02T06:00:00+05:30"
   },
   {
    "id": "prflow-plans",
@@ -365,22 +365,22 @@
    "branch": "feat/pr-card",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "All 9 serious points fixed; the same reviewer checks only the fixes, final checks run",
+   "stage": "Sign-off",
+   "stageNote": "Joined with main. Last checks run in the PR Flow session.",
    "issues": [
     {
      "n": 861,
      "t": "PR flow: one Slack card for each fix, from build to live",
-     "s": "review"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "review",
-   "note": "All 9 serious points fixed; the same reviewer checks only the fixes, final checks run",
+   "state": "signoff",
+   "note": "Joined with main. Last checks run in the PR Flow session.",
    "step": 2,
    "stepState": "review",
-   "etaAt": "2027-01-02T04:30:00+05:30"
+   "etaAt": "2027-01-03T12:00:00+05:30"
   },
   {
    "id": "design-talk",
@@ -411,11 +411,11 @@
    "title": "Work diary, part 1b: the diary, its search index and the history (#824)",
    "branch": "feat/work-diary-1b",
    "level": "L3",
-   "active": true,
+   "active": false,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Review closed. Next: the tests, a speed check, a last fresh check.",
-   "stageNote": "Review closed. Next: the tests, a speed check, a last fresh check.",
+   "note": "Built, review closed. Waits for the join with main, tests and a last fresh check.",
+   "stageNote": "Built, review closed. Waits for the join with main, tests and a last fresh check.",
    "issues": [
     {
      "n": 824,
@@ -535,8 +535,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "Security review 93 of 100. Tests and a last fresh check are left.",
-   "stageNote": "Security review 93 of 100. Tests and a last fresh check are left.",
+   "note": "Signed off 94 of 100, joined with main. Last checks run.",
+   "stageNote": "Signed off 94 of 100, joined with main. Last checks run.",
    "issues": [
     {
      "n": 891,
@@ -560,8 +560,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Second check found 4 rarer wrong answers; being fixed.",
-   "stageNote": "Second check found 4 rarer wrong answers; being fixed.",
+   "note": "Third and last round of fixes. If it still fails, the scope is cut.",
+   "stageNote": "Third and last round of fixes. If it still fails, the scope is cut.",
    "issues": [
     {
      "n": 887,
@@ -670,6 +670,216 @@
    "confidence": [],
    "step": 1,
    "stepState": "building"
+  },
+  {
+   "id": "file-links",
+   "badge": "904",
+   "name": "Files behind a link are read, or asked for",
+   "title": "Files behind a link are read, or asked for (#904)",
+   "branch": "feat/file-links",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Coded, simulated conversations pass. Last rule checks are queued, then one review.",
+   "stageNote": "Coded, simulated conversations pass. Last rule checks are queued, then one review.",
+   "issues": [
+    {
+     "n": 904,
+     "t": "Files behind a link are read, or asked for",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-03T20:00:00+05:30"
+  },
+  {
+   "id": "uat-logs",
+   "badge": "905",
+   "name": "The agent reads UAT logs (CloudWatch)",
+   "title": "The agent reads UAT logs (CloudWatch) (#905)",
+   "branch": "feat/uat-logs",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Being built. Each client also needs the log groups and an AWS permission.",
+   "stageNote": "Being built. Each client also needs the log groups and an AWS permission.",
+   "issues": [
+    {
+     "n": 905,
+     "t": "The agent reads UAT logs (CloudWatch)",
+     "s": "building"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-04T20:00:00+05:30"
+  },
+  {
+   "id": "reports-off",
+   "badge": "off",
+   "name": "Weekly and monthly reports are off by default",
+   "title": "Weekly and monthly reports are off by default",
+   "branch": "feat/regular-posts-off",
+   "level": "L2",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Switch and texts changed, also for live clients. 29 tests are being updated.",
+   "stageNote": "Switch and texts changed, also for live clients. 29 tests are being updated.",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-03T12:00:00+05:30"
+  },
+  {
+   "id": "updater",
+   "badge": "842",
+   "name": "Automatic update with no person merging: the last parts",
+   "title": "Automatic update with no person merging: the last parts (#842)",
+   "branch": "feat/merge-by-itself",
+   "level": "L3",
+   "active": true,
+   "stage": "Review",
+   "state": "review",
+   "note": "1 of 5 last parts in main, 2 in review, 2 waiting.",
+   "stageNote": "1 of 5 last parts in main, 2 in review, 2 waiting.",
+   "issues": [
+    {
+     "n": 842,
+     "t": "Automatic update with no person merging: the last parts",
+     "s": "review"
+    }
+   ],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-05T20:00:00+05:30",
+   "tasks": {
+    "Settings as a pull request": {
+     "id": "upd-settings-pr",
+     "s": "merged",
+     "note": "On main as 1ed272aca."
+    },
+    "Merge by itself": {
+     "id": "upd-merge",
+     "s": "review",
+     "note": "Built, Opus review runs.",
+     "etaAt": "2027-01-03T20:00:00+05:30"
+    },
+    "Release check": {
+     "id": "upd-gate",
+     "s": "review",
+     "note": "9 points fixed, same reviewer checks. Trial on copies of 5 client repos is queued.",
+     "etaAt": "2027-01-03T20:00:00+05:30"
+    },
+    "Simulated run of the whole flow": {
+     "id": "upd-e2e",
+     "s": "waiting",
+     "note": "Waits for the two parts above.",
+     "etaAt": "2027-01-04T20:00:00+05:30"
+    },
+    "One last sign-off": {
+     "id": "upd-sign",
+     "s": "waiting",
+     "note": "Waits for the simulated run. Then the deploy step of the token service.",
+     "etaAt": "2027-01-05T20:00:00+05:30"
+    }
+   }
+  },
+  {
+   "id": "next-up",
+   "badge": "next",
+   "name": "Planned, waits for a free place",
+   "title": "Planned, waits for a free place",
+   "branch": "",
+   "level": "",
+   "active": false,
+   "stage": "Plan",
+   "state": "planning",
+   "note": "None of these is being built yet.",
+   "stageNote": "None of these is being built yet.",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "tasks": {
+    "PR into the branch asked for": {
+     "id": "t1",
+     "s": "waiting",
+     "note": "Real cases are collected. Waits for the PR card (#861), same files."
+    },
+    "Figma and Pulse on by default (#858)": {
+     "id": "p2",
+     "s": "waiting",
+     "note": "Waits for Figma (#857)."
+    },
+    "Full staging: read, test, change (#476)": {
+     "id": "s1",
+     "s": "waiting",
+     "note": "Every catalogue API and database rows on UAT. Needs a plan first."
+    },
+    "Agent on GitHub issues (GH1)": {
+     "id": "gh1",
+     "s": "waiting",
+     "note": "Not started. About 7 January."
+    },
+    "Work diary 2, 2b, 3 (#824)": {
+     "id": "diary-rest",
+     "s": "waiting",
+     "note": "Waits for part 1b. About 5, 6 and 8 January."
+    },
+    "Message when a system disconnects": {
+     "id": "h1",
+     "s": "waiting",
+     "note": "Tells the developers how to reconnect, and when it works again."
+    },
+    "Pulse: everything, tables, hours, cards and PRs": {
+     "id": "pulse",
+     "s": "waiting",
+     "note": "Includes project members managing cards (#848)."
+    },
+    "Test a PR on UAT when asked (#862)": {
+     "id": "p9",
+     "s": "waiting",
+     "note": "Not started."
+    },
+    "Everything in Strapi": {
+     "id": "r1",
+     "s": "waiting",
+     "note": "Draft first, publish after a yes."
+    },
+    "Edit any sheet or document": {
+     "id": "g1",
+     "s": "waiting",
+     "note": "Waits for the file links (#904)."
+    },
+    "Copy content from UAT to production (#869)": {
+     "id": "m1",
+     "s": "waiting",
+     "note": "Waits for full staging (#476)."
+    },
+    "Give access, with approval": {
+     "id": "a1",
+     "s": "waiting",
+     "note": "Not started."
+    },
+    "Scripts anywhere": {
+     "id": "w1",
+     "s": "waiting",
+     "note": "Not started."
+    },
+    "Design page in a talk (#864)": {
+     "id": "d2",
+     "s": "waiting",
+     "note": "Reply rules are ready."
+    },
+    "Learning from all linked threads (#871, #872, #873)": {
+     "id": "l",
+     "s": "waiting",
+     "note": "Not started."
+    }
+   }
   }
  ],
  "eta": "Estimates, IST, from Base at 2:22 AM on 2 Jan. Figma #857 merges 2 Jan 6 AM. Changed secret #891: 2 Jan 8 PM. PR card #861: about 3 Jan noon (PR Flow has the better time). Work diary part 1b: 3 Jan 8 PM. #887 with #897: 4 Jan 8 PM (most likely to slip). The automatic updater #842: merge by itself and release check 3 Jan; the simulated run over the whole flow and one sign-off 5 Jan 8 PM. All current cards merged: 5 Jan 8 PM. Full test run: night of 6 to 7 Jan. Earliest day to ask for your release yes: 7 Jan (range 7 to 9 Jan, low confidence). Not started: work diary 2 (5 Jan), 2b (6 Jan), 3 (8 Jan), GitHub tag-only GH1 (7 Jan).",
