@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 2:41 AM IST",
+ "updated": "02/01, 2:46 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -350,14 +350,14 @@
    "active": true,
    "stage": "Review",
    "state": "review",
-   "note": "Fixes done; the reviewer checks them, last full test run queued",
-   "stageNote": "Fixes done; the reviewer checks them, last full test run queued",
+   "note": "Last check of the fixes; final scenarios and tests running",
+   "stageNote": "Last check of the fixes; final scenarios and tests running",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2027-01-02T06:00:00+05:30"
+   "etaAt": "2027-01-02T06:30:00+05:30"
   },
   {
    "id": "prflow-card",
