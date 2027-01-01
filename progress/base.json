@@ -265,11 +265,11 @@
    "title": "Figma plugin: read a design and compare the page with it (#857)",
    "branch": "feat/figma-plugin",
    "level": "L3",
-   "active": false,
+   "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Paused 31/12, continue later. All work is saved.",
-   "stageNote": "Paused 31/12, continue later. All work is saved.",
+   "note": "Waits for: a builder place (3 of 3 in use). All work is saved.",
+   "stageNote": "Waits for: a builder place (3 of 3 in use). All work is saved.",
    "issues": [
     {
      "n": 857,
