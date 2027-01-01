@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "02/01, 2:06 AM IST",
- "release": "Next release: about 7 to 9 January, low confidence. It waits for #842: Pratham decided today (in Base's window) that the automatic updater must work with no person merging, so it goes first. Merged into main and not released: #832, #838, #842 part 1, #852, #854, #860, #864 part 1, #810, #890, work diary 1a and the source line (ab30cd143). Queue on the Mac, one job at a time: #847, #856, #889, #867 with #868. The release needs Pratham's yes.",
+ "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
   "Build",
@@ -672,7 +672,7 @@
    "stepState": "building"
   }
  ],
- "eta": "All cards merged (with the first parts of Figma and the design talk): about 3 Jan evening. Full test run after that. Ready to ask for your release yes: about 4 Jan midday. Your 31 Dec list of about 28 more items (Pulse, Strapi, files, staging, access, work diary, linked threads and more) is NOT on these cards and none is started: about 5 more days, about 9 Jan, low confidence.",
+ "eta": "Estimates, IST, from Base at 2:22 AM on 2 Jan. Figma #857 merges 2 Jan 6 AM. Changed secret #891: 2 Jan 8 PM. PR card #861: about 3 Jan noon (PR Flow has the better time). Work diary part 1b: 3 Jan 8 PM. #887 with #897: 4 Jan 8 PM (most likely to slip). The automatic updater #842: merge by itself and release check 3 Jan; the simulated run over the whole flow and one sign-off 5 Jan 8 PM. All current cards merged: 5 Jan 8 PM. Full test run: night of 6 to 7 Jan. Earliest day to ask for your release yes: 7 Jan (range 7 to 9 Jan, low confidence). Not started: work diary 2 (5 Jan), 2b (6 Jan), 3 (8 Jan), GitHub tag-only GH1 (7 Jan).",
  "released": [
   {
    "id": "578",
@@ -4181,5 +4181,5 @@
    "stepState": "building"
   }
  ],
- "etaAt": "2027-01-03T20:00:00+05:30"
+ "etaAt": "2027-01-05T20:00:00+05:30"
 }
