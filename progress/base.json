@@ -636,15 +636,15 @@
    "branch": "feat/repo-way-back",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "A builder writes the case list first, then the code.",
-   "stageNote": "A builder writes the case list first, then the code.",
+   "stage": "Review",
+   "state": "review",
+   "note": "Built, 17 tests pass. One review runs.",
+   "stageNote": "Built, 17 tests pass. One review runs.",
    "issues": [
     {
      "n": 842,
      "t": "A bad update is taken back in the client repo too",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
