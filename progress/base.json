@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:21 PM IST",
+ "updated": "02/01, 4:24 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -697,15 +697,15 @@
    "branch": "feat/uat-logs",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "One word to put back and five small points; then the last review",
-   "stageNote": "One word to put back and five small points; then the last review",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Final check by a Sonnet reviewer; four short runs are left",
+   "stageNote": "Final check by a Sonnet reviewer; four short runs are left",
    "issues": [
     {
      "n": 905,
      "t": "The agent reads UAT logs (CloudWatch)",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
