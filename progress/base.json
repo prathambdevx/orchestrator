@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 3:13 PM IST",
+ "updated": "02/01, 3:49 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -818,8 +818,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Works in the first tests; now restart, two repos and straight to production",
-   "stageNote": "Works in the first tests; now restart, two repos and straight to production",
+   "note": "Eight missing cases built; the tests wait for a free place on the Mac",
+   "stageNote": "Eight missing cases built; the tests wait for a free place on the Mac",
    "issues": [
     {
      "n": 916,
@@ -847,6 +847,11 @@
    "reviews": [],
    "confidence": [],
    "tasks": {
+    "The same request twice runs once (#919)": {
+     "id": "twice",
+     "s": "waiting",
+     "note": "First in line: both plans could be approved, so stock could change twice."
+    },
     "Full staging: read, test, change (#476)": {
      "id": "s1",
      "s": "waiting",
