@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 7:01 PM IST",
+ "updated": "02/01, 7:10 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -847,8 +847,8 @@
    "tasks": {
     "The same request twice runs once (#919)": {
      "id": "twice",
-     "s": "signoff",
-     "note": "All review points fixed; waits for its test run on the Mac."
+     "s": "fixing",
+     "note": "#919. First full run: 8 of its new tests are red, being corrected."
     },
     "Full staging: read, test, change (#476)": {
      "id": "s1",
@@ -868,7 +868,7 @@
     "Message when a system disconnects": {
      "id": "h1",
      "s": "signoff",
-     "note": "#920. Reviewed and fixed; waits for #858, then its test run."
+     "note": "#920. A wrong Figma token is now told at the first link. Waits for its test run."
     },
     "Pulse: everything, tables, hours, cards and PRs": {
      "id": "pulse",
