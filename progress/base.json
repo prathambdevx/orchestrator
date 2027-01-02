@@ -811,6 +811,23 @@
    "etaAt": "2027-01-04T12:00:00+05:30"
   },
   {
+   "id": "pr-target",
+   "badge": "T1",
+   "name": "A pull request goes to the branch asked for",
+   "title": "A pull request goes to the branch asked for",
+   "branch": "feat/pr-asked-target",
+   "level": "L3",
+   "active": true,
+   "stage": "Build",
+   "state": "building",
+   "note": "Being built: UAT, production, both or a named branch, and never another one",
+   "stageNote": "Being built: UAT, production, both or a named branch, and never another one",
+   "issues": [],
+   "reviews": [],
+   "confidence": [],
+   "etaAt": "2027-01-04T20:00:00+05:30"
+  },
+  {
    "id": "next-up",
    "badge": "next",
    "name": "Planned, waits for a free place",
@@ -826,11 +843,6 @@
    "reviews": [],
    "confidence": [],
    "tasks": {
-    "PR into the branch asked for": {
-     "id": "t1",
-     "s": "waiting",
-     "note": "Real cases are collected. Waits for the PR card (#861), same files."
-    },
     "Full staging: read, test, change (#476)": {
      "id": "s1",
      "s": "waiting",
@@ -869,7 +881,7 @@
     "Edit any sheet or document": {
      "id": "g1",
      "s": "waiting",
-     "note": "Waits for the file links (#904)."
+     "note": "Not started. The file links (#904) are merged."
     },
     "Copy content from UAT to production (#869)": {
      "id": "m1",
@@ -900,6 +912,16 @@
      "id": "fig2",
      "s": "waiting",
      "note": "Waits for Figma and Pulse on by default."
+    },
+    "Send button for a store reply (#887, part 2)": {
+     "id": "w2",
+     "s": "waiting",
+     "note": "The reply is shown in the card, with one button: Send."
+    },
+    "Code history for finding a cause (#914)": {
+     "id": "hist",
+     "s": "waiting",
+     "note": "First a test that proves it helps, then the build."
     }
    }
   }
