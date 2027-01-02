@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:28 PM IST",
+ "updated": "02/01, 4:32 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -817,14 +817,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "fixing",
-   "note": "The review found 7 ways the asked branch could still get lost; all are being fixed",
-   "stageNote": "The review found 7 ways the asked branch could still get lost; all are being fixed",
+   "state": "review",
+   "note": "All 7 faults are fixed in code; the reviewer checks them, the tests wait for the Mac",
+   "stageNote": "All 7 faults are fixed in code; the reviewer checks them, the tests wait for the Mac",
    "issues": [
     {
      "n": 916,
      "t": "A pull request goes to the branch asked for",
-     "s": "fixing"
+     "s": "review"
     }
    ],
    "reviews": [],
