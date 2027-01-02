@@ -736,15 +736,15 @@
    "branch": "feat/merge-by-itself",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "3 of 6 parts in main, 1 being worked on, 2 waiting",
-   "stageNote": "3 of 6 parts in main, 1 being worked on, 2 waiting",
+   "stage": "Build",
+   "state": "building",
+   "note": "3 of 6 parts in main, 2 being worked on, 1 waiting",
+   "stageNote": "3 of 6 parts in main, 2 being worked on, 1 waiting",
    "issues": [
     {
      "n": 842,
      "t": "Automatic update with no person merging: the last parts",
-     "s": "signoff"
+     "s": "building"
     }
    ],
    "reviews": [],
@@ -774,8 +774,8 @@
     },
     "Simulated run of the whole flow": {
      "id": "upd-e2e",
-     "s": "waiting",
-     "note": "Waits for the two parts above.",
+     "s": "building",
+     "note": "One simulated run of the whole update, old version to new, with every bad end",
      "etaAt": "2027-01-04T20:00:00+05:30"
     },
     "One last sign-off": {
