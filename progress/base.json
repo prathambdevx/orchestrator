@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:58 PM IST",
+ "updated": "02/01, 5:05 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -349,15 +349,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Shopify login #908: checks are good, the reviewer looks at the last fixes",
-   "stageNote": "Shopify login #908: checks are good, the reviewer looks at the last fixes",
+   "state": "fixing",
+   "note": "Shopify login #908: one simple rule now reads the Client ID in chat",
+   "stageNote": "Shopify login #908: one simple rule now reads the Client ID in chat",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2027-01-02T19:00:00+05:30"
+   "etaAt": "2027-01-02T20:00:00+05:30"
   },
   {
    "id": "prflow-card",
