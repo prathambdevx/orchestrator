@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:33 PM IST",
+ "updated": "02/01, 4:35 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -817,14 +817,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "All 7 faults are fixed in code; the reviewer checks them, the tests wait for the Mac",
-   "stageNote": "All 7 faults are fixed in code; the reviewer checks them, the tests wait for the Mac",
+   "state": "fixing",
+   "note": "The branch is kept in every case now; four wording and edge faults are left",
+   "stageNote": "The branch is kept in every case now; four wording and edge faults are left",
    "issues": [
     {
      "n": 916,
      "t": "A pull request goes to the branch asked for",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
@@ -849,8 +849,8 @@
    "tasks": {
     "The same request twice runs once (#919)": {
      "id": "twice",
-     "s": "building",
-     "note": "Code is being written; tests when the Mac is free."
+     "s": "fixing",
+     "note": "The review found 6 gaps; they are being fixed, then the tests run."
     },
     "Full staging: read, test, change (#476)": {
      "id": "s1",
