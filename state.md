@@ -1,7 +1,7 @@
 # Orchestrator state
 
 Read this first after a restart or compact. Old entries are in `history.md` (search it, do not read it all). Update it after every handoff and every report. All times are IST.
-Last update: 02/01/2027, 10:25 AM IST.
+Last update: 02/01/2027, 4:03 PM IST.
 
 ## Live names (confirmed 24/12, 3:54 AM). Before every send: `python3 scripts/resolve-session.py "<name>"`
 
@@ -94,7 +94,6 @@ Last update: 02/01/2027, 10:25 AM IST.
 | 424 | rachit-proof-dm | Base | May the company OS v2 session send this Slack message to Rachit Srivastava on devxconsultancy, as you? Text: draft 93. It compares his software-factory repo (main 40b4ea6) with your Big-codebase plan: he is strong on 'the agent cannot lie about tests'; he has no real-app run, no old-vs-new compare and no production signals; yours are missing in Base too (staging counts only when clean, canary, day and week signals, rollback). | Send it | company OS v2 | nothing | *Send it // Change it (type below) // Do not send |
 | 425 | shopify-token-issue | Base | Shopify closed the old way to connect a store: since 1 Jan 2026 nobody can make a new custom app in the Shopify admin, and new apps get only a client ID, a secret and a 24-hour token. Our plugin can read only one lasting token (shpat_), so a new client without an older app cannot connect today. Old apps are not affected, and write classes and the click gate do not change. May the Shopify Theme Test session open a GitHub issue in companyOS-base for the real fix (login with client ID and secret, token kept in memory and renewed), labelled enhancement and severity: high, in your usual layout? The three small text fixes already went to Base. | Yes, open the issue | Shopify Theme Test | the real fix | *Yes, open the issue, severity high // Open it with severity medium // No, not now |
 | 426 | hs-replace-keys | Base | Headless Starter reports that two keys of your test storefront (pratham-bhatia.myshopify.com, the Hydrogen channel) were printed in its local logs. The public repo is clean (146 files, 0 keys). May it replace the two keys in the Shopify admin of your test store and delete the log files that hold them? It would store the new keys only in the macOS Keychain, never in a file. | Yes, replace the keys and delete the logs | Headless Starter | nothing | *Yes, replace the keys and delete the logs // Only delete the logs, I replace the keys myself // Not now |
-| 427 | janak-ready-to-test | Inventory | May Eshopbox Inventory post this final message to Janak in #vendor-stock (Bombay Shirts Slack), as you? Bulk update is ready on UAT: design fields, fabric fields (also in Shopify), Download With Current Values and presets are all tested there. Nothing is on prod. Text: draft 94 | Yes, post it | Eshopbox Inventory | Janak's test | *Yes, post it // Change it (type below) // Not yet |
 
 ### Draft 10, Replace an exposed access token (NOT sent)
 
@@ -2180,6 +2179,7 @@ Answers I gave (my reading, not his words):
 | 31/12, 3:55 AM | Base | PAUSE (31/12) | 31/12, about 4:20 AM IST: all 10 sessions confirmed paused. State files: Base companyOS-base/.claude/loops/paused-3112.md; PR Flow loops/pr-flow.md (PAUSED); Shopify Theme Test REPORT.md and plan-shopify-lane.md; Base Keep fix-board-secret-words.md (#810, f2b3fb357); Base Alerts feat-alerts-one-error.md; company OS v2 rachit-missing-points-draft.md; Eshopbox enigma-po-sto/history.md; Eshopbox Inventory bespoke-inventory-automation/RESUME-HERE.md; Agents - Client memory/paused-state-2026-12-31.md; Darzi enigma-ticket-desk/.claude/loops/PAUSED-31-12.md. Not paused: Darzi's own server (it uses the model for each store ticket). Nothing pushed, merged or released. Resume on his word. |
 | 01/01, 2:08 AM | Base | RESUME (1/1) | 1/1, about 2:10 AM IST: his words in my chat: 'ok now continue all the agents that we had paused'. All 10 sessions were told to continue from their saved files (same limits: one heavy job at a time through mac-run, headless Chrome rule). Eshopbox was told to ask him before the Enigma prod part of the channel fix. Waiting for each session's 'resumed' line. Mac: load 3, disk 19 GB free. |
 | 01/01, 2:10 AM | Base | Questions 373, 381, 165 replaced (1/1) | 1/1, about 2:50 AM IST: Agents - Client re-checked them and the old texts were out of date (373 said the PR is ready but it merged 30/12; 381 said 'today'; 165 needed a new ask because TWT's AWS login expired). Replaced with the corrected texts; nothing sent. (Withdrawn: question 373.) (Withdrawn: question 381.) (Withdrawn: question 165.) |
+| 02/01, 4:03 PM | Inventory | Question 427 closed: the Janak message is posted | Posted in #vendor-stock on 2/1 at 4:03 PM IST, after Pratham's own yes in the Inventory session window (read back identical, confirmed on Slack by the Orchestrator). Draft closed. (Withdrawn: question 427.) |
 
 ## Heavy jobs
 
