@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 2:28 PM IST",
+ "updated": "02/01, 2:32 PM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -738,8 +738,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "3 of 6 parts in main, 2 being worked on, 1 waiting",
-   "stageNote": "3 of 6 parts in main, 2 being worked on, 1 waiting",
+   "note": "4 of 6 parts in main, 1 being worked on, 1 waiting",
+   "stageNote": "4 of 6 parts in main, 1 being worked on, 1 waiting",
    "issues": [
     {
      "n": 842,
@@ -768,9 +768,8 @@
     },
     "Settings change with no person": {
      "id": "upd-noperson",
-     "s": "signoff",
-     "note": "Missing sentence corrected; the last checks before the merge are running",
-     "etaAt": "2027-01-03T20:00:00+05:30"
+     "s": "merged",
+     "note": "Merged: all five client copies convert with no person"
     },
     "Simulated run of the whole flow": {
      "id": "upd-e2e",
