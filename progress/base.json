@@ -366,7 +366,7 @@
    "level": "L3",
    "active": false,
    "stage": "Merged",
-   "stageNote": "Merged 0bac1ae3c: one Slack card for each code fix",
+   "stageNote": "On main as 0bac1ae3c, not released. Next part, the card for somebody else's PR, is in work",
    "issues": [
     {
      "n": 861,
@@ -377,9 +377,9 @@
    "confidence": [],
    "reviews": [],
    "state": "merged",
-   "note": "Merged 0bac1ae3c: one Slack card for each code fix",
-   "step": 5,
-   "stepState": "signoff"
+   "note": "On main as 0bac1ae3c, not released. Next part, the card for somebody else's PR, is in work",
+   "step": 6,
+   "stepState": "merged"
   },
   {
    "id": "design-talk",
