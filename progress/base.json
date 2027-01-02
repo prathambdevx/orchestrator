@@ -817,14 +817,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "A Sonnet reviewer reads it; the full tests wait for the Mac",
-   "stageNote": "A Sonnet reviewer reads it; the full tests wait for the Mac",
+   "state": "fixing",
+   "note": "The review found 7 ways the asked branch could still get lost; all are being fixed",
+   "stageNote": "The review found 7 ways the asked branch could still get lost; all are being fixed",
    "issues": [
     {
      "n": 916,
      "t": "A pull request goes to the branch asked for",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
