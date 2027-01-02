@@ -349,15 +349,15 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "#908 login for new clients: built, code and security review running",
-   "stageNote": "#908 login for new clients: built, code and security review running",
+   "state": "fixing",
+   "note": "#908: reviews found 3 problems for new clients in chat, being fixed; existing clients safe",
+   "stageNote": "#908: reviews found 3 problems for new clients in chat, being fixed; existing clients safe",
    "issues": [],
    "reviews": [],
    "confidence": [],
    "step": 4,
    "stepState": "building",
-   "etaAt": "2027-01-02T14:00:00+05:30"
+   "etaAt": "2027-01-02T17:00:00+05:30"
   },
   {
    "id": "prflow-card",
