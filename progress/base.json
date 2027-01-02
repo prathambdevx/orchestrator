@@ -859,8 +859,8 @@
     },
     "Agent on GitHub issues (GH1)": {
      "id": "gh1",
-     "s": "building",
-     "note": "#920. Code is being written; tests when the Mac is free."
+     "s": "waiting",
+     "note": "Not started. About 7 January."
     },
     "Work diary 2, 2b, 3 (#824)": {
      "id": "diary-rest",
@@ -869,8 +869,8 @@
     },
     "Message when a system disconnects": {
      "id": "h1",
-     "s": "waiting",
-     "note": "Tells the developers how to reconnect, and when it works again."
+     "s": "building",
+     "note": "#920. Code is being written; tests when the Mac is free."
     },
     "Pulse: everything, tables, hours, cards and PRs": {
      "id": "pulse",
