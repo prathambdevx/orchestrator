@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 6:49 PM IST",
+ "updated": "02/01, 6:57 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -791,21 +791,20 @@
    "title": "Figma and Pulse are on by default, and say what is missing (#858)",
    "branch": "feat/pulse-figma-default-on",
    "level": "L3",
-   "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Full tests done; the last small corrections, then the merge",
-   "stageNote": "Full tests done; the last small corrections, then the merge",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "Merged to main (1d29c7c62). Live with the next release.",
+   "stageNote": "Merged to main (1d29c7c62). Live with the next release.",
    "issues": [
     {
      "n": 858,
      "t": "Figma and Pulse are on by default, and say what is missing",
-     "s": "fixing"
+     "s": "merged"
     }
    ],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2027-01-02T20:00:00+05:30"
+   "confidence": []
   },
   {
    "id": "pr-target",
