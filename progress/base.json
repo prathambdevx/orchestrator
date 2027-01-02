@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 6:37 AM IST",
+ "updated": "02/01, 6:47 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -701,14 +701,14 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "state": "review",
-   "note": "Built and tested. The code review and the security review are next",
-   "stageNote": "Built and tested. The code review and the security review are next",
+   "state": "fixing",
+   "note": "Both reviews in: 8 points to fix, the main one is companies that share one AWS account",
+   "stageNote": "Both reviews in: 8 points to fix, the main one is companies that share one AWS account",
    "issues": [
     {
      "n": 905,
      "t": "The agent reads UAT logs (CloudWatch)",
-     "s": "review"
+     "s": "fixing"
     }
    ],
    "reviews": [],
