@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 8:17 PM IST",
+ "updated": "02/01, 8:27 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -282,7 +282,7 @@
    "level": "L3",
    "active": true,
    "stage": "Review",
-   "stageNote": "Fix round 1: 86 new tests pass; 3 older tests are being corrected, then the check by the reviewer",
+   "stageNote": "Review round 2: 7 harmful, being fixed by three rules; the next review is the last one",
    "issues": [
     {
      "n": 859,
@@ -293,10 +293,10 @@
    "confidence": [],
    "reviews": [],
    "state": "fixing",
-   "note": "Fix round 1: 86 new tests pass; 3 older tests are being corrected, then the check by the reviewer",
+   "note": "Review round 2: 7 harmful, being fixed by three rules; the next review is the last one",
    "step": 5,
    "stepState": "fixing",
-   "etaAt": "2027-01-02T23:30:00+05:30"
+   "etaAt": "2027-01-03T01:30:00+05:30"
   },
   {
    "id": "prflow-docs",
