@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 1:30 PM IST",
+ "updated": "02/01, 1:45 PM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -811,7 +811,7 @@
   },
   {
    "id": "pr-target",
-   "badge": "T1",
+   "badge": "916",
    "name": "A pull request goes to the branch asked for",
    "title": "A pull request goes to the branch asked for",
    "branch": "feat/pr-asked-target",
@@ -819,9 +819,15 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "Being built: UAT, production, both or a named branch, and never another one",
-   "stageNote": "Being built: UAT, production, both or a named branch, and never another one",
-   "issues": [],
+   "note": "Works in the first tests; now restart, two repos and straight to production",
+   "stageNote": "Works in the first tests; now restart, two repos and straight to production",
+   "issues": [
+    {
+     "n": 916,
+     "t": "A pull request goes to the branch asked for",
+     "s": "building"
+    }
+   ],
    "reviews": [],
    "confidence": [],
    "etaAt": "2027-01-04T20:00:00+05:30"
