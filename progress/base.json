@@ -2,7 +2,7 @@
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
  "updated": "02/01, 2:47 PM IST",
- "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
+ "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
   "Build",
@@ -930,7 +930,7 @@
    }
   }
  ],
- "eta": "Estimates, IST, from Base at 2:22 AM on 2 Jan. Figma #857 merges 2 Jan 6 AM. Changed secret #891: 2 Jan 8 PM. PR card #861: about 3 Jan noon (PR Flow has the better time). Work diary part 1b: 3 Jan 8 PM. #887 with #897: 4 Jan 8 PM (most likely to slip). The automatic updater #842: merge by itself and release check 3 Jan; the simulated run over the whole flow and one sign-off 5 Jan 8 PM. All current cards merged: 5 Jan 8 PM. Full test run: night of 6 to 7 Jan. Earliest day to ask for your release yes: 7 Jan (range 7 to 9 Jan, low confidence). Not started: work diary 2 (5 Jan), 2b (6 Jan), 3 (8 Jan), GitHub tag-only GH1 (7 Jan).",
+ "eta": "Estimates, IST, from Base at about 2:50 PM on 2 Jan; the shared test queue is the slowest part. The automatic updater #842: the run over the whole flow plus three faults found today, 4 Jan 2 PM; one sign-off over the whole flow, 5 Jan 8 PM; then your own steps (accept 'Checks: read-only' on the GitHub App, AWS sign-in as key admin, token service update), 6 Jan, about 30 minutes of your time; then the panel deploy and the switch, one client first. Needed before the release: #858 Figma and Pulse on by default 4 Jan 12 PM; #905 UAT logs 4 Jan 8 PM; #916 PR to the branch asked for (T1) 4 Jan 8 PM; #908 Shopify login 4 Jan (its session corrects 3 findings). Not needed for it: #887 part 2 (8 Jan), PR Flow's PR card and Opus plans. Full test run: night of 6 to 7 Jan. The release question only after it is green. Diary 2: 5 Jan, 2b: 6 Jan, 3: 8 Jan, GH1: 7 Jan (none holds the release). H1 (a message when a connected system breaks) is wanted in this release, 5 Jan, not started.",
  "released": [
   {
    "id": "578",
@@ -4439,5 +4439,5 @@
    "stepState": "building"
   }
  ],
- "etaAt": "2027-01-05T20:00:00+05:30"
+ "etaAt": "2027-01-07T18:00:00+05:30"
 }
