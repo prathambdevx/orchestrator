@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 5:07 PM IST",
+ "updated": "02/01, 5:20 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -696,21 +696,20 @@
    "title": "The agent reads UAT logs (CloudWatch) (#905)",
    "branch": "feat/uat-logs",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "All faults fixed; the last 108 checks run on the Mac, then the merge",
-   "stageNote": "All faults fixed; the last 108 checks run on the Mac, then the merge",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main (96df99950). First real read of a client's UAT logs comes after the release",
+   "stageNote": "On main (96df99950). First real read of a client's UAT logs comes after the release",
    "issues": [
     {
      "n": 905,
      "t": "The agent reads UAT logs (CloudWatch)",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [],
-   "confidence": [],
-   "etaAt": "2027-01-04T20:00:00+05:30"
+   "confidence": []
   },
   {
    "id": "reports-off",
