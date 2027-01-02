@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 4:32 PM IST",
+ "updated": "02/01, 4:33 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -793,15 +793,15 @@
    "branch": "feat/pulse-figma-default-on",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Final check found 3 faults; the design gets simpler: only the client's own Figma token",
-   "stageNote": "Final check found 3 faults; the design gets simpler: only the client's own Figma token",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Simpler now: only the client's own Figma token. The reviewer checks the fixes; tests wait for the Mac",
+   "stageNote": "Simpler now: only the client's own Figma token. The reviewer checks the fixes; tests wait for the Mac",
    "issues": [
     {
      "n": 858,
      "t": "Figma and Pulse are on by default, and say what is missing",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
