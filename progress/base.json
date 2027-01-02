@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 6:57 PM IST",
+ "updated": "02/01, 7:01 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -737,8 +737,8 @@
    "active": true,
    "stage": "Build",
    "state": "building",
-   "note": "4 of 6 parts in main, 1 being worked on, 1 waiting",
-   "stageNote": "4 of 6 parts in main, 1 being worked on, 1 waiting",
+   "note": "On today's main; its 22 simulated cases run after #919",
+   "stageNote": "On today's main; its 22 simulated cases run after #919",
    "issues": [
     {
      "n": 842,
