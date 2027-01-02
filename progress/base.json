@@ -795,8 +795,8 @@
    "active": true,
    "stage": "Review",
    "state": "fixing",
-   "note": "Simpler rule: once a token is there, each waiting request is tried once",
-   "stageNote": "Simpler rule: once a token is there, each waiting request is tried once",
+   "note": "Simple rule built; the last tests wait for a free place on the Mac",
+   "stageNote": "Simple rule built; the last tests wait for a free place on the Mac",
    "issues": [
     {
      "n": 858,
