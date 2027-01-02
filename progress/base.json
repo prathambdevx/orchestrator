@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 5:58 AM IST",
+ "updated": "02/01, 6:11 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -364,22 +364,22 @@
    "branch": "feat/pr-card",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "stageNote": "All earlier points fixed; the tags get a simpler design (one ask, one message), then the fresh sign-off",
+   "stage": "Sign-off",
+   "stageNote": "Simpler tag design done; fresh sign-off and final runs",
    "issues": [
     {
      "n": 861,
      "t": "PR flow: one Slack card for each fix, from build to live",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "confidence": [],
    "reviews": [],
-   "state": "fixing",
-   "note": "All earlier points fixed; the tags get a simpler design (one ask, one message), then the fresh sign-off",
-   "step": 3,
-   "stepState": "fixing",
-   "etaAt": "2027-01-02T08:00:00+05:30"
+   "state": "signoff",
+   "note": "Simpler tag design done; fresh sign-off and final runs",
+   "step": 4,
+   "stepState": "signoff",
+   "etaAt": "2027-01-02T08:30:00+05:30"
   },
   {
    "id": "design-talk",
