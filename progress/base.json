@@ -814,15 +814,15 @@
    "branch": "feat/pr-asked-target",
    "level": "L3",
    "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Reviewed and fixed; only the full test run is left",
-   "stageNote": "Reviewed and fixed; only the full test run is left",
+   "stage": "Review",
+   "state": "fixing",
+   "note": "Its first full test run found seven red test files, being fixed",
+   "stageNote": "Its first full test run found seven red test files, being fixed",
    "issues": [
     {
      "n": 916,
      "t": "A pull request goes to the branch asked for",
-     "s": "signoff"
+     "s": "fixing"
     }
    ],
    "reviews": [],
