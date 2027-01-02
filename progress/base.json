@@ -365,7 +365,7 @@
    "level": "L3",
    "active": true,
    "stage": "Sign-off",
-   "stageNote": "Ready from PR Flow; Base runs the last merge checks, the compiled program included",
+   "stageNote": "Handed to Base, its merge checks run. Next part started: the card for somebody else's PR",
    "issues": [
     {
      "n": 861,
@@ -376,7 +376,7 @@
    "confidence": [],
    "reviews": [],
    "state": "signoff",
-   "note": "Ready from PR Flow; Base runs the last merge checks, the compiled program included",
+   "note": "Handed to Base, its merge checks run. Next part started: the card for somebody else's PR",
    "step": 5,
    "stepState": "signoff",
    "etaAt": "2027-01-02T10:15:00+05:30"
