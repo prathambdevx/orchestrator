@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 5:05 PM IST",
+ "updated": "02/01, 5:07 PM IST",
  "release": "Earliest day Base asks for your release yes: 7 January, 6 PM IST (estimate, low confidence; range 7 to 9 January). It waits for #842, the automatic updater (your decision), and for the full test run on the night of 6 to 7 January. Merged into main and not released: see the cards. You need about 30 minutes on 6 January for the updater's own steps.",
  "stages": [
   "Plan",
@@ -699,8 +699,8 @@
    "active": true,
    "stage": "Sign-off",
    "state": "signoff",
-   "note": "All faults fixed and checked; the 141 last checks run now, then the merge",
-   "stageNote": "All faults fixed and checked; the 141 last checks run now, then the merge",
+   "note": "All faults fixed; the last 108 checks run on the Mac, then the merge",
+   "stageNote": "All faults fixed; the last 108 checks run on the Mac, then the merge",
    "issues": [
     {
      "n": 905,
@@ -869,8 +869,8 @@
     },
     "Message when a system disconnects": {
      "id": "h1",
-     "s": "building",
-     "note": "#920. Code is being written; tests when the Mac is free."
+     "s": "fixing",
+     "note": "#920. Built; the review found 6 points about what the message says."
     },
     "Pulse: everything, tables, hours, cards and PRs": {
      "id": "pulse",
