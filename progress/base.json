@@ -816,15 +816,15 @@
    "branch": "feat/pr-asked-target",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "state": "building",
-   "note": "Eight missing cases built; the tests wait for a free place on the Mac",
-   "stageNote": "Eight missing cases built; the tests wait for a free place on the Mac",
+   "stage": "Review",
+   "state": "review",
+   "note": "A Sonnet reviewer reads it; the full tests wait for the Mac",
+   "stageNote": "A Sonnet reviewer reads it; the full tests wait for the Mac",
    "issues": [
     {
      "n": 916,
      "t": "A pull request goes to the branch asked for",
-     "s": "building"
+     "s": "review"
     }
    ],
    "reviews": [],
