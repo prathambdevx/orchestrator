@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 7:57 AM IST",
+ "updated": "02/01, 8:13 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -556,15 +556,15 @@
    "branch": "feat/answer-where-asked",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "All 846 simulated conversations compared: one flaw found (a second answer under a finished card), fix in test",
-   "stageNote": "All 846 simulated conversations compared: one flaw found (a second answer under a finished card), fix in test",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Double answer fixed and tested, newest main joined; last checks are in the queue, then the merge",
+   "stageNote": "Double answer fixed and tested, newest main joined; last checks are in the queue, then the merge",
    "issues": [
     {
      "n": 887,
      "t": "The agent answers in the thread that asked",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
