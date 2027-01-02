@@ -792,15 +792,15 @@
    "branch": "feat/pulse-figma-default-on",
    "level": "L3",
    "active": true,
-   "stage": "Review",
-   "state": "fixing",
-   "note": "Works as wanted; two wrong tests and one rare double post are being fixed, then the last runs",
-   "stageNote": "Works as wanted; two wrong tests and one rare double post are being fixed, then the last runs",
+   "stage": "Sign-off",
+   "state": "signoff",
+   "note": "Reviewed and fixed; joins the newest main, then its full tests",
+   "stageNote": "Reviewed and fixed; joins the newest main, then its full tests",
    "issues": [
     {
      "n": 858,
      "t": "Figma and Pulse are on by default, and say what is missing",
-     "s": "fixing"
+     "s": "signoff"
     }
    ],
    "reviews": [],
