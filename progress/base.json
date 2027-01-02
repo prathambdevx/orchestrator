@@ -281,8 +281,8 @@
    "branch": "",
    "level": "L3",
    "active": true,
-   "stage": "Build",
-   "stageNote": "Step 3 done: no build of a plan nobody saw. Now bug lists and developer requests, then the move onto main",
+   "stage": "Review",
+   "stageNote": "Built and on the newest main; the Opus review and the final checks run",
    "issues": [
     {
      "n": 859,
@@ -292,11 +292,11 @@
    ],
    "confidence": [],
    "reviews": [],
-   "state": "building",
-   "note": "Step 3 done: no build of a plan nobody saw. Now bug lists and developer requests, then the move onto main",
-   "step": 3,
-   "stepState": "building",
-   "etaAt": "2027-01-02T15:30:00+05:30"
+   "state": "review",
+   "note": "Built and on the newest main; the Opus review and the final checks run",
+   "step": 5,
+   "stepState": "review",
+   "etaAt": "2027-01-02T20:00:00+05:30"
   },
   {
    "id": "prflow-docs",
