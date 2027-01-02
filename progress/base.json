@@ -1,7 +1,7 @@
 {
  "title": "Base loops · progress",
  "issueUrl": "https://github.com/devx-commerce/companyOS-base/issues/",
- "updated": "02/01, 7:30 AM IST",
+ "updated": "02/01, 7:50 AM IST",
  "release": "Next release: earliest day to ask for your yes is 7 January (range 7 to 9 January, low confidence). It waits for #842, the automatic updater with no person merging (your decision on 1 Jan). All times are estimates. main is at 1ed272aca. New since 1 AM: weekly and monthly reports off by default, also for live clients (your decision; 29 tests to update); #904 file links (Drive, OneDrive, SharePoint, Dropbox) coded, review next; #905 UAT logs being built; #476 scope made exact; a wrong-branch PR case found for T1 (Base opens a production PR even after 'UAT only').",
  "stages": [
   "Plan",
@@ -531,23 +531,22 @@
    "title": "A changed secret is hidden at once (#891)",
    "branch": "fix/mask-fresh-after-change",
    "level": "L3",
-   "active": true,
-   "stage": "Sign-off",
-   "state": "signoff",
-   "note": "Signed off 94 of 100, joined with main. Last checks run.",
-   "stageNote": "Signed off 94 of 100, joined with main. Last checks run.",
+   "active": false,
+   "stage": "Merged",
+   "state": "merged",
+   "note": "On main as 70b6fd392. Goes live with the next release",
+   "stageNote": "On main as 70b6fd392. Goes live with the next release",
    "issues": [
     {
      "n": 891,
      "t": "A changed secret is hidden at once",
-     "s": "signoff"
+     "s": "merged"
     }
    ],
    "reviews": [],
    "confidence": [],
    "step": 1,
-   "stepState": "building",
-   "etaAt": "2027-01-02T20:00:00+05:30"
+   "stepState": "building"
   },
   {
    "id": "where-asked",
